@@ -1,0 +1,642 @@
+/* universal.css OPTIMIZADO - CSS moderno con funciones nativas */
+
+h3 {
+  font-size: clamp(1.8rem, 2.5vw, 2.5rem);
+  color: var(--color-primary);
+}
+
+p,
+li {
+  font-size: clamp(1.125rem, 1.085rem + 0.2vw, 1.25rem);
+  max-width: 70ch;
+  margin-bottom: 1rem;
+  color: var(--text-grey-dark);
+  list-style: none;
+  letter-spacing: 0.05em;
+}
+
+a {
+  font-size: clamp(1.5rem, 1.1vw, 1.8rem);
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-decoration-thickness: 2.4px;
+  text-underline-offset: 0.4em;
+  font-weight: 700;
+  transition: all 0.7s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+  &:hover {
+    transform: translateY(-4px);
+  }
+}
+
+small {
+  font-size: 90%;
+  font-weight: 900;
+  display: block;
+  color: var(--text-primary);
+}
+
+/* Tipografía optimizada */
+h4 {
+  font-size: clamp(1.25rem, 2vw, 1.75rem);
+  color: var(--grey-1);
+}
+
+h5 {
+  font-size: clamp(1rem, 1.3vw, 1.15rem);
+  color: var(--gris2);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Arrow con transform optimizada */
+.arrow-down {
+  width: 0;
+  height: 0;
+  border-inline: 4px solid transparent;
+  -webkit-border-before: 4px solid currentColor;
+          border-block-start: 4px solid currentColor;
+  transition: transform 0.3s ease;
+}
+
+.has-submenu:hover .arrow-down {
+  transform: rotate(180deg);
+}
+
+/* Listas optimizadas */
+ol li {
+  -webkit-margin-start: 3em;
+          margin-inline-start: 3em;
+  list-style: none;
+}
+
+::marker {
+  line-height: 1;
+  font-size: 1.2rem;
+  color: var(--text-primary);
+  font-family: var(--font);
+}
+
+/* HR con background moderno */
+hr {
+  border: none;
+  block-size: 2px;
+  background-image: linear-gradient(to right, #fff 50%, transparent 50%);
+  background-size: 40px 3px;
+  inline-size: 100%;
+  margin-block: 2rem;
+  opacity: 0.5;
+}
+
+/* Tablas con CSS Grid donde sea posible */
+table {
+  inline-size: 100%;
+  margin-block: 2em 4em;
+  border-collapse: collapse;
+  
+  tr {
+    -webkit-border-after: 2px dotted var(--color-secondary);
+            border-block-end: 2px dotted var(--color-secondary);
+    display: flex;
+    padding-block: 1.2em;
+    padding-inline: 1rem;
+    flex-wrap: wrap;
+    gap: 1em;
+    inline-size: 100%;
+    
+    &:nth-child(even) {
+      background-color: var(--text-grey);
+    }
+  }
+  
+  th {
+    font-weight: 900;
+  }
+  
+  td, th {
+    flex: 1 0 200px;
+  }
+}
+
+/* CTA con logical properties */
+.bg_cta {
+  position: relative;
+  overflow: hidden;
+  padding-block: var(--space-lg, 4rem);
+  min-height: 500px;
+  display: grid;
+  place-items: center;
+
+  p {
+    font-size: clamp(1.5rem, 1.4rem + 0.2.5vw, 2rem);
+    font-weight: bold;
+    color: ffffff;
+  }
+  
+  &::before {
+    content: "";
+    position: absolute;
+    inset: -50% 0 0 0;
+    height: 200%;
+    background-image: url('{{ "/img/parallax.avif" | relative_url }}');
+    background-size: cover;
+    background-position: center;
+    will-change: transform;
+    transform: translateY(var(--parallax-y, 0px));
+    z-index: 0;
+  }
+  
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(8, 8, 7, 0.578);
+    z-index: 1;
+  }
+
+  .wrapper {
+    position: relative;
+    z-index: 2;
+  }
+
+}
+
+/* Background optimizado */
+.bg_white {
+  background-image: url('../img/bg-logos-clientes-since.avif');
+  background-size: cover;
+  background-position: center;
+  min-block-size: 20vh;
+}
+
+/* Layout con Container Queries support */
+.two_columns {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+  align-items: center;
+  z-index: 0;
+  
+  & > * {
+    flex: 1 0 280px;
+    inline-size: min(100%, 680px);
+  }
+
+  iframe{width: min(100%, 600px);}
+}
+
+.two_columns_left {
+  flex-direction: row-reverse;
+}
+
+.three_columns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3em;
+  justify-content: center;
+  align-items: flex-start;
+  -webkit-margin-after: 4em;
+          margin-block-end: 4em;
+  
+  > div {
+    position: relative;
+    width: min(100%, 376px);
+    display: grid;
+    border-radius: var(--radius-cards, 12px);
+    overflow: hidden;
+    
+    &:last-child {
+      ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem 1.5rem;
+        
+        li {
+          flex: 1 0 120px;
+          font-size: 16px;
+          margin: 0 0 0.5rem 1em;
+        }
+      }
+    }
+  }
+
+  img {
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    
+    &:hover {
+      transform: scale(1.015);
+    }
+  }
+  
+  h4 {
+    font-size: 24px;
+    max-inline-size: 296px;
+    margin: 0;
+  }
+}
+
+/* Utilidades de texto */
+.text_center {
+  display: grid;
+  gap: 1em;
+  place-items: center;
+  inline-size: min(100%, 720px);
+  margin-inline: auto;
+  text-align: center;
+}
+
+.center_content {
+  display: grid;
+  place-content: center;
+}
+
+.lista-desordenada li {
+  color: var(--text-primary);
+  list-style-type: disc;
+  -webkit-margin-start: 2em;
+          margin-inline-start: 2em;
+}
+
+.text-black {
+  color: var(--text-black);
+}
+
+.text-primary {
+  color: var(--color-primary);
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.highlight {
+  color: var(--color-primary);
+  text-transform: uppercase;
+  font-weight: 900;
+}
+
+/* ===================================
+   WHATSAPP FLOTANTE OPTIMIZADO
+   ================================= */
+
+.whatsapp-floating-container {
+  position: fixed;
+  inset-block-end: 120px;
+  inset-inline-end: 20px;
+  z-index: 9998;
+}
+
+.whatsapp-float {
+  display: grid;
+  place-items: center;
+  inline-size: 60px;
+  block-size: 60px;
+  background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+  border-radius: 50%;
+  color: white;
+  text-decoration: none;
+  box-shadow: 0 8px 24px rgb(37 211 102 / 0.3);
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  -webkit-animation: whatsappFloat 3s ease-in-out infinite;
+          animation: whatsappFloat 3s ease-in-out infinite;
+  
+  &:hover {
+    transform: scale(1.1) translateY(-2px);
+    box-shadow: 0 12px 32px rgb(37 211 102 / 0.4);
+    background: linear-gradient(135deg, #128C7E 0%, #25D366 100%);
+    
+    svg {
+      transform: scale(1.1);
+    }
+  }
+  
+  &:active {
+    transform: scale(0.95);
+  }
+  
+  svg {
+    transition: transform 0.3s ease;
+  }
+  
+  /* Pulso con pseudo-element */
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: rgb(37 211 102 / 0.4);
+    -webkit-animation: whatsappPulse 2s infinite;
+            animation: whatsappPulse 2s infinite;
+    z-index: -1;
+  }
+}
+
+/* Animaciones optimizadas */
+@-webkit-keyframes whatsappFloat {
+  0%, 100% { 
+    transform: translateY(0px) scale(1);
+  }
+  50% { 
+    transform: translateY(-10px) scale(1.05);
+  }
+}
+@keyframes whatsappFloat {
+  0%, 100% { 
+    transform: translateY(0px) scale(1);
+  }
+  50% { 
+    transform: translateY(-10px) scale(1.05);
+  }
+}
+
+@-webkit-keyframes whatsappPulse {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.4);
+    opacity: 0;
+  }
+}
+
+@keyframes whatsappPulse {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.4);
+    opacity: 0;
+  }
+}
+
+/* Tooltip de WhatsApp */
+.whatsapp-tooltip {
+  position: fixed;
+  inset-block-end: 180px;
+  inset-inline-end: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.15);
+  z-index: 9999;
+  -webkit-animation: tooltipSlideIn 0.4s ease-out;
+          animation: tooltipSlideIn 0.4s ease-out;
+  max-inline-size: 260px;
+  border: 2px solid #25D366;
+  
+  &.pulse {
+    -webkit-animation: tooltipPulse 2s infinite;
+            animation: tooltipPulse 2s infinite;
+  }
+}
+
+.whatsapp-tooltip-content {
+  padding: 16px;
+  position: relative;
+  background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+  color: white;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.whatsapp-tooltip-text {
+  strong {
+    font-size: 14px;
+    display: block;
+    -webkit-margin-after: 4px;
+            margin-block-end: 4px;
+  }
+  
+  span {
+    font-size: 12px;
+    opacity: 0.9;
+  }
+}
+
+.whatsapp-tooltip-close {
+  position: absolute;
+  inset-block-start: 4px;
+  inset-inline-end: 8px;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 2px;
+  border-radius: 50%;
+  inline-size: 20px;
+  block-size: 20px;
+  display: grid;
+  place-items: center;
+  line-height: 1;
+  
+  &:hover {
+    background: rgb(255 255 255 / 0.2);
+  }
+}
+
+.whatsapp-tooltip-arrow {
+  position: absolute;
+  inset-block-end: -8px;
+  inset-inline-end: 24px;
+  inline-size: 0;
+  block-size: 0;
+  border-inline: 8px solid transparent;
+  -webkit-border-before: 8px solid #25D366;
+          border-block-start: 8px solid #25D366;
+}
+
+/* Animaciones del tooltip */
+@-webkit-keyframes tooltipSlideIn {
+  from {
+    transform: translateY(20px) scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+@keyframes tooltipSlideIn {
+  from {
+    transform: translateY(20px) scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+@-webkit-keyframes tooltipPulse {
+  0%, 100% { 
+    transform: scale(1); 
+  }
+  50% { 
+    transform: scale(1.05); 
+  }
+}
+
+@keyframes tooltipPulse {
+  0%, 100% { 
+    transform: scale(1); 
+  }
+  50% { 
+    transform: scale(1.05); 
+  }
+}
+
+/* ===================================
+   SCROLL TO TOP OPTIMIZADO
+   ================================= */
+
+.scroll-to-top {
+  position: fixed;
+  inset-block-end: 40px;
+  inset-inline-end: 20px;
+  color: var(--color-primary);
+  background-color: transparent;
+  inline-size: 60px;
+  block-size: 60px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  z-index: 99;
+  border: none;
+  
+  &.visible {
+    opacity: 1;
+    visibility: visible;
+  }
+  
+  &:hover {
+    transform: translateY(-4px) scale(1.1);
+    color: var(--blanco);
+    
+    svg {
+      transform: translateY(-2px);
+    }
+  }
+  
+  svg {
+    transition: transform 0.2s ease;
+    inline-size: 40px;
+    block-size: 40px;
+  }
+}
+
+/* ===================================
+   OPTIMIZACIONES DE PERFORMANCE
+   ================================= */
+
+.whatsapp-float,
+.scroll-to-top {
+  will-change: transform;
+  -webkit-backface-visibility: hidden;
+          backface-visibility: hidden;
+}
+
+/* ===================================
+   RESPONSIVE DESIGN
+   ================================= */
+
+@media (max-width: 768px) {
+  .whatsapp-floating-container {
+    inset-block-end: 80px;
+    inset-inline-end: 15px;
+  }
+  
+  .whatsapp-float {
+    inline-size: 56px;
+    block-size: 56px;
+    
+    svg {
+      inline-size: 28px;
+      block-size: 28px;
+    }
+  }
+  
+  .whatsapp-tooltip {
+    inset-block-end: 140px; /* Ajustado para móviles */
+    inset-inline-end: 15px;
+    max-inline-size: 200px;
+  }
+  
+  .whatsapp-tooltip-content {
+    padding: 12px;
+  }
+  
+  .whatsapp-tooltip-text {
+    strong {
+      font-size: 13px;
+    }
+    
+    span {
+      font-size: 11px;
+    }
+  }
+  
+  .scroll-to-top {
+    inline-size: 45px;
+    block-size: 45px;
+    inset-inline-end: 28px;
+    inset-block-end: 35px;
+  }
+}
+
+/* ===================================
+   ACCESIBILIDAD
+   ================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-float,
+  .scroll-to-top,
+  .three_columns img {
+    -webkit-animation: none !important;
+            animation: none !important;
+    transition: none !important;
+  }
+  
+  .whatsapp-float::before {
+    -webkit-animation: none !important;
+            animation: none !important;
+  }
+}
+
+/* Mejoras para alto contraste */
+@media (prefers-contrast: high) {
+  .whatsapp-float {
+    border: 2px solid white;
+    
+    &:hover {
+      border-color: black;
+    }
+  }
+  
+  .whatsapp-tooltip {
+    border-width: 3px;
+  }
+}
+
+/* Soporte para dark mode */
+@media (prefers-color-scheme: dark) {
+  .whatsapp-tooltip {
+    background: rgb(30 30 30);
+    border-color: #25D366;
+    
+    &-content {
+      background: linear-gradient(135deg, #1a5d2b 0%, #0f3d26 100%);
+    }
+    
+    &-arrow {
+      border-block-start-color: #1a5d2b;
+    }
+  }
+}

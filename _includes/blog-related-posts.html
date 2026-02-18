@@ -1,0 +1,36 @@
+<section class="wrapper">
+  <div class="text_center">
+    <h2>Artículos relacionados</h2>
+  </div>
+  
+  {% assign related_posts = site.posts | where: "category", page.category | where_exp: "post", "post.url != page.url" | limit: 3 %}
+  
+  {% if related_posts.size == 0 %}
+    {% assign related_posts = site.posts | where_exp: "post", "post.url != page.url" | limit: 3 %}
+  {% endif %}
+  
+  <div class="featured-posts-grid">
+    {% for post in related_posts %}
+    <article class="post-card">
+      {% if post.hero %}
+      <div class="post-image">
+        <img src="{{ post.hero | relative_url }}" alt="{{ post.title }}" loading="lazy">
+      </div>
+      {% endif %}
+      <div class="post-content">
+        <div class="post-meta">
+          <small>{{ post.category | replace: '-', ' ' | capitalize }}</small>
+          <small>{{ post.date | date: "%d %b %Y" }}</small>
+        </div>
+        <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+        <p>{{ post.description | default: post.excerpt | strip_html | truncate: 100 }}</p>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+  
+  <div class="text_center">
+    <p>¿Te gustaría que implementáramos estas estrategias en tu empresa?</p>
+    <a href="{{ '/contacto/' | relative_url }}" class="btn btn-primary">Hablemos de tu proyecto</a>
+  </div>
+</section>

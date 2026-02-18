@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'es-EC' }}">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimal-ui">
+  <meta name="robots" content="index, follow">
+  <meta name="geo.region" content="EC">
+  <meta name="geo.placename" content="Quito">
+  <title>{% if page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }} - {{ site.description }}{% endif %}</title>
+  
+  <meta name="description" content="{% if page.description %}{{ page.description | strip_html }}{% else %}{{ site.description }}{% endif %}">
+  <link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
+  
+  <!-- DNS Prefetch y Preconexiones -->
+  <link rel="dns-prefetch" href="//fonts.googleapis.com">
+  <link rel="dns-prefetch" href="//www.googletagmanager.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- Feeds RSS -->
+  <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ '/feed.xml' | absolute_url }}">
+  <link rel="alternate" type="application/rss+xml" title="{{ site.title }} - Servicios" href="{{ '/servicios-feed.xml' | absolute_url }}">
+  {% if page.category %}
+  <link rel="alternate" type="application/rss+xml" title="{{ site.title }} - {{ page.category | capitalize }}" href="{{ '/feeds/' | append: page.category | append: '.xml' | absolute_url }}">
+  {% endif %}
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="{{ '/sitemap.xml' | absolute_url }}">
+  
+  <!-- Idioma -->
+  <meta property="og:locale" content="{{ site.lang | default: 'es' }}_{% if site.lang == 'es' %}ES{% else %}US{% endif %}">
+  
+  <!-- Favicon y App Icons -->
+  <link rel="shortcut icon" href="{{ '/img/iconified/favicon.ico' | relative_url }}">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ '/img/iconified/favicon-32x32.png' | relative_url }}">
+  <link rel="icon" type="image/png" sizes="16x16" href="{{ '/img/iconified/favicon-16x16.png' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/img/iconified/apple-touch-icon.png' | relative_url }}">
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ '/img/iconified/apple-touch-icon-180x180.png' | relative_url }}">
+  <link rel="manifest" href="{{ '/site.webmanifest' | relative_url }}">
+  
+  <!-- Theme color -->
+  <meta name="theme-color" content="#ddb308">
+  <meta name="msapplication-TileColor" content="#ddb308">
+  
+  <!-- Generator -->
+  <meta name="generator" content="Jekyll v{{ jekyll.version }}">
+  
+  <!-- Author and Copyright -->
+  <meta name="author" content="{% if page.author %}{{ page.author }}{% else %}{{ site.title }}{% endif %}">
+  <meta name="copyright" content="© {{ 'now' | date: '%Y' }} {{ site.title }}">
+  
+  <!-- OpenGraph tags -->
+  <meta property="og:title" content="{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}">
+  <meta property="og:description" content="{% if page.description %}{{ page.description | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.description }}{% endif %}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:site_name" content="{{ site.title }}">
+  
+  {% if page.hero or page.jpg or page.featured_image %}
+  <meta property="og:image" content="{{ site.url }}{% if page.jpg %}{{ page.jpg }}{% elsif page.featured_image %}{{ page.featured_image }}{% else %}{{ page.hero }}{% endif %}">
+  <meta property="og:image:secure_url" content="{{ site.url }}{% if page.jpg %}{{ page.jpg }}{% elsif page.featured_image %}{{ page.featured_image }}{% else %}{{ page.hero }}{% endif %}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{% if page.alt %}{{ page.alt }}{% else %}{{ page.title }}{% endif %}">
+  <meta property="og:image:type" content="image/{% if page.jpg or page.featured_image contains '.jpg' %}jpeg{% elsif page.featured_image contains '.png' %}png{% else %}avif{% endif %}">
+  {% endif %}
+  
+  <meta property="og:type" content="{% if page.layout == 'post' %}article{% elsif page.layout == 'servicios' %}website{% else %}website{% endif %}">
+  
+  {% if page.layout == 'post' %}
+  <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
+  <meta property="article:modified_time" content="{% if page.last_modified_at %}{{ page.last_modified_at | date_to_xmlschema }}{% else %}{{ page.date | date_to_xmlschema }}{% endif %}">
+  {% if page.category %}
+  <meta property="article:section" content="{{ page.category }}">{% endif %}
+  {% if page.tags %}
+  <meta property="article:tag" content="{{ page.tags | join: ',' }}">{% endif %}
+  {% endif %}
+  
+  <!-- Twitter Card tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}">
+  <meta name="twitter:description" content="{% if page.description %}{{ page.description | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.description }}{% endif %}">
+  
+  {% if page.hero or page.jpg or page.featured_image %}
+  <meta name="twitter:image" content="{{ site.url }}{% if page.jpg %}{{ page.jpg }}{% elsif page.featured_image %}{{ page.featured_image }}{% else %}{{ page.hero }}{% endif %}">
+  <meta name="twitter:image:alt" content="{% if page.alt %}{{ page.alt }}{% else %}{{ page.title }}{% endif %}">
+  {% endif %}
+  
+  <!-- Prefetch páginas importantes -->
+  <link rel="prefetch" href="{{ '/servicios/' | relative_url }}">
+  <link rel="prefetch" href="{{ '/contacto/' | relative_url }}">
+  
+  {% include styles.html %}
+  
+  <!-- Web fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  
+  <!-- Structured Data -->
+  {% include schema.html %}
+  
+  {% if jekyll.environment == 'production' %}
+
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-M8WXMRJW');</script>
+  <!-- End Google Tag Manager -->
+  {% endif %}
+</head>

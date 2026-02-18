@@ -1,0 +1,43 @@
+/* Botones */
+.btn {
+  display: inline-block;
+  top: 20px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: var(--radius-sm);
+  font-family: var(--font);
+  font-weight: var(--fw-bold);
+  font-size: 16px;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.4s ease;
+  -webkit-animation: astronaut-gentle-float 5s ease-in-out infinite;
+          animation: astronaut-gentle-float 5s ease-in-out infinite;
+  max-width: -webkit-max-content;
+  max-width: -moz-max-content;
+  max-width: max-content;
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: var(--text-primary);
+}
+
+.btn-primary:hover {
+  background-color: var(--text-primary);
+  color: var(--text-black);
+  box-shadow: var(--shadow-card);
+  border: 2px solid var(--color-primary);
+}
+
+.btn-secondary {
+  background-color: var(--text-grey-dark);
+  color: var(--color-secondary);
+}
+
+.btn-secondary:hover {
+  background-color: var(--text-grey-dark);
+  color: var(--text-black);
+  box-shadow: var(--shadow-card);
+}

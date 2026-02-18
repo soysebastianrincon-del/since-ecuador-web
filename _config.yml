@@ -1,0 +1,118 @@
+# Configuración básica
+url: "https://agenciasinceecuador.com"
+baseurl: ""
+title: Since Marketing Ecuador
+description: Since Marketing - Agencia de Marketing Digital especializada en estrategias de crecimiento para empresas en Ecuador.
+lang: "es"
+email: contacto@agenciasinceecuador.com
+telefono: 983266789
+
+# Social media
+social:
+  instagram: https://www.instagram.com/sincemarketingecuador
+  facebook: https://www.facebook.com/SinceMarketingEcuador
+  linkedin: https://www.linkedin.com/company/since-marketing-digital-ecuador
+  tiktok: https://www.tiktok.com/@sincemarketingecuador
+
+# Jekyll configuración
+markdown: kramdown
+
+plugins:
+  - jekyll-paginate
+  - jekyll-redirect-from
+
+paginate: 10
+paginate_path: "/blog/page/:num/"
+
+permalink: :slug/
+
+# Compresión HTML
+compress_html:
+  clippings: []
+  comments: []
+  endings: []
+  ignore: []
+  envs: []
+  blanklines: false
+  profile: false
+  startings: []
+
+# Colecciones
+collections:
+  redirects:
+    output: true
+  servicios:
+    output: true
+    permalink: /servicios/:path/
+  posts:
+    output: true
+    permalink: /blog/:slug/
+
+# Configuración por defecto
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      author: "Since Marketing Ecuador"
+      comments: true
+
+# Categorías del blog para Liquid
+blog_categories:
+  estrategias-marketing:
+    name: "Estrategias de Marketing Digital"
+    description: "Técnicas, tendencias y optimización que transforman negocios"
+    color: "#ddb308"
+    icon: "📈"
+
+  casos-estudio:
+    name: "Casos de Éxito"
+    description: "Resultados reales de nuestros clientes"
+    color: "#2563eb"
+    icon: "🎯"
+
+# Orden de categorías
+category_order:
+  - estrategias-marketing
+  - casos-estudio
+
+# Excluir archivos
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - .jekyll-cache
+  - .git
+  - README.md
+  - LICENSE
+  - package.json
+  - package-lock.json
+  - gulpfile.js
+  - "**/nul"
+  - "./nul"
+
+# Mantener archivos
+keep_files:
+  - .git
+  - .avif
+  - .svg
+
+# Variables SEO
+logo: /img/since-logo.avif
+twitter:
+  username: sincemarketingec
+  card: summary_large_image
+
+# Sitemap
+sitemap:
+  filename: sitemap.xml
+  exclude:
+    - "/404.html"
+    - "/css/**/*"
+    - "/js/**/*"
+  include_posts:
+    - "/blog/"
+  change_frequency_name: "change_frequency"
+  priority_name: "priority"
