@@ -1,19 +1,14 @@
 {
   "permissions": {
     "allow": [
-      "Bash(dir /s /b \"C:\\\\Users\\\\Milo\\\\Desktop\\\\ecuador-site\")",
+      "Bash(bundle exec jekyll:*)",
       "Bash(dir:*)",
-      "Bash(find:*)",
-      "Bash(bundle install:*)",
-      "Bash(bundle exec jekyll build:*)",
-      "Bash(du:*)",
-      "Bash(bundle exec jekyll serve:*)",
-      "Bash(timeout:*)",
-      "Bash(curl:*)",
-      "Bash(start:*)",
-      "Bash(copy:*)",
-      "Bash(copy \"garantias-since-colombia-1024.avif\" \"garantias-since-ecuador-1024.avif\")",
-      "Bash(copy \"garantias-since-colombia-1440.jpg\" \"garantias-since-ecuador-1440.jpg\")"
+      "Bash(python -c \"import subprocess; print\\(''python available''\\)\")",
+      "Bash(del /q _serviciosactivity-monitoring.html _serviciosmindfulness-training.html _serviciossleep-tracking.html about.html services.html)",
+      "Bash(grep:*)",
+      "Bash(done)",
+      "Bash(wc:*)",
+      "Bash(xargs:*)"
     ]
   }
 }
