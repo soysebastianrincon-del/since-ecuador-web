@@ -17,7 +17,7 @@ class SinceApp {
       class: moduleClass,
       dependencies,
       instance: null,
-      loaded: false
+      loaded: false,
     });
   }
 
@@ -44,9 +44,9 @@ class SinceApp {
     if (!this.eventListeners.has(element)) {
       this.eventListeners.set(element, new Map());
     }
-    
+
     const elementListeners = this.eventListeners.get(element);
-    
+
     for (const [event, handler] of Object.entries(events)) {
       element.addEventListener(event, handler, { passive: true });
       elementListeners.set(event, handler);
@@ -71,10 +71,10 @@ class SinceApp {
   }
 
   cleanup() {
-    this.observers.forEach(observer => observer.disconnect?.());
+    this.observers.forEach((observer) => observer.disconnect?.());
     this.observers.clear();
 
-    this.timers.forEach(timer => clearTimeout(timer));
+    this.timers.forEach((timer) => clearTimeout(timer));
     this.timers.clear();
 
     this.eventListeners.forEach((events, element) => {
@@ -84,7 +84,7 @@ class SinceApp {
     });
     this.eventListeners.clear();
 
-    this.modules.forEach(module => {
+    this.modules.forEach((module) => {
       if (module.instance?.cleanup) {
         module.instance.cleanup();
       }
@@ -95,11 +95,11 @@ class SinceApp {
     if (this.isInitialized) return;
 
     const modulesToLoad = this.determineModulesToLoad();
-    const loadPromises = modulesToLoad.map(name => this.initModule(name));
+    const loadPromises = modulesToLoad.map((name) => this.initModule(name));
     await Promise.allSettled(loadPromises);
 
-    window.addEventListener('beforeunload', () => this.cleanup());
-    document.addEventListener('visibilitychange', () => {
+    window.addEventListener("beforeunload", () => this.cleanup());
+    document.addEventListener("visibilitychange", () => {
       if (document.hidden) {
         this.pauseModules();
       } else {
@@ -111,21 +111,21 @@ class SinceApp {
   }
 
   determineModulesToLoad() {
-    const modules = ['whatsapp', 'scrollToTop', 'animations'];
-    
-    if (document.querySelector('.tarjeta-blog')) {
-      modules.push('blogSlider');
+    const modules = ["whatsapp", "scrollToTop", "animations"];
+
+    if (document.querySelector(".tarjeta-blog")) {
+      modules.push("blogSlider");
     }
-    
-    if (document.querySelector('.floating-message')) {
-      modules.push('floatingMessage');
+
+    if (document.querySelector(".floating-message")) {
+      modules.push("floatingMessage");
     }
 
     return modules;
   }
 
   pauseModules() {
-    this.modules.forEach(module => {
+    this.modules.forEach((module) => {
       if (module.instance?.pause) {
         module.instance.pause();
       }
@@ -133,7 +133,7 @@ class SinceApp {
   }
 
   resumeModules() {
-    this.modules.forEach(module => {
+    this.modules.forEach((module) => {
       if (module.instance?.resume) {
         module.instance.resume();
       }
@@ -148,8 +148,11 @@ class SinceApp {
 class WhatsAppModule {
   constructor(app) {
     this.app = app;
-    this.isMobile = /iPhone|Android|iPad|iPod|Windows Phone|webOS|BlackBerry|Opera Mini|IEMobile|Mobile/i.test(navigator.userAgent);
-    this.phone = "593983266789";
+    this.isMobile =
+      /iPhone|Android|iPad|iPod|Windows Phone|webOS|BlackBerry|Opera Mini|IEMobile|Mobile/i.test(
+        navigator.userAgent,
+      );
+    this.phone = "593995171362";
     this.hasClickedWhatsApp = false;
     this.exitIntentShown = false;
   }
@@ -166,24 +169,25 @@ class WhatsAppModule {
 
   setupWhatsAppLinks(links) {
     const currentUrl = window.location.href;
-    const message = "¡Hola! Necesito más información sobre los servicios que vi en tu página web 🌐";
-    
-    const url = this.isMobile 
+    const message =
+      "¡Hola! Necesito más información sobre los servicios que vi en tu página web 🌐";
+
+    const url = this.isMobile
       ? `https://wa.me/${this.phone}?text=${message}`
       : `https://web.whatsapp.com/send?phone=${this.phone}&text=${message}`;
 
-    links.forEach(link => {
+    links.forEach((link) => {
       link.setAttribute("href", url);
       link.setAttribute("target", "_blank");
       link.setAttribute("rel", "noopener");
-      
-      link.addEventListener('click', (e) => {
+
+      link.addEventListener("click", (e) => {
         this.hasClickedWhatsApp = true;
         this.trackWhatsAppClick();
-        
+
         // Ocultar tooltip si existe
         this.hideTooltip();
-        
+
         // Para desktop, intentar protocolo nativo primero
         if (!this.isMobile) {
           e.preventDefault();
@@ -195,8 +199,10 @@ class WhatsAppModule {
 
   setupFloatingButton() {
     // Buscar botón flotante de WhatsApp
-    const floatingButton = document.querySelector('.whatsapp-float, .whatsapp-floating, .floating-whatsapp, [class*="whatsapp"][class*="float"]');
-    
+    const floatingButton = document.querySelector(
+      '.whatsapp-float, .whatsapp-floating, .floating-whatsapp, [class*="whatsapp"][class*="float"]',
+    );
+
     if (floatingButton) {
       this.createFloatingTooltip(floatingButton);
     }
@@ -204,8 +210,8 @@ class WhatsAppModule {
 
   createFloatingTooltip(button) {
     // Crear tooltip
-    const tooltip = document.createElement('div');
-    tooltip.className = 'whatsapp-tooltip';
+    const tooltip = document.createElement("div");
+    tooltip.className = "whatsapp-tooltip";
     tooltip.innerHTML = `
       <div class="whatsapp-tooltip-content">
         <div class="whatsapp-tooltip-text">
@@ -219,52 +225,52 @@ class WhatsAppModule {
 
     // Agregar al DOM
     document.body.appendChild(tooltip);
-    
+
     // Guardar referencia
     this.tooltip = tooltip;
-    
+
     // Agregar pulso después de 3 segundos
     this.app.addTimer(() => {
       if (tooltip.parentNode) {
-        tooltip.classList.add('pulse');
+        tooltip.classList.add("pulse");
       }
     }, 3000);
-    
+
     // Auto-hide después de 12 segundos
     this.app.addTimer(() => {
       if (tooltip.parentNode) {
-        tooltip.style.animation = 'tooltipSlideIn 0.3s ease-out reverse';
+        tooltip.style.animation = "tooltipSlideIn 0.3s ease-out reverse";
         this.app.addTimer(() => tooltip.remove(), 300);
       }
     }, 12000);
-    
+
     // Mostrar tooltip cuando el usuario haga scroll
     this.setupTooltipTriggers();
   }
 
   setupTooltipTriggers() {
     let hasScrolled = false;
-    
+
     const showTooltipOnScroll = () => {
       if (!hasScrolled && window.scrollY > 300) {
         hasScrolled = true;
-        
+
         // Si el tooltip ya fue removido, no hacer nada
         if (this.tooltip && this.tooltip.parentNode) {
-          this.tooltip.style.animation = 'tooltipSlideIn 0.4s ease-out';
-          this.tooltip.classList.add('pulse');
+          this.tooltip.style.animation = "tooltipSlideIn 0.4s ease-out";
+          this.tooltip.classList.add("pulse");
         }
       }
     };
-    
+
     this.app.addEventListeners(window, {
-      scroll: showTooltipOnScroll
+      scroll: showTooltipOnScroll,
     });
   }
 
   hideTooltip() {
     if (this.tooltip && this.tooltip.parentNode) {
-      this.tooltip.style.animation = 'tooltipSlideIn 0.3s ease-out reverse';
+      this.tooltip.style.animation = "tooltipSlideIn 0.3s ease-out reverse";
       this.app.addTimer(() => this.tooltip.remove(), 300);
     }
   }
@@ -273,33 +279,33 @@ class WhatsAppModule {
     // Intentar protocolo nativo
     const nativeUrl = `whatsapp://send?phone=${this.phone}&text=${encodeURIComponent(message)}`;
     window.location.href = nativeUrl;
-    
+
     // Fallback a WhatsApp Web después de 2 segundos
     this.app.addTimer(() => {
-      if (document.visibilityState === 'visible') {
+      if (document.visibilityState === "visible") {
         const webUrl = `https://web.whatsapp.com/send?phone=${this.phone}&text=${encodeURIComponent(message)}`;
-        window.open(webUrl, '_blank');
+        window.open(webUrl, "_blank");
       }
     }, 2000);
   }
 
   setupExitIntent() {
     let exitIntentTimer = null;
-    
-    document.addEventListener('mouseleave', (e) => {
+
+    document.addEventListener("mouseleave", (e) => {
       // Solo mostrar si YA hizo clic en WhatsApp pero no parece haber sido efectivo
       if (e.clientY <= 0 && this.hasClickedWhatsApp && !this.exitIntentShown) {
         if (exitIntentTimer) {
           clearTimeout(exitIntentTimer);
         }
-        
+
         exitIntentTimer = this.app.addTimer(() => {
           this.showExitIntentPopup();
         }, 500);
       }
     });
 
-    document.addEventListener('mouseenter', () => {
+    document.addEventListener("mouseenter", () => {
       if (exitIntentTimer) {
         clearTimeout(exitIntentTimer);
         exitIntentTimer = null;
@@ -309,13 +315,17 @@ class WhatsAppModule {
 
   setupVisibilityTracking() {
     let pageStartTime = Date.now();
-    
-    document.addEventListener('visibilitychange', () => {
+
+    document.addEventListener("visibilitychange", () => {
       if (document.hidden) {
         const timeSpent = Date.now() - pageStartTime;
-        
+
         // Solo mostrar si YA hizo clic en WhatsApp, pasó tiempo suficiente, y vuelve a la pestaña
-        if (timeSpent > 30000 && this.hasClickedWhatsApp && !this.exitIntentShown) {
+        if (
+          timeSpent > 30000 &&
+          this.hasClickedWhatsApp &&
+          !this.exitIntentShown
+        ) {
           this.app.addTimer(() => {
             if (!document.hidden) {
               this.showRecoveryPopup();
@@ -330,20 +340,20 @@ class WhatsAppModule {
 
   showExitIntentPopup() {
     if (this.exitIntentShown) return;
-    
+
     this.exitIntentShown = true;
-    
+
     const modal = this.createWhatsAppModal({
       title: "¿Se te complicó abrir WhatsApp? 🤔",
       subtitle: "Parece que tuviste problemas para contactarnos",
       message: "Intentémoslo de nuevo o copia nuestro número",
       buttonText: "Intentar de nuevo",
       type: "exit-intent",
-      showCopyOption: true
+      showCopyOption: true,
     });
-    
+
     document.body.appendChild(modal);
-    
+
     // Auto-close después de 15 segundos
     this.app.addTimer(() => {
       if (modal.parentNode) {
@@ -354,20 +364,20 @@ class WhatsAppModule {
 
   showRecoveryPopup() {
     if (this.exitIntentShown) return;
-    
+
     this.exitIntentShown = true;
-    
+
     const modal = this.createWhatsAppModal({
       title: "¿Te funcionó el enlace de WhatsApp? 📱",
       subtitle: "Vemos que intentaste contactarnos hace un momento",
       message: "Si no se abrió WhatsApp, aquí tienes otras opciones",
       buttonText: "Abrir WhatsApp",
       type: "recovery",
-      showCopyOption: true
+      showCopyOption: true,
     });
-    
+
     document.body.appendChild(modal);
-    
+
     // Auto-close después de 20 segundos
     this.app.addTimer(() => {
       if (modal.parentNode) {
@@ -376,23 +386,32 @@ class WhatsAppModule {
     }, 20000);
   }
 
-  createWhatsAppModal({ title, subtitle, message, buttonText, type, showCopyOption = false }) {
+  createWhatsAppModal({
+    title,
+    subtitle,
+    message,
+    buttonText,
+    type,
+    showCopyOption = false,
+  }) {
     const currentUrl = window.location.href;
     const whatsappMessage = `¡Hola! ${subtitle} Necesito más información sobre los servicios que vi en: ${currentUrl}`;
-    
-    const url = this.isMobile 
+
+    const url = this.isMobile
       ? `https://wa.me/${this.phone}?text=${encodeURIComponent(whatsappMessage)}`
       : `https://web.whatsapp.com/send?phone=${this.phone}&text=${encodeURIComponent(whatsappMessage)}`;
 
-    const copyButtonHtml = showCopyOption ? `
+    const copyButtonHtml = showCopyOption
+      ? `
       <button onclick="navigator.clipboard.writeText('${this.phone}'); this.textContent='¡Copiado!'; setTimeout(() => this.textContent='Copiar número', 2000)" 
               class="whatsapp-copy-button">
         Copiar número: ${this.phone}
       </button>
-    ` : '';
+    `
+      : "";
 
-    const modal = document.createElement('div');
-    modal.className = 'whatsapp-modal';
+    const modal = document.createElement("div");
+    modal.className = "whatsapp-modal";
     modal.innerHTML = `
       <div class="whatsapp-modal-content">
         <button class="whatsapp-modal-close" onclick="this.closest('.whatsapp-modal').remove()">×</button>
@@ -564,7 +583,7 @@ class WhatsAppModule {
     `;
 
     // Cerrar al hacer clic fuera
-    modal.addEventListener('click', (e) => {
+    modal.addEventListener("click", (e) => {
       if (e.target === modal) {
         modal.remove();
       }
@@ -577,22 +596,22 @@ class WhatsAppModule {
     // Push event to GTM dataLayer for proper tracking
     if (window.dataLayer) {
       window.dataLayer.push({
-        event: 'whatsapp_contact',
-        event_category: 'engagement',
-        event_label: 'whatsapp_link_click',
+        event: "whatsapp_contact",
+        event_category: "engagement",
+        event_label: "whatsapp_link_click",
         page_path: window.location.pathname,
         page_title: document.title,
-        timestamp: new Date().toISOString()
+        timestamp: new Date().toISOString(),
       });
     }
-    
+
     // Fallback for older gtag implementation
-    if (typeof gtag !== 'undefined') {
-      gtag('event', 'whatsapp_contact', {
-        event_category: 'engagement',
-        event_label: 'whatsapp_link_click',
+    if (typeof gtag !== "undefined") {
+      gtag("event", "whatsapp_contact", {
+        event_category: "engagement",
+        event_label: "whatsapp_link_click",
         page_path: window.location.pathname,
-        value: 1
+        value: 1,
       });
     }
   }
@@ -605,7 +624,7 @@ class WhatsAppModule {
 class ScrollToTopModule {
   constructor(app) {
     this.app = app;
-    this.button = document.getElementById('scroll-to-top');
+    this.button = document.getElementById("scroll-to-top");
     this.isVisible = false;
     this.scrollTimer = null;
   }
@@ -614,17 +633,17 @@ class ScrollToTopModule {
     if (!this.button) return;
 
     this.app.addEventListeners(window, {
-      scroll: () => this.handleScroll()
+      scroll: () => this.handleScroll(),
     });
 
     this.app.addEventListeners(this.button, {
-      click: () => this.scrollToTop()
+      click: () => this.scrollToTop(),
     });
   }
 
   handleScroll() {
     if (this.scrollTimer) return;
-    
+
     this.scrollTimer = requestAnimationFrame(() => {
       this.toggleVisibility();
       this.scrollTimer = null;
@@ -635,12 +654,12 @@ class ScrollToTopModule {
     const shouldShow = window.pageYOffset > 300;
     if (shouldShow !== this.isVisible) {
       this.isVisible = shouldShow;
-      this.button.classList.toggle('visible', shouldShow);
+      this.button.classList.toggle("visible", shouldShow);
     }
   }
 
   scrollToTop() {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
   pause() {
@@ -658,36 +677,36 @@ class AnimationsModule {
   }
 
   async init() {
-    this.elements = document.querySelectorAll('.animate-element');
+    this.elements = document.querySelectorAll(".animate-element");
     if (this.elements.length === 0) return;
 
     const observer = new IntersectionObserver(
       (entries) => this.handleIntersection(entries),
       {
         threshold: 0.2,
-        rootMargin: '50px'
-      }
+        rootMargin: "50px",
+      },
     );
 
     this.app.addObserver(observer);
-    
-    this.elements.forEach(element => {
-      element.classList.add('is-hidden');
+
+    this.elements.forEach((element) => {
+      element.classList.add("is-hidden");
       observer.observe(element);
     });
   }
 
   handleIntersection(entries) {
-    entries.forEach(entry => {
+    entries.forEach((entry) => {
       const element = entry.target;
       if (entry.isIntersecting) {
-        element.classList.remove('is-hidden');
+        element.classList.remove("is-hidden");
         requestAnimationFrame(() => {
-          element.classList.add('is-visible');
+          element.classList.add("is-visible");
         });
       } else {
-        element.classList.remove('is-visible');
-        element.classList.add('is-hidden');
+        element.classList.remove("is-visible");
+        element.classList.add("is-hidden");
       }
     });
   }
@@ -701,14 +720,14 @@ class BlogSliderModule {
   }
 
   async init() {
-    this.sliders = document.querySelectorAll('.tarjeta-blog');
+    this.sliders = document.querySelectorAll(".tarjeta-blog");
     if (this.sliders.length === 0) return;
 
-    this.sliders.forEach(slider => this.setupSlider(slider));
+    this.sliders.forEach((slider) => this.setupSlider(slider));
   }
 
   setupSlider(slider) {
-    const items = slider.querySelectorAll('.digital-item');
+    const items = slider.querySelectorAll(".digital-item");
     if (items.length <= 1) return;
 
     let scrollAmount = 0;
@@ -721,7 +740,7 @@ class BlogSliderModule {
       scrollAmount += scrollSpeed;
       slider.scrollLeft = scrollAmount;
 
-      if (scrollAmount >= (slider.scrollWidth - slider.offsetWidth)) {
+      if (scrollAmount >= slider.scrollWidth - slider.offsetWidth) {
         scrollAmount = 0;
         slider.scrollLeft = 0;
       }
@@ -733,7 +752,7 @@ class BlogSliderModule {
     const startAnimation = () => {
       const currentId = this.animationIds.get(slider);
       if (currentId) cancelAnimationFrame(currentId);
-      
+
       const animationId = requestAnimationFrame(animateScroll);
       this.animationIds.set(slider, animationId);
     };
@@ -758,7 +777,7 @@ class BlogSliderModule {
       mouseenter: stopAnimation,
       mouseleave: resumeAnimation,
       touchstart: stopAnimation,
-      touchend: resumeAnimation
+      touchend: resumeAnimation,
     });
 
     startAnimation();
@@ -771,7 +790,7 @@ class BlogSliderModule {
 
     const startDrag = (e) => {
       isDragging = true;
-      slider.style.cursor = 'grabbing';
+      slider.style.cursor = "grabbing";
       startPosition = e.pageX - slider.offsetLeft;
       startScrollLeft = slider.scrollLeft;
       stopAnimation();
@@ -787,7 +806,7 @@ class BlogSliderModule {
 
     const stopDrag = () => {
       isDragging = false;
-      slider.style.cursor = 'grab';
+      slider.style.cursor = "grab";
       resumeAnimation();
     };
 
@@ -795,12 +814,12 @@ class BlogSliderModule {
       mousedown: startDrag,
       mousemove: drag,
       mouseup: stopDrag,
-      mouseleave: stopDrag
+      mouseleave: stopDrag,
     });
   }
 
   cleanup() {
-    this.animationIds.forEach(id => cancelAnimationFrame(id));
+    this.animationIds.forEach((id) => cancelAnimationFrame(id));
     this.animationIds.clear();
   }
 }
@@ -808,15 +827,15 @@ class BlogSliderModule {
 class FloatingMessageModule {
   constructor(app) {
     this.app = app;
-    this.message = document.querySelector('.floating-message');
+    this.message = document.querySelector(".floating-message");
   }
 
   async init() {
     if (!this.message) return;
 
     this.app.addTimer(() => {
-      this.message.style.transition = 'transform 0.5s ease-out';
-      this.message.style.transform = 'translateX(0)';
+      this.message.style.transition = "transform 0.5s ease-out";
+      this.message.style.transform = "translateX(0)";
     }, 1000);
 
     window.closeFloatingMessage = () => this.closeMessage();
@@ -824,8 +843,8 @@ class FloatingMessageModule {
 
   closeMessage() {
     if (this.message) {
-      this.message.style.transition = 'transform 0.5s ease-in-out';
-      this.message.style.transform = 'translateX(150%)';
+      this.message.style.transition = "transform 0.5s ease-in-out";
+      this.message.style.transform = "translateX(150%)";
       this.app.addTimer(() => this.message.remove(), 500);
     }
   }
@@ -837,14 +856,14 @@ class FloatingMessageModule {
 
 const sinceApp = new SinceApp();
 
-sinceApp.registerModule('whatsapp', WhatsAppModule);
-sinceApp.registerModule('scrollToTop', ScrollToTopModule);
-sinceApp.registerModule('animations', AnimationsModule);
-sinceApp.registerModule('blogSlider', BlogSliderModule);
-sinceApp.registerModule('floatingMessage', FloatingMessageModule);
+sinceApp.registerModule("whatsapp", WhatsAppModule);
+sinceApp.registerModule("scrollToTop", ScrollToTopModule);
+sinceApp.registerModule("animations", AnimationsModule);
+sinceApp.registerModule("blogSlider", BlogSliderModule);
+sinceApp.registerModule("floatingMessage", FloatingMessageModule);
 
-if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', () => sinceApp.init());
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", () => sinceApp.init());
 } else {
   sinceApp.init();
 }
