@@ -214,10 +214,10 @@ excerpt: Contenido profesional para empresarios que toman en serio su crecimient
     function updateLoadMore() {
       const remaining = visibleCards.length - shownCount;
       if (remaining <= 0) {
-        btnCargarMas.hidden = true;
+        btnCargarMas.style.display = "none";
         noMoreMsg.hidden = false;
       } else {
-        btnCargarMas.hidden = false;
+        btnCargarMas.style.display = "";
         noMoreMsg.hidden = true;
         btnCargarMas.textContent = `Cargar más artículos (${remaining} restantes)`;
       }
