@@ -2,6 +2,8 @@
 layout: post
 title: "Tus Anuncios en Ecuador No Venden: El Framework ROCO para Multiplicar tu ROI x2.5"
 description: "¿Estás quemando presupuesto en Google o Meta Ads sin resultados? Descubre el sistema exacto (Framework ROCO) que usamos para aumentar de 1.8x a 4.5x el retorno de un retail en Guayaquil en 6 semanas."
+h1: "Optimización de ROI en Google Ads y Meta Ads para Ecuador: Framework ROCO"
+excerpt: "¿Pagas anuncios y el dinero desaparece sin resultados claros? El problema no es la plataforma. Es el framework que estás usando."
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-02-05 09:00:00 -0500

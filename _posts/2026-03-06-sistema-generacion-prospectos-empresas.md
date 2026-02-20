@@ -2,6 +2,8 @@
 layout: post
 title: "Deja de Llamar en Frío: El Sistema de Prospectos B2B que Atrae Gerentes de Compras en Ecuador"
 description: "Las llamadas en frío están muertas. Aprende a construir un sistema 'inbound' moderno que atrae prospectos B2B calificados en Ecuador sin perseguir a nadie."
+h1: "Sistema de Generación de Prospectos B2B en Ecuador que Atrae Gerentes de Compras"
+excerpt: "Las llamadas en frío tienen una tasa de éxito del 2%. Este sistema de prospección inbound tiene una del 34%. Los números no mienten."
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-03-06 09:00:00 -0500

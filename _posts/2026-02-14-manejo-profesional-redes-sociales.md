@@ -2,6 +2,8 @@
 layout: post
 title: "Pagas $300 por Redes Sociales y No Vendes Nada: Aquí Está el Problema"
 description: "¿Cuánto cuesta realmente un manejo de redes sociales profesional en Ecuador? Te revelamos precios reales 2026, qué incluye cada nivel y cómo distinguir una agencia estratégica del 'sobrinity manager'."
+h1: "Manejo de Redes Sociales en Ecuador: Precios Reales y Qué Incluye Cada Nivel"
+excerpt: "No todas las agencias que administran tus redes te hacen crecer. La diferencia entre estrategia real y 'sobrinity manager' se nota en los resultados."
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-02-14 09:00:00 -0500

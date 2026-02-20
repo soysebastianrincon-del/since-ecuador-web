@@ -2,6 +2,8 @@
 layout: post
 title: "Marketing Industrial en Ecuador: La Guía para Vender Maquinaria y Servicios Técnicos en 2026"
 description: "Tu producto industrial es técnicamente superior, pero nadie te encuentra. Descubre las estrategias de marketing B2B industrial que generan leads calificados en Ecuador sin depender de ferias."
+h1: "Marketing Industrial en Ecuador: Cómo Vender Maquinaria y Servicios Técnicos en 2026"
+excerpt: "Tu producto industrial es técnicamente superior. El problema es que el Gerente de Compras ni sabe que existes. Esto lo cambia."
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-03-10 09:00:00 -0500

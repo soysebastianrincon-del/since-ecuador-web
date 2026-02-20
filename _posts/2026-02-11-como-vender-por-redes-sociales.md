@@ -2,6 +2,8 @@
 layout: post
 title: "10,000 Seguidores y Cero Ventas: Cómo Cerrar por Redes Sociales en Ecuador (2026)"
 description: "El 82% de ecuatorianos ha comprado por Instagram o Facebook, pero la mayoría de negocios no saben cerrar ventas por DM. Estas 7 tácticas locales cambian eso."
+h1: "Cómo Vender por Redes Sociales en Ecuador: Del Like a la Transferencia"
+excerpt: "10.000 seguidores y cero ventas es el cuento más repetido en Ecuador. Esto es exactamente lo que lo cambia."
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-02-11 09:00:00 -0500

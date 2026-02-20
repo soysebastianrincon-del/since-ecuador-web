@@ -2,6 +2,8 @@
 layout: post
 title: "Marketing B2B en Ecuador: Por Qué el 80% de tus Campañas Fallan (y Cómo Arreglarlo)"
 description: "Venderle a empresas en Ecuador no es igual que vender zapatos. Descubre las estrategias de Marketing B2B que sí generan leads calificados en el mercado ecuatoriano."
+h1: "Marketing B2B en Ecuador que Genera Leads Calificados (No Solo Likes)"
+excerpt: "Venderle a empresas ecuatorianas tiene reglas completamente distintas al B2C. El 80% lo descubre cuando ya quemó su presupuesto."
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-02-02 09:00:00 -0500
