@@ -16,6 +16,7 @@ social:
 
 # Jekyll configuración
 markdown: kramdown
+future: true
 
 plugins:
   - jekyll-paginate
@@ -44,9 +45,6 @@ collections:
   servicios:
     output: true
     permalink: /servicios/:path/
-  posts:
-    output: true
-    permalink: /blog/:slug/
 
 # Configuración por defecto
 defaults:
@@ -57,6 +55,7 @@ defaults:
       layout: "post"
       author: "Since Marketing Ecuador"
       comments: true
+      permalink: /blog/:slug/
 
 # Categorías del blog para Liquid
 blog_categories:

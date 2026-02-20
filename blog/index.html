@@ -7,13 +7,20 @@ h1: Estrategias de marketing digital que generan resultados
 excerpt: Contenido profesional para empresarios que toman en serio su crecimiento digital
 ---
 
-<!-- Hero Section con CTA Principal -->
+<!-- Hero Section -->
 <section class="wrapper">
   <div class="two_columns">
     <div class="highlighted-title">
       <h2>Aprende de los expertos que generan resultados reales</h2>
-      <p>No encontrarás contenido genérico aquí. Cada artículo está basado en nuestra experiencia directa ayudando a más de 57 empresas a crecer en el mundo digital.</p>
-      <p>Estrategias probadas, casos reales, herramientas evaluadas por profesionales.</p>
+      <p>
+        No encontrarás contenido genérico aquí. Cada artículo está basado en
+        nuestra experiencia directa ayudando a más de 57 empresas a crecer en el
+        mundo digital.
+      </p>
+      <p>
+        Estrategias probadas, casos reales, herramientas evaluadas por
+        profesionales.
+      </p>
       {% include button.html text="Hablemos de tu proyecto" %}
     </div>
     <div class="blog-stats">
@@ -33,210 +40,224 @@ excerpt: Contenido profesional para empresarios que toman en serio su crecimient
   </div>
 </section>
 
-<!-- Posts Destacados por Performance -->
-{% assign featured_posts = site.posts | where: "destacado", true | sort: "date" | reverse | limit: 3 %}
-{% if featured_posts.size > 0 %}
-<section class="wrapper">
-  <div class="highlighted-title text_center">
-    <h2>Estrategias que están generando resultados ahora</h2>
-    <p>Los artículos más leídos y aplicados por empresarios como tú</p>
+<!-- Filtros de categoría -->
+<section class="section blog-filter-section">
+  <div class="blog-filter-bar">
+    <button class="blog-filter-btn active" data-filter="all">
+      Todos los artículos
+      <span class="filter-count">{{ site.posts | size }}</span>
+    </button>
+    <button class="blog-filter-btn" data-filter="estrategias-marketing">
+      <span>📈</span> Estrategias
+      <span class="filter-count"
+        >{{ site.posts | where: "category", "estrategias-marketing" | size
+        }}</span
+      >
+    </button>
+    <button class="blog-filter-btn" data-filter="casos-estudio">
+      <span>🎯</span> Casos de éxito
+      <span class="filter-count"
+        >{{ site.posts | where: "category", "casos-estudio" | size }}</span
+      >
+    </button>
+    <button class="blog-filter-btn" data-filter="herramientas-profesionales">
+      <span>🔧</span> Herramientas
+      <span class="filter-count"
+        >{{ site.posts | where: "category", "herramientas-profesionales" | size
+        }}</span
+      >
+    </button>
+    <button class="blog-filter-btn" data-filter="optimizacion-resultados">
+      <span>⚡</span> Optimización
+      <span class="filter-count"
+        >{{ site.posts | where: "category", "optimizacion-resultados" | size
+        }}</span
+      >
+    </button>
   </div>
-  
-  <div class="featured-posts-grid">
-    {% for post in featured_posts %}
-    <article class="featured-post-card">
+</section>
+
+<!-- Grid de todos los posts -->
+<section class="wrapper">
+  <div class="blog-posts-grid" id="blogPostsGrid">
+    {% for post in site.posts %}
+    <article class="blog-post-card" data-category="{{ post.category }}">
       {% if post.hero %}
-      <div class="post-image">
-        <img src="{{ post.hero | relative_url }}" alt="{{ post.title }}" loading="lazy" width="400" height="250">
-        <div class="post-category">{{ post.category | replace: '-', ' ' | capitalize }}</div>
+      <div class="blog-card-image">
+        <a
+          href="{{ post.url | relative_url }}"
+          tabindex="-1"
+          aria-hidden="true"
+        >
+          <img
+            src="{{ post.hero | relative_url }}"
+            alt="{{ post.alt | default: post.title }}"
+            loading="lazy"
+            width="400"
+            height="240"
+          />
+        </a>
+        <span class="blog-card-category"
+          >{{ post.category | replace: '-', ' ' | capitalize }}</span
+        >
       </div>
       {% endif %}
-      
-      <div class="post-content">
-        <div class="post-meta">
-          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d %b %Y" }}</time>
-          <span class="reading-time">{{ post.content | number_of_words | divided_by: 200 }} min lectura</span>
+      <div class="blog-card-body">
+        <div class="blog-card-meta">
+          <time datetime="{{ post.date | date_to_xmlschema }}"
+            >{{ post.date | date: "%d %b %Y" }}</time
+          >
+          <span>·</span>
+          <span
+            >{{ post.content | number_of_words | divided_by: 200 }} min
+            lectura</span
+          >
         </div>
-        
-        <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
-        <p>{{ post.description | truncate: 120 }}</p>
-        
-        <div class="post-author">
-          <img src="{{ '/img/sebastian-rincon-since.avif' | relative_url }}" alt="Sebastián Rincón" width="40" height="40">
-          <div>
-            <strong>{{ post.author | default: "Sebastián Rincón" }}</strong>
-            <span>CEO Since Marketing</span>
-          </div>
+        <h2 class="blog-card-title">
+          <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        </h2>
+        <p class="blog-card-desc">{{ post.description | truncate: 130 }}</p>
+        <div class="blog-card-footer">
+          <img
+            src="{{ '/img/sebastian-rincon-since.avif' | relative_url }}"
+            alt="Sebastián Rincón"
+            width="32"
+            height="32"
+            class="blog-card-avatar"
+          />
+          <span>{{ post.author | default: "Sebastián Rincón" }}</span>
+          <a href="{{ post.url | relative_url }}" class="blog-card-link"
+            >Leer artículo →</a
+          >
         </div>
       </div>
     </article>
     {% endfor %}
   </div>
-</section>
-{% endif %}
 
-<!-- Navegación por Categorías -->
-<section class="wrapper">
-  <div class="categories-navigation">
-    <h2>Explora por área de interés</h2>
-    <div class="category-tabs">
-      <button class="category-tab active" data-target="estrategias-marketing">
-        <span class="tab-icon">📈</span>
-        <span class="tab-text">Estrategias de Marketing</span>
-        <span class="tab-count">{{ site.posts | where: "category", "estrategias-marketing" | size }}</span>
-      </button>
-      <button class="category-tab" data-target="casos-estudio">
-        <span class="tab-icon">🎯</span>
-        <span class="tab-text">Casos de Éxito</span>
-        <span class="tab-count">{{ site.posts | where: "category", "casos-estudio" | size }}</span>
-      </button>
-      <button class="category-tab" data-target="herramientas-profesionales">
-        <span class="tab-icon">🔧</span>
-        <span class="tab-text">Herramientas y Análisis</span>
-        <span class="tab-count">{{ site.posts | where: "category", "herramientas-profesionales" | size }}</span>
-      </button>
-      <button class="category-tab" data-target="optimizacion-resultados">
-        <span class="tab-icon">⚡</span>
-        <span class="tab-text">Optimización de Resultados</span>
-        <span class="tab-count">{{ site.posts | where: "category", "optimizacion-resultados" | size }}</span>
-      </button>
-    </div>
+  <!-- Botón cargar más -->
+  <div class="blog-load-more-wrap">
+    <button id="btnCargarMas" class="btn btn-secondary blog-load-more-btn">
+      Cargar más artículos
+    </button>
+    <p id="blogNoMore" class="blog-no-more" hidden>
+      Has visto todos los artículos disponibles.
+    </p>
   </div>
 </section>
 
-<!-- Secciones de Categorías -->
-{% assign categories = "estrategias-marketing,casos-estudio,herramientas-profesionales,optimizacion-resultados" | split: "," %}
-
-{% for category in categories %}
-{% assign category_posts = site.posts | where: "category", category | limit: 6 %}
-{% if category_posts.size > 0 %}
-
-<section id="{{ category }}" class="category-section wrapper">
-  <div class="category-header">
-    {% case category %}
-      {% when "estrategias-marketing" %}
-        <h3>Estrategias de Marketing Digital</h3>
-        <p>Técnicas y tendencias que están transformando negocios</p>
-      {% when "casos-estudio" %}
-        <h3>Casos de Éxito Reales</h3>
-        <p>Resultados documentados de nuestros clientes</p>
-      {% when "herramientas-profesionales" %}
-        <h3>Herramientas y Análisis</h3>
-        <p>Evaluaciones profesionales para empresarios serios</p>
-      {% when "optimizacion-resultados" %}
-        <h3>Optimización de Resultados</h3>
-        <p>Soluciones avanzadas para problemas específicos</p>
-    {% endcase %}
-  </div>
-
-  <div class="posts-slider-container">
-    <button class="slider-nav prev" aria-label="Artículo anterior">❮</button>
-    
-    <div class="posts-slider" data-category="{{ category }}">
-      {% for post in category_posts %}
-      <article class="post-slide">
-        {% if post.hero %}
-        <div class="slide-image">
-          <img src="{{ post.hero | relative_url }}" alt="{{ post.title }}" loading="lazy" width="300" height="200">
-        </div>
-        {% endif %}
-        
-        <div class="slide-content">
-          <div class="slide-meta">
-            <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d %b" }}</time>
-            <span class="reading-time">{{ post.content | number_of_words | divided_by: 200 }}min</span>
-          </div>
-          
-          <h4><a href="{{ post.url | relative_url }}">{{ post.title | truncate: 60 }}</a></h4>
-          <p>{{ post.description | truncate: 100 }}</p>
-          
-          <div class="slide-footer">
-            <span class="author">{{ post.author | default: "Since Team" }}</span>
-            <a href="{{ post.url | relative_url }}" class="read-more">Leer más →</a>
-          </div>
-        </div>
-      </article>
-      {% endfor %}
-    </div>
-    
-    <button class="slider-nav next" aria-label="Siguiente artículo">❯</button>
-  </div>
-
-  <div class="category-cta flow">
-    <p class="text_center">¿Necesitas implementar estas estrategias en tu empresa?</p>
-    <a href="#" data-whatsapp-link class="btn btn-secondary">Hablemos de tu proyecto</a>
-  </div>
-</section>
-
-{% endif %}
-{% endfor %}
-
-<!-- Newsletter y CTA Final -->
+<!-- CTA Final -->
 <section class="wrapper">
   <div class="blog-newsletter-cta">
     <div class="newsletter-content">
       <h2>¿Listo para implementar estas estrategias?</h2>
-      <p class="text_center">No necesitas más contenido teórico. Necesitas a alguien que implemente estas estrategias en tu empresa y genere resultados medibles.</p>
-      
+      <p class="text_center">
+        No necesitas más contenido teórico. Necesitas a alguien que implemente
+        estas estrategias en tu empresa y genere resultados medibles.
+      </p>
       <div class="cta-options">
         <div class="cta-option">
-          <h3>Consultoría Estratégica</h3>
-          <p>Análisis personalizado de tu situación actual y plan de acción específico</p>
-          <a href="{{ '/contacto/' | relative_url }}" class="cta-btn primary">Solicitar consultoría</a>
+          <h3>Consultoría estratégica</h3>
+          <p>
+            Análisis personalizado de tu situación actual y plan de acción
+            específico
+          </p>
+          <a href="{{ '/contacto/' | relative_url }}" class="cta-btn primary"
+            >Solicitar consultoría</a
+          >
         </div>
-        
         <div class="cta-option">
-          <h3>Implementación Completa</h3>
-          <p>Nosotros ejecutamos la estrategia mientras tú te enfocas en dirigir tu empresa</p>
-          <a href="{{ '/servicios/' | relative_url }}" class="cta-btn secondary">Ver servicios</a>
+          <h3>Implementación completa</h3>
+          <p>
+            Nosotros ejecutamos la estrategia mientras tú te enfocas en dirigir
+            tu empresa
+          </p>
+          <a href="{{ '/servicios/' | relative_url }}" class="cta-btn secondary"
+            >Ver servicios</a
+          >
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<style>
-
-</style>
-
 <script>
+  (function () {
+    const INITIAL_VISIBLE = 9;
+    const LOAD_MORE_STEP = 6;
 
-document.addEventListener('DOMContentLoaded', function() {
-  const categoryTabs = document.querySelectorAll('.category-tab');
-  const categorySections = document.querySelectorAll('.category-section');
-  
-  categoryTabs.forEach(tab => {
-    tab.addEventListener('click', function() {
-      const targetCategory = this.dataset.target;
-      
-      categoryTabs.forEach(t => t.classList.remove('active'));
-      this.classList.add('active');
-      
-      categorySections.forEach(section => {
-        section.style.display = 'none';
+    const grid = document.getElementById("blogPostsGrid");
+    const btnCargarMas = document.getElementById("btnCargarMas");
+    const noMoreMsg = document.getElementById("blogNoMore");
+    const filterBtns = document.querySelectorAll(".blog-filter-btn");
+
+    let allCards = Array.from(grid.querySelectorAll(".blog-post-card"));
+    let visibleCards = [];
+    let shownCount = 0;
+
+    function hideAll() {
+      allCards.forEach((c) => {
+        c.classList.remove("card-visible");
       });
-      
-      const targetSection = document.getElementById(targetCategory);
-      if (targetSection) {
-        targetSection.style.display = 'block';
+    }
+
+    function showBatch(cards, from, count) {
+      const batch = cards.slice(from, from + count);
+      batch.forEach((c, i) => {
+        setTimeout(() => {
+          c.classList.add("card-visible");
+        }, i * 80);
+      });
+      return batch.length;
+    }
+
+    function updateLoadMore() {
+      const remaining = visibleCards.length - shownCount;
+      if (remaining <= 0) {
+        btnCargarMas.hidden = true;
+        noMoreMsg.hidden = false;
+      } else {
+        btnCargarMas.hidden = false;
+        noMoreMsg.hidden = true;
+        btnCargarMas.textContent = `Cargar más artículos (${remaining} restantes)`;
+      }
+    }
+
+    function applyFilter(category) {
+      hideAll();
+      visibleCards =
+        category === "all"
+          ? allCards
+          : allCards.filter((c) => c.dataset.category === category);
+      shownCount = 0;
+      shownCount += showBatch(visibleCards, 0, INITIAL_VISIBLE);
+      updateLoadMore();
+    }
+
+    filterBtns.forEach((btn) => {
+      btn.addEventListener("click", function () {
+        filterBtns.forEach((b) => b.classList.remove("active"));
+        this.classList.add("active");
+        applyFilter(this.dataset.filter);
+      });
+    });
+
+    btnCargarMas.addEventListener("click", function () {
+      const added = showBatch(visibleCards, shownCount, LOAD_MORE_STEP);
+      shownCount += added;
+      updateLoadMore();
+      if (visibleCards[shownCount - added]) {
+        visibleCards[shownCount - added].scrollIntoView({
+          behavior: "smooth",
+          block: "nearest",
+        });
       }
     });
-  });
-  
-  const sliders = document.querySelectorAll('.posts-slider');
-  
-  sliders.forEach(slider => {
-    const container = slider.closest('.posts-slider-container');
-    const prevBtn = container.querySelector('.prev');
-    const nextBtn = container.querySelector('.next');
-    
-    prevBtn.addEventListener('click', () => {
-      slider.scrollBy({ left: -340, behavior: 'smooth' });
-    });
-    
-    nextBtn.addEventListener('click', () => {
-      slider.scrollBy({ left: 340, behavior: 'smooth' });
-    });
-  });
-});
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", () => applyFilter("all"));
+    } else {
+      applyFilter("all");
+    }
+  })();
 </script>

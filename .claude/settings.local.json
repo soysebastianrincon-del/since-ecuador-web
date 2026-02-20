@@ -8,7 +8,9 @@
       "Bash(grep:*)",
       "Bash(done)",
       "Bash(wc:*)",
-      "Bash(xargs:*)"
+      "Bash(xargs:*)",
+      "Bash(python3:*)",
+      "Bash(git -C \"d:/github/since-ecuador\" diff blog/index.html)"
     ]
   }
 }
