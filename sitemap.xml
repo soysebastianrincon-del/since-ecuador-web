@@ -13,7 +13,7 @@ layout: null
                            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
   <!-- Página principal -->
   <url>
-    <loc>https://agenciasincemarketing.com/</loc>
+    <loc>{{ site.url }}/</loc>
     <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
@@ -30,7 +30,7 @@ layout: null
     {% endif %}
     {% unless exclude_page %}
       <url>
-        <loc>https://agenciasincemarketing.com{{ page.url | remove: "index.html" }}</loc>
+        <loc>{{ site.url }}{{ page.url | remove: "index.html" }}</loc>
         <lastmod>
           {% if page.last_modified_at %}
             {{ page.last_modified_at | date_to_xmlschema }}
@@ -56,7 +56,7 @@ layout: null
         </priority>
         {% if page.hero %}
           <image:image>
-            <image:loc>https://agenciasincemarketing.com{{ page.hero }}</image:loc>
+            <image:loc>{{ site.url }}{{ page.hero }}</image:loc>
             <image:title>{% if page.hero_alt %}{{ page.hero_alt }}{% else %}{{ page.title }}{% endif %}</image:title>
           </image:image>
         {% endif %}
@@ -67,7 +67,7 @@ layout: null
   <!-- Posts del blog -->
   {% for post in site.posts %}
     <url>
-      <loc>https://agenciasincemarketing.com{{ post.url }}</loc>
+      <loc>{{ site.url }}{{ post.url }}</loc>
       <lastmod>
         {% if post.last_modified_at %}
           {{ post.last_modified_at | date_to_xmlschema }}
@@ -79,7 +79,7 @@ layout: null
       <priority>0.8</priority>
       {% if post.featured_image %}
         <image:image>
-          <image:loc>https://agenciasincemarketing.com{{ post.featured_image }}</image:loc>
+          <image:loc>{{ site.url }}{{ post.featured_image }}</image:loc>
           <image:title>{{ post.title }}</image:title>
           <image:caption>{{ post.excerpt | strip_html | truncatewords: 20 }}</image:caption>
         </image:image>
@@ -90,7 +90,7 @@ layout: null
   <!-- Páginas de servicios -->
   {% for service in site.servicios %}
     <url>
-      <loc>https://agenciasincemarketing.com{{ service.url }}</loc>
+      <loc>{{ site.url }}{{ service.url }}</loc>
       <lastmod>
         {% if service.last_modified_at %}
           {{ service.last_modified_at | date_to_xmlschema }}
@@ -104,7 +104,7 @@ layout: null
       <priority>0.9</priority>
       {% if service.hero %}
         <image:image>
-          <image:loc>https://agenciasincemarketing.com{{ service.hero }}</image:loc>
+          <image:loc>{{ site.url }}{{ service.hero }}</image:loc>
           <image:title>{{ service.h1 | default: service.title }}</image:title>
           <image:caption>{{ service.excerpt | strip_html | truncatewords: 20 }}</image:caption>
         </image:image>
@@ -115,7 +115,7 @@ layout: null
   <!-- Categorías de blog -->
   {% for category in site.category_order %}
     <url>
-      <loc>https://agenciasincemarketing.com/blog/categoria/{{ category | slugify }}/</loc>
+      <loc>{{ site.url }}/blog/categoria/{{ category | slugify }}/</loc>
       <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
       <changefreq>weekly</changefreq>
       <priority>0.6</priority>
