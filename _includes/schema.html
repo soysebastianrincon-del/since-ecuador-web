@@ -59,7 +59,7 @@
         },
         "image": {
           "@type": "ImageObject",
-          "url": "{% if page.jpg %}{{ page.jpg | absolute_url }}{% elsif page.hero %}{{ page.hero | absolute_url }}{% else %}{{ '/img/since-logo.avif' | absolute_url }}{% endif %}",
+          "url": "{% if page.image %}{{ page.image | absolute_url }}{% elsif page.jpg %}{{ page.jpg | absolute_url }}{% elsif page.featured_image %}{{ page.featured_image | absolute_url }}{% elsif page.hero %}{{ page.hero | absolute_url }}{% else %}{{ '/img/since-logo.avif' | absolute_url }}{% endif %}",
           "width": 1200,
           "height": 630
         },
@@ -170,4 +170,4 @@
       }{% endif %}
     ]
   }
-  </script>
+</script>
