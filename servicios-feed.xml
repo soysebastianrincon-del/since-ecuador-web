@@ -21,8 +21,9 @@ layout: null
       <dc:creator>{{ site.title }}</dc:creator>
       <category>Marketing Digital</category>
       <category>{{ service.h1 | xml_escape }}</category>
-      {% if service.hero %}
-      <enclosure url="{{ site.url }}{{ service.hero }}" type="image/jpeg" />
+      {% if service.image or service.hero or service.jpg or service.featured_image %}
+      {% assign feed_image = service.image | default: service.jpg | default: service.featured_image | default: service.hero %}
+      <enclosure url="{{ site.url }}{{ feed_image }}" type="image/{% if feed_image contains '.jpg' %}jpeg{% elsif feed_image contains '.png' %}png{% else %}avif{% endif %}" />
       {% endif %}
     </item>
     {% endfor %}
