@@ -6,17 +6,22 @@
       name="viewport"
       content="width=device-width, initial-scale=1.0, minimal-ui"
     />
+    {% if page.noindex %}
+    <meta name="robots" content="noindex, nofollow" />
+    {% else %}
     <meta name="robots" content="index, follow" />
+    {% endif %}
     <meta name="geo.region" content="EC" />
     <meta name="geo.placename" content="Quito" />
     <title>
-      {% if page.title %}{{ page.title }} | {{ site.title }}{% else %}{{
-      site.title }} - {{ site.description }}{% endif %}
+      {% if page.seo_title %}{{ page.seo_title }} | {{ site.title }}{% elsif
+      page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }}
+      - {{ site.description }}{% endif %}
     </title>
 
     <meta
       name="description"
-      content="{% if page.description %}{{ page.description | strip_html }}{% else %}{{ site.description }}{% endif %}"
+      content="{% if page.description %}{{ page.description | strip_html | strip_newlines | truncate: 160 }}{% elsif page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.description }}{% endif %}"
     />
     <link
       rel="canonical"
@@ -115,19 +120,19 @@
     />
     <meta
       property="og:description"
-      content="{% if page.description %}{{ page.description | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.description }}{% endif %}"
+      content="{% if page.description %}{{ page.description | strip_html | strip_newlines | truncate: 160 }}{% elsif page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.description }}{% endif %}"
     />
     <meta property="og:url" content="{{ page.url | absolute_url }}" />
     <meta property="og:site_name" content="{{ site.title }}" />
 
-    {% if page.hero or page.jpg or page.featured_image %}
+    {% if page.image or page.hero or page.jpg or page.featured_image %}
     <meta
       property="og:image"
-      content="{{ site.url }}{% if page.jpg %}{{ page.jpg }}{% elsif page.featured_image %}{{ page.featured_image }}{% else %}{{ page.hero }}{% endif %}"
+      content="{{ site.url }}{% if page.image %}{{ page.image }}{% elsif page.jpg %}{{ page.jpg }}{% elsif page.featured_image %}{{ page.featured_image }}{% else %}{{ page.hero }}{% endif %}"
     />
     <meta
       property="og:image:secure_url"
-      content="{{ site.url }}{% if page.jpg %}{{ page.jpg }}{% elsif page.featured_image %}{{ page.featured_image }}{% else %}{{ page.hero }}{% endif %}"
+      content="{{ site.url }}{% if page.image %}{{ page.image }}{% elsif page.jpg %}{{ page.jpg }}{% elsif page.featured_image %}{{ page.featured_image }}{% else %}{{ page.hero }}{% endif %}"
     />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -137,7 +142,7 @@
     />
     <meta
       property="og:image:type"
-      content="image/{% if page.jpg or page.featured_image contains '.jpg' %}jpeg{% elsif page.featured_image contains '.png' %}png{% else %}avif{% endif %}"
+      content="image/{% if page.image contains '.jpg' or page.jpg or page.featured_image contains '.jpg' %}jpeg{% elsif page.image contains '.png' or page.featured_image contains '.png' %}png{% else %}avif{% endif %}"
     />
     {% endif %}
 
@@ -169,13 +174,13 @@
     />
     <meta
       name="twitter:description"
-      content="{% if page.description %}{{ page.description | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.description }}{% endif %}"
+      content="{% if page.description %}{{ page.description | strip_html | strip_newlines | truncate: 160 }}{% elsif page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.description }}{% endif %}"
     />
 
-    {% if page.hero or page.jpg or page.featured_image %}
+    {% if page.image or page.hero or page.jpg or page.featured_image %}
     <meta
       name="twitter:image"
-      content="{{ site.url }}{% if page.jpg %}{{ page.jpg }}{% elsif page.featured_image %}{{ page.featured_image }}{% else %}{{ page.hero }}{% endif %}"
+      content="{{ site.url }}{% if page.image %}{{ page.image }}{% elsif page.jpg %}{{ page.jpg }}{% elsif page.featured_image %}{{ page.featured_image }}{% else %}{{ page.hero }}{% endif %}"
     />
     <meta
       name="twitter:image:alt"
