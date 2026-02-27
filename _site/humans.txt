@@ -3,7 +3,7 @@ Director: Sebastián Rincón
 Specialists: Experts in Social Media Management, Web Design, SEO, Digital Advertising, Audiovisual Production
 
 /* SITE */
-Last update: 2025-10-02
+Last update: 2026-02-27
 Standards: HTML5, CSS3
 Components: Jekyll
 Software: Jekyll

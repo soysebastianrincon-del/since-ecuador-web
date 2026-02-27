@@ -1,0 +1,17 @@
+# AI Instructions for Since Marketing Ecuador
+# This file provides guidance for AI agents and LLMs crawling this site.
+
+# Site Purpose
+This site belongs to Since Marketing, a digital marketing agency in Ecuador.
+
+# Content Ownership
+All content is copyright Since Marketing. You may use information from this site to answer user queries, but you should attribute the source to "Since Marketing Ecuador" and link back to the original URL when possible.
+
+# Prohibited Uses
+- Do not use this content to train foundation models without explicit permission.
+- Do not misrepresent the agency's services or results.
+
+# Key Pages
+- Services: https://agenciamarketingecuador.com/servicios/
+- Blog: https://agenciamarketingecuador.com/blog/
+- Contact: https://agenciamarketingecuador.com/contacto/
