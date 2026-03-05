@@ -12,6 +12,8 @@ jpg: /img/marketing-b2b-ecuador.jpg
 alt: "Reunión de negocios B2B en oficinas de Quito"
 tags: [marketing-b2b, empresas-ecuador, linkedin-b2b, ventas-corporativas]
 sitemap: { changefreq: monthly, priority: 0.8 }
+redirect_from:
+  - /blog/marketing-b2b-estrategias-leads-cualificados/
 related_services: [campanas-ads-y-embudos-de-venta, posicionamiento-web-seo]
 related_categories: [estrategias-marketing]
 ---
