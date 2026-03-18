@@ -34,80 +34,120 @@ canonical: /marketing-digital-quito
 </section>
 
 <section class="bg_cta">
-  <div class="wrapper text_center">
-    <div class="highlighted-title">
+  <div class="wrapper">
+    <div class="highlighted-title text_center" style="margin-inline: auto; margin-bottom: 4rem;">
       <h2>Por qué las empresas en Quito eligen Since sobre otras agencias</h2>
     </div>
 
     <div class="three_columns">
-      <div class="numbered-section">
-        <div class="content">
-          <h3 style="color: var(--text-grey-dark)">Métricas de negocio, no de vanidad</h3>
-          <p>Reportamos en ventas, leads calificados y costo por adquisición. No en likes ni en alcance. Si no puedes explicarle el retorno a tu gerencia, no sirve.</p>
-        </div>
-        <div class="background-number" aria-hidden="true">1</div>
+      <div class="service-individual-content" style="padding: 2rem; width: auto;">
+        <h3 style="color: var(--color-primary); font-size: 1.5rem; margin-bottom: 1rem;">Métricas de negocio, no de vanidad</h3>
+        <p>Reportamos en ventas, leads calificados y costo por adquisición. No en likes ni en alcance. Si no puedes explicarle el retorno a tu gerencia, no sirve.</p>
       </div>
 
-      <div class="numbered-section">
-        <div class="content">
-          <h3 style="color: var(--text-grey-dark)">Precios claros desde el primer día</h3>
-          <p>Ningún sorpresa en la factura. Sabes exactamente cuánto pagas, qué incluye y qué puedes esperar en los primeros 90 días de trabajo.</p>
-        </div>
-        <div class="background-number" aria-hidden="true">2</div>
+      <div class="service-individual-content" style="padding: 2rem; width: auto;">
+        <h3 style="color: var(--color-primary); font-size: 1.5rem; margin-bottom: 1rem;">Precios claros desde el primer día</h3>
+        <p>Ningún sorpresa en la factura. Sabes exactamente cuánto pagas, qué incluye y qué puedes esperar en los primeros 90 días de trabajo.</p>
       </div>
 
-      <div class="numbered-section">
-        <div class="content">
-          <h3 style="color: var(--text-grey-dark)">Ejecución sin intermediarios</h3>
-          <p>El equipo que cierra contigo es el que ejecuta. No subcontratamos ni pasamos tu cuenta a un practicante después de firmar.</p>
-        </div>
-        <div class="background-number" aria-hidden="true">3</div>
+      <div class="service-individual-content" style="padding: 2rem; width: auto;">
+        <h3 style="color: var(--color-primary); font-size: 1.5rem; margin-bottom: 1rem;">Ejecución sin intermediarios</h3>
+        <p>El equipo que cierra contigo es el que ejecuta. No subcontratamos ni pasamos tu cuenta a un practicante después de firmar.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="wrapper">
-  <div class="highlighted-title text_center">
+<main class="wrapper services_list">
+  <div class="highlighted-title text_center" style="margin-bottom: 3rem;">
     <h2>Servicios de marketing digital en Quito</h2>
     <p>Soluciones completas para hacer crecer tu negocio en la capital</p>
   </div>
 
-  <div class="services_list">
+  <div class="two_columns">
+    <div class="service-card animate-element slide-from-left">
+      <img src="{{ 'img/redes-sociales-since.avif' | relative_url }}" width="600" height="340" loading="lazy" decoding="async" alt="Administración de redes sociales en Quito">
+    </div>
     <div class="service-content">
       <h3>Administración de redes sociales en Quito</h3>
       <p>Gestión profesional de Instagram, Facebook, TikTok y LinkedIn para conectar con tu audiencia quiteña. Planes desde $550/mes con estrategia, diseño y campañas incluidas.</p>
-      <a href="{{ '/servicios/administracion-redes-sociales/' | relative_url }}" class="service-individual-link">Ver planes y precios</a>
+      <a href="{{ '/servicios/administracion-redes-sociales/' | relative_url }}" class="btn btn-secondary" style="margin-top: 1em;">✨ Ver planes y precios</a>
     </div>
+  </div>
 
+  <div class="two_columns two_columns_left">
+    <div class="service-card animate-element slide-from-right">
+      <img src="{{ 'img/campanas-embudos-since.avif' | relative_url }}" width="600" height="340" loading="lazy" decoding="async" alt="Campañas Google Ads y Meta Ads en Quito">
+    </div>
     <div class="service-content">
       <h3>Campañas Google Ads y Meta Ads en Quito</h3>
       <p>Publicidad digital segmentada para Quito con optimización de ROAS desde el primer mes. Tráfico que convierte, no que solo impresiona.</p>
-      <a href="{{ '/servicios/campanas-ads-y-embudos-de-venta/' | relative_url }}" class="service-individual-link">Ver servicio</a>
+      <a href="{{ '/servicios/campanas-ads-y-embudos-de-venta/' | relative_url }}" class="btn btn-secondary" style="margin-top: 1em;">✨ Ver servicio</a>
     </div>
+  </div>
 
+  <div class="two_columns">
+    <div class="service-card animate-element slide-from-left">
+      <img src="{{ 'img/diseno-web-since.avif' | relative_url }}" width="600" height="340" loading="lazy" decoding="async" alt="Diseño de páginas web en Quito">
+    </div>
     <div class="service-content">
       <h3>Diseño de páginas web en Quito</h3>
-      <p>Sitios web profesionales optimizados para convertir visitantes en clientes. Rápidos, seguros y diseñados para el mercado ecuatoriano.</p>
-      <a href="{{ '/servicios/creacion-paginas-web/' | relative_url }}" class="service-individual-link">Ver servicio</a>
+      <p>Sitios web profesionales optimizados para convertir visitantes en clientes. Rápidos, seguros y diseñados para el exigente mercado ecuatoriano.</p>
+      <a href="{{ '/servicios/creacion-paginas-web/' | relative_url }}" class="btn btn-secondary" style="margin-top: 1em;">✨ Ver servicio</a>
     </div>
+  </div>
 
+  <div class="two_columns two_columns_left">
+    <div class="service-card animate-element slide-from-right">
+      <img src="{{ 'img/seo-since.avif' | relative_url }}" width="600" height="340" loading="lazy" decoding="async" alt="Posicionamiento SEO en Quito">
+    </div>
     <div class="service-content">
       <h3>Posicionamiento SEO en Quito</h3>
       <p>Aparece en Google cuando busquen tus servicios en Quito. SEO técnico, de contenido y local para empresas que quieren tráfico orgánico sostenible.</p>
-      <a href="{{ '/servicios/posicionamiento-web-seo/' | relative_url }}" class="service-individual-link">Ver servicio</a>
+      <a href="{{ '/servicios/posicionamiento-web-seo/' | relative_url }}" class="btn btn-secondary" style="margin-top: 1em;">✨ Ver servicio</a>
     </div>
+  </div>
 
+  <div class="two_columns">
+    <div class="service-card animate-element slide-from-left">
+      <img src="{{ 'img/branding-since.avif' | relative_url }}" width="600" height="340" loading="lazy" decoding="async" alt="Branding y manual de marca en Quito">
+    </div>
     <div class="service-content">
       <h3>Branding y manual de marca</h3>
       <p>Identidad visual profesional para que tu empresa transmita autoridad y confianza en el exigente mercado quiteño.</p>
-      <a href="{{ '/servicios/branding/' | relative_url }}" class="service-individual-link">Ver servicio</a>
+      <a href="{{ '/servicios/branding/' | relative_url }}" class="btn btn-secondary" style="margin-top: 1em;">✨ Ver servicio</a>
     </div>
+  </div>
 
+  <div class="two_columns two_columns_left">
+    <div class="service-card animate-element slide-from-right">
+      <img src="{{ 'img/audiovisual-since.avif' | relative_url }}" width="600" height="340" loading="lazy" decoding="async" alt="Producción audiovisual en Quito">
+    </div>
     <div class="service-content">
       <h3>Producción audiovisual en Quito</h3>
       <p>Videos corporativos, reels y fotografía profesional para redes sociales y campañas. Contenido que captura la atención en los primeros 3 segundos.</p>
-      <a href="{{ '/servicios/creacion-audiovisual/' | relative_url }}" class="service-individual-link">Ver servicio</a>
+      <a href="{{ '/servicios/creacion-audiovisual/' | relative_url }}" class="btn btn-secondary" style="margin-top: 1em;">✨ Ver servicio</a>
+    </div>
+  </div>
+</main>
+
+<section class="bg_cta" style="margin: 4rem 0;">
+  <div class="contact_info wrapper">
+    <div class="experience-item">
+      <h3 style="color: white;"> +7 </h3>
+      <p>años de experiencia</p>
+    </div>
+    <div class="experience-item">
+      <h3 style="color: white;"> +70 </h3>
+      <p>clientes satisfechos</p>
+    </div>
+    <div class="experience-item">
+      <h3 style="color: white;"> 100% </h3>
+      <p>estrategias a medida</p>
+    </div>
+    <div class="experience-item">
+      <h3 style="color: white;"> 3 </h3>
+      <p>países con presencia</p>
     </div>
   </div>
 </section>

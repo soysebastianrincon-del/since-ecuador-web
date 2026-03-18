@@ -1825,3 +1825,72 @@
   font-style: italic;
   margin-top: 1rem;
 }
+
+/* ===================================
+   FAQS Y ACORDEONES
+   ================================= */
+details {
+  background-color: var(--color-dark, #010101);
+  border-radius: var(--radius-sm, 12px);
+  margin-bottom: 1.5rem;
+  overflow: hidden;
+  transition: var(--transition-standard);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+details:hover {
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-hover);
+}
+
+details summary {
+  padding: 1.5rem 2rem;
+  font-size: 1.25rem;
+  font-weight: var(--fw-bold, 700);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.02);
+  transition: background 0.3s ease;
+}
+
+details summary:hover {
+  background: rgba(221, 179, 8, 0.05);
+}
+
+details summary::-webkit-details-marker {
+  display: none;
+}
+
+details summary::after {
+  content: "+";
+  font-size: 1.8rem;
+  color: var(--color-primary);
+  transition: transform 0.3s ease;
+  line-height: 1;
+}
+
+details[open] {
+  background-color: rgba(221, 179, 8, 0.03);
+}
+
+details[open] summary::after {
+  transform: rotate(45deg);
+}
+
+details[open] summary {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--color-primary);
+}
+
+details p {
+  padding: 1.5rem 2rem;
+  margin: 0;
+  color: var(--text-grey, #f3f3f3);
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
