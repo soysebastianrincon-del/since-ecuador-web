@@ -130,6 +130,7 @@ La diferencia entre WhatsApp usado como chat personal y WhatsApp usado como cana
   <h3>Servicios avanzados:</h3>
   <ul>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Automatización de marketing y ventas</a></li>
+    <li><a href="/servicios/marketing-b2b/">Sistema de ventas B2B completo</a></li>
   </ul>
 </div>
 

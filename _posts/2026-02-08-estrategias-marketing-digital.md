@@ -120,6 +120,7 @@ Si quieres que revisemos tu estrategia digital y te digamos honestamente qué es
   <ul>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Servicio de Paid Media Pro</a></li>
     <li><a href="/servicios/administracion-redes-sociales/">Gestión de redes sociales</a></li>
+    <li><a href="/servicios/posicionamiento-web-seo/">Posicionamiento SEO local</a></li>
   </ul>
 </div>
 

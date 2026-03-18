@@ -128,6 +128,7 @@ La ventaja del mercado industrial ecuatoriano en 2026 es que la competencia digi
   <h3>Soluciones industriales:</h3>
   <ul>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Generación de leads calificados</a></li>
+    <li><a href="/servicios/marketing-b2b/">Estrategia de Marketing B2B industrial</a></li>
   </ul>
 </div>
 

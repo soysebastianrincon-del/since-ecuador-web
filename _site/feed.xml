@@ -3,19 +3,19 @@
   <channel>
     <title>Since Marketing Ecuador</title>
     <description>Since Marketing - Agencia de Marketing Digital especializada en estrategias de crecimiento para empresas en Ecuador.</description>
-    <link>https://agenciamarketingecuador.com</link>
-    <atom:link href="https://agenciamarketingecuador.com/feed.xml" rel="self" type="application/rss+xml" />
+    <link>http://localhost:4000</link>
+    <atom:link href="http://localhost:4000/feed.xml" rel="self" type="application/rss+xml" />
     <language>es</language>
-    <lastBuildDate>Fri, 27 Feb 2026 17:21:53 -0500</lastBuildDate>
-    <pubDate>Fri, 27 Feb 2026 17:21:53 -0500</pubDate>
+    <lastBuildDate>Wed, 18 Mar 2026 08:54:41 -0500</lastBuildDate>
+    <pubDate>Wed, 18 Mar 2026 08:54:41 -0500</pubDate>
     <generator>Jekyll v3.10.0</generator>
     <copyright>Copyright © 2026 Since Marketing Ecuador</copyright>
     <managingEditor>contacto@agenciasinceecuador.com (Since Marketing Ecuador)</managingEditor>
     <webMaster>contacto@agenciasinceecuador.com (Since Marketing Ecuador)</webMaster>
     <image>
-      <url>https://agenciamarketingecuador.com/img/since-logo.avif</url>
+      <url>http://localhost:4000/img/since-logo.avif</url>
       <title>Since Marketing Ecuador</title>
-      <link>https://agenciamarketingecuador.com</link>
+      <link>http://localhost:4000</link>
     </image>
     
     
@@ -230,6 +230,7 @@
   <h3>Servicios avanzados:</h3>
   <ul>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Automatización de marketing y ventas</a></li>
+    <li><a href="/servicios/marketing-b2b/">Sistema de ventas B2B completo</a></li>
   </ul>
 </div>
 
@@ -240,31 +241,31 @@
     "headline": "WhatsApp Business B2B: El Canal que Cierra el 90% de tus Ventas en Ecuador (y Cómo No Arruinarlo)",
     "description": "Una cotización por email tiene 20% de probabilidad de ser leída hoy. Por WhatsApp: 90% en 15 minutos. Te enseñamos cómo convertir WhatsApp en tu canal de ventas B2B más rentable en Ecuador.",
     "keywords": "whatsapp-business, ventas-b2b, cierre-ventas, marketing-conversacional",
-    "url": "https://agenciamarketingecuador.com/blog/estrategia-ventas-whatsapp/",
+    "url": "http://localhost:4000/blog/estrategia-ventas-whatsapp/",
     "datePublished": "2026-03-14T09:00:00-05:00",
     "dateModified": "2026-03-14T09:00:00-05:00",
     "author": {
       "@type": "Person",
       "name": "Sebastián Rincón",
-      "url": "https://agenciamarketingecuador.com/author/sebastián-rincón"
+      "url": "http://localhost:4000/author/sebastián-rincón"
     },
     "publisher": {
       "@type": "Organization",
       "name": "Since Marketing Ecuador",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://agenciamarketingecuador.com/img/since-logo.avif"
+        "url": "http://localhost:4000/img/since-logo.avif"
       }
     },
     "image": {
       "@type": "ImageObject",
-      "url": "https://agenciamarketingecuador.com/img/estrategia-ventas-whatsapp-b2b.jpg",
+      "url": "http://localhost:4000/img/estrategia-ventas-whatsapp-b2b.jpg",
       "width": 1200,
       "height": 630
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "https://agenciamarketingecuador.com/blog/estrategia-ventas-whatsapp/"
+      "@id": "http://localhost:4000/blog/estrategia-ventas-whatsapp/"
     },
     "articleSection": "estrategias-marketing"
   }
@@ -272,8 +273,8 @@
 
 ]]></content:encoded>
       <pubDate>Sat, 14 Mar 2026 09:00:00 -0500</pubDate>
-      <link>https://agenciamarketingecuador.com/blog/estrategia-ventas-whatsapp/</link>
-      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/estrategia-ventas-whatsapp/</guid>
+      <link>http://localhost:4000/blog/estrategia-ventas-whatsapp/</link>
+      <guid isPermaLink="true">http://localhost:4000/blog/estrategia-ventas-whatsapp/</guid>
       <dc:creator>Sebastián Rincón</dc:creator>
       
       <category>whatsapp-business</category>
@@ -289,7 +290,7 @@
       
       
       
-      <enclosure url="https://agenciamarketingecuador.com/img/estrategia-ventas-whatsapp-b2b.jpg" type="image/jpeg" />
+      <enclosure url="http://localhost:4000/img/estrategia-ventas-whatsapp-b2b.jpg" type="image/jpeg" />
       
     </item>
     
@@ -447,6 +448,8 @@
   <h3>Servicios B2B:</h3>
   <ul>
     <li><a href="/servicios/marketing-b2b/">Estrategias de Marketing Industrial</a></li>
+    <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">LinkedIn Ads y Google Ads para B2B industrial</a></li>
+    <li><a href="/servicios/posicionamiento-web-seo/">SEO técnico para empresas industriales</a></li>
   </ul>
 </div>
 
@@ -457,31 +460,31 @@
     "headline": "Marketing Industrial en Ecuador: La Guía para Vender Maquinaria y Servicios Técnicos en 2026",
     "description": "Tu producto industrial es técnicamente superior, pero nadie te encuentra. Descubre las estrategias de marketing B2B industrial que generan leads calificados en Ecuador sin depender de ferias.",
     "keywords": "marketing-industrial, ventas-tecnicas, b2b-ecuador, estrategias-industriales",
-    "url": "https://agenciamarketingecuador.com/blog/guia-marketing-industrial/",
+    "url": "http://localhost:4000/blog/guia-marketing-industrial/",
     "datePublished": "2026-03-10T09:00:00-05:00",
     "dateModified": "2026-03-10T09:00:00-05:00",
     "author": {
       "@type": "Person",
       "name": "Sebastián Rincón",
-      "url": "https://agenciamarketingecuador.com/author/sebastián-rincón"
+      "url": "http://localhost:4000/author/sebastián-rincón"
     },
     "publisher": {
       "@type": "Organization",
       "name": "Since Marketing Ecuador",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://agenciamarketingecuador.com/img/since-logo.avif"
+        "url": "http://localhost:4000/img/since-logo.avif"
       }
     },
     "image": {
       "@type": "ImageObject",
-      "url": "https://agenciamarketingecuador.com/img/guia-marketing-industrial-2026.jpg",
+      "url": "http://localhost:4000/img/guia-marketing-industrial-2026.jpg",
       "width": 1200,
       "height": 630
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "https://agenciamarketingecuador.com/blog/guia-marketing-industrial/"
+      "@id": "http://localhost:4000/blog/guia-marketing-industrial/"
     },
     "articleSection": "estrategias-marketing"
   }
@@ -489,8 +492,8 @@
 
 ]]></content:encoded>
       <pubDate>Tue, 10 Mar 2026 09:00:00 -0500</pubDate>
-      <link>https://agenciamarketingecuador.com/blog/guia-marketing-industrial/</link>
-      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/guia-marketing-industrial/</guid>
+      <link>http://localhost:4000/blog/guia-marketing-industrial/</link>
+      <guid isPermaLink="true">http://localhost:4000/blog/guia-marketing-industrial/</guid>
       <dc:creator>Sebastián Rincón</dc:creator>
       
       <category>marketing-industrial</category>
@@ -506,7 +509,7 @@
       
       
       
-      <enclosure url="https://agenciamarketingecuador.com/img/guia-marketing-industrial-2026.jpg" type="image/jpeg" />
+      <enclosure url="http://localhost:4000/img/guia-marketing-industrial-2026.jpg" type="image/jpeg" />
       
     </item>
     
@@ -675,6 +678,7 @@
   <h3>Implementa el sistema:</h3>
   <ul>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Diseño de embudos de venta B2B</a></li>
+    <li><a href="/servicios/marketing-b2b/">Estrategia de Marketing B2B completa</a></li>
   </ul>
 </div>
 
@@ -685,31 +689,31 @@
     "headline": "Deja de Llamar en Frío: El Sistema de Prospectos B2B que Atrae Gerentes de Compras en Ecuador",
     "description": "Las llamadas en frío están muertas. Aprende a construir un sistema 'inbound' moderno que atrae prospectos B2B calificados en Ecuador sin perseguir a nadie.",
     "keywords": "prospectos-b2b, leads-calificados, ventas-consultivas, marketing-b2b",
-    "url": "https://agenciamarketingecuador.com/blog/sistema-generacion-prospectos-empresas/",
+    "url": "http://localhost:4000/blog/sistema-generacion-prospectos-empresas/",
     "datePublished": "2026-03-06T09:00:00-05:00",
     "dateModified": "2026-03-06T09:00:00-05:00",
     "author": {
       "@type": "Person",
       "name": "Sebastián Rincón",
-      "url": "https://agenciamarketingecuador.com/author/sebastián-rincón"
+      "url": "http://localhost:4000/author/sebastián-rincón"
     },
     "publisher": {
       "@type": "Organization",
       "name": "Since Marketing Ecuador",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://agenciamarketingecuador.com/img/since-logo.avif"
+        "url": "http://localhost:4000/img/since-logo.avif"
       }
     },
     "image": {
       "@type": "ImageObject",
-      "url": "https://agenciamarketingecuador.com/img/sistema-generacion-prospectos-b2b.jpg",
+      "url": "http://localhost:4000/img/sistema-generacion-prospectos-b2b.jpg",
       "width": 1200,
       "height": 630
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "https://agenciamarketingecuador.com/blog/sistema-generacion-prospectos-empresas/"
+      "@id": "http://localhost:4000/blog/sistema-generacion-prospectos-empresas/"
     },
     "articleSection": "estrategias-marketing"
   }
@@ -717,8 +721,8 @@
 
 ]]></content:encoded>
       <pubDate>Fri, 06 Mar 2026 09:00:00 -0500</pubDate>
-      <link>https://agenciamarketingecuador.com/blog/sistema-generacion-prospectos-empresas/</link>
-      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/sistema-generacion-prospectos-empresas/</guid>
+      <link>http://localhost:4000/blog/sistema-generacion-prospectos-empresas/</link>
+      <guid isPermaLink="true">http://localhost:4000/blog/sistema-generacion-prospectos-empresas/</guid>
       <dc:creator>Sebastián Rincón</dc:creator>
       
       <category>prospectos-b2b</category>
@@ -734,7 +738,7 @@
       
       
       
-      <enclosure url="https://agenciamarketingecuador.com/img/sistema-generacion-prospectos-b2b.jpg" type="image/jpeg" />
+      <enclosure url="http://localhost:4000/img/sistema-generacion-prospectos-b2b.jpg" type="image/jpeg" />
       
     </item>
     
@@ -915,6 +919,7 @@
   <h3>Soluciones industriales:</h3>
   <ul>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Generación de leads calificados</a></li>
+    <li><a href="/servicios/marketing-b2b/">Estrategia de Marketing B2B industrial</a></li>
   </ul>
 </div>
 
@@ -925,31 +930,31 @@
     "headline": "De $4,000 a $12,000 Mensuales: Cómo una Distribuidora Industrial Triplicó Ventas B2B en Ecuador",
     "description": "Caso de estudio real: el sistema exacto que usamos para llevar a una distribuidora de materiales eléctricos de $4k a $12k+ USD mensuales en menos de 12 meses usando marketing digital B2B.",
     "keywords": "caso-exito-b2b, marketing-industrial, ventas-b2b-ecuador, generacion-leads-b2b",
-    "url": "https://agenciamarketingecuador.com/blog/caso-exito-distribucion-industrial/",
+    "url": "http://localhost:4000/blog/caso-exito-distribucion-industrial/",
     "datePublished": "2026-03-02T09:00:00-05:00",
     "dateModified": "2026-03-02T09:00:00-05:00",
     "author": {
       "@type": "Person",
       "name": "Sebastián Rincón",
-      "url": "https://agenciamarketingecuador.com/author/sebastián-rincón"
+      "url": "http://localhost:4000/author/sebastián-rincón"
     },
     "publisher": {
       "@type": "Organization",
       "name": "Since Marketing Ecuador",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://agenciamarketingecuador.com/img/since-logo.avif"
+        "url": "http://localhost:4000/img/since-logo.avif"
       }
     },
     "image": {
       "@type": "ImageObject",
-      "url": "https://agenciamarketingecuador.com/img/caso-exito-distribucion-industrial-b2b.jpg",
+      "url": "http://localhost:4000/img/caso-exito-distribucion-industrial-b2b.jpg",
       "width": 1200,
       "height": 630
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "https://agenciamarketingecuador.com/blog/caso-exito-distribucion-industrial/"
+      "@id": "http://localhost:4000/blog/caso-exito-distribucion-industrial/"
     },
     "articleSection": "casos-estudio"
   }
@@ -957,8 +962,8 @@
 
 ]]></content:encoded>
       <pubDate>Mon, 02 Mar 2026 09:00:00 -0500</pubDate>
-      <link>https://agenciamarketingecuador.com/blog/caso-exito-distribucion-industrial/</link>
-      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/caso-exito-distribucion-industrial/</guid>
+      <link>http://localhost:4000/blog/caso-exito-distribucion-industrial/</link>
+      <guid isPermaLink="true">http://localhost:4000/blog/caso-exito-distribucion-industrial/</guid>
       <dc:creator>Sebastián Rincón</dc:creator>
       
       <category>caso-exito-b2b</category>
@@ -974,7 +979,7 @@
       
       
       
-      <enclosure url="https://agenciamarketingecuador.com/img/caso-exito-distribucion-industrial-b2b.jpg" type="image/jpeg" />
+      <enclosure url="http://localhost:4000/img/caso-exito-distribucion-industrial-b2b.jpg" type="image/jpeg" />
       
     </item>
     
@@ -1146,31 +1151,31 @@
     "headline": "SEO en Ecuador: La Mina de Oro que tu Competencia Todavía No Descubrió",
     "description": "Posicionar en Google Ecuador es 5 veces más fácil que en Colombia o España. Aprende las estrategias de SEO Local que te pondrán en el #1 en Quito, Guayaquil y Cuenca antes de que tu competencia despierte.",
     "keywords": "seo-ecuador, posicionamiento-web-quito, agencias-seo-guayaquil, google-ecuador",
-    "url": "https://agenciamarketingecuador.com/blog/posicionamiento-seo-para-negocios/",
+    "url": "http://localhost:4000/blog/posicionamiento-seo-para-negocios/",
     "datePublished": "2026-02-25T09:00:00-05:00",
     "dateModified": "2026-02-25T09:00:00-05:00",
     "author": {
       "@type": "Person",
       "name": "Sebastián Rincón",
-      "url": "https://agenciamarketingecuador.com/author/sebastián-rincón"
+      "url": "http://localhost:4000/author/sebastián-rincón"
     },
     "publisher": {
       "@type": "Organization",
       "name": "Since Marketing Ecuador",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://agenciamarketingecuador.com/img/since-logo.avif"
+        "url": "http://localhost:4000/img/since-logo.avif"
       }
     },
     "image": {
       "@type": "ImageObject",
-      "url": "https://agenciamarketingecuador.com/img/seo-ecuador-posicionamiento.jpg",
+      "url": "http://localhost:4000/img/seo-ecuador-posicionamiento.jpg",
       "width": 1200,
       "height": 630
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "https://agenciamarketingecuador.com/blog/posicionamiento-seo-para-negocios/"
+      "@id": "http://localhost:4000/blog/posicionamiento-seo-para-negocios/"
     },
     "articleSection": "estrategias-marketing"
   }
@@ -1178,8 +1183,8 @@
 
 ]]></content:encoded>
       <pubDate>Wed, 25 Feb 2026 09:00:00 -0500</pubDate>
-      <link>https://agenciamarketingecuador.com/blog/posicionamiento-seo-para-negocios/</link>
-      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/posicionamiento-seo-para-negocios/</guid>
+      <link>http://localhost:4000/blog/posicionamiento-seo-para-negocios/</link>
+      <guid isPermaLink="true">http://localhost:4000/blog/posicionamiento-seo-para-negocios/</guid>
       <dc:creator>Sebastián Rincón</dc:creator>
       
       <category>seo-ecuador</category>
@@ -1195,7 +1200,7 @@
       
       
       
-      <enclosure url="https://agenciamarketingecuador.com/img/seo-ecuador-posicionamiento.jpg" type="image/jpeg" />
+      <enclosure url="http://localhost:4000/img/seo-ecuador-posicionamiento.jpg" type="image/jpeg" />
       
     </item>
     
@@ -1351,31 +1356,31 @@
     "headline": "Influencers en Ecuador 2026: Cuánto Pagar, a Quién Contratar y Cómo No Tirar tu Dinero",
     "description": "¿Pagarle $2,000 a un 'famoso' o $200 a un micro-influencer? La guía honesta de qué tipos de influencers ecuatorianos generan ventas reales para tu marca y cuánto cobran.",
     "keywords": "influencers-ecuador, marketing-influencers-quito, publicidad-guayaquil, precios-influencers",
-    "url": "https://agenciamarketingecuador.com/blog/tipos-influencers-para-tu-marca/",
+    "url": "http://localhost:4000/blog/tipos-influencers-para-tu-marca/",
     "datePublished": "2026-02-22T09:00:00-05:00",
     "dateModified": "2026-02-22T09:00:00-05:00",
     "author": {
       "@type": "Person",
       "name": "Sebastián Rincón",
-      "url": "https://agenciamarketingecuador.com/author/sebastián-rincón"
+      "url": "http://localhost:4000/author/sebastián-rincón"
     },
     "publisher": {
       "@type": "Organization",
       "name": "Since Marketing Ecuador",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://agenciamarketingecuador.com/img/since-logo.avif"
+        "url": "http://localhost:4000/img/since-logo.avif"
       }
     },
     "image": {
       "@type": "ImageObject",
-      "url": "https://agenciamarketingecuador.com/img/influencers-ecuador-guia.jpg",
+      "url": "http://localhost:4000/img/influencers-ecuador-guia.jpg",
       "width": 1200,
       "height": 630
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "https://agenciamarketingecuador.com/blog/tipos-influencers-para-tu-marca/"
+      "@id": "http://localhost:4000/blog/tipos-influencers-para-tu-marca/"
     },
     "articleSection": "estrategias-marketing"
   }
@@ -1383,8 +1388,8 @@
 
 ]]></content:encoded>
       <pubDate>Sun, 22 Feb 2026 09:00:00 -0500</pubDate>
-      <link>https://agenciamarketingecuador.com/blog/tipos-influencers-para-tu-marca/</link>
-      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/tipos-influencers-para-tu-marca/</guid>
+      <link>http://localhost:4000/blog/tipos-influencers-para-tu-marca/</link>
+      <guid isPermaLink="true">http://localhost:4000/blog/tipos-influencers-para-tu-marca/</guid>
       <dc:creator>Sebastián Rincón</dc:creator>
       
       <category>influencers-ecuador</category>
@@ -1400,7 +1405,7 @@
       
       
       
-      <enclosure url="https://agenciamarketingecuador.com/img/influencers-ecuador-guia.jpg" type="image/jpeg" />
+      <enclosure url="http://localhost:4000/img/influencers-ecuador-guia.jpg" type="image/jpeg" />
       
     </item>
     
@@ -1540,6 +1545,7 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
   <ul>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Gestión de campañas de alto rendimiento</a></li>
     <li><a href="/servicios/posicionamiento-web-seo/">Posicionamiento SEO estratégico</a></li>
+    <li><a href="/servicios/administracion-redes-sociales/">Manejo de redes con estrategia real</a></li>
   </ul>
 </div>
 
@@ -1550,31 +1556,31 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
     "headline": "Cómo Detectar una Agencia de Marketing Digital Mala en Ecuador Antes de Pagarles",
     "description": "Guía honesta para elegir agencia de marketing en Quito o Guayaquil. Las 3 mentiras más comunes, tipos de agencias y el checklist exacto para no tirar $1,500 en la agencia equivocada.",
     "keywords": "agencias-marketing-ecuador, marketing-digital-quito, publicidad-guayaquil, contratar-agencia",
-    "url": "https://agenciamarketingecuador.com/blog/como-elegir-agencia-marketing/",
+    "url": "http://localhost:4000/blog/como-elegir-agencia-marketing/",
     "datePublished": "2026-02-19T09:00:00-05:00",
     "dateModified": "2026-02-19T09:00:00-05:00",
     "author": {
       "@type": "Person",
       "name": "Sebastián Rincón",
-      "url": "https://agenciamarketingecuador.com/author/sebastián-rincón"
+      "url": "http://localhost:4000/author/sebastián-rincón"
     },
     "publisher": {
       "@type": "Organization",
       "name": "Since Marketing Ecuador",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://agenciamarketingecuador.com/img/since-logo.avif"
+        "url": "http://localhost:4000/img/since-logo.avif"
       }
     },
     "image": {
       "@type": "ImageObject",
-      "url": "https://agenciamarketingecuador.com/img/agencias-marketing-digital-ecuador.jpg",
+      "url": "http://localhost:4000/img/agencias-marketing-digital-ecuador.jpg",
       "width": 1200,
       "height": 630
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "https://agenciamarketingecuador.com/blog/como-elegir-agencia-marketing/"
+      "@id": "http://localhost:4000/blog/como-elegir-agencia-marketing/"
     },
     "articleSection": "estrategias-marketing"
   }
@@ -1582,8 +1588,8 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
 
 ]]></content:encoded>
       <pubDate>Thu, 19 Feb 2026 09:00:00 -0500</pubDate>
-      <link>https://agenciamarketingecuador.com/blog/como-elegir-agencia-marketing/</link>
-      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/como-elegir-agencia-marketing/</guid>
+      <link>http://localhost:4000/blog/como-elegir-agencia-marketing/</link>
+      <guid isPermaLink="true">http://localhost:4000/blog/como-elegir-agencia-marketing/</guid>
       <dc:creator>Sebastián Rincón</dc:creator>
       
       <category>agencias-marketing-ecuador</category>
@@ -1599,7 +1605,7 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
       
       
       
-      <enclosure url="https://agenciamarketingecuador.com/img/agencias-marketing-digital-ecuador.jpg" type="image/jpeg" />
+      <enclosure url="http://localhost:4000/img/agencias-marketing-digital-ecuador.jpg" type="image/jpeg" />
       
     </item>
     
@@ -1782,6 +1788,7 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
   <h3>Servicios B2B:</h3>
   <ul>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Publicidad B2B especializada</a></li>
+    <li><a href="/servicios/marketing-b2b/">Estrategia de Marketing B2B integral</a></li>
   </ul>
 </div>
 
@@ -1792,31 +1799,31 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
     "headline": "LinkedIn Ads en Ecuador: Clics de Gerentes a $2 USD Mientras tu Competencia Gasta en Facebook",
     "description": "En Ecuador, un clic en LinkedIn de un Gerente de Compras cuesta $1.50–$3 USD. En USA cuesta $20. Esta ventana de oportunidad no durará. Te enseñamos cómo aprovecharla ahora.",
     "keywords": "linkedin-ads, publicidad-b2b, marketing-quito, negocios-ecuador",
-    "url": "https://agenciamarketingecuador.com/blog/publicidad-linkedin-ads-b2b/",
+    "url": "http://localhost:4000/blog/publicidad-linkedin-ads-b2b/",
     "datePublished": "2026-02-17T09:00:00-05:00",
     "dateModified": "2026-02-17T09:00:00-05:00",
     "author": {
       "@type": "Person",
       "name": "Sebastián Rincón",
-      "url": "https://agenciamarketingecuador.com/author/sebastián-rincón"
+      "url": "http://localhost:4000/author/sebastián-rincón"
     },
     "publisher": {
       "@type": "Organization",
       "name": "Since Marketing Ecuador",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://agenciamarketingecuador.com/img/since-logo.avif"
+        "url": "http://localhost:4000/img/since-logo.avif"
       }
     },
     "image": {
       "@type": "ImageObject",
-      "url": "https://agenciamarketingecuador.com/img/linkedin-ads-ecuador.jpg",
+      "url": "http://localhost:4000/img/linkedin-ads-ecuador.jpg",
       "width": 1200,
       "height": 630
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "https://agenciamarketingecuador.com/blog/publicidad-linkedin-ads-b2b/"
+      "@id": "http://localhost:4000/blog/publicidad-linkedin-ads-b2b/"
     },
     "articleSection": "estrategias-marketing"
   }
@@ -1824,8 +1831,8 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
 
 ]]></content:encoded>
       <pubDate>Tue, 17 Feb 2026 09:00:00 -0500</pubDate>
-      <link>https://agenciamarketingecuador.com/blog/publicidad-linkedin-ads-b2b/</link>
-      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/publicidad-linkedin-ads-b2b/</guid>
+      <link>http://localhost:4000/blog/publicidad-linkedin-ads-b2b/</link>
+      <guid isPermaLink="true">http://localhost:4000/blog/publicidad-linkedin-ads-b2b/</guid>
       <dc:creator>Sebastián Rincón</dc:creator>
       
       <category>linkedin-ads</category>
@@ -1841,7 +1848,7 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
       
       
       
-      <enclosure url="https://agenciamarketingecuador.com/img/linkedin-ads-ecuador.jpg" type="image/jpeg" />
+      <enclosure url="http://localhost:4000/img/linkedin-ads-ecuador.jpg" type="image/jpeg" />
       
     </item>
     
@@ -1969,6 +1976,7 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
   <h3>Servicios recomendados:</h3>
   <ul>
     <li><a href="/servicios/administracion-redes-sociales/">Manejo profesional de redes sociales</a></li>
+    <li><a href="/servicios/creacion-audiovisual/">Contenido audiovisual para tus redes</a></li>
   </ul>
 </div>
 
@@ -1979,31 +1987,31 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
     "headline": "Pagas $300 por Redes Sociales y No Vendes Nada: Aquí Está el Problema",
     "description": "¿Cuánto cuesta realmente un manejo de redes sociales profesional en Ecuador? Te revelamos precios reales 2026, qué incluye cada nivel y cómo distinguir una agencia estratégica del 'sobrinity manager'.",
     "keywords": "manejo-redes-sociales, community-manager-ecuador, agencias-quito, marketing-guayaquil",
-    "url": "https://agenciamarketingecuador.com/blog/manejo-profesional-redes-sociales/",
+    "url": "http://localhost:4000/blog/manejo-profesional-redes-sociales/",
     "datePublished": "2026-02-14T09:00:00-05:00",
     "dateModified": "2026-02-14T09:00:00-05:00",
     "author": {
       "@type": "Person",
       "name": "Sebastián Rincón",
-      "url": "https://agenciamarketingecuador.com/author/sebastián-rincón"
+      "url": "http://localhost:4000/author/sebastián-rincón"
     },
     "publisher": {
       "@type": "Organization",
       "name": "Since Marketing Ecuador",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://agenciamarketingecuador.com/img/since-logo.avif"
+        "url": "http://localhost:4000/img/since-logo.avif"
       }
     },
     "image": {
       "@type": "ImageObject",
-      "url": "https://agenciamarketingecuador.com/img/manejo-redes-sociales-ecuador.jpg",
+      "url": "http://localhost:4000/img/manejo-redes-sociales-ecuador.jpg",
       "width": 1200,
       "height": 630
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "https://agenciamarketingecuador.com/blog/manejo-profesional-redes-sociales/"
+      "@id": "http://localhost:4000/blog/manejo-profesional-redes-sociales/"
     },
     "articleSection": "estrategias-marketing"
   }
@@ -2011,8 +2019,8 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
 
 ]]></content:encoded>
       <pubDate>Sat, 14 Feb 2026 09:00:00 -0500</pubDate>
-      <link>https://agenciamarketingecuador.com/blog/manejo-profesional-redes-sociales/</link>
-      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/manejo-profesional-redes-sociales/</guid>
+      <link>http://localhost:4000/blog/manejo-profesional-redes-sociales/</link>
+      <guid isPermaLink="true">http://localhost:4000/blog/manejo-profesional-redes-sociales/</guid>
       <dc:creator>Sebastián Rincón</dc:creator>
       
       <category>manejo-redes-sociales</category>
@@ -2028,7 +2036,7 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
       
       
       
-      <enclosure url="https://agenciamarketingecuador.com/img/manejo-redes-sociales-ecuador.jpg" type="image/jpeg" />
+      <enclosure url="http://localhost:4000/img/manejo-redes-sociales-ecuador.jpg" type="image/jpeg" />
       
     </item>
     
@@ -2179,6 +2187,7 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
   <h3>Servicios relacionados:</h3>
   <ul>
     <li><a href="/servicios/administracion-redes-sociales/">Gestión estratégica de Social Media</a></li>
+    <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Publicidad digital que amplifica tus ventas</a></li>
   </ul>
 </div>
 
@@ -2189,31 +2198,31 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
     "headline": "10,000 Seguidores y Cero Ventas: Cómo Cerrar por Redes Sociales en Ecuador (2026)",
     "description": "El 82% de ecuatorianos ha comprado por Instagram o Facebook, pero la mayoría de negocios no saben cerrar ventas por DM. Estas 7 tácticas locales cambian eso.",
     "keywords": "ventas-redes-sociales, instagram-ecuador, facebook-ads, social-commerce",
-    "url": "https://agenciamarketingecuador.com/blog/como-vender-por-redes-sociales/",
+    "url": "http://localhost:4000/blog/como-vender-por-redes-sociales/",
     "datePublished": "2026-02-11T09:00:00-05:00",
     "dateModified": "2026-02-11T09:00:00-05:00",
     "author": {
       "@type": "Person",
       "name": "Sebastián Rincón",
-      "url": "https://agenciamarketingecuador.com/author/sebastián-rincón"
+      "url": "http://localhost:4000/author/sebastián-rincón"
     },
     "publisher": {
       "@type": "Organization",
       "name": "Since Marketing Ecuador",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://agenciamarketingecuador.com/img/since-logo.avif"
+        "url": "http://localhost:4000/img/since-logo.avif"
       }
     },
     "image": {
       "@type": "ImageObject",
-      "url": "https://agenciamarketingecuador.com/img/vender-redes-sociales-ecuador.jpg",
+      "url": "http://localhost:4000/img/vender-redes-sociales-ecuador.jpg",
       "width": 1200,
       "height": 630
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "https://agenciamarketingecuador.com/blog/como-vender-por-redes-sociales/"
+      "@id": "http://localhost:4000/blog/como-vender-por-redes-sociales/"
     },
     "articleSection": "estrategias-marketing"
   }
@@ -2221,8 +2230,8 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
 
 ]]></content:encoded>
       <pubDate>Wed, 11 Feb 2026 09:00:00 -0500</pubDate>
-      <link>https://agenciamarketingecuador.com/blog/como-vender-por-redes-sociales/</link>
-      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/como-vender-por-redes-sociales/</guid>
+      <link>http://localhost:4000/blog/como-vender-por-redes-sociales/</link>
+      <guid isPermaLink="true">http://localhost:4000/blog/como-vender-por-redes-sociales/</guid>
       <dc:creator>Sebastián Rincón</dc:creator>
       
       <category>ventas-redes-sociales</category>
@@ -2238,7 +2247,7 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
       
       
       
-      <enclosure url="https://agenciamarketingecuador.com/img/vender-redes-sociales-ecuador.jpg" type="image/jpeg" />
+      <enclosure url="http://localhost:4000/img/vender-redes-sociales-ecuador.jpg" type="image/jpeg" />
       
     </item>
     
@@ -2387,6 +2396,7 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
   <ul>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Servicio de Paid Media Pro</a></li>
     <li><a href="/servicios/administracion-redes-sociales/">Gestión de redes sociales</a></li>
+    <li><a href="/servicios/posicionamiento-web-seo/">Posicionamiento SEO local</a></li>
   </ul>
 </div>
 
@@ -2397,31 +2407,31 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
     "headline": "Estrategias de Marketing Digital en Ecuador: 4 Tácticas que Generan Ventas Reales en 2026",
     "description": "Olvídate de las tendencias globales genéricas. Estas son las 4 estrategias de marketing digital adaptadas a Ecuador que están generando ventas reales en Quito, Guayaquil y Cuenca este año.",
     "keywords": "marketing-digital-ecuador, tendencias-marketing-2026, publicidad-quito, negocios-guayaquil",
-    "url": "https://agenciamarketingecuador.com/blog/estrategias-marketing-digital/",
+    "url": "http://localhost:4000/blog/estrategias-marketing-digital/",
     "datePublished": "2026-02-08T09:00:00-05:00",
     "dateModified": "2026-02-08T09:00:00-05:00",
     "author": {
       "@type": "Person",
       "name": "Sebastián Rincón",
-      "url": "https://agenciamarketingecuador.com/author/sebastián-rincón"
+      "url": "http://localhost:4000/author/sebastián-rincón"
     },
     "publisher": {
       "@type": "Organization",
       "name": "Since Marketing Ecuador",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://agenciamarketingecuador.com/img/since-logo.avif"
+        "url": "http://localhost:4000/img/since-logo.avif"
       }
     },
     "image": {
       "@type": "ImageObject",
-      "url": "https://agenciamarketingecuador.com/img/marketing-digital-ecuador-estrategias.jpg",
+      "url": "http://localhost:4000/img/marketing-digital-ecuador-estrategias.jpg",
       "width": 1200,
       "height": 630
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "https://agenciamarketingecuador.com/blog/estrategias-marketing-digital/"
+      "@id": "http://localhost:4000/blog/estrategias-marketing-digital/"
     },
     "articleSection": "estrategias-marketing"
   }
@@ -2429,8 +2439,8 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
 
 ]]></content:encoded>
       <pubDate>Sun, 08 Feb 2026 09:00:00 -0500</pubDate>
-      <link>https://agenciamarketingecuador.com/blog/estrategias-marketing-digital/</link>
-      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/estrategias-marketing-digital/</guid>
+      <link>http://localhost:4000/blog/estrategias-marketing-digital/</link>
+      <guid isPermaLink="true">http://localhost:4000/blog/estrategias-marketing-digital/</guid>
       <dc:creator>Sebastián Rincón</dc:creator>
       
       <category>marketing-digital-ecuador</category>
@@ -2446,7 +2456,7 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
       
       
       
-      <enclosure url="https://agenciamarketingecuador.com/img/marketing-digital-ecuador-estrategias.jpg" type="image/jpeg" />
+      <enclosure url="http://localhost:4000/img/marketing-digital-ecuador-estrategias.jpg" type="image/jpeg" />
       
     </item>
     
@@ -2690,6 +2700,7 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
   <h3>Soluciones de publicidad:</h3>
   <ul>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Auditoría y gestión de campañas Google/Meta Ads</a></li>
+    <li><a href="/servicios/creacion-paginas-web/">Landing pages que convierten el tráfico en ventas</a></li>
   </ul>
 </div>
 
@@ -2700,31 +2711,31 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
     "headline": "Tus Anuncios en Ecuador No Venden: El Framework ROCO para Multiplicar tu ROI x2.5",
     "description": "¿Estás quemando presupuesto en Google o Meta Ads sin resultados? Descubre el sistema exacto (Framework ROCO) que usamos para aumentar de 1.8x a 4.5x el retorno de un retail en Guayaquil en 6 semanas.",
     "keywords": "google-ads-ecuador, facebook-ads, roi-marketing, publicidad-digital-quito",
-    "url": "https://agenciamarketingecuador.com/blog/optimizacion-roi-campanas-ads/",
+    "url": "http://localhost:4000/blog/optimizacion-roi-campanas-ads/",
     "datePublished": "2026-02-05T09:00:00-05:00",
     "dateModified": "2026-02-05T09:00:00-05:00",
     "author": {
       "@type": "Person",
       "name": "Sebastián Rincón",
-      "url": "https://agenciamarketingecuador.com/author/sebastián-rincón"
+      "url": "http://localhost:4000/author/sebastián-rincón"
     },
     "publisher": {
       "@type": "Organization",
       "name": "Since Marketing Ecuador",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://agenciamarketingecuador.com/img/since-logo.avif"
+        "url": "http://localhost:4000/img/since-logo.avif"
       }
     },
     "image": {
       "@type": "ImageObject",
-      "url": "https://agenciamarketingecuador.com/img/optimizacion-roi-ads.jpg",
+      "url": "http://localhost:4000/img/optimizacion-roi-ads.jpg",
       "width": 1200,
       "height": 630
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "https://agenciamarketingecuador.com/blog/optimizacion-roi-campanas-ads/"
+      "@id": "http://localhost:4000/blog/optimizacion-roi-campanas-ads/"
     },
     "articleSection": "estrategias-marketing"
   }
@@ -2732,8 +2743,8 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
 
 ]]></content:encoded>
       <pubDate>Thu, 05 Feb 2026 09:00:00 -0500</pubDate>
-      <link>https://agenciamarketingecuador.com/blog/optimizacion-roi-campanas-ads/</link>
-      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/optimizacion-roi-campanas-ads/</guid>
+      <link>http://localhost:4000/blog/optimizacion-roi-campanas-ads/</link>
+      <guid isPermaLink="true">http://localhost:4000/blog/optimizacion-roi-campanas-ads/</guid>
       <dc:creator>Sebastián Rincón</dc:creator>
       
       <category>google-ads-ecuador</category>
@@ -2749,7 +2760,7 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
       
       
       
-      <enclosure url="https://agenciamarketingecuador.com/img/optimizacion-roi-ads.jpg" type="image/jpeg" />
+      <enclosure url="http://localhost:4000/img/optimizacion-roi-ads.jpg" type="image/jpeg" />
       
     </item>
     
@@ -2879,6 +2890,7 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
   <ul>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Estrategia de publicidad y funnels B2B</a></li>
     <li><a href="/servicios/posicionamiento-web-seo/">Posicionamiento SEO para industrias</a></li>
+    <li><a href="/servicios/marketing-b2b/">Servicio completo de Marketing B2B</a></li>
   </ul>
 </div>
 
@@ -2889,31 +2901,31 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
     "headline": "Marketing B2B en Ecuador: Por Qué el 80% de tus Campañas Fallan (y Cómo Arreglarlo)",
     "description": "Venderle a empresas en Ecuador no es igual que vender zapatos. Descubre las estrategias de Marketing B2B que sí generan leads calificados en el mercado ecuatoriano.",
     "keywords": "marketing-b2b, empresas-ecuador, linkedin-b2b, ventas-corporativas",
-    "url": "https://agenciamarketingecuador.com/blog/marketing-b2b-empresas/",
+    "url": "http://localhost:4000/blog/marketing-b2b-empresas/",
     "datePublished": "2026-02-02T09:00:00-05:00",
     "dateModified": "2026-02-02T09:00:00-05:00",
     "author": {
       "@type": "Person",
       "name": "Sebastián Rincón",
-      "url": "https://agenciamarketingecuador.com/author/sebastián-rincón"
+      "url": "http://localhost:4000/author/sebastián-rincón"
     },
     "publisher": {
       "@type": "Organization",
       "name": "Since Marketing Ecuador",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://agenciamarketingecuador.com/img/since-logo.avif"
+        "url": "http://localhost:4000/img/since-logo.avif"
       }
     },
     "image": {
       "@type": "ImageObject",
-      "url": "https://agenciamarketingecuador.com/img/marketing-b2b-ecuador.jpg",
+      "url": "http://localhost:4000/img/marketing-b2b-ecuador.jpg",
       "width": 1200,
       "height": 630
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "https://agenciamarketingecuador.com/blog/marketing-b2b-empresas/"
+      "@id": "http://localhost:4000/blog/marketing-b2b-empresas/"
     },
     "articleSection": "estrategias-marketing"
   }
@@ -2921,8 +2933,8 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
 
 ]]></content:encoded>
       <pubDate>Mon, 02 Feb 2026 09:00:00 -0500</pubDate>
-      <link>https://agenciamarketingecuador.com/blog/marketing-b2b-empresas/</link>
-      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/marketing-b2b-empresas/</guid>
+      <link>http://localhost:4000/blog/marketing-b2b-empresas/</link>
+      <guid isPermaLink="true">http://localhost:4000/blog/marketing-b2b-empresas/</guid>
       <dc:creator>Sebastián Rincón</dc:creator>
       
       <category>marketing-b2b</category>
@@ -2938,7 +2950,7 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
       
       
       
-      <enclosure url="https://agenciamarketingecuador.com/img/marketing-b2b-ecuador.jpg" type="image/jpeg" />
+      <enclosure url="http://localhost:4000/img/marketing-b2b-ecuador.jpg" type="image/jpeg" />
       
     </item>
     
@@ -3278,8 +3290,8 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
 <p>Si necesitas apoyo con marketing digital que genere resultados medibles (no solo likes), revisa nuestros <a href="/casos-exito/" title="Casos de éxito verificables en Ecuador, Colombia y Venezuela">casos de éxito en Ecuador</a> y nuestro <a href="/servicios/creacion-paginas-web/" title="Servicio de creación de páginas web optimizadas">servicio de diseño web</a> orientado a conversión, no a solo verse bonito.</p>
 ]]></content:encoded>
       <pubDate>Wed, 08 Oct 2025 09:00:00 -0500</pubDate>
-      <link>https://agenciamarketingecuador.com/blog/agencia-marketing-digital-guayaquil-ecuador/</link>
-      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/agencia-marketing-digital-guayaquil-ecuador/</guid>
+      <link>http://localhost:4000/blog/agencia-marketing-digital-guayaquil-ecuador/</link>
+      <guid isPermaLink="true">http://localhost:4000/blog/agencia-marketing-digital-guayaquil-ecuador/</guid>
       <dc:creator>Sebastián Rincón</dc:creator>
       
       <category>marketing-digital-guayaquil</category>
@@ -3293,7 +3305,7 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
       
       
       
-      <enclosure url="https://agenciamarketingecuador.com/img/agencia-marketing-digital-guayaquil-ecuador.jpg" type="image/jpeg" />
+      <enclosure url="http://localhost:4000/img/agencia-marketing-digital-guayaquil-ecuador.jpg" type="image/jpeg" />
       
     </item>
     

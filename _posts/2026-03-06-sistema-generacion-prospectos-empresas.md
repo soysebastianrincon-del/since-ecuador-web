@@ -118,6 +118,7 @@ El sistema tarda en construirse, pero una vez que funciona, es **autónomo y esc
   <h3>Implementa el sistema:</h3>
   <ul>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Diseño de embudos de venta B2B</a></li>
+    <li><a href="/servicios/marketing-b2b/">Estrategia de Marketing B2B completa</a></li>
   </ul>
 </div>
 

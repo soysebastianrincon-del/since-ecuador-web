@@ -1,5 +1,5 @@
 <section class="categories-container wrapper {{ include.css_class }}">
-  <a href="{{ 'categoria' | relative_url }}" ><h3>{{ include.category_name }}</h3></a>
+  <a href="{{ '/blog/categoria/' | relative_url }}" ><h3>{{ include.category_name }}</h3></a>
   <div class="tarjeta-blog-container">
     <div class="tarjeta-blog">
       {% for post in site.categories[include.category_key] %}

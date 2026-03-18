@@ -122,6 +122,8 @@ Esa visibilidad construida digitalmente genera leads calificados de forma predec
   <h3>Servicios B2B:</h3>
   <ul>
     <li><a href="/servicios/marketing-b2b/">Estrategias de Marketing Industrial</a></li>
+    <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">LinkedIn Ads y Google Ads para B2B industrial</a></li>
+    <li><a href="/servicios/posicionamiento-web-seo/">SEO técnico para empresas industriales</a></li>
   </ul>
 </div>
 

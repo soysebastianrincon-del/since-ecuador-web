@@ -20,7 +20,7 @@
         {% endfor %}
       </div>
       {% if posts_in_category.size > 4 %}
-      <a href="/blog/category/{{ category }}" class="view-all">Ver todos los artículos de {{ category | capitalize | replace: "-", " " }}</a>
+      <a href="{{ '/blog/categoria/' | relative_url }}{{ category }}/" class="view-all">Ver todos los artículos de {{ category | capitalize | replace: "-", " " }}</a>
       {% endif %}
     </div>
     {% endif %}

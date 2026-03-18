@@ -3,99 +3,114 @@
   <channel>
     <title>Servicios de Since Marketing Ecuador</title>
     <description>Servicios de marketing digital ofrecidos por Since Marketing Ecuador</description>
-    <link>https://agenciamarketingecuador.com/servicios/</link>
-    <atom:link href="https://agenciamarketingecuador.com/servicios-feed.xml" rel="self" type="application/rss+xml" />
+    <link>http://localhost:4000/servicios/</link>
+    <atom:link href="http://localhost:4000/servicios-feed.xml" rel="self" type="application/rss+xml" />
     <language>es</language>
-    <lastBuildDate>Fri, 27 Feb 2026 17:21:53 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 18 Mar 2026 08:54:41 -0500</lastBuildDate>
     
     
     <item>
       <title>Agencia de Redes Sociales en Ecuador | Manejo Profesional | Since</title>
       <description>Agencia especializada en manejo de redes sociales en Ecuador. Paquetes y planes con precios transparentes desde $150 USD con resultados medibles.</description>
-      <pubDate>Fri, 27 Feb 2026 17:21:53 -0500</pubDate>
-      <link>https://agenciamarketingecuador.com/servicios/administracion-redes-sociales/</link>
-      <guid isPermaLink="true">https://agenciamarketingecuador.com/servicios/administracion-redes-sociales/</guid>
+      <pubDate>Wed, 18 Mar 2026 08:54:41 -0500</pubDate>
+      <link>http://localhost:4000/servicios/administracion-redes-sociales/</link>
+      <guid isPermaLink="true">http://localhost:4000/servicios/administracion-redes-sociales/</guid>
       <dc:creator>Since Marketing Ecuador</dc:creator>
       <category>Marketing Digital</category>
       <category>Servicio de manejo de redes sociales en Ecuador</category>
       
       
-      <enclosure url="https://agenciamarketingecuador.com/img/administracion-redes-sociales-agencia-marketing-digital-since-1440.jpg" type="image/jpeg" />
+      <enclosure url="http://localhost:4000/img/administracion-redes-sociales-agencia-marketing-digital-since-1440.jpg" type="image/jpeg" />
       
     </item>
     
     <item>
       <title>Brandbook y Manual de Marca Profesional Ecuador | Since</title>
       <description>Tu marca no es solo un logo bonito. Es la promesa que haces cada vez que alguien ve tu nombre.</description>
-      <pubDate>Fri, 27 Feb 2026 17:21:53 -0500</pubDate>
-      <link>https://agenciamarketingecuador.com/servicios/branding/</link>
-      <guid isPermaLink="true">https://agenciamarketingecuador.com/servicios/branding/</guid>
+      <pubDate>Wed, 18 Mar 2026 08:54:41 -0500</pubDate>
+      <link>http://localhost:4000/servicios/branding/</link>
+      <guid isPermaLink="true">http://localhost:4000/servicios/branding/</guid>
       <dc:creator>Since Marketing Ecuador</dc:creator>
       <category>Marketing Digital</category>
       <category>Brandbook y Manual de Marca Profesional en Ecuador</category>
       
       
-      <enclosure url="https://agenciamarketingecuador.com/img/servicio-branding-agencia-marketing-digital-since-1440.jpg" type="image/jpeg" />
+      <enclosure url="http://localhost:4000/img/servicio-branding-agencia-marketing-digital-since-1440.jpg" type="image/jpeg" />
       
     </item>
     
     <item>
       <title>Campañas Google Ads, Meta Ads y LinkedIn Ads en Ecuador | Agencia Since</title>
       <description>Estrategias publicitarias con supervisión directa de nuestro CEO y total transparencia en cada dólar invertido.</description>
-      <pubDate>Fri, 27 Feb 2026 17:21:53 -0500</pubDate>
-      <link>https://agenciamarketingecuador.com/servicios/campanas-ads-y-embudos-de-venta/</link>
-      <guid isPermaLink="true">https://agenciamarketingecuador.com/servicios/campanas-ads-y-embudos-de-venta/</guid>
+      <pubDate>Wed, 18 Mar 2026 08:54:41 -0500</pubDate>
+      <link>http://localhost:4000/servicios/campanas-ads-y-embudos-de-venta/</link>
+      <guid isPermaLink="true">http://localhost:4000/servicios/campanas-ads-y-embudos-de-venta/</guid>
       <dc:creator>Since Marketing Ecuador</dc:creator>
       <category>Marketing Digital</category>
       <category>Campañas digitales y embudos de venta que convierten en Ecuador</category>
       
       
-      <enclosure url="https://agenciamarketingecuador.com/img/embudos-de-venta-agencia-marketing-digital-since-1440.jpg" type="image/jpeg" />
+      <enclosure url="http://localhost:4000/img/embudos-de-venta-agencia-marketing-digital-since-1440.jpg" type="image/jpeg" />
       
     </item>
     
     <item>
       <title>Producción Audiovisual en Ecuador | Video y Fotografía | Since</title>
       <description>Especialistas en creación de contenido audiovisual para empresas en Ecuador. Video, fotografía y producción de contenido para redes sociales.</description>
-      <pubDate>Fri, 27 Feb 2026 17:21:53 -0500</pubDate>
-      <link>https://agenciamarketingecuador.com/servicios/creacion-audiovisual/</link>
-      <guid isPermaLink="true">https://agenciamarketingecuador.com/servicios/creacion-audiovisual/</guid>
+      <pubDate>Wed, 18 Mar 2026 08:54:41 -0500</pubDate>
+      <link>http://localhost:4000/servicios/creacion-audiovisual/</link>
+      <guid isPermaLink="true">http://localhost:4000/servicios/creacion-audiovisual/</guid>
       <dc:creator>Since Marketing Ecuador</dc:creator>
       <category>Marketing Digital</category>
       <category>Producción audiovisual profesional en Ecuador</category>
       
       
-      <enclosure url="https://agenciamarketingecuador.com/img/creacion-audiovisual-agencia-marketing-digital-since-1440.jpg" type="image/jpeg" />
+      <enclosure url="http://localhost:4000/img/creacion-audiovisual-agencia-marketing-digital-since-1440.jpg" type="image/jpeg" />
       
     </item>
     
     <item>
       <title>Diseño de Páginas Web en Ecuador | Desde $250 USD | Since Marketing</title>
       <description>Desde landing pages hasta plataformas de alto rendimiento. Selecciona el paquete que impulse tu crecimiento.</description>
-      <pubDate>Fri, 27 Feb 2026 17:21:53 -0500</pubDate>
-      <link>https://agenciamarketingecuador.com/servicios/creacion-paginas-web/</link>
-      <guid isPermaLink="true">https://agenciamarketingecuador.com/servicios/creacion-paginas-web/</guid>
+      <pubDate>Wed, 18 Mar 2026 08:54:41 -0500</pubDate>
+      <link>http://localhost:4000/servicios/creacion-paginas-web/</link>
+      <guid isPermaLink="true">http://localhost:4000/servicios/creacion-paginas-web/</guid>
       <dc:creator>Since Marketing Ecuador</dc:creator>
       <category>Marketing Digital</category>
       <category>Desarrollo web estratégico con tres opciones profesionales</category>
       
       
-      <enclosure url="https://agenciamarketingecuador.com/img/paginas-web-agencia-marketing-digital-since-1440.jpg" type="image/jpeg" />
+      <enclosure url="http://localhost:4000/img/paginas-web-agencia-marketing-digital-since-1440.jpg" type="image/jpeg" />
+      
+    </item>
+    
+    <item>
+      <title>Marketing B2B en Ecuador | Estrategias para Empresas | Since</title>
+      <description>Agencia especializada en Marketing B2B en Ecuador. Estrategias de generación de leads cualificados para empresas industriales, tecnológicas y de servicios profesionales.</description>
+      <pubDate>Wed, 18 Mar 2026 08:54:41 -0500</pubDate>
+      <link>http://localhost:4000/servicios/marketing-b2b/</link>
+      <guid isPermaLink="true">http://localhost:4000/servicios/marketing-b2b/</guid>
+      <dc:creator>Since Marketing Ecuador</dc:creator>
+      <category>Marketing Digital</category>
+      <category>Marketing B2B en Ecuador para empresas que venden a otras empresas</category>
+      
+      
+      <enclosure url="http://localhost:4000/img/marketing-b2b-ecuador.jpg" type="image/jpeg" />
       
     </item>
     
     <item>
       <title>Posicionamiento SEO en Ecuador | Aparecer en Google | Since</title>
       <description>Estrategias de posicionamiento orgánico SEO que transforman tu web en una máquina de generación de leads constantes en Ecuador.</description>
-      <pubDate>Fri, 27 Feb 2026 17:21:53 -0500</pubDate>
-      <link>https://agenciamarketingecuador.com/servicios/posicionamiento-web-seo/</link>
-      <guid isPermaLink="true">https://agenciamarketingecuador.com/servicios/posicionamiento-web-seo/</guid>
+      <pubDate>Wed, 18 Mar 2026 08:54:41 -0500</pubDate>
+      <link>http://localhost:4000/servicios/posicionamiento-web-seo/</link>
+      <guid isPermaLink="true">http://localhost:4000/servicios/posicionamiento-web-seo/</guid>
       <dc:creator>Since Marketing Ecuador</dc:creator>
       <category>Marketing Digital</category>
       <category>Posicionamiento web SEO que genera resultados en Ecuador</category>
       
       
-      <enclosure url="https://agenciamarketingecuador.com/img/seo-posicionamiento-web-agencia-marketing-digital-since-1440.jpg" type="image/jpeg" />
+      <enclosure url="http://localhost:4000/img/seo-posicionamiento-web-agencia-marketing-digital-since-1440.jpg" type="image/jpeg" />
       
     </item>
     

@@ -123,6 +123,7 @@ Si tu empresa hace B2B con ticket mayor a $500 y no est√°s en LinkedIn Ads, est√
   <h3>Servicios B2B:</h3>
   <ul>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Publicidad B2B especializada</a></li>
+    <li><a href="/servicios/marketing-b2b/">Estrategia de Marketing B2B integral</a></li>
   </ul>
 </div>
 

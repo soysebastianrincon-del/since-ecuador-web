@@ -110,6 +110,7 @@ Eso requiere estrategia, no presupuesto enorme. Una distribuidora industrial con
   <ul>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Estrategia de publicidad y funnels B2B</a></li>
     <li><a href="/servicios/posicionamiento-web-seo/">Posicionamiento SEO para industrias</a></li>
+    <li><a href="/servicios/marketing-b2b/">Servicio completo de Marketing B2B</a></li>
   </ul>
 </div>
 
