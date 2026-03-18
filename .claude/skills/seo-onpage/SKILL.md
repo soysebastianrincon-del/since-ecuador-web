@@ -34,6 +34,21 @@ Optimizar contenido YA PUBLICADO para mejor posicionamiento en buscadores. Esta 
 
 **Contexto del proyecto:** Since Marketing es una agencia de marketing digital para Latinoamérica. Ver `.claude/CLAUDE.md` para servicios, URLs y estructura completa.
 
+## Regla de redacción al modificar textos
+
+Cuando la optimización implique reescribir, reformular o crear párrafos nuevos, aplicar OBLIGATORIAMENTE las reglas de estilo definidas en `.claude/assets/referencias/estilo-redaccion.md`.
+
+Esto incluye:
+- Capitalización de subtítulos: solo primera palabra o nombre propio, nunca cada palabra
+- Voz de Since: irreverente, autoritaria, empática con datos
+- Cero patrones de IA (coletillas, abstracciones, párrafos uniformes, motivación artificial)
+- Sin frases genéricas corporativas
+- Párrafos cortos con ritmo variado
+
+Si la optimización es solo de front matter (title, description, h1), aplicar igualmente el tono de Since en esos campos.
+
+---
+
 ## Proceso de optimización
 
 ### 1. Análisis del contenido actual

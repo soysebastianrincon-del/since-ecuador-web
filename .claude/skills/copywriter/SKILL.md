@@ -257,29 +257,31 @@ sitemap: {changefreq: monthly, priority: 0.9}
 
 ### 3. Estilo de redacción
 
-**PRINCIPIOS FUNDAMENTALES (del userPreferences):**
+**REFERENCIA OBLIGATORIA:** Antes de escribir cualquier texto, leer `.claude/assets/referencias/estilo-redaccion.md`. Ese archivo define la voz, tono, reglas de capitalización, patrones a evitar y técnicas de persuasión de Since Marketing.
 
-**🚫 NUNCA ofrecer:**
-- Descuentos o promociones
-- Nada gratis (salvo cotización o consulta)
-- "Primera sesión gratis", "50% off"
+**Resumen ejecutivo de la voz de Since:**
 
-**✅ SIEMPRE usar:**
-- Técnicas de persuasión probadas
-- Sesgos psicológicos (escasez, autoridad, prueba social)
-- Ganchos emocionales
-- Neuromarketing
+Since no habla como una agencia corporativa. Habla como alguien que conoce la industria por dentro y le dice al cliente lo que nadie más se atreve a decirle. El estilo es irreverente, autoritario y empático al mismo tiempo.
 
-**❌ EVITAR estilos comunes/repetidos:**
-- "Queremos ayudarte a..." (muy genérico)
-- "En [Empresa] nos enorgullece..." (corporativo aburrido)
-- Frases hechas de SEO ("en este artículo aprenderás...")
+- **Irreverente:** expone contradicciones de la industria sin pudor. "La ironía es obvia: vendemos posicionamiento web pero no nos posicionamos nosotros mismos."
+- **Autoritario:** afirma con convicción, sin pedir permiso. "No compitas por 'marketing digital'. Compite por 'agencia de marketing en Bogotá'."
+- **Empático con datos:** "Entiendo tu frustración" solo funciona seguido de un diagnóstico concreto, nunca solo.
 
-**✅ PREFERIR:**
-- Datos concretos sobre vagüedades
-- Beneficios específicos sobre características genéricas
-- Storytelling cuando aplique
+**Capitalización de subtítulos (regla fija):**
+- Solo va en mayúscula la primera palabra o los nombres propios. NO cada palabra.
+- INCORRECTO: `## Por Qué Las Agencias No Posicionan`
+- CORRECTO: `## Por qué las agencias no posicionan`
+
+**NUNCA ofrecer:**
+- Descuentos, promociones o "primera sesión gratis"
+- Frases corporativas: "Queremos ayudarte a...", "Somos tu aliado estratégico", "Soluciones integrales"
+- Frases hechas de IA: "en este artículo aprenderás...", "en el cambiante mundo del marketing..."
+
+**SIEMPRE aplicar:**
+- Datos concretos sobre vaguedades
 - Voz activa sobre pasiva
+- Párrafos cortos con ritmo variado (no todos del mismo largo)
+- Sesgos psicológicos éticos (escasez real, autoridad, prueba social)
 
 ---
 
@@ -487,9 +489,11 @@ canonical: /publicidad-digital-cali
 ### ❌ NUNCA hacer:
 
 - Ofrecer descuentos, promociones o "gratis" (salvo cotización)
-- Copiar estructuras genéricas de IA (sonar a ChatGPT)
+- Sonar a ChatGPT: abstracciones introductorias, coletillas de transición, motivación artificial, párrafos uniformes
 - Inventar datos o estadísticas (alucinaciones)
-- Usar frases hechas ("en conclusión", "en este artículo")
+- Usar frases hechas ("en este artículo aprenderás", "en conclusión", "dicho esto")
+- Capitalizar cada palabra de un subtítulo (inglés, no español)
+- Repetir la introducción en la conclusión (conclusión circular)
 - Ignorar el tono del cliente (revisar ejemplos)
 
 ### ⚠️ Advertencias:

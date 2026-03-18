@@ -89,11 +89,15 @@ canonical: /publicidad-digital-[ciudad]
 
 **Tono de marca:**
 - Directo, conversacional, orientado a resultados
-- Primera persona empática ("Entiendo tu frustración...")
+- Primera persona empática ("Entiendo tu frustración...") — pero solo cuando va seguida de un diagnóstico concreto
 - Datos concretos, sin vaguedades
 - Persuasión con sesgos psicológicos (escasez, autoridad, prueba social)
 - NUNCA ofrecer descuentos ni promociones
 - NUNCA sonar corporativo o genérico
+- NUNCA capitalizar cada palabra de un subtítulo (solo primera palabra o nombre propio)
+
+**Estilo de redacción (obligatorio para cualquier escritura):**
+Ver `.claude/assets/referencias/estilo-redaccion.md` — aplica tanto para contenido nuevo como para optimizaciones de contenido existente. Incluye la voz de Since (irreverente, autoritaria, empática), patrones de IA a evitar, frases prohibidas y reglas de capitalización.
 
 ## Guía para la Activación de Skills
 
