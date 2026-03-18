@@ -142,7 +142,7 @@ La brecha entre quien hace ads con método y quien los improvisa se cierra cada 
   <h3>Sigue aprendiendo sobre optimización:</h3>
   <ul>
     <li><a href="/blog/marketing-b2b-empresas/">Marketing B2B: por qué fallan tus campañas</a></li>
-    <li><a href="/blog/caso-exito-distribucion-industrial-b2b/">Caso de éxito: Distribuidora industrial B2B</a></li>
+    <li><a href="/blog/caso-exito-distribucion-industrial/">Caso de éxito: Distribuidora industrial B2B</a></li>
   </ul>
   <h3>Soluciones de publicidad:</h3>
   <ul>

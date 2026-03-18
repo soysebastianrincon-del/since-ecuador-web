@@ -96,7 +96,7 @@ Esta diferencia de enfoque puede ser la razón por la que estás dejando el 70% 
 
 El Marketing B2B en Ecuador no se trata de ser "viral". Se trata de ser **relevante para las 500 o 1,000 personas específicas** que toman decisiones de compra en tu industria.
 
-Eso requiere estrategia, no presupuesto enorme. Una distribuidora industrial con la que trabajamos pasó de $4,000 a $12,000 mensuales en menos de un año aplicando exactamente este enfoque. [Lee el caso completo aquí](/blog/caso-exito-distribucion-industrial-b2b/).
+Eso requiere estrategia, no presupuesto enorme. Una distribuidora industrial con la que trabajamos pasó de $4,000 a $12,000 mensuales en menos de un año aplicando exactamente este enfoque. [Lee el caso completo aquí](/blog/caso-exito-distribucion-industrial/).
 
 ¿Quieres diseñar una estrategia para llegar a esos tomadores de decisiones en Ecuador? En Since Marketing somos especialistas en B2B.
 

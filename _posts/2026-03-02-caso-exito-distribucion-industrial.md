@@ -19,7 +19,7 @@ tags:
   ]
 sitemap: { changefreq: monthly, priority: 0.9 }
 redirect_from:
-  - /blog/caso-exito-distribucion-industrial-b2b/
+  - /blog/caso-exito-distribucion-industrial/
 related_services: [campanas-ads-y-embudos-de-venta, marketing-b2b]
 related_categories: [estrategias-marketing]
 ---

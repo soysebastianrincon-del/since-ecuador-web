@@ -19,7 +19,7 @@ tags:
   ]
 sitemap: { changefreq: monthly, priority: 0.8 }
 redirect_from:
-  - /blog/seo-para-agencias-marketing-colombia/
+  - /blog/posicionamiento-seo-para-negocios/
 related_services: [posicionamiento-web-seo, creacion-paginas-web]
 related_categories: [estrategias-marketing]
 ---
