@@ -1894,3 +1894,136 @@ details p {
   font-size: 1.1rem;
   line-height: 1.6;
 }
+
+/* ===================================
+   PRICING CARDS - Sección de precios campañas Ads
+   =================================== */
+.pricing-card {
+  transition: var(--transition-standard);
+  padding: 2rem;
+  background: var(--bg-grey);
+  border: 2px solid transparent;
+  border-radius: var(--radius-sm);
+
+  &.pricing-card--standard {
+    border: 2px solid var(--color-primary);
+    box-shadow: 0 4px 12px rgba(221, 179, 8, 0.1);
+  }
+
+  &.pricing-card--popular {
+    border: 3px solid var(--color-primary);
+    background: linear-gradient(135deg, rgba(221, 179, 8, 0.05) 0%, rgba(221, 179, 8, 0.02) 100%);
+    box-shadow: 0 8px 24px rgba(221, 179, 8, 0.15);
+    transform: translateY(-8px);
+  }
+
+  &:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15);
+  }
+}
+
+.pricing-badge {
+  text-align: center;
+  margin-bottom: 1.5rem;
+
+  span {
+    background: var(--color-primary);
+    color: var(--text-black);
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: var(--fw-bold);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: inline-block;
+  }
+}
+
+.pricing-card h3 {
+  color: var(--text-primary);
+  font-size: 1.5rem;
+  font-weight: var(--fw-black);
+  margin: 0 0 1rem 0;
+  text-align: center;
+}
+
+.pricing-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem 0;
+
+  li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    color: var(--text-black);
+    font-size: 0.95rem;
+    line-height: 1.5;
+
+    &:last-child {
+      border-bottom: none;
+    }
+  }
+}
+
+.pricing-price {
+  margin-top: 2rem;
+  padding: 1rem;
+  background: rgba(221, 179, 8, 0.05);
+  border-radius: var(--radius-sm);
+  text-align: center;
+
+  .highlight {
+    font-size: clamp(1.5rem, 2vw, 1.8rem);
+    color: var(--text-black);
+  }
+}
+
+.pricing-minimum {
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  text-align: center;
+
+  strong {
+    color: var(--text-primary);
+    font-size: 1rem;
+  }
+}
+
+.pricing-roas {
+  margin-top: 0.75rem;
+  font-size: 0.8rem;
+  text-align: center;
+  color: var(--text-grey);
+  padding: 0.5rem;
+  background: rgba(0, 0, 0, 0.03);
+  border-radius: 4px;
+}
+
+.pricing-note {
+  margin-top: 2.5rem;
+}
+
+.pricing-help {
+  margin-top: 2rem;
+  padding: 2rem;
+  background: var(--bg-grey);
+  border-radius: var(--radius-sm);
+  max-width: 500px;
+  margin-inline: auto;
+}
+
+.pricing-help-text {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin-bottom: 1rem;
+}
+
+.pricing-guarantee {
+  margin-top: 1rem;
+  color: var(--color-primary);
+  padding: 0.75rem 1rem;
+  background: rgba(221, 179, 8, 0.1);
+  border-radius: var(--radius-sm);
+  display: inline-block;
+}
