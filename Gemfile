@@ -1,10 +1,9 @@
 source "https://rubygems.org"
 
 # Core gems
-gem "jekyll"
-gem "github-pages"
+gem "jekyll", "~> 4.3.4"
 gem "webrick", "~> 1.8"
-gem "jekyll-paginate"
+gem "jekyll-sass-converter", "~> 2.1"
 
 # Platform specific
 platforms :windows do

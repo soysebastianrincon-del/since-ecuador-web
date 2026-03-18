@@ -497,17 +497,17 @@ document.addEventListener('DOMContentLoaded', () => {
 <!-- Case/when para múltiples opciones -->
 {% case page.tipo %}
   {% when "servicio" %}
-    {% render "cta-servicio.html" %}
+    {% include "cta-servicio.html" %}
   {% when "blog" %}
-    {% render "share-buttons.html" %}
+    {% include "share-buttons.html" %}
   {% else %}
-    {% render "cta-general.html" %}
+    {% include "cta-general.html" %}
 {% endcase %}
 ```
 
-**✅ Template rendering: `{% render %}` (USAR) vs `{% include %}` (DEPRECATED):**
+**✅ Template rendering: `{% include %}` (USAR) vs `{% include %}` (DEPRECATED):**
 
-**IMPORTANTE:** Liquid ha deprecado `{% include %}`. Usar siempre `{% render %}`.
+**IMPORTANTE:** Liquid ha deprecado `{% include %}`. Usar siempre `{% include %}`.
 
 ```liquid
 <!-- ❌ DEPRECATED: NO usar include -->
@@ -515,13 +515,13 @@ document.addEventListener('DOMContentLoaded', () => {
 {% include cta-servicio.html %}
 
 <!-- ✅ CORRECTO: Usar render -->
-{% render "header.html" %}
-{% render "cta-servicio.html" %}
+{% include "header.html" %}
+{% include "cta-servicio.html" %}
 ```
 
 **Diferencias clave:**
 
-| Característica | `{% include %}` (deprecated) | `{% render %}` (usar) |
+| Característica | `{% include %}` (deprecated) | `{% include %}` (usar) |
 |----------------|------------------------------|----------------------|
 | **Estado** | Deprecated | Recomendado |
 | **Scope de variables** | Compartido (puede modificar variables del parent) | Aislado (no comparte variables) |
@@ -539,7 +539,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 ```liquid
 <!-- En layout o página: pasar variables explícitamente -->
-{% render "components/card.html", 
+{% include "components/card.html", 
    title: "Título del card",
    image: "/assets/img/foto.jpg",
    link: "/pagina",
@@ -548,7 +548,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 <!-- Pasar variables existentes -->
 {% assign producto = site.data.productos.first %}
-{% render "components/product-card.html", 
+{% include "components/product-card.html", 
    product: producto,
    show_price: true
 %}
@@ -578,10 +578,10 @@ document.addEventListener('DOMContentLoaded', () => {
 ```liquid
 <!-- Render con un objeto usando "with" -->
 {% assign featured = site.posts.first %}
-{% render "post-card.html" with featured as post %}
+{% include "post-card.html" with featured as post %}
 
 <!-- Render para cada item de un array usando "for" -->
-{% render "post-card.html" for site.posts as post %}
+{% include "post-card.html" for site.posts as post %}
 
 <!-- En el componente post-card.html -->
 <article>
@@ -601,16 +601,16 @@ document.addEventListener('DOMContentLoaded', () => {
 <!-- CTAs condicionales -->
 {% case page.tipo %}
   {% when "servicio" %}
-    {% render "cta-servicio.html", title: page.title %}
+    {% include "cta-servicio.html", title: page.title %}
   {% when "blog" %}
-    {% render "share-buttons.html", url: page.url %}
+    {% include "share-buttons.html", url: page.url %}
   {% else %}
-    {% render "cta-general.html" %}
+    {% include "cta-general.html" %}
 {% endcase %}
 
 <!-- Cards con datos del front matter -->
 {% for servicio in page.servicios %}
-  {% render "service-card.html",
+  {% include "service-card.html",
      title: servicio.nombre,
      icon: servicio.icono,
      description: servicio.descripcion,
@@ -619,7 +619,7 @@ document.addEventListener('DOMContentLoaded', () => {
 {% endfor %}
 
 <!-- Hero section con variables -->
-{% render "hero-section.html",
+{% include "hero-section.html",
    heading: page.hero_title,
    subheading: page.hero_subtitle,
    cta_text: "Agendar cita",
@@ -633,12 +633,12 @@ document.addEventListener('DOMContentLoaded', () => {
 ```css
 ---
 ---
-{% render "css/universal.css" %}
-{% render "css/header.css" %}
+{% include "css/universal.css" %}
+{% include "css/header.css" %}
 ```
 
 **REGLA DE ORO:** 
-- Siempre usar `{% render %}`, nunca `{% include %}`
+- Siempre usar `{% include %}`, nunca `{% include %}`
 - Pasar variables explícitamente con parámetros
 - En el componente, acceder directamente por nombre (no `include.variable`)
 
@@ -830,11 +830,11 @@ canonical: /publicidad-digital-[ciudad]
 ```css
 ---
 ---
-{% render "css/universal.css" %}
-{% render "css/header.css" %}
-{% render "css/nav.css" %}
-{% render "css/styles-services.css" %}
-{% render "css/footer.css" %}
+{% include "css/universal.css" %}
+{% include "css/header.css" %}
+{% include "css/nav.css" %}
+{% include "css/styles-services.css" %}
+{% include "css/footer.css" %}
 ```
 
 ---

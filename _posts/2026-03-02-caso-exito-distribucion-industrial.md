@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "De $4,000 a $12,000 Mensuales: Cómo una Distribuidora Industrial Triplicó Ventas B2B en Ecuador"
-description: "Caso de estudio real: el sistema exacto que usamos para llevar a una distribuidora de materiales eléctricos de $4k a $12k+ USD mensuales en menos de 12 meses usando marketing digital B2B."
-h1: "Caso de Éxito: De $4.000 a $12.000 Mensuales con Marketing B2B Industrial en Ecuador"
+title: "De $4.000 a $12.000 mensuales: cómo una distribuidora industrial triplicó ventas B2B en Ecuador"
+description: "Caso real: el sistema exacto para llevar una distribuidora de materiales eléctricos de $4k a $12k+ mensuales en 12 meses con marketing digital B2B en Ecuador."
+h1: "Caso de éxito: de $4.000 a $12.000 mensuales con marketing B2B industrial en Ecuador"
 excerpt: "Sin ferias, sin vendedores puerta a puerta, sin llamadas en frío. Solo un sistema de marketing digital B2B que funcionó desde el mes 3."
 category: casos-estudio
 author: "Sebastián Rincón"

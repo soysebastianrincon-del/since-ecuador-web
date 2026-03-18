@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "Influencers en Ecuador 2026: Cuánto Pagar, a Quién Contratar y Cómo No Tirar tu Dinero"
+title: "Influencers en Ecuador 2026: cuánto pagar, a quién contratar y cómo no tirar tu dinero"
 description: "¿Pagarle $2,000 a un 'famoso' o $200 a un micro-influencer? La guía honesta de qué tipos de influencers ecuatorianos generan ventas reales para tu marca y cuánto cobran."
-h1: "Tipos de Influencers en Ecuador: Cuál Genera Ventas y Cuál Consume tu Presupuesto"
+h1: "Tipos de influencers en Ecuador: cuál genera ventas y cuál consume tu presupuesto"
 excerpt: "Pagar $2.000 a un influencer famoso en Ecuador puede ser el peor negocio de tu año. O el mejor. Todo depende de a quién elijas."
 category: estrategias-marketing
 author: "Sebastián Rincón"

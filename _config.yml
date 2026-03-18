@@ -15,14 +15,6 @@ social:
   tiktok: https://www.tiktok.com/@sincemarketingecuador
 
 # Jekyll configuración
-markdown: kramdown
-future: true
-
-plugins:
-  - jekyll-paginate
-  - jekyll-redirect-from
-
-paginate: 10
 paginate_path: "/blog/page/:num/"
 
 permalink: :slug/

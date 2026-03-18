@@ -334,7 +334,7 @@ Nosotros trabajamos desde Colombia con clientes en Guayaquil y otras ciudades ec
 
 **Razón #1: Expertise específico en estrategias que funcionan regional** 
 
-Hemos ejecutado <a href="{{ '/blog/marketing-b2b-estrategias-leads-cualificados/' | relative_url }}" title="Estrategias de marketing B2B que generan leads">estrategias B2B</a> en Colombia, Venezuela y Ecuador. Sabemos qué tácticas son universales y cuáles necesitan adaptación local. Esa experiencia multi-país es valiosa.
+Hemos ejecutado <a href="{{ '/blog/marketing-b2b-empresas/' | relative_url }}" title="Estrategias de marketing B2B que generan leads">estrategias B2B</a> en Colombia, Venezuela y Ecuador. Sabemos qué tácticas son universales y cuáles necesitan adaptación local. Esa experiencia multi-país es valiosa.
 
 **Razón #2: Casos verificables de industrias similares**
 

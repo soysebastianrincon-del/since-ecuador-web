@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "LinkedIn Ads en Ecuador: Clics de Gerentes a $2 USD Mientras tu Competencia Gasta en Facebook"
+title: "LinkedIn Ads en Ecuador: clics de gerentes a $2 USD mientras tu competencia gasta en Facebook"
 description: "En Ecuador, un clic en LinkedIn de un Gerente de Compras cuesta $1.50–$3 USD. En USA cuesta $20. Esta ventana de oportunidad no durará. Te enseñamos cómo aprovecharla ahora."
-h1: "LinkedIn Ads en Ecuador: La Plataforma B2B más Barata de Latinoamérica (Por Ahora)"
+h1: "LinkedIn Ads en Ecuador: la plataforma B2B más barata de Latinoamérica (por ahora)"
 excerpt: "Un clic de Gerente de Compras en LinkedIn Ecuador cuesta $1.50–$3 USD. En USA cuesta $20. Esta ventana no va a durar mucho más."
 category: estrategias-marketing
 author: "Sebastián Rincón"

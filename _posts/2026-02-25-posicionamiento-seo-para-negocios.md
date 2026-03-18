@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "SEO en Ecuador: La Mina de Oro que tu Competencia Todavía No Descubrió"
+title: "SEO en Ecuador: la mina de oro que tu competencia todavía no descubrió"
 description: "Posicionar en Google Ecuador es 5 veces más fácil que en Colombia o España. Aprende las estrategias de SEO Local que te pondrán en el #1 en Quito, Guayaquil y Cuenca antes de que tu competencia despierte."
-h1: "SEO en Ecuador: El Posicionamiento Web que tu Competencia Todavía No Aprovecha"
+h1: "SEO en Ecuador: el posicionamiento web que tu competencia todavía no aprovecha"
 excerpt: "Posicionar en Google Ecuador es 5 veces más fácil que en Colombia o España. El problema es que casi nadie lo sabe todavía."
 category: estrategias-marketing
 author: "Sebastián Rincón"
