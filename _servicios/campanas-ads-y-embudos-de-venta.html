@@ -178,7 +178,7 @@ title= "¿Estás cansado de quemar presupuesto en Meta o Google Ads sin ver un r
   <p>Muy inteligente.</p>
   <p>Pero también sabemos que buscas transparencia y resultados demostrables</p>
 
-  {% include button.html text= "Clic y optimicemos tus ventas" %}
+  {% include button-whatsapp.html text= "Clic y optimicemos tus ventas" %}
 </section>
 
 <section class="wrapper">
@@ -213,10 +213,11 @@ title= "¿Estás cansado de quemar presupuesto en Meta o Google Ads sin ver un r
   <div class="highlighted-title text_center">
     <h2>Precios de gestión de campañas Ads en Ecuador</h2>
     <p>Honorarios de administración. El presupuesto de pauta (lo que pagas a Meta o Google) va aparte.</p>
+    <p class="pricing-guarantee"><strong>Garantía:</strong> ROAS mínimo de 2.5x en 3 meses o ajustamos sin costo</p>
   </div>
 
   <div class="three_columns">
-    <div class="hover">
+    <div class="hover pricing-card pricing-card--standard">
       <h3>Esencial</h3>
       <p><strong>Para negocios que empiezan a pautar</strong></p>
       <ul class="lista-desordenada">
@@ -226,13 +227,17 @@ title= "¿Estás cansado de quemar presupuesto en Meta o Google Ads sin ver un r
         <li>1 embudo básico de conversión</li>
         <li>Reporte mensual con métricas clave</li>
       </ul>
-      <p>Gestión: <strong class="highlight" style="font-size: clamp(1.5rem, 2vw, 1.8rem);">$300/mes</strong></p>
-      <p><small>Pauta mínima recomendada: $250/mes</small></p>
+      <p class="pricing-price">Gestión: <strong class="highlight">$300/mes</strong></p>
+      <p class="pricing-minimum">Pauta mínima recomendada: <strong>$250/mes</strong></p>
+      <p class="pricing-roas">ROAS esperado: 1.8x - 2.2x</p>
       <br>
       <a href="https://wa.me/593983266789?text=Hola%2C%20quiero%20información%20del%20plan%20Esencial%20de%20campañas%20Ads" class="btn btn-primary" rel="nofollow noopener noreferrer" target="_blank">Solicitar información</a>
     </div>
 
-    <div class="hover">
+    <div class="hover pricing-card pricing-card--popular">
+      <div class="pricing-badge">
+        <span>MÁS POPULAR</span>
+      </div>
       <h3>Profesional</h3>
       <p><strong>Para pymes que quieren escalar</strong></p>
       <ul class="lista-desordenada">
@@ -241,15 +246,16 @@ title= "¿Estás cansado de quemar presupuesto en Meta o Google Ads sin ver un r
         <li>Optimización 3 veces por semana</li>
         <li>A/B testing de creatividades y copys</li>
         <li>Reporte quincenal + reunión estratégica mensual</li>
-        <li>Supervisión directa del CEO</li>
+        <li><strong>Supervisión directa del CEO</strong></li>
       </ul>
-      <p>Gestión: <strong class="highlight" style="font-size: clamp(1.5rem, 2vw, 1.8rem);">$550/mes</strong></p>
-      <p><small>Pauta mínima recomendada: $500/mes</small></p>
+      <p class="pricing-price">Gestión: <strong class="highlight">$550/mes</strong></p>
+      <p class="pricing-minimum">Pauta mínima recomendada: <strong>$500/mes</strong></p>
+      <p class="pricing-roas">ROAS esperado: 2.2x - 2.8x</p>
       <br>
       <a href="https://wa.me/593983266789?text=Hola%2C%20quiero%20información%20del%20plan%20Profesional%20de%20campañas%20Ads" class="btn btn-primary" rel="nofollow noopener noreferrer" target="_blank">Solicitar información</a>
     </div>
 
-    <div class="hover">
+    <div class="hover pricing-card">
       <h3>Total</h3>
       <p><strong>Para empresas que quieren dominar su sector</strong></p>
       <ul class="lista-desordenada">
@@ -260,14 +266,32 @@ title= "¿Estás cansado de quemar presupuesto en Meta o Google Ads sin ver un r
         <li>Retargeting avanzado y lookalike audiences</li>
         <li>Reporte semanal + acceso directo al estratega senior</li>
       </ul>
-      <p>Gestión: <strong class="highlight" style="font-size: clamp(1.5rem, 2vw, 1.8rem);">$900/mes</strong></p>
-      <p><small>Pauta mínima recomendada: $1.000/mes</small></p>
+      <p class="pricing-price">Gestión: <strong class="highlight">$900/mes</strong></p>
+      <p class="pricing-minimum">Pauta mínima recomendada: <strong>$1.000/mes</strong></p>
+      <p class="pricing-roas">ROAS esperado: 2.8x - 3.5x</p>
       <br>
       <a href="https://wa.me/593983266789?text=Hola%2C%20quiero%20información%20del%20plan%20Total%20de%20campañas%20Ads" class="btn btn-primary" rel="nofollow noopener noreferrer" target="_blank">Solicitar información</a>
     </div>
   </div>
 
-  <p class="text_center"><strong>Nota:</strong> Los presupuestos de pauta en Meta, Google o LinkedIn no están incluidos en los valores anteriores. Contrato mínimo de 3 meses para ver resultados medibles.</p>
+  <p class="text_center pricing-note"><strong>Nota:</strong> Los presupuestos de pauta en Meta, Google o LinkedIn no están incluidos en los valores anteriores. Contrato mínimo de 3 meses para ver resultados medibles.</p>
+  <div class="text-center pricing-help">
+    <p class="pricing-help-text">¿No estás seguro cuál plan elegir?</p>
+    {% include button-whatsapp.html text= "Hablar con un estratega" %}
+  </div>
+</section>
+
+<section class="wrapper" style="padding: 4rem 0;">
+  <div class="highlighted-title text_center">
+    <h2>¿Listo para campañas que generan ROI real?</h2>
+    <p>Tu competencia ya está optimizando sus ventas. ¿Y tú?</p>
+  </div>
+  <div class="text-center" style="max-width: 700px; margin: 0 auto;">
+    <h3 style="margin-bottom: 1rem;">Dejar de quemar presupuesto es cuestión de estrategia</h3>
+    <p style="margin-bottom: 1.5rem;">El 60% de empresas en Ecuador invierten en ads sin saber su ROAS. Nosotros logramos 2.5x de retorno promedio en el primer trimestre.</p>
+    {% include button-whatsapp.html text= "Consultar campañas Ads" %}
+    <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.7;">Respuesta en minutos. Sin compromiso.</p>
+  </div>
 </section>
 
 <section class="wrapper flow">
