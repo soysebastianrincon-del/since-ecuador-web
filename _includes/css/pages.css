@@ -2015,8 +2015,8 @@ details p {
 
   li {
     padding: 0.5rem 0;
-    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
-    color: var(--text-black);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    color: var(--text-grey);
     font-size: 0.95rem;
     line-height: 1.5;
 
@@ -2029,13 +2029,13 @@ details p {
 .pricing-price {
   margin-top: 2rem;
   padding: 1rem;
-  background: rgba(221, 179, 8, 0.05);
+  background: rgba(221, 179, 8, 0.08);
   border-radius: var(--radius-sm);
   text-align: center;
 
   .highlight {
     font-size: clamp(1.5rem, 2vw, 1.8rem);
-    color: var(--text-black);
+    color: var(--color-primary);
   }
 }
 
@@ -2077,6 +2077,129 @@ details p {
   font-size: 0.9rem;
   opacity: 0.8;
   margin-bottom: 1rem;
+}
+
+/* Plan cards - posicionamiento SEO */
+.plan-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-grey);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 2px solid transparent;
+  transition: var(--transition-standard);
+  padding: 2rem;
+
+  h3 {
+    color: var(--text-primary);
+    font-size: 1.4rem;
+    font-weight: var(--fw-black);
+    margin-bottom: 0.5rem;
+  }
+
+  .price {
+    color: var(--color-primary);
+    font-size: 1.35rem;
+    font-weight: var(--fw-black);
+    margin-bottom: 1.25rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid rgba(221, 179, 8, 0.2);
+  }
+
+  ul {
+    flex-grow: 1;
+
+    li {
+      color: var(--text-grey);
+      padding: 0.4rem 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+
+      &:last-child {
+        border-bottom: none;
+      }
+    }
+  }
+
+  p:last-child {
+    margin-top: 1.25rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(221, 179, 8, 0.15);
+    font-size: 0.9rem;
+    color: var(--text-grey-dark);
+  }
+
+  &:hover {
+    border-color: var(--color-primary);
+    transform: translateY(-6px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
+  }
+}
+
+/* Pricing cards - Marketing B2B */
+.pricing_card {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-grey);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 2px solid transparent;
+  transition: var(--transition-standard);
+  padding: 2rem;
+
+  h3 {
+    color: var(--text-primary);
+    font-size: 1.4rem;
+    font-weight: var(--fw-black);
+    margin-bottom: 0.5rem;
+  }
+
+  .price {
+    color: var(--color-primary);
+    font-size: 1.35rem;
+    font-weight: var(--fw-black);
+    margin-bottom: 1.25rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid rgba(221, 179, 8, 0.2);
+  }
+
+  ul {
+    flex-grow: 1;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    li {
+      color: var(--text-grey);
+      padding: 0.45rem 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      font-size: 0.95rem;
+      line-height: 1.5;
+
+      &:last-child {
+        border-bottom: none;
+      }
+    }
+  }
+
+  &.featured {
+    border-color: var(--color-primary);
+    box-shadow: 0 8px 24px rgba(221, 179, 8, 0.15);
+    transform: translateY(-4px);
+
+    h3 {
+      color: var(--color-primary);
+    }
+  }
+
+  &:hover {
+    border-color: var(--color-primary);
+    transform: translateY(-8px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
+
+    &.featured {
+      transform: translateY(-12px);
+    }
+  }
 }
 
 .pricing-guarantee {
