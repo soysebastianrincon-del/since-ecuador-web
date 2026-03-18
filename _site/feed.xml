@@ -3,24 +3,945 @@
   <channel>
     <title>Since Marketing Ecuador</title>
     <description>Since Marketing - Agencia de Marketing Digital especializada en estrategias de crecimiento para empresas en Ecuador.</description>
-    <link>http://localhost:4000</link>
-    <atom:link href="http://localhost:4000/feed.xml" rel="self" type="application/rss+xml" />
+    <link>https://agenciamarketingecuador.com</link>
+    <atom:link href="https://agenciamarketingecuador.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>es</language>
-    <lastBuildDate>Wed, 18 Mar 2026 08:54:41 -0500</lastBuildDate>
-    <pubDate>Wed, 18 Mar 2026 08:54:41 -0500</pubDate>
-    <generator>Jekyll v3.10.0</generator>
+    <lastBuildDate>Wed, 18 Mar 2026 10:05:56 -0500</lastBuildDate>
+    <pubDate>Wed, 18 Mar 2026 10:05:56 -0500</pubDate>
+    <generator>Jekyll v4.3.4</generator>
     <copyright>Copyright © 2026 Since Marketing Ecuador</copyright>
     <managingEditor>contacto@agenciasinceecuador.com (Since Marketing Ecuador)</managingEditor>
     <webMaster>contacto@agenciasinceecuador.com (Since Marketing Ecuador)</webMaster>
     <image>
-      <url>http://localhost:4000/img/since-logo.avif</url>
+      <url>https://agenciamarketingecuador.com/img/since-logo.avif</url>
       <title>Since Marketing Ecuador</title>
-      <link>http://localhost:4000</link>
+      <link>https://agenciamarketingecuador.com</link>
     </image>
     
     
     <item>
-      <title>WhatsApp Business B2B: El Canal que Cierra el 90% de tus Ventas en Ecuador (y Cómo No Arruinarlo)</title>
+      <title>Video corporativo en Ecuador: qué incluye y cuándo vale la pena</title>
+      <description>&lt;p&gt;El 91% de los consumidores quiere ver más contenido de video de las marcas que siguen. Pero en Ecuador, el 80% de las pymes que hacen un video corporativo lo hacen mal: producen una pieza genérica de dos minutos con música de ascensor que nadie termina de ver.&lt;/p&gt;
+</description>
+      <content:encoded><![CDATA[<p>El 91% de los consumidores quiere ver más contenido de video de las marcas que siguen. Pero en Ecuador, el 80% de las pymes que hacen un video corporativo lo hacen mal: producen una pieza genérica de dos minutos con música de ascensor que nadie termina de ver.</p>
+
+<p>El problema no es el video. Es no entender para qué sirve ni cuándo tiene sentido.</p>
+
+<p>Esta guía te dice exactamente eso.</p>
+
+<h2 id="qué-es-un-video-corporativo-y-qué-no-es">Qué es un video corporativo (y qué no es)</h2>
+
+<p>Un video corporativo es cualquier pieza audiovisual creada para comunicar algo sobre tu empresa: quién eres, qué haces, cómo lo haces o qué resultados produces para tus clientes.</p>
+
+<p>Lo que no es: un video donde tu CEO habla 3 minutos mirando a la cámara explicando la misión y visión de la empresa. Eso no es contenido, es un monólogo.</p>
+
+<p>Un video corporativo efectivo tiene un objetivo específico, un público específico y un lugar específico en el proceso de compra de tu cliente.</p>
+
+<h2 id="tipos-de-video-corporativo-y-para-qué-sirve-cada-uno">Tipos de video corporativo y para qué sirve cada uno</h2>
+
+<p>No todos los videos corporativos son iguales. Estos son los tipos más usados en Ecuador y cuándo usar cada uno:</p>
+
+<h3 id="video-institucional">Video institucional</h3>
+
+<p><strong>Para qué sirve:</strong> generar confianza cuando un prospecto está evaluando si comprarte o no. Funciona en la sección “Nosotros” de tu web, en presentaciones comerciales y en LinkedIn.</p>
+
+<p><strong>Duración recomendada:</strong> 90 a 120 segundos.</p>
+
+<p><strong>Sectores donde más impacta en Ecuador:</strong> servicios profesionales (consultoras, firmas legales, clínicas), B2B industrial, empresas de construcción.</p>
+
+<h3 id="video-de-producto-o-servicio">Video de producto o servicio</h3>
+
+<p><strong>Para qué sirve:</strong> mostrar cómo funciona lo que vendes, qué problema resuelve y qué lo diferencia. Es el video más directo en ROAS cuando se usa como creatividad en Meta Ads o Google Ads.</p>
+
+<p><strong>Duración recomendada:</strong> 30 a 60 segundos para anuncios, hasta 3 minutos para páginas de producto.</p>
+
+<p><strong>Sectores donde más impacta:</strong> e-commerce, tecnología, salud estética, gastronomía.</p>
+
+<h3 id="testimonial-o-caso-de-éxito">Testimonial o caso de éxito</h3>
+
+<p><strong>Para qué sirve:</strong> prueba social en formato video. Un cliente real explicando sus resultados vende más que cualquier copy. Es el tipo de video con mayor impacto en conversión directa.</p>
+
+<p><strong>Duración recomendada:</strong> 60 a 90 segundos.</p>
+
+<p><strong>Sectores donde más impacta en Ecuador:</strong> servicios de salud, educación, asesoría financiera, agencias de marketing.</p>
+
+<h3 id="reels-y-contenido-para-redes-sociales">Reels y contenido para redes sociales</h3>
+
+<p><strong>Para qué sirve:</strong> visibilidad orgánica y alcance en Instagram, TikTok y LinkedIn. No vende directamente pero construye audiencia y mantiene top-of-mind.</p>
+
+<p><strong>Duración recomendada:</strong> 15 a 30 segundos.</p>
+
+<p><strong>Sectores donde más impacta:</strong> retail, restaurantes, turismo, moda, belleza.</p>
+
+<h3 id="video-de-proceso-o-behind-the-scenes">Video de proceso o behind the scenes</h3>
+
+<p><strong>Para qué sirve:</strong> diferenciarse mostrando cómo trabajas. En sectores donde la confianza es clave (manufactura, construcción, alimentación), mostrar el proceso detrás del producto es más poderoso que cualquier promesa.</p>
+
+<p><strong>Duración recomendada:</strong> 60 a 120 segundos.</p>
+
+<p><strong>Sectores donde más impacta:</strong> industria alimentaria, manufactura, hotelería, clínicas.</p>
+
+<h2 id="cuándo-vale-la-pena-invertir-en-video-corporativo">¿Cuándo vale la pena invertir en video corporativo?</h2>
+
+<p>Video corporativo tiene sentido cuando se cumple al menos uno de estos tres escenarios:</p>
+
+<p><strong>1. Tienes un proceso complejo que es difícil explicar en texto.</strong>
+Si tu servicio necesita más de 3 párrafos para describirse, el video lo explica en 60 segundos y lo hace mejor. Aplica a software, maquinaria industrial, tratamientos médicos, servicios B2B complejos.</p>
+
+<p><strong>2. Tus clientes te preguntan lo mismo repetidamente.</strong>
+“¿Cómo funciona su servicio?”, “¿Cuál es el proceso?”, “¿Qué incluye exactamente?”. Esas preguntas son guiones de video gratuitos. Respóndelas en video una vez y ponlas en tu web, WhatsApp y LinkedIn.</p>
+
+<p><strong>3. Tienes testimoniales satisfechos que nunca les has pedido que aparezcan en cámara.</strong>
+Un cliente contento hablando en video de sus resultados tiene 10 veces más poder de conversión que cualquier reseña escrita. Si no tienes ningún testimonial en video, eso es lo primero que deberías grabar.</p>
+
+<h2 id="cuándo-el-video-corporativo-no-es-la-prioridad">Cuándo el video corporativo no es la prioridad</h2>
+
+<p>Hay situaciones donde primero debes resolver otras cosas antes de invertir en video:</p>
+
+<ul>
+  <li>Si tu web no convierte (el video lleva tráfico a una página que no tiene CTA claro, es dinero perdido)</li>
+  <li>Si no tienes claro a quién va dirigido (video sin audiencia definida es contenido sin propósito)</li>
+  <li>Si estás en etapas muy tempranas y no tienes casos de éxito reales que mostrar</li>
+</ul>
+
+<p>El video amplifica lo que ya funciona. No crea resultados de la nada.</p>
+
+<h2 id="ejemplos-por-sector-qué-tipo-de-video-priorizar-en-ecuador">Ejemplos por sector: qué tipo de video priorizar en Ecuador</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Sector</th>
+      <th>Video prioritario</th>
+      <th>Por qué</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Clínicas y consultorios</td>
+      <td>Testimonial de paciente</td>
+      <td>La confianza es la barrera principal de compra</td>
+    </tr>
+    <tr>
+      <td>Distribuidoras e importadoras</td>
+      <td>Video de proceso/planta</td>
+      <td>Muestra capacidad operativa que diferencia de intermediarios</td>
+    </tr>
+    <tr>
+      <td>Restaurantes y cafeterías</td>
+      <td>Reel de platos y ambiente</td>
+      <td>Instagram y TikTok impulsan reservas directamente</td>
+    </tr>
+    <tr>
+      <td>Empresas de software B2B</td>
+      <td>Demo de producto</td>
+      <td>Reduce el ciclo de ventas al eliminar dudas técnicas</td>
+    </tr>
+    <tr>
+      <td>Hoteles y turismo</td>
+      <td>Video institucional + reels</td>
+      <td>La decisión de reserva es visual antes de ser racional</td>
+    </tr>
+    <tr>
+      <td>Retail y e-commerce</td>
+      <td>Video de producto para ads</td>
+      <td>La creatividad en video supera al 90% a imagen estática en ROAS</td>
+    </tr>
+    <tr>
+      <td>Servicios profesionales</td>
+      <td>Video institucional</td>
+      <td>Humaniza la marca y genera confianza antes de la primera reunión</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="lo-que-debe-tener-un-buen-video-corporativo">Lo que debe tener un buen video corporativo</h2>
+
+<p>Después de producir contenido audiovisual para empresas en diferentes sectores ecuatorianos, los elementos que separan un video que funciona de uno que nadie termina de ver son:</p>
+
+<p><strong>Un problema o contexto claro en los primeros 5 segundos.</strong> Si no captura la atención en los primeros 5 segundos, el resto del video no importa. Los primeros 5 segundos deben hacer que el espectador piense “esto es para mí”.</p>
+
+<p><strong>Un protagonista real.</strong> Puede ser un cliente, un producto en uso o un proceso. Lo que no funciona: un logo animado con música de fondo.</p>
+
+<p><strong>Un solo mensaje.</strong> Los videos que intentan decir todo no dicen nada. Define un objetivo por pieza: o generas confianza, o explicas el proceso, o muestras resultados. No los tres en el mismo video.</p>
+
+<p><strong>Un llamado a la acción específico.</strong> ¿Qué debe hacer el espectador después de ver el video? Si no sabes la respuesta antes de grabar, el video no tiene propósito.</p>
+
+<h2 id="qué-incluye-una-producción-audiovisual-profesional">Qué incluye una producción audiovisual profesional</h2>
+
+<p>La diferencia entre un video de $150 y uno de $800 no siempre está en la cámara. Está en la preproducción.</p>
+
+<p>Una producción audiovisual profesional incluye:</p>
+
+<ul>
+  <li><strong>Preproducción:</strong> guión o escaleta, scouting de locación, coordinación de talent (actores o testimoniales reales), plan de rodaje</li>
+  <li><strong>Rodaje:</strong> dirección de arte, iluminación profesional, sonido directo, manejo de ritmo y actuación</li>
+  <li><strong>Postproducción:</strong> edición, corrección de color, mezcla de sonido, música con licencia, subtítulos, formatos para cada plataforma</li>
+</ul>
+
+<p>Cuando le pides un video “económico” a alguien que trabaja solo con el celular y edita en CapCut, lo que estás recortando es exactamente la preproducción y la postproducción. Y eso se nota.</p>
+
+<hr />
+
+<p>Si quieres entender cuánto cuesta una producción audiovisual en Ecuador según el tipo de video y nivel de producción, lee el siguiente artículo: <a href="/blog/cuanto-cuesta-video-corporativo-ecuador/">Cuánto cuesta un video corporativo en Ecuador: precios reales 2026</a>.</p>
+
+<p>Y si ya tienes claro que necesitas producción audiovisual profesional, conoce nuestro servicio de <a href="/servicios/creacion-audiovisual/">creación audiovisual en Ecuador</a>.</p>
+
+<hr />
+
+<h2 id="preguntas-frecuentes-sobre-video-corporativo-en-ecuador">Preguntas frecuentes sobre video corporativo en Ecuador</h2>
+
+<p><strong>¿Cuánto tiempo lleva producir un video corporativo en Ecuador?</strong>
+Depende de la complejidad. Un reel de 30 segundos con 1 día de rodaje puede estar listo en 5–7 días hábiles. Un video institucional completo con múltiples locaciones y testimoniales tarda entre 3 y 4 semanas (preproducción + rodaje + postproducción).</p>
+
+<p><strong>¿Se puede grabar en Quito o también en Guayaquil?</strong>
+Sí. Trabajamos en ambas ciudades. Para proyectos fuera de Quito, el costo de traslado y logística se cotiza aparte dependiendo del tipo de producción.</p>
+
+<p><strong>¿Qué tan importante es la calidad de imagen para el video corporativo?</strong>
+Para contenido de redes sociales (reels, stories), una grabación en iPhone con buena iluminación puede funcionar muy bien. Para videos institucionales, presentaciones comerciales o publicidad en TV o pantallas grandes, la diferencia de una cámara profesional sí es visible y afecta la percepción de tu marca.</p>
+
+<p><strong>¿Es mejor un video largo o corto?</strong>
+Depende del objetivo. Para anuncios en redes: 15–30 segundos. Para videos institucionales en web: 90–120 segundos. Para demos de producto técnico: hasta 3 minutos. Regla general: el video debe durar exactamente lo que necesita para cumplir su objetivo, no más.</p>
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Video corporativo en Ecuador: qué incluye y cuándo vale la pena",
+    "description": "¿Vale la pena hacer un video corporativo en Ecuador? Qué incluye, cuánto cuesta según tu sector y cuándo el video es tu mejor inversión de marketing en 2026.",
+    "keywords": "video corporativo, producción audiovisual, video marketing, Ecuador",
+    "url": "https://agenciamarketingecuador.com/blog/video-corporativo-ecuador/",
+    "datePublished": "2026-03-18T10:00:00-05:00",
+    "dateModified": "2026-03-18T10:00:00-05:00",
+    "author": {
+      "@type": "Person",
+      "name": "Sebastián Rincón",
+      "url": "https://agenciamarketingecuador.com/author/sebastián-rincón"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Since Marketing Ecuador",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://agenciamarketingecuador.com/img/since-logo.avif"
+      }
+    },
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://agenciamarketingecuador.com/img/video-corporativo-ecuador.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://agenciamarketingecuador.com/blog/video-corporativo-ecuador/"
+    },
+    "articleSection": "estrategias-marketing"
+  }
+</script>
+
+]]></content:encoded>
+      <pubDate>Wed, 18 Mar 2026 10:00:00 -0500</pubDate>
+      <link>https://agenciamarketingecuador.com/blog/video-corporativo-ecuador/</link>
+      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/video-corporativo-ecuador/</guid>
+      <dc:creator>Sebastián Rincón</dc:creator>
+      
+      <category>video corporativo</category>
+      
+      <category>producción audiovisual</category>
+      
+      <category>video marketing</category>
+      
+      <category>Ecuador</category>
+      
+      
+      <category>estrategias-marketing</category>
+      
+      
+      
+      <enclosure url="https://agenciamarketingecuador.com/img/video-corporativo-ecuador.jpg" type="image/jpeg" />
+      
+    </item>
+    
+    <item>
+      <title>Marketing B2B para distribuidoras e importadoras en Ecuador 2026</title>
+      <description>El sector más desatendido del marketing digital en Ecuador tiene el retorno más alto. Aquí está el sistema que usan las distribuidoras que sí están creciendo.</description>
+      <content:encoded><![CDATA[<p>Hay un sector en Ecuador que mueve miles de millones de dólares al año, opera en todas las ciudades del país y sigue consiguiendo clientes exactamente igual que hace 20 años: con vendedores de calle, ferias sectoriales y el boca a boca de siempre.</p>
+
+<p>Ese sector es el de distribuidoras e importadoras.</p>
+
+<p>Y mientras sus dueños piensan que “el marketing digital es para las marcas de consumo”, sus competidores más inteligentes están construyendo silenciosamente un sistema que genera pedidos mientras el equipo de ventas duerme.</p>
+
+<h2 id="en-este-artículo">En este artículo</h2>
+
+<ul>
+  <li><a href="#por-qué-el-marketing-digital-encaja-perfecto-con-el-modelo-de-distribución">Por qué el marketing digital encaja perfecto con la distribución</a></li>
+  <li><a href="#los-3-canales-que-funcionan-para-distribuidoras-e-importadoras-en-ecuador">Los 3 canales que funcionan en este sector</a></li>
+  <li><a href="#el-embudo-b2b-para-distribuidoras-paso-a-paso">El embudo completo paso a paso</a></li>
+  <li><a href="#inversión-y-retorno-esperado">Cuánto cuesta y qué retorno esperar</a></li>
+</ul>
+
+<blockquote>
+  <p><strong>Lo esencial:</strong></p>
+
+  <ul>
+    <li>Las distribuidoras en Ecuador viven del “boca a boca”, lo que hace imposible escalar de forma predecible.</li>
+    <li>Google Ads de alta intención + WhatsApp CRM es la combinación con mayor ROI en este sector.</li>
+    <li>El competidor que digitalice primero captura el mercado porque la competencia digital sigue siendo mínima.</li>
+  </ul>
+</blockquote>
+
+<hr />
+
+<h2 id="por-qué-el-marketing-digital-encaja-perfecto-con-el-modelo-de-distribución">Por qué el marketing digital encaja perfecto con el modelo de distribución</h2>
+
+<p>Las distribuidoras e importadoras tienen una característica que pocas industrias tienen: <strong>sus clientes ya saben lo que necesitan</strong>.</p>
+
+<p>Un contratista eléctrico que busca “cable #12 AWG Quito” no está explorando opciones. Está listo para comprar hoy. Lo mismo aplica para el gerente de mantenimiento que busca “filtros hidráulicos Cat en Ecuador”, o el comprador de una empresa de alimentos que necesita “empaques al vacío al por mayor Guayaquil”.</p>
+
+<p>Esas búsquedas ocurren todos los días en Google. Y la mayoría de distribuidoras ecuatorianas <strong>no aparecen en ninguna de ellas</strong>.</p>
+
+<p>El resultado: ese tráfico de alta intención llega a un competidor que sí invirtió en aparecer, o se va sin comprar porque no encontró a nadie confiable.</p>
+
+<p><strong>La ventaja competitiva del marketing digital en distribución es exactamente esa:</strong> capturar a quien ya quiere comprar, antes de que llame al de siempre.</p>
+
+<hr />
+
+<h2 id="los-3-canales-que-funcionan-para-distribuidoras-e-importadoras-en-ecuador">Los 3 canales que funcionan para distribuidoras e importadoras en Ecuador</h2>
+
+<p>No todos los canales digitales funcionan igual en este sector. La lógica de consumo masivo (redes sociales orgánicas, influencers, viralidad) no aplica en B2B de distribución. Lo que sí funciona:</p>
+
+<h3 id="canal-1--google-search-ads-el-más-rentable-a-corto-plazo">Canal 1 — Google Search Ads (el más rentable a corto plazo)</h3>
+
+<p>Las búsquedas de proveedores en Google tienen una intención de compra que ningún otro canal puede igualar.</p>
+
+<p>Las keywords que hay que atacar en distribución son de dos tipos:</p>
+
+<p><strong>Búsquedas de producto específico:</strong></p>
+<ul>
+  <li>“cable encauchetado 3x12 precio Ecuador”</li>
+  <li>“tuberías conduit EMT por mayor Guayaquil”</li>
+  <li>“resina epoxi industrial al por mayor Quito”</li>
+  <li>“empaques biodegradables importadora Ecuador”</li>
+</ul>
+
+<p><strong>Búsquedas de proveedor:</strong></p>
+<ul>
+  <li>“distribuidora de materiales eléctricos Quito”</li>
+  <li>“importadora de herramientas industriales Ecuador”</li>
+  <li>“proveedor de lubricantes industriales Guayaquil”</li>
+</ul>
+
+<p>Estas keywords tienen volumen bajo pero <strong>conversión altísima</strong>. El que hace clic en “proveedor de lubricantes industriales Guayaquil” no está mirando vidrieras — está cotizando.</p>
+
+<p>El ROAS típico de campañas Google Ads bien configuradas para distribución en Ecuador oscila entre <strong>5x y 10x</strong> sobre la inversión en pauta.</p>
+
+<h3 id="canal-2--whatsapp-business-api-con-crm-el-más-rentable-para-conversión">Canal 2 — WhatsApp Business API con CRM (el más rentable para conversión)</h3>
+
+<p>En Ecuador, el cierre comercial B2B ocurre en WhatsApp. No en el email, no en el formulario, no en la llamada de teléfono fijo. En WhatsApp.</p>
+
+<p>El problema de las distribuidoras es que ese WhatsApp suele ser el celular personal del vendedor. Cuando el vendedor se va de vacaciones, se enferma o renuncia, los leads se pierden junto con él.</p>
+
+<p>La solución es integrar <strong>WhatsApp Business API con un CRM multi-agente</strong> (Kommo, Wati o HubSpot):</p>
+
+<ul>
+  <li>Un solo número de empresa responde a todos los leads (no el celular del vendedor)</li>
+  <li>El gerente ve en tiempo real todas las conversaciones del equipo</li>
+  <li>Cuando un lead escribe, recibe una respuesta automática en segundos con catálogo PDF y el nombre de su asesor asignado</li>
+  <li>Ningún lead se pierde, todos quedan registrados en el CRM con historial completo</li>
+</ul>
+
+<p>Esta sola mejora — de WhatsApp personal a WhatsApp Business API con CRM — aumentó el cierre de leads entre un 30% y 40% en los casos donde la hemos implementado.</p>
+
+<h3 id="canal-3--seo-de-contenido-técnico-el-más-rentable-a-largo-plazo">Canal 3 — SEO de contenido técnico (el más rentable a largo plazo)</h3>
+
+<p>El SEO de distribución no es escribir “artículos de blog sobre marketing”. Es crear contenido técnico que responde exactamente las preguntas que hace el comprador antes de decidir un proveedor:</p>
+
+<ul>
+  <li>“¿Qué diferencia hay entre cable THHN y cable THHW?”</li>
+  <li>“¿Cuánto dura un filtro de aceite hidráulico en condiciones tropicales?”</li>
+  <li>“¿Qué normativa ecuatoriana aplica para empaque de alimentos al vacío?”</li>
+</ul>
+
+<p>Estas páginas no solo atraen tráfico — posicionan a la empresa como referente técnico en su sector. Y en el mercado B2B ecuatoriano donde “todos se conocen”, la autoridad técnica es un activo de ventas de primer orden.</p>
+
+<hr />
+
+<h2 id="el-embudo-b2b-para-distribuidoras-paso-a-paso">El embudo B2B para distribuidoras, paso a paso</h2>
+
+<p>Este es el sistema completo que une los tres canales:</p>
+
+<h3 id="paso-1--captación-de-intención-google-ads">Paso 1 — Captación de intención (Google Ads)</h3>
+
+<p>El prospecto busca un producto o proveedor en Google. La campaña aparece en los primeros resultados, con un anuncio que dice exactamente lo que el comprador necesita escuchar: disponibilidad, precio referencial, asesoría técnica.</p>
+
+<p><strong>El error más común:</strong> Llevar el clic a la página de inicio del sitio web. El clic debe ir a una landing page específica para esa búsqueda, con el producto que se anunció, el precio o rango de precio, y un botón de “Cotizar por WhatsApp” como llamado a la acción principal.</p>
+
+<h3 id="paso-2--conversión-whatsapp--respuesta-inmediata">Paso 2 — Conversión (WhatsApp + respuesta inmediata)</h3>
+
+<p>El prospecto hace clic en “Cotizar por WhatsApp”. Llega a una conversación con la empresa donde recibe:</p>
+
+<ol>
+  <li>Confirmación de recibo en menos de 30 segundos (mensaje automático)</li>
+  <li>Catálogo del producto que consultó en formato PDF</li>
+  <li>Asignación a un asesor con nombre en menos de 15 minutos</li>
+</ol>
+
+<p><strong>Por qué la velocidad importa:</strong> En distribución, el comprador suele estar cotizando con 2 o 3 proveedores simultáneamente. El primero que responde con información útil tiene ventaja. El que responde en 4 horas ya perdió.</p>
+
+<h3 id="paso-3--calificación-y-seguimiento-crm">Paso 3 — Calificación y seguimiento (CRM)</h3>
+
+<p>El asesor registra en el CRM: empresa del prospecto, producto consultado, volumen estimado, plazo de decisión. El sistema asigna una etiqueta de pipeline: “Cotización enviada”, “En negociación”, “Esperando aprobación de presupuesto”.</p>
+
+<p>Si el lead no cierra en 7 días, el CRM genera una tarea de seguimiento automática. Ningún lead calificado queda sin seguimiento solo porque el vendedor se olvidó.</p>
+
+<h3 id="paso-4--nutrición-contenido-de-autoridad">Paso 4 — Nutrición (contenido de autoridad)</h3>
+
+<p>Los prospectos que no cierran en la primera cotización entran en un flujo de nutrición: emails mensuales con contenido técnico relevante para su sector, novedades de productos, ofertas especiales para clientes que han cotizado antes.</p>
+
+<p>En distribución industrial, hay compradores que tardan 6 meses en tomar una decisión de cambio de proveedor. La nutrición garantiza que cuando ese momento llegue, tu empresa sea la primera que recuerden.</p>
+
+<hr />
+
+<h2 id="inversión-y-retorno-esperado">Inversión y retorno esperado</h2>
+
+<p>Para una distribuidora o importadora mediana en Ecuador (facturación $50.000–$200.000/mes), una inversión de marketing digital bien ejecutada típicamente se ve así:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Componente</th>
+      <th>Costo mensual</th>
+      <th>Lo que genera</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Google Ads — gestión</td>
+      <td>$400 – $700</td>
+      <td>Sistema de captación activo</td>
+    </tr>
+    <tr>
+      <td>Google Ads — pauta</td>
+      <td>$500 – $1.500</td>
+      <td>15 a 40 leads de alta intención/mes</td>
+    </tr>
+    <tr>
+      <td>WhatsApp CRM (Kommo o similar)</td>
+      <td>$50 – $150</td>
+      <td>Centralización de todas las conversaciones</td>
+    </tr>
+    <tr>
+      <td>SEO técnico de contenido</td>
+      <td>$400 – $800</td>
+      <td>Tráfico orgánico creciente (resultados en 3–6 meses)</td>
+    </tr>
+    <tr>
+      <td><strong>Total inversión mensual</strong></td>
+      <td><strong>$1.350 – $3.150</strong></td>
+      <td><strong>Sistema completo de adquisición</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>El cálculo de retorno:</strong></p>
+<ul>
+  <li>Si la distribuidora cierra el 20% de los leads generados (estimación conservadora)</li>
+  <li>Y el ticket promedio por cliente nuevo es de $800/mes de compras recurrentes</li>
+  <li>15 leads × 20% cierre × $800 ticket = <strong>$2.400 en facturación nueva mensual recurrente</strong></li>
+</ul>
+
+<p>Con 6 meses de sistema activo, una distribuidora debería tener entre 15 y 30 clientes nuevos recurrentes que no existían antes. Eso es lo que separa una empresa que depende del boca a boca de una que crece de forma predecible.</p>
+
+<hr />
+
+<h2 id="el-momento-para-hacerlo-es-ahora">El momento para hacerlo es ahora</h2>
+
+<p>La competencia digital en el sector de distribución e importación en Ecuador sigue siendo muy baja. La mayoría de tus competidores todavía no ha digitalizado su captación.</p>
+
+<p>En 2 o 3 años eso va a cambiar. El que llegue primero a los primeros resultados de Google para las keywords de su sector, el que tenga el proceso de WhatsApp más rápido y el que haya construido autoridad técnica con contenido, va a tener una ventaja difícil de superar.</p>
+
+<p>¿Tu distribuidora o importadora necesita un sistema como este? <a href="/contacto">Cuéntanos qué distribuyes y en qué mercado operas</a> — te decimos en 24 horas si podemos ayudarte a construirlo.</p>
+
+<div class="related-links">
+  <h3>Casos y estrategia B2B:</h3>
+  <ul>
+    <li><a href="/blog/caso-exito-distribucion-industrial/">Caso real: distribuidora ecuatoriana que triplicó ventas con marketing B2B</a></li>
+    <li><a href="/blog/estrategia-ventas-whatsapp/">Cómo cerrar ventas B2B por WhatsApp Business</a></li>
+    <li><a href="/blog/sistema-generacion-prospectos-empresas/">Sistema de prospección B2B sin llamadas en frío</a></li>
+  </ul>
+  <h3>Servicio relacionado:</h3>
+  <ul>
+    <li><a href="/servicios/marketing-b2b/">Marketing B2B en Ecuador — planes y precios</a></li>
+    <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Campañas Google Ads para distribuidoras</a></li>
+  </ul>
+</div>
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Marketing B2B para distribuidoras e importadoras en Ecuador 2026",
+    "description": "Cómo las distribuidoras e importadoras en Ecuador consiguen clientes B2B con marketing digital. Google Ads, WhatsApp CRM y SEO para el sector comercial e industrial.",
+    "keywords": "marketing-b2b, distribuidoras-ecuador, importadoras-ecuador, ventas-b2b-ecuador",
+    "url": "https://agenciamarketingecuador.com/blog/marketing-b2b-distribuidoras-importadoras-ecuador/",
+    "datePublished": "2026-03-18T10:00:00-05:00",
+    "dateModified": "2026-03-18T10:00:00-05:00",
+    "author": {
+      "@type": "Person",
+      "name": "Sebastián Rincón",
+      "url": "https://agenciamarketingecuador.com/author/sebastián-rincón"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Since Marketing Ecuador",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://agenciamarketingecuador.com/img/since-logo.avif"
+      }
+    },
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://agenciamarketingecuador.com/img/caso-exito-distribucion-industrial-b2b.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://agenciamarketingecuador.com/blog/marketing-b2b-distribuidoras-importadoras-ecuador/"
+    },
+    "articleSection": "estrategias-marketing"
+  }
+</script>
+
+]]></content:encoded>
+      <pubDate>Wed, 18 Mar 2026 10:00:00 -0500</pubDate>
+      <link>https://agenciamarketingecuador.com/blog/marketing-b2b-distribuidoras-importadoras-ecuador/</link>
+      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/marketing-b2b-distribuidoras-importadoras-ecuador/</guid>
+      <dc:creator>Sebastián Rincón</dc:creator>
+      
+      <category>marketing-b2b</category>
+      
+      <category>distribuidoras-ecuador</category>
+      
+      <category>importadoras-ecuador</category>
+      
+      <category>ventas-b2b-ecuador</category>
+      
+      
+      <category>estrategias-marketing</category>
+      
+      
+      
+      <enclosure url="https://agenciamarketingecuador.com/img/caso-exito-distribucion-industrial-b2b.jpg" type="image/jpeg" />
+      
+    </item>
+    
+    <item>
+      <title>Cuánto cuesta el marketing digital en Ecuador en 2026</title>
+      <description>La pregunta que nadie responde directamente. Aquí están los rangos reales del mercado ecuatoriano, servicio por servicio, sin letra pequeña.</description>
+      <content:encoded><![CDATA[<p>La pregunta más honesta que puede hacerse un empresario antes de contratar una agencia es: <strong>¿cuánto cuesta esto realmente?</strong></p>
+
+<p>Y la respuesta más habitual del mercado ecuatoriano es: “depende de muchos factores, te mandamos una propuesta”. Traducción: no te vamos a decir el precio hasta que estés en la reunión.</p>
+
+<p>Este artículo rompe esa dinámica. Aquí están los precios reales del marketing digital en Ecuador, servicio por servicio, con los rangos del mercado y lo que diferencia un plan económico de uno caro.</p>
+
+<h2 id="en-este-artículo">En este artículo</h2>
+
+<ul>
+  <li><a href="#1-manejo-de-redes-sociales-en-ecuador">Manejo de redes sociales</a></li>
+  <li><a href="#2-campañas-de-publicidad-google-ads-y-meta-ads-en-ecuador">Campañas de publicidad (Google Ads y Meta Ads)</a></li>
+  <li><a href="#3-posicionamiento-seo-en-ecuador">Posicionamiento SEO</a></li>
+  <li><a href="#4-diseño-de-páginas-web-en-ecuador">Diseño de páginas web</a></li>
+  <li><a href="#5-branding-y-manual-de-marca-en-ecuador">Branding y manual de marca</a></li>
+  <li><a href="#6-producción-audiovisual-en-ecuador">Producción audiovisual</a></li>
+  <li><a href="#cuánto-debería-invertir-en-total-según-el-tamaño-de-tu-empresa">¿Cuánto debería invertir en total?</a></li>
+</ul>
+
+<blockquote>
+  <p><strong>Lo esencial:</strong></p>
+
+  <ul>
+    <li>No existe un precio único: varía por servicio, nivel de equipo y resultados esperados.</li>
+    <li>El costo real de contratar barato no es el precio mensual: es el tiempo perdido mientras tu competencia avanzaba.</li>
+    <li>Precio sin transparencia es una señal de alerta, no de exclusividad.</li>
+  </ul>
+</blockquote>
+
+<hr />
+
+<h2 id="1-manejo-de-redes-sociales-en-ecuador">1. Manejo de redes sociales en Ecuador</h2>
+
+<p>Es el servicio más contratado y el que mayor dispersión de precios tiene en el mercado.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Nivel</th>
+      <th>Precio mensual</th>
+      <th>Qué incluye</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Básico</td>
+      <td>$150 – $350</td>
+      <td>4–8 publicaciones, 1 red, sin estrategia documentada, sin reporte</td>
+    </tr>
+    <tr>
+      <td>Intermedio</td>
+      <td>$400 – $800</td>
+      <td>12–20 publicaciones, 2 redes, parrilla de contenido, reporte básico</td>
+    </tr>
+    <tr>
+      <td>Completo</td>
+      <td>$900 – $2.000+</td>
+      <td>25–35 publicaciones, 3–4 redes, producción audiovisual, funnels, reporte de negocio</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>Lo que no te dicen en el plan básico:</strong> Un plan de $150–$200 generalmente lo ejecuta una sola persona para 20–30 clientes en simultáneo. El resultado es contenido genérico, sin investigación del mercado ni del sector, sin ajuste según lo que funciona y lo que no.</p>
+
+<p><strong>En Since</strong> el plan más básico parte desde <strong>$550/mes</strong> (Plan Mercurio) porque incluye equipo con roles separados, estrategia documentada y una campaña publicitaria activa. El plan completo (Júpiter) es <strong>$1.140/mes</strong> e incluye 7 horas de producción audiovisual mensual.</p>
+
+<p>→ <a href="/precios-redes-sociales-ecuador/">Ver todos los planes de manejo de redes sociales con precios</a></p>
+
+<hr />
+
+<h2 id="2-campañas-de-publicidad-google-ads-y-meta-ads-en-ecuador">2. Campañas de publicidad (Google Ads y Meta Ads) en Ecuador</h2>
+
+<p>Aquí hay que distinguir dos costos que muchas agencias mezclan intencionalmente para confundir:</p>
+
+<ul>
+  <li><strong>Costo de gestión:</strong> Lo que le pagas a la agencia por manejar las campañas.</li>
+  <li><strong>Presupuesto de pauta:</strong> Lo que le pagas directamente a Google o Meta para mostrar los anuncios.</li>
+</ul>
+
+<p>Son costos completamente separados. Una agencia seria nunca cobra margen sobre el presupuesto de pauta ni lo mezcla con su fee de gestión.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Nivel</th>
+      <th>Fee de gestión</th>
+      <th>Presupuesto de pauta recomendado</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Básico</td>
+      <td>$200 – $400/mes</td>
+      <td>$200 – $500/mes</td>
+    </tr>
+    <tr>
+      <td>Intermedio</td>
+      <td>$400 – $700/mes</td>
+      <td>$500 – $1.500/mes</td>
+    </tr>
+    <tr>
+      <td>Avanzado</td>
+      <td>$700 – $1.500/mes</td>
+      <td>$1.500 – $5.000+/mes</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>ROAS esperado en Ecuador (referencia del mercado):</strong> Campañas bien gestionadas en Ecuador reportan un ROAS promedio de 3x–5x en e-commerce y un costo por lead de $8–$25 en servicios B2C, dependiendo del sector. En B2B los leads son más caros pero más calificados.</p>
+
+<p><strong>Lo que diferencia una gestión buena de una mediocre:</strong> La agencia que solo “prende la campaña y la deja correr” vs. la que hace pruebas A/B semanales, ajusta audiencias, optimiza el copy y el creativo, y te reporta en ROAS y CPA, no en impresiones.</p>
+
+<hr />
+
+<h2 id="3-posicionamiento-seo-en-ecuador">3. Posicionamiento SEO en Ecuador</h2>
+
+<p>El SEO es el servicio con peor reputación en Ecuador porque es donde más promesas imposibles se hacen.</p>
+
+<p>La regla básica: <strong>nadie que sea serio garantiza el #1 en Google en un mes</strong>. El SEO técnico + de contenido necesita entre 3 y 6 meses para mostrar resultados mesurables. Y eso asumiendo que el sitio ya tiene una base técnica sana.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Nivel</th>
+      <th>Precio mensual</th>
+      <th>Qué incluye</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Básico</td>
+      <td>$300 – $600/mes</td>
+      <td>Auditoría inicial, optimización on-page básica, 1–2 artículos/mes</td>
+    </tr>
+    <tr>
+      <td>Intermedio</td>
+      <td>$600 – $1.200/mes</td>
+      <td>Estrategia de keywords, optimización técnica, 4–6 artículos/mes, link building básico</td>
+    </tr>
+    <tr>
+      <td>Completo</td>
+      <td>$1.200 – $3.000+/mes</td>
+      <td>SEO técnico avanzado, clusters de contenido, link building activo, reporting mensual con posiciones y tráfico</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>Lo que pasa cuando el SEO es barato:</strong> Las agencias de $100–$200 de “SEO” en Ecuador suelen hacer keyword stuffing, crear backlinks de baja calidad y usar técnicas que Google penaliza. El resultado: posicionamiento inicial seguido de una caída brusca cuando Google actualiza su algoritmo.</p>
+
+<p><strong>El enfoque correcto:</strong> SEO orientado a clusters de contenido y autoridad temática. No se trata de “meter keywords” en el texto — se trata de ser la fuente más completa y útil sobre un tema específico para un mercado específico (Ecuador, y mejor aún, una ciudad o sector).</p>
+
+<hr />
+
+<h2 id="4-diseño-de-páginas-web-en-ecuador">4. Diseño de páginas web en Ecuador</h2>
+
+<p>El precio de un sitio web varía según su complejidad, pero también según quién lo hace.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Tipo</th>
+      <th>Precio</th>
+      <th>Características</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Landing page simple</td>
+      <td>$400 – $800</td>
+      <td>1 página, formulario de contacto, sin blog</td>
+    </tr>
+    <tr>
+      <td>Sitio corporativo</td>
+      <td>$800 – $2.500</td>
+      <td>5–10 páginas, blog, optimización SEO básica</td>
+    </tr>
+    <tr>
+      <td>Sitio corporativo avanzado</td>
+      <td>$2.500 – $5.000</td>
+      <td>Diseño personalizado, optimización de conversión, integración con CRM o WhatsApp</td>
+    </tr>
+    <tr>
+      <td>E-commerce</td>
+      <td>$1.500 – $8.000+</td>
+      <td>Catálogo de productos, pasarela de pagos ecuatoria (PayPhone, DeUna, Banco Pichincha), gestión de inventario</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>Lo que muchos sitios económicos en Ecuador no incluyen:</strong></p>
+<ul>
+  <li>Optimización de velocidad de carga (Core Web Vitals)</li>
+  <li>SEO técnico desde la estructura</li>
+  <li>Diseño responsive real (no solo “se ve bien en móvil”)</li>
+  <li>Integración con WhatsApp Business y CRM</li>
+</ul>
+
+<p>En Ecuador el <strong>75% del tráfico web viene de celulares</strong>. Un sitio que carga en más de 3 segundos en móvil pierde más de la mitad de sus visitantes antes de que lean una sola línea.</p>
+
+<hr />
+
+<h2 id="5-branding-y-manual-de-marca-en-ecuador">5. Branding y manual de marca en Ecuador</h2>
+
+<p>El branding es el servicio donde más diferencia hay entre lo que venden freelancers y lo que entrega una agencia con experiencia.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Nivel</th>
+      <th>Precio</th>
+      <th>Entregables</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Logo básico</td>
+      <td>$150 – $400</td>
+      <td>Logo en PNG/PDF, paleta de colores, tipografía</td>
+    </tr>
+    <tr>
+      <td>Identidad visual</td>
+      <td>$500 – $1.200</td>
+      <td>Logo, paleta, tipografías, papelería básica</td>
+    </tr>
+    <tr>
+      <td>Brandbook completo</td>
+      <td>$1.200 – $3.500</td>
+      <td>Manual de marca completo, guía de uso, aplicaciones en redes, plantillas</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>Por qué importa el manual de marca:</strong> Sin un brandbook, cada diseñador que trabaje para tu empresa interpretará la marca a su manera. El resultado es inconsistencia visual que erosiona la percepción de profesionalismo. Para empresas que trabajan con varias agencias o tienen equipo interno, el manual de marca no es un lujo — es una herramienta operativa.</p>
+
+<hr />
+
+<h2 id="6-producción-audiovisual-en-ecuador">6. Producción audiovisual en Ecuador</h2>
+
+<p>El video es el formato con mayor alcance orgánico en redes sociales. Y también el que más varía en precio según calidad.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Tipo</th>
+      <th>Precio aproximado</th>
+      <th>Descripción</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Sesión de reels para redes</td>
+      <td>$200 – $600</td>
+      <td>3–6 videos cortos (30–60 seg) con guión básico</td>
+    </tr>
+    <tr>
+      <td>Video corporativo 2–3 min</td>
+      <td>$800 – $2.000</td>
+      <td>Guión, producción profesional, edición, animaciones básicas</td>
+    </tr>
+    <tr>
+      <td>Video institucional completo</td>
+      <td>$2.000 – $6.000+</td>
+      <td>Producción de alto nivel, locaciones, voz en off, animaciones avanzadas</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>Lo que diferencia el video que convierte del que solo “se ve bonito”:</strong> El hook de los primeros 3 segundos. El 70% de los usuarios de Instagram y TikTok deciden en 3 segundos si siguen viendo o hacen scroll. Un video de $5.000 con un mal arranque convierte menos que un video de $300 con un hook bien pensado.</p>
+
+<hr />
+
+<h2 id="cuánto-debería-invertir-en-total-según-el-tamaño-de-tu-empresa">¿Cuánto debería invertir en total según el tamaño de tu empresa?</h2>
+
+<p>Esta es la pregunta real detrás de todas las anteriores.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Etapa de tu empresa</th>
+      <th>Inversión mensual recomendada</th>
+      <th>Dónde ponerla</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Emprendimiento (menos de 1 año)</td>
+      <td>$500 – $1.000</td>
+      <td>Redes sociales + pauta básica en Meta</td>
+    </tr>
+    <tr>
+      <td>Pyme en crecimiento (1–3 años)</td>
+      <td>$1.000 – $2.500</td>
+      <td>Redes + Google/Meta Ads + inicio de SEO</td>
+    </tr>
+    <tr>
+      <td>Empresa establecida (3+ años)</td>
+      <td>$2.500 – $6.000</td>
+      <td>Redes + Ads + SEO + producción audiovisual</td>
+    </tr>
+    <tr>
+      <td>Empresa en expansión</td>
+      <td>$6.000+</td>
+      <td>Sistema completo con todas las palancas activas</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>Una regla práctica:</strong> El marketing digital debería representar entre el 5% y el 15% de tu facturación anual. Si facturas $200.000 al año y estás invirtiendo $300/mes en marketing digital, es probable que estés dejando dinero sobre la mesa.</p>
+
+<hr />
+
+<h2 id="lo-que-no-te-dice-el-precio">Lo que no te dice el precio</h2>
+
+<p>El precio mensual de una agencia no mide el retorno. Lo que mide el retorno es:</p>
+
+<ul>
+  <li><strong>¿Cuántos leads calificados genera?</strong></li>
+  <li><strong>¿Cuál es el costo por adquisición de cliente?</strong></li>
+  <li><strong>¿Cómo se compara el ROAS con la inversión total?</strong></li>
+</ul>
+
+<p>Una agencia de $300/mes que no genera ningún lead tiene un costo real infinito. Una agencia de $1.500/mes que genera 20 leads calificados al mes tiene un costo por lead de $75, y si uno de cada 5 cierra a $3.000, cada peso invertido retorna $4.</p>
+
+<p>Esa es la matemática que importa. No el precio en el contrato.</p>
+
+<hr />
+
+<p>¿Quieres saber exactamente cuánto debería invertir tu empresa en marketing digital en Ecuador y en qué? <a href="/contacto">Escríbenos por WhatsApp</a> y te respondemos con números concretos en menos de 24 horas.</p>
+
+<div class="related-links">
+  <h3>Profundiza en cada servicio:</h3>
+  <ul>
+    <li><a href="/precios-redes-sociales-ecuador/">Precios y planes de manejo de redes sociales en Ecuador</a></li>
+    <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Campañas Google Ads y Meta Ads</a></li>
+    <li><a href="/servicios/posicionamiento-web-seo/">Posicionamiento SEO en Ecuador</a></li>
+  </ul>
+  <h3>También te puede interesar:</h3>
+  <ul>
+    <li><a href="/blog/como-elegir-agencia-marketing/">Cómo elegir una agencia de marketing en Ecuador sin equivocarte</a></li>
+    <li><a href="/blog/optimizacion-roi-campanas-ads/">Cómo optimizar el ROI de tus campañas de Ads</a></li>
+  </ul>
+</div>
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Cuánto cuesta el marketing digital en Ecuador en 2026",
+    "description": "Precios reales del marketing digital en Ecuador por servicio: redes sociales, Google Ads, SEO, diseño web y branding. Rangos, qué incluye cada nivel y cómo elegir.",
+    "keywords": "precios-marketing-digital, marketing-digital-ecuador, agencias-marketing-ecuador",
+    "url": "https://agenciamarketingecuador.com/blog/cuanto-cuesta-marketing-digital-ecuador/",
+    "datePublished": "2026-03-18T09:00:00-05:00",
+    "dateModified": "2026-03-18T09:00:00-05:00",
+    "author": {
+      "@type": "Person",
+      "name": "Sebastián Rincón",
+      "url": "https://agenciamarketingecuador.com/author/sebastián-rincón"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Since Marketing Ecuador",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://agenciamarketingecuador.com/img/since-logo.avif"
+      }
+    },
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://agenciamarketingecuador.com/img/estrategias-marketing-digital-since.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://agenciamarketingecuador.com/blog/cuanto-cuesta-marketing-digital-ecuador/"
+    },
+    "articleSection": "estrategias-marketing"
+  }
+</script>
+
+]]></content:encoded>
+      <pubDate>Wed, 18 Mar 2026 09:00:00 -0500</pubDate>
+      <link>https://agenciamarketingecuador.com/blog/cuanto-cuesta-marketing-digital-ecuador/</link>
+      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/cuanto-cuesta-marketing-digital-ecuador/</guid>
+      <dc:creator>Sebastián Rincón</dc:creator>
+      
+      <category>precios-marketing-digital</category>
+      
+      <category>marketing-digital-ecuador</category>
+      
+      <category>agencias-marketing-ecuador</category>
+      
+      
+      <category>estrategias-marketing</category>
+      
+      
+      
+      <enclosure url="https://agenciamarketingecuador.com/img/estrategias-marketing-digital-since.jpg" type="image/jpeg" />
+      
+    </item>
+    
+    <item>
+      <title>Ventas por WhatsApp Business en Ecuador: estrategia B2B 2026</title>
       <description>El 90% de los mensajes de WhatsApp se leen en menos de 15 minutos. El 90% de los correos de cotización no se leen nunca. Piénsalo.</description>
       <content:encoded><![CDATA[<p>En Latinoamérica —y específicamente en Ecuador— el correo electrónico está perdiendo la batalla comercial contra WhatsApp.</p>
 
@@ -238,34 +1159,34 @@
   {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    "headline": "WhatsApp Business B2B: El Canal que Cierra el 90% de tus Ventas en Ecuador (y Cómo No Arruinarlo)",
-    "description": "Una cotización por email tiene 20% de probabilidad de ser leída hoy. Por WhatsApp: 90% en 15 minutos. Te enseñamos cómo convertir WhatsApp en tu canal de ventas B2B más rentable en Ecuador.",
+    "headline": "Ventas por WhatsApp Business en Ecuador: estrategia B2B 2026",
+    "description": "El 90% de los mensajes de WhatsApp se leen en 15 minutos. El 20% de los emails, nunca. Aprende a convertir WhatsApp en tu principal canal de ventas B2B en Ecuador.",
     "keywords": "whatsapp-business, ventas-b2b, cierre-ventas, marketing-conversacional",
-    "url": "http://localhost:4000/blog/estrategia-ventas-whatsapp/",
+    "url": "https://agenciamarketingecuador.com/blog/estrategia-ventas-whatsapp/",
     "datePublished": "2026-03-14T09:00:00-05:00",
     "dateModified": "2026-03-14T09:00:00-05:00",
     "author": {
       "@type": "Person",
       "name": "Sebastián Rincón",
-      "url": "http://localhost:4000/author/sebastián-rincón"
+      "url": "https://agenciamarketingecuador.com/author/sebastián-rincón"
     },
     "publisher": {
       "@type": "Organization",
       "name": "Since Marketing Ecuador",
       "logo": {
         "@type": "ImageObject",
-        "url": "http://localhost:4000/img/since-logo.avif"
+        "url": "https://agenciamarketingecuador.com/img/since-logo.avif"
       }
     },
     "image": {
       "@type": "ImageObject",
-      "url": "http://localhost:4000/img/estrategia-ventas-whatsapp-b2b.jpg",
+      "url": "https://agenciamarketingecuador.com/img/estrategia-ventas-whatsapp-b2b.jpg",
       "width": 1200,
       "height": 630
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "http://localhost:4000/blog/estrategia-ventas-whatsapp/"
+      "@id": "https://agenciamarketingecuador.com/blog/estrategia-ventas-whatsapp/"
     },
     "articleSection": "estrategias-marketing"
   }
@@ -273,8 +1194,8 @@
 
 ]]></content:encoded>
       <pubDate>Sat, 14 Mar 2026 09:00:00 -0500</pubDate>
-      <link>http://localhost:4000/blog/estrategia-ventas-whatsapp/</link>
-      <guid isPermaLink="true">http://localhost:4000/blog/estrategia-ventas-whatsapp/</guid>
+      <link>https://agenciamarketingecuador.com/blog/estrategia-ventas-whatsapp/</link>
+      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/estrategia-ventas-whatsapp/</guid>
       <dc:creator>Sebastián Rincón</dc:creator>
       
       <category>whatsapp-business</category>
@@ -290,12 +1211,12 @@
       
       
       
-      <enclosure url="http://localhost:4000/img/estrategia-ventas-whatsapp-b2b.jpg" type="image/jpeg" />
+      <enclosure url="https://agenciamarketingecuador.com/img/estrategia-ventas-whatsapp-b2b.jpg" type="image/jpeg" />
       
     </item>
     
     <item>
-      <title>Marketing Industrial en Ecuador: La Guía para Vender Maquinaria y Servicios Técnicos en 2026</title>
+      <title>Marketing industrial en Ecuador: la guía para vender maquinaria y servicios técnicos en 2026</title>
       <description>Tu producto industrial es técnicamente superior. El problema es que el Gerente de Compras ni sabe que existes. Esto lo cambia.</description>
       <content:encoded><![CDATA[<p>Vender tornillos industriales, maquinaria pesada o servicios de mantenimiento de calderas en Ecuador no es “sexy”. No puedes usar influencers bailando en TikTok, no puedes hacer viral un repuesto de compresor.</p>
 
@@ -457,34 +1378,34 @@
   {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    "headline": "Marketing Industrial en Ecuador: La Guía para Vender Maquinaria y Servicios Técnicos en 2026",
+    "headline": "Marketing industrial en Ecuador: la guía para vender maquinaria y servicios técnicos en 2026",
     "description": "Tu producto industrial es técnicamente superior, pero nadie te encuentra. Descubre las estrategias de marketing B2B industrial que generan leads calificados en Ecuador sin depender de ferias.",
     "keywords": "marketing-industrial, ventas-tecnicas, b2b-ecuador, estrategias-industriales",
-    "url": "http://localhost:4000/blog/guia-marketing-industrial/",
+    "url": "https://agenciamarketingecuador.com/blog/guia-marketing-industrial/",
     "datePublished": "2026-03-10T09:00:00-05:00",
     "dateModified": "2026-03-10T09:00:00-05:00",
     "author": {
       "@type": "Person",
       "name": "Sebastián Rincón",
-      "url": "http://localhost:4000/author/sebastián-rincón"
+      "url": "https://agenciamarketingecuador.com/author/sebastián-rincón"
     },
     "publisher": {
       "@type": "Organization",
       "name": "Since Marketing Ecuador",
       "logo": {
         "@type": "ImageObject",
-        "url": "http://localhost:4000/img/since-logo.avif"
+        "url": "https://agenciamarketingecuador.com/img/since-logo.avif"
       }
     },
     "image": {
       "@type": "ImageObject",
-      "url": "http://localhost:4000/img/guia-marketing-industrial-2026.jpg",
+      "url": "https://agenciamarketingecuador.com/img/guia-marketing-industrial-2026.jpg",
       "width": 1200,
       "height": 630
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "http://localhost:4000/blog/guia-marketing-industrial/"
+      "@id": "https://agenciamarketingecuador.com/blog/guia-marketing-industrial/"
     },
     "articleSection": "estrategias-marketing"
   }
@@ -492,8 +1413,8 @@
 
 ]]></content:encoded>
       <pubDate>Tue, 10 Mar 2026 09:00:00 -0500</pubDate>
-      <link>http://localhost:4000/blog/guia-marketing-industrial/</link>
-      <guid isPermaLink="true">http://localhost:4000/blog/guia-marketing-industrial/</guid>
+      <link>https://agenciamarketingecuador.com/blog/guia-marketing-industrial/</link>
+      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/guia-marketing-industrial/</guid>
       <dc:creator>Sebastián Rincón</dc:creator>
       
       <category>marketing-industrial</category>
@@ -509,12 +1430,12 @@
       
       
       
-      <enclosure url="http://localhost:4000/img/guia-marketing-industrial-2026.jpg" type="image/jpeg" />
+      <enclosure url="https://agenciamarketingecuador.com/img/guia-marketing-industrial-2026.jpg" type="image/jpeg" />
       
     </item>
     
     <item>
-      <title>Deja de Llamar en Frío: El Sistema de Prospectos B2B que Atrae Gerentes de Compras en Ecuador</title>
+      <title>Deja de llamar en frío: el sistema de prospectos B2B que atrae gerentes de compras en Ecuador</title>
       <description>Las llamadas en frío tienen una tasa de éxito del 2%. Este sistema de prospección inbound tiene una del 34%. Los números no mienten.</description>
       <content:encoded><![CDATA[<p>La mayoría de empresas B2B en Ecuador siguen prospectando como en 1990: comprando bases de datos frías, haciendo llamadas molestas y esperando “tener suerte” en ferias comerciales.</p>
 
@@ -686,34 +1607,34 @@
   {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    "headline": "Deja de Llamar en Frío: El Sistema de Prospectos B2B que Atrae Gerentes de Compras en Ecuador",
+    "headline": "Deja de llamar en frío: el sistema de prospectos B2B que atrae gerentes de compras en Ecuador",
     "description": "Las llamadas en frío están muertas. Aprende a construir un sistema 'inbound' moderno que atrae prospectos B2B calificados en Ecuador sin perseguir a nadie.",
     "keywords": "prospectos-b2b, leads-calificados, ventas-consultivas, marketing-b2b",
-    "url": "http://localhost:4000/blog/sistema-generacion-prospectos-empresas/",
+    "url": "https://agenciamarketingecuador.com/blog/sistema-generacion-prospectos-empresas/",
     "datePublished": "2026-03-06T09:00:00-05:00",
     "dateModified": "2026-03-06T09:00:00-05:00",
     "author": {
       "@type": "Person",
       "name": "Sebastián Rincón",
-      "url": "http://localhost:4000/author/sebastián-rincón"
+      "url": "https://agenciamarketingecuador.com/author/sebastián-rincón"
     },
     "publisher": {
       "@type": "Organization",
       "name": "Since Marketing Ecuador",
       "logo": {
         "@type": "ImageObject",
-        "url": "http://localhost:4000/img/since-logo.avif"
+        "url": "https://agenciamarketingecuador.com/img/since-logo.avif"
       }
     },
     "image": {
       "@type": "ImageObject",
-      "url": "http://localhost:4000/img/sistema-generacion-prospectos-b2b.jpg",
+      "url": "https://agenciamarketingecuador.com/img/sistema-generacion-prospectos-b2b.jpg",
       "width": 1200,
       "height": 630
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "http://localhost:4000/blog/sistema-generacion-prospectos-empresas/"
+      "@id": "https://agenciamarketingecuador.com/blog/sistema-generacion-prospectos-empresas/"
     },
     "articleSection": "estrategias-marketing"
   }
@@ -721,8 +1642,8 @@
 
 ]]></content:encoded>
       <pubDate>Fri, 06 Mar 2026 09:00:00 -0500</pubDate>
-      <link>http://localhost:4000/blog/sistema-generacion-prospectos-empresas/</link>
-      <guid isPermaLink="true">http://localhost:4000/blog/sistema-generacion-prospectos-empresas/</guid>
+      <link>https://agenciamarketingecuador.com/blog/sistema-generacion-prospectos-empresas/</link>
+      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/sistema-generacion-prospectos-empresas/</guid>
       <dc:creator>Sebastián Rincón</dc:creator>
       
       <category>prospectos-b2b</category>
@@ -738,12 +1659,12 @@
       
       
       
-      <enclosure url="http://localhost:4000/img/sistema-generacion-prospectos-b2b.jpg" type="image/jpeg" />
+      <enclosure url="https://agenciamarketingecuador.com/img/sistema-generacion-prospectos-b2b.jpg" type="image/jpeg" />
       
     </item>
     
     <item>
-      <title>De $4,000 a $12,000 Mensuales: Cómo una Distribuidora Industrial Triplicó Ventas B2B en Ecuador</title>
+      <title>De $4.000 a $12.000 mensuales: cómo una distribuidora industrial triplicó ventas B2B en Ecuador</title>
       <description>Sin ferias, sin vendedores puerta a puerta, sin llamadas en frío. Solo un sistema de marketing digital B2B que funcionó desde el mes 3.</description>
       <content:encoded><![CDATA[<p>Pasar de facturar $4,000 USD mensuales a $12,000 USD en menos de un año <strong>no es cuestión de suerte</strong>. En el sector industrial, donde los márgenes son apretados y la competencia es dura, el crecimiento requiere un sistema probado, no tácticas improvisadas.</p>
 
@@ -927,34 +1848,34 @@
   {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    "headline": "De $4,000 a $12,000 Mensuales: Cómo una Distribuidora Industrial Triplicó Ventas B2B en Ecuador",
-    "description": "Caso de estudio real: el sistema exacto que usamos para llevar a una distribuidora de materiales eléctricos de $4k a $12k+ USD mensuales en menos de 12 meses usando marketing digital B2B.",
+    "headline": "De $4.000 a $12.000 mensuales: cómo una distribuidora industrial triplicó ventas B2B en Ecuador",
+    "description": "Caso real: el sistema exacto para llevar una distribuidora de materiales eléctricos de $4k a $12k+ mensuales en 12 meses con marketing digital B2B en Ecuador.",
     "keywords": "caso-exito-b2b, marketing-industrial, ventas-b2b-ecuador, generacion-leads-b2b",
-    "url": "http://localhost:4000/blog/caso-exito-distribucion-industrial/",
+    "url": "https://agenciamarketingecuador.com/blog/caso-exito-distribucion-industrial/",
     "datePublished": "2026-03-02T09:00:00-05:00",
     "dateModified": "2026-03-02T09:00:00-05:00",
     "author": {
       "@type": "Person",
       "name": "Sebastián Rincón",
-      "url": "http://localhost:4000/author/sebastián-rincón"
+      "url": "https://agenciamarketingecuador.com/author/sebastián-rincón"
     },
     "publisher": {
       "@type": "Organization",
       "name": "Since Marketing Ecuador",
       "logo": {
         "@type": "ImageObject",
-        "url": "http://localhost:4000/img/since-logo.avif"
+        "url": "https://agenciamarketingecuador.com/img/since-logo.avif"
       }
     },
     "image": {
       "@type": "ImageObject",
-      "url": "http://localhost:4000/img/caso-exito-distribucion-industrial-b2b.jpg",
+      "url": "https://agenciamarketingecuador.com/img/caso-exito-distribucion-industrial-b2b.jpg",
       "width": 1200,
       "height": 630
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "http://localhost:4000/blog/caso-exito-distribucion-industrial/"
+      "@id": "https://agenciamarketingecuador.com/blog/caso-exito-distribucion-industrial/"
     },
     "articleSection": "casos-estudio"
   }
@@ -962,8 +1883,8 @@
 
 ]]></content:encoded>
       <pubDate>Mon, 02 Mar 2026 09:00:00 -0500</pubDate>
-      <link>http://localhost:4000/blog/caso-exito-distribucion-industrial/</link>
-      <guid isPermaLink="true">http://localhost:4000/blog/caso-exito-distribucion-industrial/</guid>
+      <link>https://agenciamarketingecuador.com/blog/caso-exito-distribucion-industrial/</link>
+      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/caso-exito-distribucion-industrial/</guid>
       <dc:creator>Sebastián Rincón</dc:creator>
       
       <category>caso-exito-b2b</category>
@@ -979,12 +1900,12 @@
       
       
       
-      <enclosure url="http://localhost:4000/img/caso-exito-distribucion-industrial-b2b.jpg" type="image/jpeg" />
+      <enclosure url="https://agenciamarketingecuador.com/img/caso-exito-distribucion-industrial-b2b.jpg" type="image/jpeg" />
       
     </item>
     
     <item>
-      <title>SEO en Ecuador: La Mina de Oro que tu Competencia Todavía No Descubrió</title>
+      <title>SEO en Ecuador: la mina de oro que tu competencia todavía no descubrió</title>
       <description>Posicionar en Google Ecuador es 5 veces más fácil que en Colombia o España. El problema es que casi nadie lo sabe todavía.</description>
       <content:encoded><![CDATA[<p>El SEO (Posicionamiento en Google) en Ecuador es hoy <strong>la oportunidad de inversión más subestimada</strong> en marketing digital.</p>
 
@@ -1148,34 +2069,34 @@
   {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    "headline": "SEO en Ecuador: La Mina de Oro que tu Competencia Todavía No Descubrió",
+    "headline": "SEO en Ecuador: la mina de oro que tu competencia todavía no descubrió",
     "description": "Posicionar en Google Ecuador es 5 veces más fácil que en Colombia o España. Aprende las estrategias de SEO Local que te pondrán en el #1 en Quito, Guayaquil y Cuenca antes de que tu competencia despierte.",
     "keywords": "seo-ecuador, posicionamiento-web-quito, agencias-seo-guayaquil, google-ecuador",
-    "url": "http://localhost:4000/blog/posicionamiento-seo-para-negocios/",
+    "url": "https://agenciamarketingecuador.com/blog/posicionamiento-seo-para-negocios/",
     "datePublished": "2026-02-25T09:00:00-05:00",
     "dateModified": "2026-02-25T09:00:00-05:00",
     "author": {
       "@type": "Person",
       "name": "Sebastián Rincón",
-      "url": "http://localhost:4000/author/sebastián-rincón"
+      "url": "https://agenciamarketingecuador.com/author/sebastián-rincón"
     },
     "publisher": {
       "@type": "Organization",
       "name": "Since Marketing Ecuador",
       "logo": {
         "@type": "ImageObject",
-        "url": "http://localhost:4000/img/since-logo.avif"
+        "url": "https://agenciamarketingecuador.com/img/since-logo.avif"
       }
     },
     "image": {
       "@type": "ImageObject",
-      "url": "http://localhost:4000/img/seo-ecuador-posicionamiento.jpg",
+      "url": "https://agenciamarketingecuador.com/img/seo-ecuador-posicionamiento.jpg",
       "width": 1200,
       "height": 630
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "http://localhost:4000/blog/posicionamiento-seo-para-negocios/"
+      "@id": "https://agenciamarketingecuador.com/blog/posicionamiento-seo-para-negocios/"
     },
     "articleSection": "estrategias-marketing"
   }
@@ -1183,8 +2104,8 @@
 
 ]]></content:encoded>
       <pubDate>Wed, 25 Feb 2026 09:00:00 -0500</pubDate>
-      <link>http://localhost:4000/blog/posicionamiento-seo-para-negocios/</link>
-      <guid isPermaLink="true">http://localhost:4000/blog/posicionamiento-seo-para-negocios/</guid>
+      <link>https://agenciamarketingecuador.com/blog/posicionamiento-seo-para-negocios/</link>
+      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/posicionamiento-seo-para-negocios/</guid>
       <dc:creator>Sebastián Rincón</dc:creator>
       
       <category>seo-ecuador</category>
@@ -1200,12 +2121,12 @@
       
       
       
-      <enclosure url="http://localhost:4000/img/seo-ecuador-posicionamiento.jpg" type="image/jpeg" />
+      <enclosure url="https://agenciamarketingecuador.com/img/seo-ecuador-posicionamiento.jpg" type="image/jpeg" />
       
     </item>
     
     <item>
-      <title>Influencers en Ecuador 2026: Cuánto Pagar, a Quién Contratar y Cómo No Tirar tu Dinero</title>
+      <title>Influencers en Ecuador 2026: cuánto pagar, a quién contratar y cómo no tirar tu dinero</title>
       <description>Pagar $2.000 a un influencer famoso en Ecuador puede ser el peor negocio de tu año. O el mejor. Todo depende de a quién elijas.</description>
       <content:encoded><![CDATA[<p>El marketing de influencers en Ecuador ha madurado, y con eso también ha madurado la audiencia ecuatoriana.</p>
 
@@ -1353,34 +2274,34 @@
   {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    "headline": "Influencers en Ecuador 2026: Cuánto Pagar, a Quién Contratar y Cómo No Tirar tu Dinero",
+    "headline": "Influencers en Ecuador 2026: cuánto pagar, a quién contratar y cómo no tirar tu dinero",
     "description": "¿Pagarle $2,000 a un 'famoso' o $200 a un micro-influencer? La guía honesta de qué tipos de influencers ecuatorianos generan ventas reales para tu marca y cuánto cobran.",
     "keywords": "influencers-ecuador, marketing-influencers-quito, publicidad-guayaquil, precios-influencers",
-    "url": "http://localhost:4000/blog/tipos-influencers-para-tu-marca/",
+    "url": "https://agenciamarketingecuador.com/blog/tipos-influencers-para-tu-marca/",
     "datePublished": "2026-02-22T09:00:00-05:00",
     "dateModified": "2026-02-22T09:00:00-05:00",
     "author": {
       "@type": "Person",
       "name": "Sebastián Rincón",
-      "url": "http://localhost:4000/author/sebastián-rincón"
+      "url": "https://agenciamarketingecuador.com/author/sebastián-rincón"
     },
     "publisher": {
       "@type": "Organization",
       "name": "Since Marketing Ecuador",
       "logo": {
         "@type": "ImageObject",
-        "url": "http://localhost:4000/img/since-logo.avif"
+        "url": "https://agenciamarketingecuador.com/img/since-logo.avif"
       }
     },
     "image": {
       "@type": "ImageObject",
-      "url": "http://localhost:4000/img/influencers-ecuador-guia.jpg",
+      "url": "https://agenciamarketingecuador.com/img/influencers-ecuador-guia.jpg",
       "width": 1200,
       "height": 630
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "http://localhost:4000/blog/tipos-influencers-para-tu-marca/"
+      "@id": "https://agenciamarketingecuador.com/blog/tipos-influencers-para-tu-marca/"
     },
     "articleSection": "estrategias-marketing"
   }
@@ -1388,8 +2309,8 @@
 
 ]]></content:encoded>
       <pubDate>Sun, 22 Feb 2026 09:00:00 -0500</pubDate>
-      <link>http://localhost:4000/blog/tipos-influencers-para-tu-marca/</link>
-      <guid isPermaLink="true">http://localhost:4000/blog/tipos-influencers-para-tu-marca/</guid>
+      <link>https://agenciamarketingecuador.com/blog/tipos-influencers-para-tu-marca/</link>
+      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/tipos-influencers-para-tu-marca/</guid>
       <dc:creator>Sebastián Rincón</dc:creator>
       
       <category>influencers-ecuador</category>
@@ -1405,12 +2326,12 @@
       
       
       
-      <enclosure url="http://localhost:4000/img/influencers-ecuador-guia.jpg" type="image/jpeg" />
+      <enclosure url="https://agenciamarketingecuador.com/img/influencers-ecuador-guia.jpg" type="image/jpeg" />
       
     </item>
     
     <item>
-      <title>Cómo Detectar una Agencia de Marketing Digital Mala en Ecuador Antes de Pagarles</title>
+      <title>Cómo detectar una agencia de marketing digital mala en Ecuador antes de pagarles</title>
       <description>Hay más de 200 &apos;agencias&apos; de marketing en Quito y Guayaquil. Menos de 20 entregan resultados reales. Aquí está el filtro.</description>
       <content:encoded><![CDATA[<p>Elegir una agencia de marketing digital en Ecuador es como buscar mecánico: todos dicen que saben arreglar el problema, <strong>pero pocos te muestran qué hicieron realmente y con qué resultados</strong>.</p>
 
@@ -1553,34 +2474,34 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
   {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    "headline": "Cómo Detectar una Agencia de Marketing Digital Mala en Ecuador Antes de Pagarles",
-    "description": "Guía honesta para elegir agencia de marketing en Quito o Guayaquil. Las 3 mentiras más comunes, tipos de agencias y el checklist exacto para no tirar $1,500 en la agencia equivocada.",
+    "headline": "Cómo detectar una agencia de marketing digital mala en Ecuador antes de pagarles",
+    "description": "Guía honesta para elegir agencia de marketing en Quito o Guayaquil. Las 3 mentiras más comunes, tipos de agencias y el checklist exacto para no tirar $1.500 en la agencia equivocada.",
     "keywords": "agencias-marketing-ecuador, marketing-digital-quito, publicidad-guayaquil, contratar-agencia",
-    "url": "http://localhost:4000/blog/como-elegir-agencia-marketing/",
+    "url": "https://agenciamarketingecuador.com/blog/como-elegir-agencia-marketing/",
     "datePublished": "2026-02-19T09:00:00-05:00",
     "dateModified": "2026-02-19T09:00:00-05:00",
     "author": {
       "@type": "Person",
       "name": "Sebastián Rincón",
-      "url": "http://localhost:4000/author/sebastián-rincón"
+      "url": "https://agenciamarketingecuador.com/author/sebastián-rincón"
     },
     "publisher": {
       "@type": "Organization",
       "name": "Since Marketing Ecuador",
       "logo": {
         "@type": "ImageObject",
-        "url": "http://localhost:4000/img/since-logo.avif"
+        "url": "https://agenciamarketingecuador.com/img/since-logo.avif"
       }
     },
     "image": {
       "@type": "ImageObject",
-      "url": "http://localhost:4000/img/agencias-marketing-digital-ecuador.jpg",
+      "url": "https://agenciamarketingecuador.com/img/agencias-marketing-digital-ecuador.jpg",
       "width": 1200,
       "height": 630
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "http://localhost:4000/blog/como-elegir-agencia-marketing/"
+      "@id": "https://agenciamarketingecuador.com/blog/como-elegir-agencia-marketing/"
     },
     "articleSection": "estrategias-marketing"
   }
@@ -1588,8 +2509,8 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
 
 ]]></content:encoded>
       <pubDate>Thu, 19 Feb 2026 09:00:00 -0500</pubDate>
-      <link>http://localhost:4000/blog/como-elegir-agencia-marketing/</link>
-      <guid isPermaLink="true">http://localhost:4000/blog/como-elegir-agencia-marketing/</guid>
+      <link>https://agenciamarketingecuador.com/blog/como-elegir-agencia-marketing/</link>
+      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/como-elegir-agencia-marketing/</guid>
       <dc:creator>Sebastián Rincón</dc:creator>
       
       <category>agencias-marketing-ecuador</category>
@@ -1605,12 +2526,12 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
       
       
       
-      <enclosure url="http://localhost:4000/img/agencias-marketing-digital-ecuador.jpg" type="image/jpeg" />
+      <enclosure url="https://agenciamarketingecuador.com/img/agencias-marketing-digital-ecuador.jpg" type="image/jpeg" />
       
     </item>
     
     <item>
-      <title>LinkedIn Ads en Ecuador: Clics de Gerentes a $2 USD Mientras tu Competencia Gasta en Facebook</title>
+      <title>LinkedIn Ads en Ecuador: clics de gerentes a $2 USD mientras tu competencia gasta en Facebook</title>
       <description>Un clic de Gerente de Compras en LinkedIn Ecuador cuesta $1.50–$3 USD. En USA cuesta $20. Esta ventana no va a durar mucho más.</description>
       <content:encoded><![CDATA[<p>Si le preguntas a 10 gerentes de marketing en Ecuador dónde invierten su presupuesto publicitario, 9 te dirán “Facebook e Instagram”. El décimo te dirá “Google”.</p>
 
@@ -1796,34 +2717,34 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
   {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    "headline": "LinkedIn Ads en Ecuador: Clics de Gerentes a $2 USD Mientras tu Competencia Gasta en Facebook",
+    "headline": "LinkedIn Ads en Ecuador: clics de gerentes a $2 USD mientras tu competencia gasta en Facebook",
     "description": "En Ecuador, un clic en LinkedIn de un Gerente de Compras cuesta $1.50–$3 USD. En USA cuesta $20. Esta ventana de oportunidad no durará. Te enseñamos cómo aprovecharla ahora.",
     "keywords": "linkedin-ads, publicidad-b2b, marketing-quito, negocios-ecuador",
-    "url": "http://localhost:4000/blog/publicidad-linkedin-ads-b2b/",
+    "url": "https://agenciamarketingecuador.com/blog/publicidad-linkedin-ads-b2b/",
     "datePublished": "2026-02-17T09:00:00-05:00",
     "dateModified": "2026-02-17T09:00:00-05:00",
     "author": {
       "@type": "Person",
       "name": "Sebastián Rincón",
-      "url": "http://localhost:4000/author/sebastián-rincón"
+      "url": "https://agenciamarketingecuador.com/author/sebastián-rincón"
     },
     "publisher": {
       "@type": "Organization",
       "name": "Since Marketing Ecuador",
       "logo": {
         "@type": "ImageObject",
-        "url": "http://localhost:4000/img/since-logo.avif"
+        "url": "https://agenciamarketingecuador.com/img/since-logo.avif"
       }
     },
     "image": {
       "@type": "ImageObject",
-      "url": "http://localhost:4000/img/linkedin-ads-ecuador.jpg",
+      "url": "https://agenciamarketingecuador.com/img/linkedin-ads-ecuador.jpg",
       "width": 1200,
       "height": 630
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "http://localhost:4000/blog/publicidad-linkedin-ads-b2b/"
+      "@id": "https://agenciamarketingecuador.com/blog/publicidad-linkedin-ads-b2b/"
     },
     "articleSection": "estrategias-marketing"
   }
@@ -1831,8 +2752,8 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
 
 ]]></content:encoded>
       <pubDate>Tue, 17 Feb 2026 09:00:00 -0500</pubDate>
-      <link>http://localhost:4000/blog/publicidad-linkedin-ads-b2b/</link>
-      <guid isPermaLink="true">http://localhost:4000/blog/publicidad-linkedin-ads-b2b/</guid>
+      <link>https://agenciamarketingecuador.com/blog/publicidad-linkedin-ads-b2b/</link>
+      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/publicidad-linkedin-ads-b2b/</guid>
       <dc:creator>Sebastián Rincón</dc:creator>
       
       <category>linkedin-ads</category>
@@ -1848,12 +2769,12 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
       
       
       
-      <enclosure url="http://localhost:4000/img/linkedin-ads-ecuador.jpg" type="image/jpeg" />
+      <enclosure url="https://agenciamarketingecuador.com/img/linkedin-ads-ecuador.jpg" type="image/jpeg" />
       
     </item>
     
     <item>
-      <title>Pagas $300 por Redes Sociales y No Vendes Nada: Aquí Está el Problema</title>
+      <title>Pagas $300 por redes sociales y no vendes nada: aquí está el problema</title>
       <description>No todas las agencias que administran tus redes te hacen crecer. La diferencia entre estrategia real y &apos;sobrinity manager&apos; se nota en los resultados.</description>
       <content:encoded><![CDATA[<p>En Ecuador, todavía existe la creencia de que el “manejo de redes sociales” es solo publicar fotos bonitas tres veces por semana.</p>
 
@@ -1984,34 +2905,34 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
   {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    "headline": "Pagas $300 por Redes Sociales y No Vendes Nada: Aquí Está el Problema",
+    "headline": "Pagas $300 por redes sociales y no vendes nada: aquí está el problema",
     "description": "¿Cuánto cuesta realmente un manejo de redes sociales profesional en Ecuador? Te revelamos precios reales 2026, qué incluye cada nivel y cómo distinguir una agencia estratégica del 'sobrinity manager'.",
     "keywords": "manejo-redes-sociales, community-manager-ecuador, agencias-quito, marketing-guayaquil",
-    "url": "http://localhost:4000/blog/manejo-profesional-redes-sociales/",
+    "url": "https://agenciamarketingecuador.com/blog/manejo-profesional-redes-sociales/",
     "datePublished": "2026-02-14T09:00:00-05:00",
     "dateModified": "2026-02-14T09:00:00-05:00",
     "author": {
       "@type": "Person",
       "name": "Sebastián Rincón",
-      "url": "http://localhost:4000/author/sebastián-rincón"
+      "url": "https://agenciamarketingecuador.com/author/sebastián-rincón"
     },
     "publisher": {
       "@type": "Organization",
       "name": "Since Marketing Ecuador",
       "logo": {
         "@type": "ImageObject",
-        "url": "http://localhost:4000/img/since-logo.avif"
+        "url": "https://agenciamarketingecuador.com/img/since-logo.avif"
       }
     },
     "image": {
       "@type": "ImageObject",
-      "url": "http://localhost:4000/img/manejo-redes-sociales-ecuador.jpg",
+      "url": "https://agenciamarketingecuador.com/img/manejo-redes-sociales-ecuador.jpg",
       "width": 1200,
       "height": 630
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "http://localhost:4000/blog/manejo-profesional-redes-sociales/"
+      "@id": "https://agenciamarketingecuador.com/blog/manejo-profesional-redes-sociales/"
     },
     "articleSection": "estrategias-marketing"
   }
@@ -2019,8 +2940,8 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
 
 ]]></content:encoded>
       <pubDate>Sat, 14 Feb 2026 09:00:00 -0500</pubDate>
-      <link>http://localhost:4000/blog/manejo-profesional-redes-sociales/</link>
-      <guid isPermaLink="true">http://localhost:4000/blog/manejo-profesional-redes-sociales/</guid>
+      <link>https://agenciamarketingecuador.com/blog/manejo-profesional-redes-sociales/</link>
+      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/manejo-profesional-redes-sociales/</guid>
       <dc:creator>Sebastián Rincón</dc:creator>
       
       <category>manejo-redes-sociales</category>
@@ -2036,12 +2957,12 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
       
       
       
-      <enclosure url="http://localhost:4000/img/manejo-redes-sociales-ecuador.jpg" type="image/jpeg" />
+      <enclosure url="https://agenciamarketingecuador.com/img/manejo-redes-sociales-ecuador.jpg" type="image/jpeg" />
       
     </item>
     
     <item>
-      <title>10,000 Seguidores y Cero Ventas: Cómo Cerrar por Redes Sociales en Ecuador (2026)</title>
+      <title>10,000 seguidores y cero ventas: cómo cerrar por redes sociales en Ecuador (2026)</title>
       <description>10.000 seguidores y cero ventas es el cuento más repetido en Ecuador. Esto es exactamente lo que lo cambia.</description>
       <content:encoded><![CDATA[<p>En Ecuador, las redes sociales son “centros comerciales digitales”. <strong>El 82% de los usuarios de internet</strong> en nuestro país ha comprado o contactado a una empresa a través de Facebook o Instagram.</p>
 
@@ -2195,34 +3116,34 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
   {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    "headline": "10,000 Seguidores y Cero Ventas: Cómo Cerrar por Redes Sociales en Ecuador (2026)",
+    "headline": "10,000 seguidores y cero ventas: cómo cerrar por redes sociales en Ecuador (2026)",
     "description": "El 82% de ecuatorianos ha comprado por Instagram o Facebook, pero la mayoría de negocios no saben cerrar ventas por DM. Estas 7 tácticas locales cambian eso.",
     "keywords": "ventas-redes-sociales, instagram-ecuador, facebook-ads, social-commerce",
-    "url": "http://localhost:4000/blog/como-vender-por-redes-sociales/",
+    "url": "https://agenciamarketingecuador.com/blog/como-vender-por-redes-sociales/",
     "datePublished": "2026-02-11T09:00:00-05:00",
     "dateModified": "2026-02-11T09:00:00-05:00",
     "author": {
       "@type": "Person",
       "name": "Sebastián Rincón",
-      "url": "http://localhost:4000/author/sebastián-rincón"
+      "url": "https://agenciamarketingecuador.com/author/sebastián-rincón"
     },
     "publisher": {
       "@type": "Organization",
       "name": "Since Marketing Ecuador",
       "logo": {
         "@type": "ImageObject",
-        "url": "http://localhost:4000/img/since-logo.avif"
+        "url": "https://agenciamarketingecuador.com/img/since-logo.avif"
       }
     },
     "image": {
       "@type": "ImageObject",
-      "url": "http://localhost:4000/img/vender-redes-sociales-ecuador.jpg",
+      "url": "https://agenciamarketingecuador.com/img/vender-redes-sociales-ecuador.jpg",
       "width": 1200,
       "height": 630
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "http://localhost:4000/blog/como-vender-por-redes-sociales/"
+      "@id": "https://agenciamarketingecuador.com/blog/como-vender-por-redes-sociales/"
     },
     "articleSection": "estrategias-marketing"
   }
@@ -2230,8 +3151,8 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
 
 ]]></content:encoded>
       <pubDate>Wed, 11 Feb 2026 09:00:00 -0500</pubDate>
-      <link>http://localhost:4000/blog/como-vender-por-redes-sociales/</link>
-      <guid isPermaLink="true">http://localhost:4000/blog/como-vender-por-redes-sociales/</guid>
+      <link>https://agenciamarketingecuador.com/blog/como-vender-por-redes-sociales/</link>
+      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/como-vender-por-redes-sociales/</guid>
       <dc:creator>Sebastián Rincón</dc:creator>
       
       <category>ventas-redes-sociales</category>
@@ -2247,12 +3168,12 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
       
       
       
-      <enclosure url="http://localhost:4000/img/vender-redes-sociales-ecuador.jpg" type="image/jpeg" />
+      <enclosure url="https://agenciamarketingecuador.com/img/vender-redes-sociales-ecuador.jpg" type="image/jpeg" />
       
     </item>
     
     <item>
-      <title>Estrategias de Marketing Digital en Ecuador: 4 Tácticas que Generan Ventas Reales en 2026</title>
+      <title>Estrategias de marketing digital en Ecuador: 4 tácticas que generan ventas reales en 2026</title>
       <description>Las estrategias genéricas de YouTube no funcionan aquí. El mercado ecuatoriano tiene sus propias reglas, y estas 4 tácticas las conocen.</description>
       <content:encoded><![CDATA[<p>Ecuador no es Colombia ni Estados Unidos. <strong>Copiar tendencias globales sin adaptarlas a nuestra realidad local es la receta perfecta para quemar presupuesto.</strong></p>
 
@@ -2404,34 +3325,34 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
   {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    "headline": "Estrategias de Marketing Digital en Ecuador: 4 Tácticas que Generan Ventas Reales en 2026",
+    "headline": "Estrategias de marketing digital en Ecuador: 4 tácticas que generan ventas reales en 2026",
     "description": "Olvídate de las tendencias globales genéricas. Estas son las 4 estrategias de marketing digital adaptadas a Ecuador que están generando ventas reales en Quito, Guayaquil y Cuenca este año.",
     "keywords": "marketing-digital-ecuador, tendencias-marketing-2026, publicidad-quito, negocios-guayaquil",
-    "url": "http://localhost:4000/blog/estrategias-marketing-digital/",
+    "url": "https://agenciamarketingecuador.com/blog/estrategias-marketing-digital/",
     "datePublished": "2026-02-08T09:00:00-05:00",
     "dateModified": "2026-02-08T09:00:00-05:00",
     "author": {
       "@type": "Person",
       "name": "Sebastián Rincón",
-      "url": "http://localhost:4000/author/sebastián-rincón"
+      "url": "https://agenciamarketingecuador.com/author/sebastián-rincón"
     },
     "publisher": {
       "@type": "Organization",
       "name": "Since Marketing Ecuador",
       "logo": {
         "@type": "ImageObject",
-        "url": "http://localhost:4000/img/since-logo.avif"
+        "url": "https://agenciamarketingecuador.com/img/since-logo.avif"
       }
     },
     "image": {
       "@type": "ImageObject",
-      "url": "http://localhost:4000/img/marketing-digital-ecuador-estrategias.jpg",
+      "url": "https://agenciamarketingecuador.com/img/marketing-digital-ecuador-estrategias.jpg",
       "width": 1200,
       "height": 630
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "http://localhost:4000/blog/estrategias-marketing-digital/"
+      "@id": "https://agenciamarketingecuador.com/blog/estrategias-marketing-digital/"
     },
     "articleSection": "estrategias-marketing"
   }
@@ -2439,8 +3360,8 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
 
 ]]></content:encoded>
       <pubDate>Sun, 08 Feb 2026 09:00:00 -0500</pubDate>
-      <link>http://localhost:4000/blog/estrategias-marketing-digital/</link>
-      <guid isPermaLink="true">http://localhost:4000/blog/estrategias-marketing-digital/</guid>
+      <link>https://agenciamarketingecuador.com/blog/estrategias-marketing-digital/</link>
+      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/estrategias-marketing-digital/</guid>
       <dc:creator>Sebastián Rincón</dc:creator>
       
       <category>marketing-digital-ecuador</category>
@@ -2456,12 +3377,12 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
       
       
       
-      <enclosure url="http://localhost:4000/img/marketing-digital-ecuador-estrategias.jpg" type="image/jpeg" />
+      <enclosure url="https://agenciamarketingecuador.com/img/marketing-digital-ecuador-estrategias.jpg" type="image/jpeg" />
       
     </item>
     
     <item>
-      <title>Tus Anuncios en Ecuador No Venden: El Framework ROCO para Multiplicar tu ROI x2.5</title>
+      <title>Tus anuncios en Ecuador no venden: el Framework ROCO para multiplicar tu ROI x2.5</title>
       <description>¿Pagas anuncios y el dinero desaparece sin resultados claros? El problema no es la plataforma. Es el framework que estás usando.</description>
       <content:encoded><![CDATA[<p>En un mercado dolarizado como el de Ecuador, <strong>cada centavo de inversión publicitaria debe justificarse</strong>. Hemos visto a decenas de empresas en Quito y Guayaquil perder miles de dólares mensuales no por falta de presupuesto, sino por falta de método.</p>
 
@@ -2695,7 +3616,7 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
   <h3>Sigue aprendiendo sobre optimización:</h3>
   <ul>
     <li><a href="/blog/marketing-b2b-empresas/">Marketing B2B: por qué fallan tus campañas</a></li>
-    <li><a href="/blog/caso-exito-distribucion-industrial-b2b/">Caso de éxito: Distribuidora industrial B2B</a></li>
+    <li><a href="/blog/caso-exito-distribucion-industrial/">Caso de éxito: Distribuidora industrial B2B</a></li>
   </ul>
   <h3>Soluciones de publicidad:</h3>
   <ul>
@@ -2708,34 +3629,34 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
   {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    "headline": "Tus Anuncios en Ecuador No Venden: El Framework ROCO para Multiplicar tu ROI x2.5",
+    "headline": "Tus anuncios en Ecuador no venden: el Framework ROCO para multiplicar tu ROI x2.5",
     "description": "¿Estás quemando presupuesto en Google o Meta Ads sin resultados? Descubre el sistema exacto (Framework ROCO) que usamos para aumentar de 1.8x a 4.5x el retorno de un retail en Guayaquil en 6 semanas.",
     "keywords": "google-ads-ecuador, facebook-ads, roi-marketing, publicidad-digital-quito",
-    "url": "http://localhost:4000/blog/optimizacion-roi-campanas-ads/",
+    "url": "https://agenciamarketingecuador.com/blog/optimizacion-roi-campanas-ads/",
     "datePublished": "2026-02-05T09:00:00-05:00",
     "dateModified": "2026-02-05T09:00:00-05:00",
     "author": {
       "@type": "Person",
       "name": "Sebastián Rincón",
-      "url": "http://localhost:4000/author/sebastián-rincón"
+      "url": "https://agenciamarketingecuador.com/author/sebastián-rincón"
     },
     "publisher": {
       "@type": "Organization",
       "name": "Since Marketing Ecuador",
       "logo": {
         "@type": "ImageObject",
-        "url": "http://localhost:4000/img/since-logo.avif"
+        "url": "https://agenciamarketingecuador.com/img/since-logo.avif"
       }
     },
     "image": {
       "@type": "ImageObject",
-      "url": "http://localhost:4000/img/optimizacion-roi-ads.jpg",
+      "url": "https://agenciamarketingecuador.com/img/optimizacion-roi-ads.jpg",
       "width": 1200,
       "height": 630
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "http://localhost:4000/blog/optimizacion-roi-campanas-ads/"
+      "@id": "https://agenciamarketingecuador.com/blog/optimizacion-roi-campanas-ads/"
     },
     "articleSection": "estrategias-marketing"
   }
@@ -2743,8 +3664,8 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
 
 ]]></content:encoded>
       <pubDate>Thu, 05 Feb 2026 09:00:00 -0500</pubDate>
-      <link>http://localhost:4000/blog/optimizacion-roi-campanas-ads/</link>
-      <guid isPermaLink="true">http://localhost:4000/blog/optimizacion-roi-campanas-ads/</guid>
+      <link>https://agenciamarketingecuador.com/blog/optimizacion-roi-campanas-ads/</link>
+      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/optimizacion-roi-campanas-ads/</guid>
       <dc:creator>Sebastián Rincón</dc:creator>
       
       <category>google-ads-ecuador</category>
@@ -2760,12 +3681,12 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
       
       
       
-      <enclosure url="http://localhost:4000/img/optimizacion-roi-ads.jpg" type="image/jpeg" />
+      <enclosure url="https://agenciamarketingecuador.com/img/optimizacion-roi-ads.jpg" type="image/jpeg" />
       
     </item>
     
     <item>
-      <title>Marketing B2B en Ecuador: Por Qué el 80% de tus Campañas Fallan (y Cómo Arreglarlo)</title>
+      <title>Marketing B2B en Ecuador: por qué el 80% de tus campañas fallan (y cómo arreglarlo)</title>
       <description>Venderle a empresas ecuatorianas tiene reglas completamente distintas al B2C. El 80% lo descubre cuando ya quemó su presupuesto.</description>
       <content:encoded><![CDATA[<p>El mercado B2B en Ecuador es un “pañuelo”. En sectores como la construcción, farmacéutica o industrial, <strong>todos los gerentes se conocen entre sí</strong>.</p>
 
@@ -2876,7 +3797,7 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
 
 <p>El Marketing B2B en Ecuador no se trata de ser “viral”. Se trata de ser <strong>relevante para las 500 o 1,000 personas específicas</strong> que toman decisiones de compra en tu industria.</p>
 
-<p>Eso requiere estrategia, no presupuesto enorme. Una distribuidora industrial con la que trabajamos pasó de $4,000 a $12,000 mensuales en menos de un año aplicando exactamente este enfoque. <a href="/blog/caso-exito-distribucion-industrial-b2b/">Lee el caso completo aquí</a>.</p>
+<p>Eso requiere estrategia, no presupuesto enorme. Una distribuidora industrial con la que trabajamos pasó de $4,000 a $12,000 mensuales en menos de un año aplicando exactamente este enfoque. <a href="/blog/caso-exito-distribucion-industrial/">Lee el caso completo aquí</a>.</p>
 
 <p>¿Quieres diseñar una estrategia para llegar a esos tomadores de decisiones en Ecuador? En Since Marketing somos especialistas en B2B.</p>
 
@@ -2898,34 +3819,34 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
   {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    "headline": "Marketing B2B en Ecuador: Por Qué el 80% de tus Campañas Fallan (y Cómo Arreglarlo)",
+    "headline": "Marketing B2B en Ecuador: por qué el 80% de tus campañas fallan (y cómo arreglarlo)",
     "description": "Venderle a empresas en Ecuador no es igual que vender zapatos. Descubre las estrategias de Marketing B2B que sí generan leads calificados en el mercado ecuatoriano.",
     "keywords": "marketing-b2b, empresas-ecuador, linkedin-b2b, ventas-corporativas",
-    "url": "http://localhost:4000/blog/marketing-b2b-empresas/",
+    "url": "https://agenciamarketingecuador.com/blog/marketing-b2b-empresas/",
     "datePublished": "2026-02-02T09:00:00-05:00",
     "dateModified": "2026-02-02T09:00:00-05:00",
     "author": {
       "@type": "Person",
       "name": "Sebastián Rincón",
-      "url": "http://localhost:4000/author/sebastián-rincón"
+      "url": "https://agenciamarketingecuador.com/author/sebastián-rincón"
     },
     "publisher": {
       "@type": "Organization",
       "name": "Since Marketing Ecuador",
       "logo": {
         "@type": "ImageObject",
-        "url": "http://localhost:4000/img/since-logo.avif"
+        "url": "https://agenciamarketingecuador.com/img/since-logo.avif"
       }
     },
     "image": {
       "@type": "ImageObject",
-      "url": "http://localhost:4000/img/marketing-b2b-ecuador.jpg",
+      "url": "https://agenciamarketingecuador.com/img/marketing-b2b-ecuador.jpg",
       "width": 1200,
       "height": 630
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "http://localhost:4000/blog/marketing-b2b-empresas/"
+      "@id": "https://agenciamarketingecuador.com/blog/marketing-b2b-empresas/"
     },
     "articleSection": "estrategias-marketing"
   }
@@ -2933,8 +3854,8 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
 
 ]]></content:encoded>
       <pubDate>Mon, 02 Feb 2026 09:00:00 -0500</pubDate>
-      <link>http://localhost:4000/blog/marketing-b2b-empresas/</link>
-      <guid isPermaLink="true">http://localhost:4000/blog/marketing-b2b-empresas/</guid>
+      <link>https://agenciamarketingecuador.com/blog/marketing-b2b-empresas/</link>
+      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/marketing-b2b-empresas/</guid>
       <dc:creator>Sebastián Rincón</dc:creator>
       
       <category>marketing-b2b</category>
@@ -2950,14 +3871,13 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
       
       
       
-      <enclosure url="http://localhost:4000/img/marketing-b2b-ecuador.jpg" type="image/jpeg" />
+      <enclosure url="https://agenciamarketingecuador.com/img/marketing-b2b-ecuador.jpg" type="image/jpeg" />
       
     </item>
     
     <item>
       <title>Agencia de Marketing Digital en Guayaquil: guía completa para empresas [2025]</title>
       <description>&lt;p&gt;Elegir una agencia de marketing digital en Guayaquil no debería ser como tirar dardos con los ojos vendados. Sin embargo, muchas empresas ecuatorianas lo hacen exactamente así: contratan basándose en promesas infladas, precios irrealmente bajos o portfolios llenos de mockups que nunca se implementaron.&lt;/p&gt;
-
 </description>
       <content:encoded><![CDATA[<p>Elegir una agencia de marketing digital en Guayaquil no debería ser como tirar dardos con los ojos vendados. Sin embargo, muchas empresas ecuatorianas lo hacen exactamente así: contratan basándose en promesas infladas, precios irrealmente bajos o portfolios llenos de mockups que nunca se implementaron.</p>
 
@@ -3262,7 +4182,7 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
 
 <p><strong>Razón #1: Expertise específico en estrategias que funcionan regional</strong></p>
 
-<p>Hemos ejecutado <a href="/blog/marketing-b2b-estrategias-leads-cualificados/" title="Estrategias de marketing B2B que generan leads">estrategias B2B</a> en Colombia, Venezuela y Ecuador. Sabemos qué tácticas son universales y cuáles necesitan adaptación local. Esa experiencia multi-país es valiosa.</p>
+<p>Hemos ejecutado <a href="/blog/marketing-b2b-empresas/" title="Estrategias de marketing B2B que generan leads">estrategias B2B</a> en Colombia, Venezuela y Ecuador. Sabemos qué tácticas son universales y cuáles necesitan adaptación local. Esa experiencia multi-país es valiosa.</p>
 
 <p><strong>Razón #2: Casos verificables de industrias similares</strong></p>
 
@@ -3290,8 +4210,8 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
 <p>Si necesitas apoyo con marketing digital que genere resultados medibles (no solo likes), revisa nuestros <a href="/casos-exito/" title="Casos de éxito verificables en Ecuador, Colombia y Venezuela">casos de éxito en Ecuador</a> y nuestro <a href="/servicios/creacion-paginas-web/" title="Servicio de creación de páginas web optimizadas">servicio de diseño web</a> orientado a conversión, no a solo verse bonito.</p>
 ]]></content:encoded>
       <pubDate>Wed, 08 Oct 2025 09:00:00 -0500</pubDate>
-      <link>http://localhost:4000/blog/agencia-marketing-digital-guayaquil-ecuador/</link>
-      <guid isPermaLink="true">http://localhost:4000/blog/agencia-marketing-digital-guayaquil-ecuador/</guid>
+      <link>https://agenciamarketingecuador.com/blog/agencia-marketing-digital-guayaquil-ecuador/</link>
+      <guid isPermaLink="true">https://agenciamarketingecuador.com/blog/agencia-marketing-digital-guayaquil-ecuador/</guid>
       <dc:creator>Sebastián Rincón</dc:creator>
       
       <category>marketing-digital-guayaquil</category>
@@ -3305,7 +4225,7 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
       
       
       
-      <enclosure url="http://localhost:4000/img/agencia-marketing-digital-guayaquil-ecuador.jpg" type="image/jpeg" />
+      <enclosure url="https://agenciamarketingecuador.com/img/agencia-marketing-digital-guayaquil-ecuador.jpg" type="image/jpeg" />
       
     </item>
     
