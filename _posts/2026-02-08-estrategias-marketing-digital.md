@@ -39,7 +39,7 @@ Ecuador no es Colombia ni Estados Unidos. **Copiar tendencias globales sin adapt
 > - SEO Local y TikTok son los canales de descubrimiento más subestimados.
 > - La publicidad debe parecer ecuatoriana (fotos reales), no de stock gringo.
 
-En 2026, el consumidor ecuatoriano ha madurado. Ya no se impresiona con seguidores ni likes; busca confianza, inmediatez y facilidad de pago. Tras analizar data de más de 50 campañas activas en Quito y Guayaquil, identificamos las estrategias que **sí mueven la aguja de ventas** en nuestro país.
+En 2026, el consumidor ecuatoriano ha madurado. Ya no se impresiona con seguidores ni likes; busca confianza, inmediatez y facilidad de pago. Tras analizar data de más de 50 campañas activas en [Quito](/marketing-digital-quito/) y [Guayaquil](/marketing-digital-guayaquil/), identificamos las estrategias que **sí mueven la aguja de ventas** en nuestro país.
 
 ## Por qué fallan las estrategias copiadas de afuera
 
@@ -115,6 +115,7 @@ Si quieres que revisemos tu estrategia digital y te digamos honestamente qué es
   <ul>
     <li><a href="/blog/como-vender-por-redes-sociales/">Cómo vender por redes sociales en Ecuador</a></li>
     <li><a href="/blog/posicionamiento-seo-para-negocios/">Guía de posicionamiento SEO local</a></li>
+    <li><a href="/precios-redes-sociales-ecuador/">Precios de marketing digital en Ecuador 2026</a></li>
   </ul>
   <h3>Implementa con expertos:</h3>
   <ul>

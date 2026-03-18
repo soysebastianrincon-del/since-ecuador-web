@@ -6,6 +6,9 @@
   {% if page.url == '/testimonios-de-clientes/' %}
   {% include css/testimonios.css %}
   {% endif %}
+  {% if page.url == '/contacto/' %}
+  {% include css/contacto.css %}
+  {% endif %}
 </style>
 {% if page.url == '/' %}
 <link rel="preload" href="{{ 'css/styles-home.css' | relative_url }}" as="style" onload="this.onload=null;this.rel='stylesheet'">

@@ -29,7 +29,7 @@ Tres problemas aparecen de forma consistente en restaurantes ecuatorianos que bu
 Las plataformas de delivery no son un canal de marketing, son un canal de distribución costoso. Úsalas como escaparate, pero el objetivo es que el cliente te encuentre a ti directamente la próxima vez.
 
 **2. Instagram activo con 0 reservas.**
-Muchos restaurantes en Quito, Guayaquil, Cuenca y Manta tienen un Instagram bien manejado visualmente pero sin estrategia de conversión. Buenas fotos no son suficientes. Necesitas un camino claro del post a la mesa o al pedido directo por WhatsApp.
+Muchos restaurantes en [Quito](/marketing-digital-quito/), [Guayaquil](/marketing-digital-guayaquil/), Cuenca y Manta tienen un Instagram bien manejado visualmente pero sin estrategia de conversión. Buenas fotos no son suficientes. Necesitas un camino claro del post a la mesa o al pedido directo por WhatsApp.
 
 **3. Lleno el fin de semana, vacío de lunes a jueves.**
 La demanda natural del restaurante tiene un pico el fin de semana. El marketing digital bien ejecutado puede nivelar esa curva atrayendo al segmento de negocios, al turista entre semana y al cliente que busca experiencias, no solo comida.

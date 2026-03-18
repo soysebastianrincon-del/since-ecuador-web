@@ -17,7 +17,7 @@ related_services: [campanas-ads-y-embudos-de-venta, posicionamiento-web-seo]
 related_categories: [estrategias-marketing]
 ---
 
-En un mercado dolarizado como el de Ecuador, **cada centavo de inversión publicitaria debe justificarse**. Hemos visto a decenas de empresas en Quito y Guayaquil perder miles de dólares mensuales no por falta de presupuesto, sino por falta de método.
+En un mercado dolarizado como el de Ecuador, **cada centavo de inversión publicitaria debe justificarse**. Hemos visto a decenas de empresas en [Quito](/marketing-digital-quito/) y [Guayaquil](/marketing-digital-guayaquil/) perder miles de dólares mensuales no por falta de presupuesto, sino por falta de método.
 
 ## En este artículo
 

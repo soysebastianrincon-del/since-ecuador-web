@@ -32,7 +32,7 @@ La mayoría de empresas B2B en Ecuador siguen prospectando como en 1990: compran
 > - Un sistema inbound atrae al cliente con contenido técnico + ads segmentados.
 > - Usa el marco BANT (Budget, Authority, Need, Timing) para filtrar leads reales.
 
-Ese método es **caro, lento, desmoraliza al equipo comercial** y —lo más importante— **ya no funciona**. El Gerente de Compras en Quito o Guayaquil no atiende llamadas de números desconocidos. Filtra todo como spam.
+Ese método es **caro, lento, desmoraliza al equipo comercial** y —lo más importante— **ya no funciona**. El Gerente de Compras en [Quito](/marketing-digital-quito/) o [Guayaquil](/marketing-digital-guayaquil/) no atiende llamadas de números desconocidos. Filtra todo como spam.
 
 Hoy te explico cómo construir un **Sistema de Generación de Demanda Moderno**: uno que hace que los clientes calificados te busquen a ti, y no al revés.
 

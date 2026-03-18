@@ -6,5 +6,6 @@ layout: compress
 {% include css/buttons.css %}
 {% include css/pages.css %}
 {% include css/slider.css %}
+{% include css/contacto.css %}
 {% include css/queries.css %}
 {% include css/footer.css %}

@@ -120,6 +120,7 @@ El cambio principal fue pasar de "postear bonito" a **diseñar el camino complet
   <ul>
     <li><a href="/blog/manejo-profesional-redes-sociales/">Manejo profesional de redes: qué exigir a tu agencia</a></li>
     <li><a href="/blog/estrategia-ventas-whatsapp/">Estrategia de ventas por WhatsApp (el siguiente paso)</a></li>
+    <li><a href="/precios-redes-sociales-ecuador/">Cuánto cuesta el manejo de redes sociales en Ecuador</a></li>
   </ul>
   <h3>Servicios relacionados:</h3>
   <ul>

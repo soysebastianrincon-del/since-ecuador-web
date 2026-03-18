@@ -37,7 +37,7 @@ Elegir una agencia de marketing digital en Ecuador es como buscar mecánico: tod
 > - Existen 3 tipos: Boutique (expertos), Masivas (baratas y riesgosas), Consultores (estrategia sin ejecución).
 > - Exige ver casos de éxito locales y retener el control de tus cuentas publicitarias.
 
-En Quito y Guayaquil hay una explosión de "Agencias 360" que en realidad son dos personas en un coworking aprendiendo con tu dinero y tu marca. Después de 7 años en la industria, he visto lo bueno, lo malo y lo feo del ecosistema de agencias ecuatorianas.
+En [Quito](/marketing-digital-quito/) y [Guayaquil](/marketing-digital-guayaquil/) hay una explosión de "Agencias 360" que en realidad son dos personas en un coworking aprendiendo con tu dinero y tu marca. Después de 7 años en la industria, he visto lo bueno, lo malo y lo feo del ecosistema de agencias ecuatorianas.
 
 Aquí tienes la guía sin filtros para **no equivocarte y no perder ni tiempo ni dinero**.
 

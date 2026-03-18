@@ -38,7 +38,7 @@ En Ecuador, todavía existe la creencia de que el "manejo de redes sociales" es 
 > - Una agencia estratégica cobra más porque asume responsabilidad sobre ventas, no likes.
 > - Si no hay pauta publicitaria, el alcance orgánico es < 1% (tu dinero se pierde).
 
-Si eres dueño de negocio en Quito, Guayaquil o Cuenca, probablemente has contratado a un Community Manager barato ($200-$300/mes) que promete el cielo y la tierra, pero a los tres meses **solo te ha traído likes de su mamá y cero ventas**.
+Si eres dueño de negocio en [Quito](/marketing-digital-quito/), [Guayaquil](/marketing-digital-guayaquil/) o Cuenca, probablemente has contratado a un Community Manager barato ($200-$300/mes) que promete el cielo y la tierra, pero a los tres meses **solo te ha traído likes de su mamá y cero ventas**.
 
 Esta es la guía honesta sobre cómo debe funcionar el manejo de redes sociales en 2026 si quieres que sea **rentable, no solo bonito**.
 
@@ -103,8 +103,9 @@ Si estás listo para dejar de jugar a los likes y empezar a facturar, [agenda un
 <div class="related-links">
   <h3>Complementa tu estrategia:</h3>
   <ul>
-    <li><a href="/blog/como-vender-por-redes-sociales/">7 Tácticas para cerrar ventas por redes</a></li>
+    <li><a href="/blog/como-vender-por-redes-sociales/">7 tácticas para cerrar ventas por redes</a></li>
     <li><a href="/blog/tipos-influencers-para-tu-marca/">¿Vale la pena contratar influencers?</a></li>
+    <li><a href="/precios-redes-sociales-ecuador/">Precios reales de manejo de redes sociales en Ecuador</a></li>
   </ul>
   <h3>Servicios recomendados:</h3>
   <ul>
