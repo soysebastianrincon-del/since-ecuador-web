@@ -5,7 +5,7 @@ description: "Estrategias de marketing digital para restaurantes en Ecuador que 
 h1: "Marketing digital para restaurantes en Ecuador: cómo llenar mesas sin depender de apps de delivery"
 category: estrategias-marketing
 author: "Sebastián Rincón"
-date: 2026-03-25 10:00:00 -0500
+date: 2026-03-24 10:00:00 -0500
 hero: /img/marketing-digital-restaurantes-ecuador.avif
 jpg: /img/marketing-digital-restaurantes-ecuador.jpg
 alt: "Marketing digital para restaurantes y gastronomía en Ecuador"

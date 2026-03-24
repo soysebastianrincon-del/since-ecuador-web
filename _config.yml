@@ -83,6 +83,7 @@ exclude:
   - gulpfile.js
   - "**/nul"
   - "./nul"
+  - plans
 
 # Mantener archivos
 keep_files:
@@ -103,6 +104,7 @@ sitemap:
     - "/404.html"
     - "/css/**/*"
     - "/js/**/*"
+    - "/gracias/"
   include_posts:
     - "/blog/"
   change_frequency_name: "change_frequency"
