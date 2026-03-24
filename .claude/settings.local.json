@@ -10,7 +10,8 @@
       "Bash(wc:*)",
       "Bash(xargs:*)",
       "Bash(python3:*)",
-      "Bash(git -C \"d:/github/since-ecuador\" diff blog/index.html)"
+      "Bash(git -C \"d:/github/since-ecuador\" diff blog/index.html)",
+      "mcp__claude_ai_Canva__generate-design"
     ]
   }
 }
