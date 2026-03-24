@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "SEO en Ecuador: la mina de oro que tu competencia todavía no descubrió"
+seo_title: "SEO en Ecuador: la ventaja que tu competencia todavía no usa"
 description: "Posicionar en Google Ecuador es 5 veces más fácil que en Colombia o España. Aprende las estrategias de SEO Local que te pondrán en el #1 en Quito, Guayaquil y Cuenca antes de que tu competencia despierte."
 h1: "SEO en Ecuador: el posicionamiento web que tu competencia todavía no aprovecha"
 excerpt: "Posicionar en Google Ecuador es 5 veces más fácil que en Colombia o España. El problema es que casi nadie lo sabe todavía."

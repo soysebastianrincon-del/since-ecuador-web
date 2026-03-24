@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Deja de llamar en frío: el sistema de prospectos B2B que atrae gerentes de compras en Ecuador"
+seo_title: "Sistema de prospectos B2B en Ecuador sin llamadas en frío"
 description: "Las llamadas en frío están muertas. Aprende a construir un sistema 'inbound' moderno que atrae prospectos B2B calificados en Ecuador sin perseguir a nadie."
 h1: "Sistema de generación de prospectos B2B en Ecuador que atrae gerentes de compras"
 excerpt: "Las llamadas en frío tienen una tasa de éxito del 2%. Este sistema de prospección inbound tiene una del 34%. Los números no mienten."

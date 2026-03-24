@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Marketing industrial en Ecuador: la guía para vender maquinaria y servicios técnicos en 2026"
+seo_title: "Marketing industrial en Ecuador: guía para vender maquinaria 2026"
 description: "Tu producto industrial es técnicamente superior, pero nadie te encuentra. Descubre las estrategias de marketing B2B industrial que generan leads calificados en Ecuador sin depender de ferias."
 h1: "Marketing industrial en Ecuador: cómo vender maquinaria y servicios técnicos en 2026"
 excerpt: "Tu producto industrial es técnicamente superior. El problema es que el Gerente de Compras ni sabe que existes. Esto lo cambia."

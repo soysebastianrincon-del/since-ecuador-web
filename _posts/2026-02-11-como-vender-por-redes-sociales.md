@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "10,000 seguidores y cero ventas: cómo cerrar por redes sociales en Ecuador (2026)"
+seo_title: "Cómo vender por redes sociales en Ecuador: del seguidor a la venta"
 description: "El 82% de ecuatorianos ha comprado por Instagram o Facebook, pero la mayoría de negocios no saben cerrar ventas por DM. Estas 7 tácticas locales cambian eso."
 h1: "Cómo vender por redes sociales en Ecuador: del like a la transferencia"
 excerpt: "10.000 seguidores y cero ventas es el cuento más repetido en Ecuador. Esto es exactamente lo que lo cambia."
