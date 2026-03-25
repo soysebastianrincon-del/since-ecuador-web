@@ -11,7 +11,11 @@
       "Bash(xargs:*)",
       "Bash(python3:*)",
       "Bash(git -C \"d:/github/since-ecuador\" diff blog/index.html)",
-      "mcp__claude_ai_Canva__generate-design"
+      "mcp__claude_ai_Canva__generate-design",
+      "mcp__claude_ai_Canva__create-design-from-candidate",
+      "mcp__claude_ai_Canva__start-editing-transaction",
+      "mcp__claude_ai_Canva__cancel-editing-transaction",
+      "mcp__claude_ai_Canva__export-design"
     ]
   }
 }
