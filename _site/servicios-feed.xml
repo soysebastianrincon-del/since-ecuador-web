@@ -6,6 +6,7 @@
     <link>http://localhost:4000/servicios/</link>
     <atom:link href="http://localhost:4000/servicios-feed.xml" rel="self" type="application/rss+xml" />
     <language>es</language>
+<<<<<<< Updated upstream
     <lastBuildDate>Wed, 18 Mar 2026 10:19:52 -0500</lastBuildDate>
     
     
@@ -13,6 +14,15 @@
       <title>Manejo de Redes Sociales en Ecuador | Planes desde $550 | Since</title>
       <description>Gestión profesional de redes sociales en Ecuador. Planes con precios claros, estrategia real y resultados medibles desde el primer mes.</description>
       <pubDate>Wed, 18 Mar 2026 10:19:52 -0500</pubDate>
+=======
+    <lastBuildDate>Sat, 21 Feb 2026 08:51:09 -0500</lastBuildDate>
+    
+    
+    <item>
+      <title>Agencia de Redes Sociales en Ecuador | Manejo Profesional | Since</title>
+      <description>Agencia especializada en manejo de redes sociales en Ecuador. Paquetes y planes con precios transparentes desde $150 USD con resultados medibles.</description>
+      <pubDate>Sat, 21 Feb 2026 08:51:09 -0500</pubDate>
+>>>>>>> Stashed changes
       <link>http://localhost:4000/servicios/administracion-redes-sociales/</link>
       <guid isPermaLink="true">http://localhost:4000/servicios/administracion-redes-sociales/</guid>
       <dc:creator>Since Marketing Ecuador</dc:creator>
@@ -27,7 +37,11 @@
     <item>
       <title>Brandbook y Manual de Marca Profesional Ecuador | Since</title>
       <description>Tu marca no es solo un logo bonito. Es la promesa que haces cada vez que alguien ve tu nombre.</description>
+<<<<<<< Updated upstream
       <pubDate>Wed, 18 Mar 2026 10:19:52 -0500</pubDate>
+=======
+      <pubDate>Sat, 21 Feb 2026 08:51:09 -0500</pubDate>
+>>>>>>> Stashed changes
       <link>http://localhost:4000/servicios/branding/</link>
       <guid isPermaLink="true">http://localhost:4000/servicios/branding/</guid>
       <dc:creator>Since Marketing Ecuador</dc:creator>
@@ -42,7 +56,11 @@
     <item>
       <title>Google Ads y Meta Ads en Ecuador que generan ventas reales | Since</title>
       <description>Estrategias publicitarias con supervisión directa de nuestro CEO y total transparencia en cada dólar invertido.</description>
+<<<<<<< Updated upstream
       <pubDate>Wed, 18 Mar 2026 10:19:52 -0500</pubDate>
+=======
+      <pubDate>Sat, 21 Feb 2026 08:51:09 -0500</pubDate>
+>>>>>>> Stashed changes
       <link>http://localhost:4000/servicios/campanas-ads-y-embudos-de-venta/</link>
       <guid isPermaLink="true">http://localhost:4000/servicios/campanas-ads-y-embudos-de-venta/</guid>
       <dc:creator>Since Marketing Ecuador</dc:creator>
@@ -57,7 +75,11 @@
     <item>
       <title>Producción Audiovisual en Ecuador | Video y Fotografía | Since</title>
       <description>Especialistas en creación de contenido audiovisual para empresas en Ecuador. Video, fotografía y producción de contenido para redes sociales.</description>
+<<<<<<< Updated upstream
       <pubDate>Wed, 18 Mar 2026 10:19:52 -0500</pubDate>
+=======
+      <pubDate>Sat, 21 Feb 2026 08:51:09 -0500</pubDate>
+>>>>>>> Stashed changes
       <link>http://localhost:4000/servicios/creacion-audiovisual/</link>
       <guid isPermaLink="true">http://localhost:4000/servicios/creacion-audiovisual/</guid>
       <dc:creator>Since Marketing Ecuador</dc:creator>
@@ -72,7 +94,11 @@
     <item>
       <title>Diseño de Páginas Web en Ecuador | Desde $250 USD | Since Marketing</title>
       <description>Desde landing pages hasta plataformas de alto rendimiento. Selecciona el paquete que impulse tu crecimiento.</description>
+<<<<<<< Updated upstream
       <pubDate>Wed, 18 Mar 2026 10:19:52 -0500</pubDate>
+=======
+      <pubDate>Sat, 21 Feb 2026 08:51:09 -0500</pubDate>
+>>>>>>> Stashed changes
       <link>http://localhost:4000/servicios/creacion-paginas-web/</link>
       <guid isPermaLink="true">http://localhost:4000/servicios/creacion-paginas-web/</guid>
       <dc:creator>Since Marketing Ecuador</dc:creator>
@@ -102,7 +128,11 @@
     <item>
       <title>Agencia SEO en Ecuador: posicionamiento orgánico que genera ventas</title>
       <description>Estrategias de posicionamiento orgánico SEO que transforman tu web en una máquina de generación de leads constantes en Ecuador.</description>
+<<<<<<< Updated upstream
       <pubDate>Wed, 18 Mar 2026 10:19:52 -0500</pubDate>
+=======
+      <pubDate>Sat, 21 Feb 2026 08:51:09 -0500</pubDate>
+>>>>>>> Stashed changes
       <link>http://localhost:4000/servicios/posicionamiento-web-seo/</link>
       <guid isPermaLink="true">http://localhost:4000/servicios/posicionamiento-web-seo/</guid>
       <dc:creator>Since Marketing Ecuador</dc:creator>
