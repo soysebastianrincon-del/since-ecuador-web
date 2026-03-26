@@ -6,15 +6,9 @@
     <link>http://localhost:4000</link>
     <atom:link href="http://localhost:4000/feed.xml" rel="self" type="application/rss+xml" />
     <language>es</language>
-<<<<<<< Updated upstream
-    <lastBuildDate>Wed, 18 Mar 2026 10:19:52 -0500</lastBuildDate>
-    <pubDate>Wed, 18 Mar 2026 10:19:52 -0500</pubDate>
+    <lastBuildDate>Thu, 26 Mar 2026 10:49:51 -0500</lastBuildDate>
+    <pubDate>Thu, 26 Mar 2026 10:49:51 -0500</pubDate>
     <generator>Jekyll v4.3.4</generator>
-=======
-    <lastBuildDate>Sat, 21 Feb 2026 08:51:09 -0500</lastBuildDate>
-    <pubDate>Sat, 21 Feb 2026 08:51:09 -0500</pubDate>
-    <generator>Jekyll v3.10.0</generator>
->>>>>>> Stashed changes
     <copyright>Copyright © 2026 Since Marketing Ecuador</copyright>
     <managingEditor>contacto@agenciasinceecuador.com (Since Marketing Ecuador)</managingEditor>
     <webMaster>contacto@agenciasinceecuador.com (Since Marketing Ecuador)</webMaster>
@@ -24,6 +18,508 @@
       <link>http://localhost:4000</link>
     </image>
     
+    
+    <item>
+      <title>Marketing digital para restaurantes en Ecuador: guía 2026</title>
+      <description>&lt;p&gt;Rappi, iFood y PedidosYa cobran entre el 25% y el 35% de cada pedido. Si tu restaurante factura $8.000 al mes en delivery, estás pagando entre $2.000 y $2.800 a una app que no conoce tu producto, no cuida tu marca y puede quitarte visibilidad mañana si otro restaurante paga más.&lt;/p&gt;
+</description>
+      <content:encoded><![CDATA[<p>Rappi, iFood y PedidosYa cobran entre el 25% y el 35% de cada pedido. Si tu restaurante factura $8.000 al mes en delivery, estás pagando entre $2.000 y $2.800 a una app que no conoce tu producto, no cuida tu marca y puede quitarte visibilidad mañana si otro restaurante paga más.</p>
+
+<p>El problema no es el delivery. El problema es cuando el delivery es tu única estrategia de marketing.</p>
+
+<p>Esta guía te muestra qué hace el marketing digital para restaurantes en Ecuador que sí convierte: llenar mesas entre semana, generar pedidos directos y construir una audiencia que te pertenece.</p>
+
+<h2 id="el-diagnóstico-real-del-restaurantero-ecuatoriano-en-2026">El diagnóstico real del restaurantero ecuatoriano en 2026</h2>
+
+<p>Tres problemas aparecen de forma consistente en restaurantes ecuatorianos que buscan crecer digitalmente:</p>
+
+<p><strong>1. Dependencia total de apps de delivery con comisión del 25–35%.</strong>
+Las plataformas de delivery no son un canal de marketing, son un canal de distribución costoso. Úsalas como escaparate, pero el objetivo es que el cliente te encuentre a ti directamente la próxima vez.</p>
+
+<p><strong>2. Instagram activo con 0 reservas.</strong>
+Muchos restaurantes en <a href="/marketing-digital-quito/">Quito</a>, <a href="/marketing-digital-guayaquil/">Guayaquil</a>, Cuenca y Manta tienen un Instagram bien manejado visualmente pero sin estrategia de conversión. Buenas fotos no son suficientes. Necesitas un camino claro del post a la mesa o al pedido directo por WhatsApp.</p>
+
+<p><strong>3. Lleno el fin de semana, vacío de lunes a jueves.</strong>
+La demanda natural del restaurante tiene un pico el fin de semana. El marketing digital bien ejecutado puede nivelar esa curva atrayendo al segmento de negocios, al turista entre semana y al cliente que busca experiencias, no solo comida.</p>
+
+<h2 id="qué-canales-digitales-funcionan-para-restaurantes-en-ecuador">Qué canales digitales funcionan para restaurantes en Ecuador</h2>
+
+<h3 id="instagram-el-canal-principal-del-sector-gastronómico">Instagram: el canal principal del sector gastronómico</h3>
+
+<p>Instagram es el canal con mayor ROI para restaurantes en Ecuador porque la decisión de a dónde ir a comer es visual antes que racional. El 70% de los ecuatorianos que van a un restaurante nuevo lo descubrieron antes en redes sociales.</p>
+
+<p>Pero hay dos tipos de restaurantes en Instagram: los que publican fotos y los que tienen una estrategia. La diferencia está en:</p>
+
+<ul>
+  <li><strong>Frecuencia consistente:</strong> no 5 posts en una semana y desaparecer 3 semanas. Mínimo 4 publicaciones semanales.</li>
+  <li><strong>Contenido que activa el antojo:</strong> planos cenitales de platos, proceso de preparación, ambiente en hora pico, historias detrás del chef. Lo que NO funciona: logos animados y texto promocional.</li>
+  <li><strong>CTA específico en cada publicación:</strong> “Reserva tu mesa por WhatsApp” con el link directo. Sin fricción.</li>
+  <li><strong>Historias diarias:</strong> el algoritmo de Instagram premia la consistencia en Stories. Usarlas para mostrar el especial del día, el ambiente en tiempo real y responder preguntas frecuentes.</li>
+</ul>
+
+<h3 id="google-my-business-el-canal-más-subestimado">Google My Business: el canal más subestimado</h3>
+
+<p>Cuando alguien busca “restaurante de comida ecuatoriana en Cuenca” o “mejores cafeterías en Quito”, lo que aparece primero no es Instagram: es Google Maps. Un perfil de Google My Business bien optimizado con fotos actualizadas, horarios correctos, respuestas a reseñas y menú visible convierte más que cualquier anuncio pagado para búsquedas locales.</p>
+
+<p>Lo básico que muchos restaurantes no tienen:</p>
+<ul>
+  <li>Fotos de alta calidad actualizadas en los últimos 3 meses</li>
+  <li>Menú cargado en la plataforma</li>
+  <li>Respuestas a todas las reseñas (positivas y negativas)</li>
+  <li>Horarios especiales para feriados y temporadas</li>
+  <li>Categorías correctas (el algoritmo de Google los usa para mostrar el negocio)</li>
+</ul>
+
+<h3 id="facebook-ads-y-meta-ads-para-llenar-mesas-entre-semana">Facebook Ads y Meta Ads: para llenar mesas entre semana</h3>
+
+<p>La publicidad pagada en Meta tiene una segmentación que pocas industrias aprovechan tan bien como la gastronómica: puedes llegar a personas que se encuentran físicamente a menos de 3 km de tu restaurante, que tienen interés en gastronomía y que han visitado páginas similares.</p>
+
+<p>Una campaña de $150/mes bien configurada puede generar 30–50 reservas adicionales por mes en un restaurante de tamaño medio en Quito o Guayaquil. El ROAS de esta inversión, si el ticket promedio es $25, justifica la campaña en la primera semana.</p>
+
+<p>Lo que funciona en Meta Ads para restaurantes ecuatorianos:</p>
+<ul>
+  <li><strong>Campañas de especiales del día o semana:</strong> “Almuerzo ejecutivo completo $8.50 — reserva antes de las 11” con segmentación de radio de 5 km</li>
+  <li><strong>Retargeting a visitas del perfil de Instagram:</strong> quien visitó tu perfil y no reservó puede ser impactado con una oferta o recordatorio</li>
+  <li><strong>Campañas de eventos:</strong> cenas especiales, lanzamiento de menú, noches de jazz. El evento da urgencia que la publicidad genérica no tiene.</li>
+</ul>
+
+<h3 id="whatsapp-business-el-canal-de-conversión-directa">WhatsApp Business: el canal de conversión directa</h3>
+
+<p>En Ecuador, WhatsApp es el canal de cierre de ventas más efectivo para restaurantes. Una vez que el cliente llega al perfil de Instagram o a la web, el camino directo es una DM o un mensaje de WhatsApp.</p>
+
+<p>Configurar WhatsApp Business correctamente:</p>
+<ul>
+  <li>Catálogo de menú actualizado</li>
+  <li>Respuesta automática fuera de horario: “Recibimos tu mensaje. Nuestro horario de atención es X. Te respondemos en cuanto abramos.”</li>
+  <li>Listas de difusión para clientes frecuentes (con su permiso): especiales del fin de semana, eventos, menú nuevo.</li>
+</ul>
+
+<h3 id="tiktok-el-canal-emergente-de-la-gastronomía-ecuatoriana">TikTok: el canal emergente de la gastronomía ecuatoriana</h3>
+
+<p>TikTok está generando tráfico real a restaurantes en ciudades ecuatorianas donde el perfil de edad de los consumidores es más joven (Quito, Guayaquil, Cuenca). El formato de video corto es el más natural para mostrar preparación de platos, ambiente del local y la personalidad del chef.</p>
+
+<p>La barrera de entrada es baja: no necesitas producción profesional. Un video vertical de 30 segundos mostrando el proceso de preparación de un plato icónico puede generar miles de vistas y decenas de reservas sin invertir en pauta.</p>
+
+<h2 id="estrategia-de-contenido-para-restaurantes-qué-publicar-y-cuándo">Estrategia de contenido para restaurantes: qué publicar y cuándo</h2>
+
+<p>Una pauta de contenido realista para un restaurante que publica 4 veces por semana en Instagram:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Tipo de contenido</th>
+      <th>Frecuencia</th>
+      <th>Objetivo</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Foto del plato estrella</td>
+      <td>2x semana</td>
+      <td>Activar el antojo y el deseo</td>
+    </tr>
+    <tr>
+      <td>Video del proceso de cocina</td>
+      <td>1x semana</td>
+      <td>Diferenciación y engagement</td>
+    </tr>
+    <tr>
+      <td>Testimonio de cliente o reseña</td>
+      <td>1x semana</td>
+      <td>Prueba social y confianza</td>
+    </tr>
+    <tr>
+      <td>Historia detrás del local o el chef</td>
+      <td>1x mes</td>
+      <td>Conexión emocional con la marca</td>
+    </tr>
+    <tr>
+      <td>Especial del día o evento</td>
+      <td>Cuando aplique</td>
+      <td>Conversión directa a reserva</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="cómo-reducir-la-dependencia-de-apps-de-delivery">Cómo reducir la dependencia de apps de delivery</h2>
+
+<p>Las apps de delivery tienen su lugar: te dan visibilidad a clientes nuevos que no te conocen. El problema es cuando ese cliente hace su segundo pedido también por la app en lugar de hacerlo directamente contigo.</p>
+
+<p>La estrategia para capturar ese segundo pedido:</p>
+
+<ol>
+  <li>
+    <p><strong>Incluye una tarjeta o sticker en cada pedido de delivery</strong> con el número de WhatsApp directo y una frase como: “La próxima vez, pide directo y ahorra el tiempo de espera. Mismo precio, menos intermediarios.”</p>
+  </li>
+  <li>
+    <p><strong>Ofrece un beneficio para pedidos directos:</strong> no un descuento (nunca ofrezcas descuentos como política permanente), sino un diferencial real. Puede ser la entrega más rápida, un producto de cortesía en pedidos superiores a $25 o acceso a platos que no están en las apps.</p>
+  </li>
+  <li>
+    <p><strong>Crea una lista de WhatsApp Business para clientes frecuentes:</strong> quien ya pidió una vez y quedó satisfecho es el cliente más fácil de retener. Una notificación semanal del menú del fin de semana o el especial del miércoles tiene tasas de apertura superiores al 60%.</p>
+  </li>
+</ol>
+
+<h2 id="resultados-reales-qué-se-puede-esperar-en-90-días">Resultados reales: qué se puede esperar en 90 días</h2>
+
+<p>Con una estrategia digital bien ejecutada para un restaurante de tamaño medio en Ecuador (ticket promedio $15–$30, capacidad de 40–60 personas), estos son rangos reales:</p>
+
+<ul>
+  <li><strong>Instagram:</strong> de 800 a 3.000–5.000 seguidores en 90 días con contenido constante y estratégico</li>
+  <li><strong>Google Maps:</strong> aparecer en el top 3 de resultados locales para la categoría en 60–90 días (si el perfil estaba abandonado)</li>
+  <li><strong>Meta Ads con $150/mes:</strong> 25–60 reservas adicionales mensuales dependiendo del ticket y la segmentación</li>
+  <li><strong>Pedidos directos por WhatsApp:</strong> 15–30% de los clientes del delivery migran a pedido directo en el primer mes si la captura está bien implementada</li>
+</ul>
+
+<hr />
+
+<p>Si tienes un hotel o alojamiento turístico en Ecuador además del restaurante, lee: <a href="/marketing-digital-hoteles-ecuador/">Marketing digital para hoteles en Ecuador que llena habitaciones</a>.</p>
+
+<p>¿Quieres una estrategia de redes sociales específica para tu restaurante? Lee también: <a href="/blog/redes-sociales-hoteles-ecuador/">Redes sociales para hoteles y turismo en Ecuador</a>.</p>
+
+<p>Y si estás evaluando cuánto invertir en total, el artículo de <a href="/blog/manejo-profesional-redes-sociales/">manejo de redes sociales en Ecuador: precios reales</a> te da el contexto completo.</p>
+
+<hr />
+
+<h2 id="preguntas-frecuentes-sobre-marketing-digital-para-restaurantes-en-ecuador">Preguntas frecuentes sobre marketing digital para restaurantes en Ecuador</h2>
+
+<p><strong>¿Cuánto cuesta contratar marketing digital para un restaurante en Ecuador?</strong>
+El manejo profesional de redes sociales para restaurantes parte desde $550/mes con nuestro plan Mercurio, que incluye estrategia, diseño, publicaciones y gestión de comunidad. Las campañas de publicidad pagada van aparte, con un costo de gestión desde $300/mes más el presupuesto de pauta (desde $150/mes). Muchos restaurantes empiezan solo con redes sociales y añaden pauta cuando el perfil tiene masa crítica.</p>
+
+<p><strong>¿Vale la pena invertir en marketing digital si ya tengo buena ocupación los fines de semana?</strong>
+Sí, precisamente porque el desafío es la ocupación entre semana. El fin de semana se llena con la demanda natural. El marketing digital bien ejecutado nivela la curva: atrae al cliente de negocios, al turista y al que busca experiencias en días de baja demanda. Eso transforma un negocio rentable el fin de semana en uno rentable los 7 días.</p>
+
+<p><strong>¿Qué red social funciona mejor para restaurantes en Ecuador?</strong>
+Instagram sigue siendo la más efectiva para la toma de decisión (la persona ve el plato, quiere comerlo, reserva). TikTok está creciendo fuerte en ciudades con demografía joven. Google My Business es el más importante para capturar intención de compra activa (“dónde comer en Quito ahora”). La combinación de las tres con consistencia supera cualquier apuesta por una sola plataforma.</p>
+
+<p><strong>¿Puedo hacer marketing digital para mi restaurante yo mismo?</strong>
+Sí, si tienes tiempo consistente para hacerlo bien. El error más común es empezar con energía y bajar la frecuencia de publicación después de 3 semanas, lo que daña más que no haber empezado. Si no tienes 1–2 horas diarias dedicadas a las redes, delegar es más eficiente que hacerlo a medias.</p>
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Marketing digital para restaurantes en Ecuador: guía 2026",
+    "description": "Estrategias de marketing digital para restaurantes en Ecuador que llenan mesas entre semana, reducen comisiones de delivery y venden sin depender de apps.",
+    "keywords": "marketing restaurantes, gastronomía Ecuador, redes sociales restaurantes",
+    "url": "http://localhost:4000/blog/marketing-restaurantes-ecuador/",
+    "datePublished": "2026-03-24T10:00:00-05:00",
+    "dateModified": "2026-03-24T10:00:00-05:00",
+    "author": {
+      "@type": "Person",
+      "name": "Sebastián Rincón",
+      "url": "http://localhost:4000/author/sebastián-rincón"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Since Marketing Ecuador",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "http://localhost:4000/img/since-logo.avif"
+      }
+    },
+    "image": {
+      "@type": "ImageObject",
+      "url": "http://localhost:4000/img/marketing-digital-restaurantes-ecuador.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "http://localhost:4000/blog/marketing-restaurantes-ecuador/"
+    },
+    "articleSection": "estrategias-marketing"
+  }
+</script>
+
+]]></content:encoded>
+      <pubDate>Tue, 24 Mar 2026 10:00:00 -0500</pubDate>
+      <link>http://localhost:4000/blog/marketing-restaurantes-ecuador/</link>
+      <guid isPermaLink="true">http://localhost:4000/blog/marketing-restaurantes-ecuador/</guid>
+      <dc:creator>Sebastián Rincón</dc:creator>
+      
+      <category>marketing restaurantes</category>
+      
+      <category>gastronomía Ecuador</category>
+      
+      <category>redes sociales restaurantes</category>
+      
+      
+      <category>estrategias-marketing</category>
+      
+      
+      
+      <enclosure url="http://localhost:4000/img/marketing-digital-restaurantes-ecuador.jpg" type="image/jpeg" />
+      
+    </item>
+    
+    <item>
+      <title>¿Cuánto cuesta un video corporativo en Ecuador? Precios 2026</title>
+      <description>&lt;p&gt;La respuesta corta: un video corporativo en Ecuador puede costar desde $150 hasta $3.000 o más, dependiendo del tipo, duración y nivel de producción.&lt;/p&gt;
+</description>
+      <content:encoded><![CDATA[<p>La respuesta corta: un video corporativo en Ecuador puede costar desde $150 hasta $3.000 o más, dependiendo del tipo, duración y nivel de producción.</p>
+
+<p>La respuesta útil: eso no te dice nada. Así que aquí van los precios reales por tipo de producción, qué incluye cada rango y cómo saber qué nivel necesita tu empresa.</p>
+
+<h2 id="por-qué-los-precios-de-video-en-ecuador-varían-tanto">Por qué los precios de video en Ecuador varían tanto</h2>
+
+<p>Cuando alguien te cotiza $100 por un video y otra persona te cotiza $1.200, no están ofreciendo lo mismo. La diferencia no está en la cámara. Está en:</p>
+
+<ul>
+  <li><strong>Preproducción:</strong> guión, escaleta, scouting, coordinación de talent, plan de rodaje</li>
+  <li><strong>Equipo de rodaje:</strong> número de personas, calidad de iluminación, sonido directo vs. sonido de ambiente</li>
+  <li><strong>Postproducción:</strong> horas de edición, corrección de color, mezcla de sonido, música con licencia, formatos optimizados por plataforma</li>
+</ul>
+
+<p>Un freelancer que graba con su iPhone y edita en CapCut puede darte un reel aceptable para stories. No puede darte un video institucional que compita con los estándares visuales de tu sector.</p>
+
+<h2 id="precios-de-producción-audiovisual-en-ecuador-2026">Precios de producción audiovisual en Ecuador 2026</h2>
+
+<h3 id="nivel-1--contenido-básico-para-redes-sociales">Nivel 1 — Contenido básico para redes sociales</h3>
+
+<p><strong>Precio: $100–$250 por pieza</strong></p>
+
+<p>Incluye:</p>
+<ul>
+  <li>1 sesión de rodaje (2–3 horas)</li>
+  <li>1–3 reels o videos cortos (15–60 segundos)</li>
+  <li>Edición básica con música de biblioteca</li>
+  <li>Entrega en formato para Instagram/TikTok</li>
+</ul>
+
+<p>No incluye: corrección de color profesional, sonido directo, guión estructurado, fotografías.</p>
+
+<p><strong>Para quién tiene sentido:</strong> negocios que necesitan contenido constante para redes sociales (restaurantes, retail, servicios de belleza) con presupuesto ajustado. El volumen importa más que la calidad individual de cada pieza.</p>
+
+<p><strong>Dónde falla este nivel:</strong> para videos institucionales, publicidad pagada o presentaciones comerciales B2B, este nivel se ve amateur y puede dañar más de lo que ayuda.</p>
+
+<hr />
+
+<h3 id="nivel-2--producción-profesional-estándar">Nivel 2 — Producción profesional estándar</h3>
+
+<p><strong>Precio: $300–$700 por pieza</strong></p>
+
+<p>Incluye:</p>
+<ul>
+  <li>1 día de rodaje (6–8 horas)</li>
+  <li>1 video principal (90–180 segundos) + versiones cortas para ads</li>
+  <li>Guión o escaleta revisada</li>
+  <li>Iluminación profesional y sonido directo</li>
+  <li>Edición completa con corrección de color básica</li>
+  <li>Música con licencia de uso comercial</li>
+  <li>5–10 fotografías de cortesía</li>
+</ul>
+
+<p><strong>Para quién tiene sentido:</strong> empresas que necesitan un video institucional o de servicio para su web, LinkedIn o presentaciones comerciales. Clínicas, estudios profesionales, distribuidoras, hoteles boutique.</p>
+
+<p><strong>Lo que cambia en este nivel vs. el básico:</strong> el resultado se ve profesional. La iluminación es correcta, el sonido no tiene eco, la edición tiene ritmo. Es la diferencia entre parecer una empresa seria o un emprendimiento casual.</p>
+
+<hr />
+
+<h3 id="nivel-3--producción-audiovisual-avanzada">Nivel 3 — Producción audiovisual avanzada</h3>
+
+<p><strong>Precio: $800–$1.500 por proyecto</strong></p>
+
+<p>Incluye:</p>
+<ul>
+  <li>1–2 días de rodaje</li>
+  <li>Video principal + 3–5 piezas adicionales (reels, testimoniales, cutdowns para ads)</li>
+  <li>Preproducción completa: guión, storyboard, scouting, casting si aplica</li>
+  <li>Equipo completo (director, camarógrafo, asistente, sonidista)</li>
+  <li>Corrección de color cinematográfica</li>
+  <li>Mezcla de sonido profesional</li>
+  <li>Subtítulos y adaptaciones para diferentes plataformas</li>
+  <li>+15 fotografías profesionales</li>
+</ul>
+
+<p><strong>Para quién tiene sentido:</strong> empresas medianas que quieren contenido de marca de alto impacto. Proyectos donde el video es parte de una campaña de publicidad pagada, lanzamiento de producto o posicionamiento de marca.</p>
+
+<hr />
+
+<h3 id="nivel-4--producción-corporativa-premium">Nivel 4 — Producción corporativa premium</h3>
+
+<p><strong>Precio: $1.500–$3.500+ por proyecto</strong></p>
+
+<p>Incluye:</p>
+<ul>
+  <li>2–3 días de rodaje (múltiples locaciones)</li>
+  <li>Video institucional principal (3–5 minutos) + librería completa de contenido</li>
+  <li>Director creativo y producción ejecutiva</li>
+  <li>Motion graphics y animaciones si se requieren</li>
+  <li>Locución profesional</li>
+  <li>Banda sonora original o licenciada de alta gama</li>
+  <li>Entrega en múltiples formatos (web, redes, TV, presentaciones)</li>
+</ul>
+
+<p><strong>Para quién tiene sentido:</strong> corporaciones, grupos empresariales, lanzamientos de campaña nacional, eventos de alto perfil, empresas que necesitan contenido audiovisual para medios tradicionales o pantallas en puntos de venta.</p>
+
+<hr />
+
+<h2 id="qué-factores-suben-el-precio-de-un-video-en-ecuador">¿Qué factores suben el precio de un video en Ecuador?</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Factor</th>
+      <th>Impacto en precio</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Múltiples locaciones</td>
+      <td>+$100–$300 por locación adicional</td>
+    </tr>
+    <tr>
+      <td>Actores o presentadores profesionales</td>
+      <td>+$150–$500 por persona</td>
+    </tr>
+    <tr>
+      <td>Drone o cámara aérea</td>
+      <td>+$200–$500</td>
+    </tr>
+    <tr>
+      <td>Animación o motion graphics</td>
+      <td>+$300–$1.000 dependiendo de complejidad</td>
+    </tr>
+    <tr>
+      <td>Urgencia (entrega en menos de 5 días hábiles)</td>
+      <td>+20–30% al precio base</td>
+    </tr>
+    <tr>
+      <td>Subtitulado en inglés o idioma adicional</td>
+      <td>+$50–$100</td>
+    </tr>
+    <tr>
+      <td>Rodaje fuera de Quito o Guayaquil</td>
+      <td>Traslado y viáticos aparte</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="lo-que-deberías-exigirle-a-cualquier-productora-antes-de-firmar">Lo que deberías exigirle a cualquier productora antes de firmar</h2>
+
+<ol>
+  <li>
+    <p><strong>Mostrarte trabajo anterior del mismo tipo de video que necesitas.</strong> Si quieres un testimonial, pide que te muestren testimoniales previos, no solo reels de moda.</p>
+  </li>
+  <li>
+    <p><strong>Un brief o guión antes del rodaje.</strong> Si no hay preproducción escrita, el resultado será improvisado.</p>
+  </li>
+  <li>
+    <p><strong>Derechos de uso claros.</strong> ¿El video es tuyo para siempre? ¿Puedes usarlo en publicidad pagada? ¿Hay restricciones de plataforma? Algunas productoras incluyen música sin licencia comercial y no te lo dicen.</p>
+  </li>
+  <li>
+    <p><strong>Cuántas rondas de revisión incluye.</strong> Una ronda de cambios es estándar. Dos rondas es generoso. Si no está especificado, cada cambio puede cobrarse aparte.</p>
+  </li>
+  <li>
+    <p><strong>Tiempo de entrega por escrito.</strong> No “unas dos semanas”. Fecha específica en el contrato.</p>
+  </li>
+</ol>
+
+<h2 id="cuánto-debería-invertir-tu-empresa-en-video">¿Cuánto debería invertir tu empresa en video?</h2>
+
+<p>Depende de para qué lo vas a usar:</p>
+
+<p><strong>Para publicidad pagada (Meta Ads o Google Ads):</strong> la creatividad en video supera en ROAS a la imagen estática en más del 60% de los casos. Si vas a invertir $500/mes en pauta, tiene sentido gastar $300–$400 una vez en una buena creatividad de video que va a correr durante meses.</p>
+
+<p><strong>Para tu web o LinkedIn:</strong> un video institucional de Nivel 2 ($300–$700) hecho una vez y bien puede acompañarte 2–3 años sin necesidad de actualizar.</p>
+
+<p><strong>Para redes sociales:</strong> el volumen importa más que la inversión por pieza. Es mejor tener 8 reels de $150 al mes que 1 video de $1.200 al año.</p>
+
+<p><strong>Para presentaciones comerciales B2B:</strong> aquí el video tiene que estar al nivel visual de tu propuesta. Si vendes a gerentes y directores, un video de celular mal iluminado dice más sobre tu empresa de lo que imaginas.</p>
+
+<h2 id="precios-que-deberían-levantarte-una-bandera-roja">Precios que deberían levantarte una bandera roja</h2>
+
+<ul>
+  <li><strong>Videos institucionales por menos de $100:</strong> no existe producción profesional a ese precio. Lo que recibes es una grabación sin preproducción ni postproducción real.</li>
+  <li><strong>“Todo incluido” sin especificar qué es “todo”:</strong> exige un desglose detallado de horas de rodaje, equipo, postproducción y número de piezas finales.</li>
+  <li><strong>Sin contrato:</strong> cualquier producción audiovisual seria trabaja con un documento que especifica entregables, tiempos y derechos.</li>
+  <li><strong>Pago total por adelantado:</strong> la práctica estándar es 50% al inicio y 50% a la entrega. Quien exige el 100% por adelantado sin historial verificable es una señal de alerta.</li>
+</ul>
+
+<hr />
+
+<p>Si quieres entender qué tipo de video necesita tu empresa antes de cotizar, lee primero: <a href="/blog/video-corporativo-ecuador/">Video corporativo en Ecuador: qué incluye y cuándo vale la pena</a>.</p>
+
+<p>¿Ya tienes claro que necesitas producción audiovisual profesional? Conoce nuestro servicio de <a href="/servicios/creacion-audiovisual/">creación audiovisual en Ecuador</a> y cotiza sin compromiso.</p>
+
+<hr />
+
+<h2 id="preguntas-frecuentes-sobre-precios-de-video-corporativo-en-ecuador">Preguntas frecuentes sobre precios de video corporativo en Ecuador</h2>
+
+<p><strong>¿Cuánto cuesta un video institucional para una empresa mediana en Ecuador?</strong>
+Para una empresa mediana con 1 día de rodaje, video principal de 2 minutos y piezas adicionales para redes sociales, el rango realista está entre $500 y $900 dependiendo de la complejidad y el equipo contratado.</p>
+
+<p><strong>¿Es más barato contratar un freelancer o una agencia de producción?</strong>
+Un freelancer senior puede tener la misma calidad técnica que una agencia pequeña, a un precio 20–30% menor, porque no tiene costos de estructura. La diferencia es que una agencia te da más cobertura si algo falla el día del rodaje y puede manejar proyectos más grandes con varios frentes simultáneos.</p>
+
+<p><strong>¿El precio incluye los derechos de uso en redes sociales?</strong>
+Debe incluirlos explícitamente. Algunos productores usan música de YouTube que no tiene licencia comercial, lo que puede resultar en que Meta o YouTube bloqueen tu video. Exige siempre música con licencia de uso comercial incluida en el precio.</p>
+
+<p><strong>¿Puedo usar el video en publicidad pagada (Meta Ads o Google Ads)?</strong>
+Sí, siempre que el contrato especifique derechos de uso en publicidad digital. Algunos contratos de producción limitan el uso a redes orgánicas. Si vas a usar el video en pauta, confirma esto antes de firmar.</p>
+
+<p><strong>¿Cuánto tiempo dura un video corporativo?</strong>
+Para institucionales: 90–120 segundos. Para anuncios: 15–30 segundos. Para demos de producto: 60–180 segundos. No existe una duración correcta universal: el video dura lo que necesita para cumplir su objetivo.</p>
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "¿Cuánto cuesta un video corporativo en Ecuador? Precios 2026",
+    "description": "Precios reales de producción audiovisual en Ecuador 2026. Desde $150 para reels básicos hasta $2.500 para producciones corporativas completas. Sin letra pequeña.",
+    "keywords": "video corporativo, producción audiovisual, precios, Ecuador",
+    "url": "http://localhost:4000/blog/cuanto-cuesta-video-corporativo-ecuador/",
+    "datePublished": "2026-03-21T10:00:00-05:00",
+    "dateModified": "2026-03-21T10:00:00-05:00",
+    "author": {
+      "@type": "Person",
+      "name": "Sebastián Rincón",
+      "url": "http://localhost:4000/author/sebastián-rincón"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Since Marketing Ecuador",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "http://localhost:4000/img/since-logo.avif"
+      }
+    },
+    "image": {
+      "@type": "ImageObject",
+      "url": "http://localhost:4000/img/cuanto-cuesta-video-corporativo-ecuador.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "http://localhost:4000/blog/cuanto-cuesta-video-corporativo-ecuador/"
+    },
+    "articleSection": "estrategias-marketing"
+  }
+</script>
+
+]]></content:encoded>
+      <pubDate>Sat, 21 Mar 2026 10:00:00 -0500</pubDate>
+      <link>http://localhost:4000/blog/cuanto-cuesta-video-corporativo-ecuador/</link>
+      <guid isPermaLink="true">http://localhost:4000/blog/cuanto-cuesta-video-corporativo-ecuador/</guid>
+      <dc:creator>Sebastián Rincón</dc:creator>
+      
+      <category>video corporativo</category>
+      
+      <category>producción audiovisual</category>
+      
+      <category>precios</category>
+      
+      <category>Ecuador</category>
+      
+      
+      <category>estrategias-marketing</category>
+      
+      
+      
+      <enclosure url="http://localhost:4000/img/cuanto-cuesta-video-corporativo-ecuador.jpg" type="image/jpeg" />
+      
+    </item>
     
     <item>
       <title>Video corporativo en Ecuador: qué incluye y cuándo vale la pena</title>
@@ -1465,7 +1961,7 @@ Depende del objetivo. Para anuncios en redes: 15–30 segundos. Para videos inst
   </ul>
 </blockquote>
 
-<p>Ese método es <strong>caro, lento, desmoraliza al equipo comercial</strong> y —lo más importante— <strong>ya no funciona</strong>. El Gerente de Compras en Quito o Guayaquil no atiende llamadas de números desconocidos. Filtra todo como spam.</p>
+<p>Ese método es <strong>caro, lento, desmoraliza al equipo comercial</strong> y —lo más importante— <strong>ya no funciona</strong>. El Gerente de Compras en <a href="/marketing-digital-quito/">Quito</a> o <a href="/marketing-digital-guayaquil/">Guayaquil</a> no atiende llamadas de números desconocidos. Filtra todo como spam.</p>
 
 <p>Hoy te explico cómo construir un <strong>Sistema de Generación de Demanda Moderno</strong>: uno que hace que los clientes calificados te busquen a ti, y no al revés.</p>
 
@@ -2360,7 +2856,7 @@ Depende del objetivo. Para anuncios en redes: 15–30 segundos. Para videos inst
   </ul>
 </blockquote>
 
-<p>En Quito y Guayaquil hay una explosión de “Agencias 360” que en realidad son dos personas en un coworking aprendiendo con tu dinero y tu marca. Después de 7 años en la industria, he visto lo bueno, lo malo y lo feo del ecosistema de agencias ecuatorianas.</p>
+<p>En <a href="/marketing-digital-quito/">Quito</a> y <a href="/marketing-digital-guayaquil/">Guayaquil</a> hay una explosión de “Agencias 360” que en realidad son dos personas en un coworking aprendiendo con tu dinero y tu marca. Después de 7 años en la industria, he visto lo bueno, lo malo y lo feo del ecosistema de agencias ecuatorianas.</p>
 
 <p>Aquí tienes la guía sin filtros para <strong>no equivocarte y no perder ni tiempo ni dinero</strong>.</p>
 
@@ -2803,7 +3299,7 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
   </ul>
 </blockquote>
 
-<p>Si eres dueño de negocio en Quito, Guayaquil o Cuenca, probablemente has contratado a un Community Manager barato ($200-$300/mes) que promete el cielo y la tierra, pero a los tres meses <strong>solo te ha traído likes de su mamá y cero ventas</strong>.</p>
+<p>Si eres dueño de negocio en <a href="/marketing-digital-quito/">Quito</a>, <a href="/marketing-digital-guayaquil/">Guayaquil</a> o Cuenca, probablemente has contratado a un Community Manager barato ($200-$300/mes) que promete el cielo y la tierra, pero a los tres meses <strong>solo te ha traído likes de su mamá y cero ventas</strong>.</p>
 
 <p>Esta es la guía honesta sobre cómo debe funcionar el manejo de redes sociales en 2026 si quieres que sea <strong>rentable, no solo bonito</strong>.</p>
 
@@ -2897,8 +3393,9 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
 <div class="related-links">
   <h3>Complementa tu estrategia:</h3>
   <ul>
-    <li><a href="/blog/como-vender-por-redes-sociales/">7 Tácticas para cerrar ventas por redes</a></li>
+    <li><a href="/blog/como-vender-por-redes-sociales/">7 tácticas para cerrar ventas por redes</a></li>
     <li><a href="/blog/tipos-influencers-para-tu-marca/">¿Vale la pena contratar influencers?</a></li>
+    <li><a href="/precios-redes-sociales-ecuador/">Precios reales de manejo de redes sociales en Ecuador</a></li>
   </ul>
   <h3>Servicios recomendados:</h3>
   <ul>
@@ -3110,6 +3607,7 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
   <ul>
     <li><a href="/blog/manejo-profesional-redes-sociales/">Manejo profesional de redes: qué exigir a tu agencia</a></li>
     <li><a href="/blog/estrategia-ventas-whatsapp/">Estrategia de ventas por WhatsApp (el siguiente paso)</a></li>
+    <li><a href="/precios-redes-sociales-ecuador/">Cuánto cuesta el manejo de redes sociales en Ecuador</a></li>
   </ul>
   <h3>Servicios relacionados:</h3>
   <ul>
@@ -3203,7 +3701,7 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
   </ul>
 </blockquote>
 
-<p>En 2026, el consumidor ecuatoriano ha madurado. Ya no se impresiona con seguidores ni likes; busca confianza, inmediatez y facilidad de pago. Tras analizar data de más de 50 campañas activas en Quito y Guayaquil, identificamos las estrategias que <strong>sí mueven la aguja de ventas</strong> en nuestro país.</p>
+<p>En 2026, el consumidor ecuatoriano ha madurado. Ya no se impresiona con seguidores ni likes; busca confianza, inmediatez y facilidad de pago. Tras analizar data de más de 50 campañas activas en <a href="/marketing-digital-quito/">Quito</a> y <a href="/marketing-digital-guayaquil/">Guayaquil</a>, identificamos las estrategias que <strong>sí mueven la aguja de ventas</strong> en nuestro país.</p>
 
 <h2 id="por-qué-fallan-las-estrategias-copiadas-de-afuera">Por qué fallan las estrategias copiadas de afuera</h2>
 
@@ -3301,7 +3799,7 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
 </ul>
 
 <figure class="wrapper">
-  <img src="/img/estrategias-marketing-digital-guayaquil-ecuador.avif" alt="Gráfica de crecimiento digital en empresas de Ecuador" title="Crecimiento del marketing digital en Ecuador" width="800" height="450" />
+  <img src="/img/agencia-marketing-digital-guayaquil-ecuador.avif" alt="Gráfica de crecimiento digital en empresas de Ecuador" title="Crecimiento del marketing digital en Ecuador" width="800" height="450" />
   <figcaption>Las empresas que invierten en estrategias adaptadas al contacto ecuatoriano ven un retorno 3x mayor que las que copian tácticas genéricas.</figcaption>
 </figure>
 
@@ -3318,6 +3816,7 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
   <ul>
     <li><a href="/blog/como-vender-por-redes-sociales/">Cómo vender por redes sociales en Ecuador</a></li>
     <li><a href="/blog/posicionamiento-seo-para-negocios/">Guía de posicionamiento SEO local</a></li>
+    <li><a href="/precios-redes-sociales-ecuador/">Precios de marketing digital en Ecuador 2026</a></li>
   </ul>
   <h3>Implementa con expertos:</h3>
   <ul>
@@ -3390,7 +3889,7 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
     <item>
       <title>Tus anuncios en Ecuador no venden: el Framework ROCO para multiplicar tu ROI x2.5</title>
       <description>¿Pagas anuncios y el dinero desaparece sin resultados claros? El problema no es la plataforma. Es el framework que estás usando.</description>
-      <content:encoded><![CDATA[<p>En un mercado dolarizado como el de Ecuador, <strong>cada centavo de inversión publicitaria debe justificarse</strong>. Hemos visto a decenas de empresas en Quito y Guayaquil perder miles de dólares mensuales no por falta de presupuesto, sino por falta de método.</p>
+      <content:encoded><![CDATA[<p>En un mercado dolarizado como el de Ecuador, <strong>cada centavo de inversión publicitaria debe justificarse</strong>. Hemos visto a decenas de empresas en <a href="/marketing-digital-quito/">Quito</a> y <a href="/marketing-digital-guayaquil/">Guayaquil</a> perder miles de dólares mensuales no por falta de presupuesto, sino por falta de método.</p>
 
 <h2 id="en-este-artículo">En este artículo</h2>
 

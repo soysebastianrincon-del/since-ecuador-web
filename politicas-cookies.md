@@ -2,7 +2,7 @@
 layout: legal
 title: Política de Cookies - Since Agencia de Marketing Digital | Agencia Digital en Latinoamérica
 description: "Información detallada sobre el uso de cookies en nuestro sitio web. Since Agencia de Marketing Digital asegura una experiencia transparente en la navegación."
-hero: /img/politica-cookies-since-marketing-digital.avif
+hero: /img/nosotros-since-marketing-digital.avif
 h1: Política de Cookies
 excerpt: Conoce cómo utilizamos las cookies para mejorar tu experiencia en nuestro sitio
 noindex: true

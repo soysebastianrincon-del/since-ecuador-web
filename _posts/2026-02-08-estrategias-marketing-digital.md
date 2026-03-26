@@ -95,7 +95,7 @@ Para que tus campañas de Meta y Google Ads funcionen en Ecuador en 2026:
 - **Segmentación específica en Meta:** Excluye "Administradores de páginas de Facebook" si vendes B2B (suelen ser competidores monitoreando tus ads)
 
 <figure class="wrapper">
-  <img src="{{ '/img/estrategias-marketing-digital-guayaquil-ecuador.avif' | relative_url }}"
+  <img src="{{ '/img/agencia-marketing-digital-guayaquil-ecuador.avif' | relative_url }}"
        alt="Gráfica de crecimiento digital en empresas de Ecuador"
        title="Crecimiento del marketing digital en Ecuador"
        width="800"
