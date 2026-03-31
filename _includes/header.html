@@ -155,7 +155,7 @@
 
 {% when "post" %}
 <header class="hero-services">
-  
+
   <div class="wrapper header">
     <h1 class="text-primary text_center">{{ page.h1 }}</h1>
     <p>{{ page.excerpt }}</p>
@@ -169,6 +169,49 @@
 
   <picture>
     <img src="{{ page.hero | relative_url }}" alt="{{page.alt}}" loading="eager" class="hero-background">
+  </picture>
+</header>
+
+{% when "general" %}
+<header class="hero-services">
+  <div class="header_general wrapper flow">
+    <h1>{{ page.h1 }}</h1>
+    {% if page.excerpt %}
+    <p>{{ page.excerpt }}</p>
+    {% endif %}
+    {% include button.html text="Consulta gratuita" %}
+  </div>
+
+  <picture>
+    <source
+      media="(max-width: 599px)"
+      type="image/avif"
+      srcset="{{ page.hero | replace: '.avif', '-440.avif' | relative_url }}"
+      sizes="100vw">
+    <source
+      media="(min-width: 600px) and (max-width: 991px)"
+      type="image/avif"
+      srcset="{{ page.hero | replace: '.avif', '-768.avif' | relative_url }}"
+      sizes="100vw">
+    <source
+      media="(min-width: 992px) and (max-width: 1439px)"
+      type="image/avif"
+      srcset="{{ page.hero | replace: '.avif', '-1024.avif' | relative_url }}"
+      sizes="100vw">
+    <source
+      media="(min-width: 1440px) and (max-width: 1919px)"
+      type="image/avif"
+      srcset="{{ page.hero | replace: '.avif', '-1440.avif' | relative_url }}"
+      sizes="100vw">
+    <img
+      src="{{ page.hero | replace: '.avif', '-1920.avif' | relative_url }}"
+      alt="{{ page.alt | default: page.h1 }}"
+      width="1920"
+      height="1080"
+      loading="eager"
+      fetchpriority="high"
+      decoding="async"
+      class="hero-background">
   </picture>
 </header>
 
