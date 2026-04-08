@@ -1,0 +1,4 @@
+[     604ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://agenciamarketingecuador.com/img/iconified/android-chrome-192x192.png:0
+[     610ms] [WARNING] Error while trying to use the following icon from the Manifest: https://agenciamarketingecuador.com/img/iconified/android-chrome-192x192.png (Download error or resource isn't a valid image) @ https://agenciamarketingecuador.com/:0
+[    1127ms] TypeError: Cannot read properties of null (reading 'style')
+    at https://agenciamarketingecuador.com/:1:51514

@@ -1,0 +1,498 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e3]:
+      - link "Since Logo":
+        - /url: /
+        - img "Since Logo"
+      - list [ref=e4]:
+        - listitem [ref=e5]:
+          - button "Servicios" [ref=e6] [cursor=pointer]:
+            - text: Servicios
+            - img [ref=e7]
+        - listitem [ref=e9]:
+          - button "Ciudades" [ref=e10] [cursor=pointer]:
+            - text: Ciudades
+            - img [ref=e11]
+        - listitem [ref=e13]:
+          - button "Industrias" [ref=e14] [cursor=pointer]:
+            - text: Industrias
+            - img [ref=e15]
+        - listitem [ref=e17]:
+          - button "Recursos" [ref=e18] [cursor=pointer]:
+            - text: Recursos
+            - img [ref=e19]
+        - listitem [ref=e21]:
+          - link "Contacto" [ref=e22] [cursor=pointer]:
+            - /url: /contacto/
+        - listitem [ref=e23]:
+          - link "Nosotros" [ref=e24] [cursor=pointer]:
+            - /url: /nosotros/
+  - banner [ref=e25]:
+    - generic [ref=e26]:
+      - heading "SINCE Agencia de Marketing Digital" [level=1] [ref=e27]:
+        - text: SINCE
+        - text: Agencia de Marketing Digital
+      - paragraph [ref=e28]: ¡Te damos la bienvenida a Since!
+      - paragraph [ref=e29]: Seguramente ya sabes a qué se dedica una agencia de marketing.
+      - paragraph [ref=e30]: «Nosotros lo hacemos muy bien»
+      - link "Clic y empecemos _⇒" [ref=e31] [cursor=pointer]:
+        - /url: https://web.whatsapp.com/send?phone=593995171362&text=¡Hola! Necesito más información sobre los servicios que vi en tu página web 🌐
+    - generic: Agencia de Ecuador para toda latinoamérica
+    - img "Estrella en el espacio vacío representando a Since agencia de marketing digital como la única que brilla en el universo digital" [ref=e32]
+  - generic [ref=e34]:
+    - generic [ref=e35]:
+      - heading "Esto nos hace la mejor agencia de marketing digital en Ecuador" [level=2] [ref=e37]
+      - generic [ref=e38]:
+        - generic [ref=e39]:
+          - heading "Vamos más allá de los posts bonitos" [level=3] [ref=e40]
+          - paragraph [ref=e41]: El solo hecho de tener redes sociales no hará que aumentes las ventas.
+          - paragraph [ref=e42]: Te ayudaremos a entender dónde está el verdadero negocio con las redes para que seas tú mismo el que tome las decisiones.
+        - generic [ref=e43]: "1"
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - heading "No creamos nada raro" [level=3] [ref=e46]
+          - paragraph [ref=e47]: La mayoría de la gente que hace "marketing" se complica demasiado. Aquí no nos inventaremos fórmulas mágicas.
+          - paragraph [ref=e48]: Entre más sencillo y efectivo, mejor.
+        - generic [ref=e49]: "2"
+      - generic [ref=e50]:
+        - generic [ref=e51]:
+          - heading "Damos resultados reales" [level=3] [ref=e52]
+          - paragraph [ref=e53]: Trabajamos con estrategias realistas que te harán ver resultados desde el principio.
+          - paragraph [ref=e54]: Nada de vender humos (no es nuestro estilo)...
+        - generic [ref=e55]: "3"
+    - img "Astronautas calculando y analizando datos" [ref=e57]
+  - generic [ref=e58]:
+    - generic [ref=e59]:
+      - heading "Agencia de Marketing Digital Since en Ecuador" [level=2] [ref=e60]:
+        - text: Agencia de Marketing
+        - text: Digital Since en Ecuador
+      - paragraph [ref=e61]: Desde el 2018 nos concentramos en el tipo de publicidad que enamora a los usuarios y aumenta las ventas de nuestros clientes en Quito, Guayaquil y toda Latinoamérica.
+    - img "Equipo de Since" [ref=e62]
+  - generic [ref=e63]:
+    - generic [ref=e64]:
+      - heading "Resultados reales en Ecuador, Colombia y Venezuela" [level=2] [ref=e65]
+      - paragraph [ref=e66]: Más de 70 empresas en 3 países han multiplicado sus ventas con nuestras estrategias
+    - generic [ref=e67]:
+      - generic [ref=e68]:
+        - heading "🇪🇨 Holographic Ecuador" [level=4] [ref=e69]
+        - blockquote [ref=e70]: Entrada al mercado ecuatoriano con 15+ leads diarios cualificados y CTR superior al 7%. De Colombia a Ecuador en 6 meses.
+        - paragraph [ref=e71]:
+          - strong [ref=e72]: "CTR: 7% | 15+ leads/día"
+      - generic [ref=e73]:
+        - heading "🇨🇴 Haskell Colombia" [level=4] [ref=e74]
+        - blockquote [ref=e75]: 3 años aumentando ventas y presencia en redes. Su transparencia y equipo profesional han sido fundamentales para nuestro crecimiento.
+        - paragraph [ref=e76]:
+          - strong [ref=e77]: — Emilia Lizcano, CEO
+      - generic [ref=e78]:
+        - heading "🇻🇪 Haskell Venezuela" [level=4] [ref=e79]
+        - blockquote [ref=e80]: ROAS superior al 5%, más de 20 leads potenciales diarios y CTR por encima del 4%. Expansión exitosa desde Colombia.
+        - paragraph [ref=e81]:
+          - strong [ref=e82]: "ROAS: 5x | 20+ leads/día"
+  - main [ref=e83]:
+    - generic [ref=e84]:
+      - generic [ref=e85]:
+        - heading "Así es como Since Agencia de Marketing Digital ayuda a crecer a empresarios en Ecuador y Latinoamérica" [level=2] [ref=e86]
+        - paragraph [ref=e87]: "Creemos que el marketing que realmente funciona se basa en esta simple fórmula:"
+        - paragraph [ref=e88]:
+          - strong [ref=e89]: Un buen producto/servicio + nicho específico + estrategia clara = Negocio exitoso
+        - paragraph [ref=e90]: Eso es precisamente lo que te ayudaremos a conseguir aquí en Since.
+      - generic [ref=e92]:
+        - heading "Administramos tus redes sociales" [level=3] [ref=e93]
+        - paragraph [ref=e94]: Podrás destacar sobre tu competencia y retener la atención de tu audiencia por más tiempo.
+        - paragraph [ref=e95]: (Convertiremos a esa audiencia en más ventas).
+        - link "Ver más" [ref=e96] [cursor=pointer]:
+          - /url: /servicios/administracion-redes-sociales/
+      - generic [ref=e98]:
+        - heading "Desarrollamos tu web" [level=3] [ref=e99]
+        - paragraph [ref=e100]: Nos aseguraremos que tu página web persuada tanto a tu posible cliente que no pueda evitar comprarte.
+        - link "Ver más" [ref=e101] [cursor=pointer]:
+          - /url: /servicios/creacion-paginas-web/
+      - generic [ref=e103]:
+        - heading "Posicionamos tu página - SEO" [level=3] [ref=e104]
+        - paragraph [ref=e105]: También hay que hablarle bonito a Google...
+        - paragraph [ref=e106]:
+          - text: Posicionaremos tu web en el top para que
+          - strong [ref=e107]: siempre te encuentren
+          - text: a ti primero.
+        - link "Ver más" [ref=e108] [cursor=pointer]:
+          - /url: /servicios/posicionamiento-web-seo/
+      - generic [ref=e110]:
+        - heading "Pauta digital... vende 24/7" [level=3] [ref=e111]
+        - paragraph [ref=e112]:
+          - text: Nos encargaremos de que las campañas estén bien hechas y que
+          - strong [ref=e113]: cumplan el objetivo
+        - paragraph [ref=e114]: (Vender, otra vez).
+        - link "Ver más" [ref=e115] [cursor=pointer]:
+          - /url: /servicios/campanas-ads-y-embudos-de-venta/
+      - generic [ref=e117]:
+        - heading "¿Listo para lanzar tu marca?" [level=3] [ref=e118]
+        - paragraph [ref=e119]: Tu negocio merece una imagen visual que conecte con tus clientes.
+        - paragraph [ref=e120]: Y nosotros podemos ayudarte a lograrlo. ¿Te animas a hablar?
+        - link "Contáctanos ahora" [ref=e121] [cursor=pointer]:
+          - /url: "#contacto"
+  - generic [ref=e124]:
+    - figure [ref=e125]:
+      - img "Abby Coffee" [ref=e126]
+    - figure [ref=e127]:
+      - img "Aledico" [ref=e128]
+    - figure [ref=e129]:
+      - img "Ballet Creativo" [ref=e130]
+    - figure [ref=e131]:
+      - img "Belleza Vital" [ref=e132]
+    - figure [ref=e133]:
+      - img "Dr. Daniel Cardona" [ref=e134]
+    - figure [ref=e135]:
+      - img "Dr. Edgar Chávez" [ref=e136]
+    - figure [ref=e137]:
+      - img "Dra. Flor Arias" [ref=e138]
+    - figure [ref=e139]:
+      - img "Dra. Jazmín Landazábal" [ref=e140]
+    - figure [ref=e141]:
+      - img "Dra. Lauren Castañeda" [ref=e142]
+    - figure [ref=e143]:
+      - img "Dra. Tatiana Leal" [ref=e144]
+    - figure [ref=e145]:
+      - img "Holographic" [ref=e146]
+    - figure [ref=e147]:
+      - img "Improinde Energy" [ref=e148]
+    - figure [ref=e149]:
+      - img "IVLU" [ref=e150]
+    - figure [ref=e151]:
+      - img "Dra. Raquel" [ref=e152]
+    - figure [ref=e153]:
+      - img "Lorenalisados" [ref=e154]
+    - figure [ref=e155]:
+      - img "Lympha" [ref=e156]
+    - figure [ref=e157]:
+      - img "Mia Al" [ref=e158]
+    - figure [ref=e159]:
+      - img "Por Planeta" [ref=e160]
+    - figure [ref=e161]:
+      - img "Almo Clinic" [ref=e162]
+    - figure [ref=e163]:
+      - img "Camargo y Fonseca" [ref=e164]
+    - figure [ref=e165]:
+      - img "Cirugía Plástica Renacer" [ref=e166]
+    - figure [ref=e167]:
+      - img "Cristhian Figueroa" [ref=e168]
+    - figure [ref=e169]:
+      - img "Demarte" [ref=e170]
+    - figure [ref=e171]:
+      - img "Dra. Laura Pérez" [ref=e172]
+    - figure [ref=e173]:
+      - img "Dra. Olga Cuello" [ref=e174]
+    - figure [ref=e175]:
+      - img "Frida Lencería" [ref=e176]
+    - figure [ref=e177]:
+      - img "Mafe Gutiérrez" [ref=e178]
+    - figure [ref=e179]:
+      - img "Margarita Arregocés" [ref=e180]
+    - figure [ref=e181]:
+      - img "Piel Sin Bello" [ref=e182]
+    - figure [ref=e183]:
+      - img "Rinasci" [ref=e184]
+    - figure [ref=e185]:
+      - img "Smart Cerrajerías" [ref=e186]
+    - figure [ref=e187]:
+      - img "Abby Coffee" [ref=e188]
+    - figure [ref=e189]:
+      - img "Aledico" [ref=e190]
+    - figure [ref=e191]:
+      - img "Ballet Creativo" [ref=e192]
+    - figure [ref=e193]:
+      - img "Belleza Vital" [ref=e194]
+    - figure [ref=e195]:
+      - img "Dr. Daniel Cardona" [ref=e196]
+    - figure [ref=e197]:
+      - img "Dr. Edgar Chávez" [ref=e198]
+    - figure [ref=e199]:
+      - img "Dra. Flor Arias" [ref=e200]
+    - figure [ref=e201]:
+      - img "Dra. Jazmín Landazábal" [ref=e202]
+    - figure [ref=e203]:
+      - img "Dra. Lauren Castañeda" [ref=e204]
+    - figure [ref=e205]:
+      - img "Dra. Tatiana Leal" [ref=e206]
+    - figure [ref=e207]:
+      - img "Holographic" [ref=e208]
+    - figure [ref=e209]:
+      - img "Improinde Energy" [ref=e210]
+    - figure [ref=e211]:
+      - img "IVLU" [ref=e212]
+    - figure [ref=e213]:
+      - img "Dra. Raquel" [ref=e214]
+    - figure [ref=e215]:
+      - img "Lorenalisados" [ref=e216]
+    - figure [ref=e217]:
+      - img "Lympha" [ref=e218]
+    - figure [ref=e219]:
+      - img "Mia Al" [ref=e220]
+    - figure [ref=e221]:
+      - img "Por Planeta" [ref=e222]
+    - figure [ref=e223]:
+      - img "Almo Clinic" [ref=e224]
+    - figure [ref=e225]:
+      - img "Camargo y Fonseca" [ref=e226]
+    - figure [ref=e227]:
+      - img "Cirugía Plástica Renacer" [ref=e228]
+    - figure [ref=e229]:
+      - img "Cristhian Figueroa" [ref=e230]
+    - figure [ref=e231]:
+      - img "Demarte" [ref=e232]
+    - figure [ref=e233]:
+      - img "Dra. Laura Pérez" [ref=e234]
+    - figure [ref=e235]:
+      - img "Dra. Olga Cuello" [ref=e236]
+    - figure [ref=e237]:
+      - img "Frida Lencería" [ref=e238]
+    - figure [ref=e239]:
+      - img "Mafe Gutiérrez" [ref=e240]
+    - figure [ref=e241]:
+      - img "Margarita Arregocés" [ref=e242]
+    - figure [ref=e243]:
+      - img "Piel Sin Bello" [ref=e244]
+    - figure [ref=e245]:
+      - img "Rinasci" [ref=e246]
+    - figure [ref=e247]:
+      - img "Smart Cerrajerías" [ref=e248]
+  - generic [ref=e249]:
+    - generic [ref=e250]:
+      - heading "En la Agencia de Marketing Digital Since trabajamos de la mano de los mejores" [level=2] [ref=e251]
+      - img "Logo de Since" [ref=e252]
+      - paragraph [ref=e253]: ¿Quieres invertir en marketing en Ecuador?
+      - paragraph [ref=e254]: Muy inteligente.
+      - paragraph [ref=e255]: Pero también sabemos que buscas resultados. Nuestros partners lo garantizan.
+      - link "Clic y empecemos _⇒" [ref=e256] [cursor=pointer]:
+        - /url: https://web.whatsapp.com/send?phone=593995171362&text=¡Hola! Necesito más información sobre los servicios que vi en tu página web 🌐
+    - img "Herramientas de marketing digital de Since"
+  - generic [ref=e257]:
+    - generic [ref=e258]:
+      - heading "Precios de marketing en redes sociales para Ecuador" [level=2] [ref=e259]
+      - paragraph [ref=e260]: Escoge el plan que mejor se adapte a tu negocio y objetivos. Todos los precios están en dólares americanos (USD)
+    - generic [ref=e261]:
+      - generic [ref=e262]:
+        - img "Paquete Mercurio Since Ecuador"
+        - list [ref=e264]:
+          - listitem [ref=e265]: 6 diseños mensuales optimizados.
+          - listitem [ref=e267]: Copywriting para cada publicación.
+          - listitem [ref=e269]: Gestión de 1 red social (FB o IG).
+          - listitem [ref=e271]: 1 campaña publicitaria en Meta.
+          - listitem [ref=e273]: 1 reunión de seguimiento.
+        - generic [ref=e275]:
+          - generic [ref=e276]:
+            - generic [ref=e277]: VALOR
+            - heading "$550 USD" [level=5] [ref=e278]
+          - paragraph [ref=e279]:
+            - text: "*El contrato se realizará mínimo a 3 meses / No incluye valor de inversión en plataformas."
+            - text: (Este paquete es ideal para emprendedores)
+      - generic [ref=e280]:
+        - img "Paquete Urano Since Ecuador"
+        - list [ref=e282]:
+          - listitem [ref=e283]: 15 diseños mensuales con copies.
+          - listitem [ref=e285]: Parrilla de contenido mensual.
+          - listitem [ref=e287]: Gestión de 2 redes sociales (FB + IG).
+          - listitem [ref=e289]: 3 campañas en Meta con segmentación.
+          - listitem [ref=e291]: Reporte mensual con métricas clave.
+          - listitem [ref=e293]: 1 asesoría bimensual estratégica.
+        - generic [ref=e295]:
+          - generic [ref=e296]:
+            - generic [ref=e297]: VALOR
+            - heading "$750 USD" [level=5] [ref=e298]
+          - paragraph [ref=e299]:
+            - text: "*El contrato se realizará mínimo a 3 meses / No incluye valor de inversión en plataformas."
+            - text: (Este paquete es ideal para PYMES)
+      - generic [ref=e300]:
+        - img "Paquete Jupiter Since Ecuador"
+        - list [ref=e302]:
+          - listitem [ref=e303]: 35 diseños mensuales con copies.
+          - listitem [ref=e305]: Gestión de 4 redes sociales.
+          - listitem [ref=e307]: Embudo de ventas avanzado.
+          - listitem [ref=e309]: Optimización Meta y Google Ads.
+          - listitem [ref=e311]: 7 horas de grabación profesional.
+          - listitem [ref=e313]: Reporte estratégico mensual.
+          - listitem [ref=e315]: Asesoría semanal en crecimiento.
+        - generic [ref=e317]:
+          - generic [ref=e318]:
+            - generic [ref=e319]: VALOR
+            - heading "$1.140 USD" [level=5] [ref=e320]
+          - paragraph [ref=e321]:
+            - text: "*El contrato se realizará mínimo a 3 meses / No incluye valor de inversión en plataformas."
+            - text: (Este paquete es ideal para empresas)
+    - generic [ref=e322]:
+      - paragraph [ref=e323]: ¿Necesitas un plan personalizado para tu empresa en Ecuador?
+      - link "Contáctanos aquí _⇒" [ref=e324] [cursor=pointer]:
+        - /url: https://web.whatsapp.com/send?phone=593995171362&text=¡Hola! Necesito más información sobre los servicios que vi en tu página web 🌐
+      - paragraph [ref=e325]:
+        - text: ¿Quieres comparar precios antes de decidir?
+        - link "Ver precios detallados de manejo de redes sociales en Ecuador →" [ref=e326] [cursor=pointer]:
+          - /url: /precios-redes-sociales-ecuador/
+  - generic [ref=e327]:
+    - generic [ref=e328]:
+      - generic [ref=e329]:
+        - img "Logo de Since" [ref=e330]
+        - generic [ref=e331]: ★★★★★
+      - heading "Una heladería con estrategia real - Henry Franco, Propietario GurCoff" [level=3] [ref=e332]
+      - paragraph [ref=e333]: No sabía que un negocio podía crecer tanto con la estrategia adecuada. Since y su equipo de trabajo fueron toda una revelación para lo que estábamos acostumbrados.
+    - img "Cliente Gurcoff de Since" [ref=e334]
+  - generic [ref=e335]:
+    - heading "Presencia en Ecuador y toda Latinoamérica" [level=2] [ref=e337]
+    - generic [ref=e338]:
+      - generic [ref=e339]:
+        - heading "🇪🇨 Ecuador" [level=4] [ref=e340]
+        - paragraph [ref=e341]: Presencia en todo el Ecuador. Estrategias digitales adaptadas al mercado de cada ciudad con resultados medibles en cada proyecto.
+        - generic [ref=e342]:
+          - link "Quito" [ref=e343] [cursor=pointer]:
+            - /url: /marketing-digital-quito/
+          - link "Guayaquil" [ref=e344] [cursor=pointer]:
+            - /url: /marketing-digital-guayaquil/
+          - link "Cuenca" [ref=e345] [cursor=pointer]:
+            - /url: /marketing-digital-cuenca/
+          - link "Manta" [ref=e346] [cursor=pointer]:
+            - /url: /marketing-digital-manta/
+          - link "Ambato" [ref=e347] [cursor=pointer]:
+            - /url: /marketing-digital-ambato/
+      - generic [ref=e348]:
+        - heading "🇨🇴 Colombia" [level=4] [ref=e349]
+        - paragraph [ref=e350]: Más de 50 empresas en Bogotá, Medellín, Cali y Barranquilla confían en nuestras estrategias digitales.
+      - generic [ref=e351]:
+        - heading "🇻🇪 Venezuela | 🇵🇦 Panamá" [level=4] [ref=e352]
+        - paragraph [ref=e353]: Ayudamos a empresas en Venezuela y Panamá a expandir su presencia digital con estrategias adaptadas al mercado local.
+  - complementary [ref=e354]:
+    - link "Más clientes felices _⇒" [ref=e355] [cursor=pointer]:
+      - /url: /testimonios-de-clientes/
+  - generic [ref=e357]:
+    - generic [ref=e358]:
+      - 'heading "Agencia de Marketing Digital Since: presente en Ecuador y Latinoamérica" [level=2] [ref=e359]'
+      - paragraph [ref=e360]: ¡Ahora te toca tomar acción!
+      - paragraph [ref=e361]: Si estás buscando los precios más económicos o una fórmula mágica que te genere resultados de un día para otro, nuestros servicios no son para ti.
+      - paragraph [ref=e362]: Pero si lo que buscas es invertir en profesionales experimentados, pero que funcionan, es aquí 👉
+    - iframe [ref=e363]:
+      - generic [active] [ref=f1e1]:
+        - generic [ref=f1e2]:
+          - generic [ref=f1e3]:
+            - paragraph [ref=f1e7]: SINCE
+            - paragraph [ref=f1e11]: Agencia Marketing Digital
+          - generic [ref=f1e12]:
+            - generic [ref=f1e14]:
+              - generic "Nombre completo":
+                - generic [ref=f1e15]: Nombre completo
+                - generic: "*"
+              - textbox "Nombre completo" [ref=f1e17]
+              - generic [ref=f1e18]: "*"
+            - generic [ref=f1e20]:
+              - generic "Teléfono":
+                - generic [ref=f1e21]: Teléfono
+                - generic: "*"
+              - generic [ref=f1e23]:
+                - combobox "País seleccionado" [ref=f1e25]:
+                  - generic: "+1"
+                - textbox "Teléfono" [ref=f1e29]
+              - generic [ref=f1e30]: "*"
+            - generic [ref=f1e32]:
+              - generic "Correo":
+                - generic [ref=f1e33]: Correo
+                - generic: "*"
+              - textbox "Correo" [ref=f1e35]
+              - generic [ref=f1e36]: "*"
+            - generic [ref=f1e38]:
+              - generic "Empresa":
+                - generic [ref=f1e39]: Empresa
+                - generic: "*"
+              - textbox "Empresa" [ref=f1e41]
+              - generic [ref=f1e42]: "*"
+            - generic [ref=f1e44]:
+              - generic "Pais":
+                - generic [ref=f1e45]: Pais
+                - generic: "*"
+              - combobox [ref=f1e47] [cursor=pointer]:
+                - option "Pais" [selected]
+                - option "Colombia"
+                - option "Ecuador"
+                - option "Venezuela"
+                - option "Perú"
+                - option "Panamá"
+                - option "Chile"
+                - option "Argentina"
+                - option "Mexico"
+                - option "Estados Unidos"
+                - option "Canadá"
+              - generic [ref=f1e48]: "*"
+            - generic [ref=f1e50]:
+              - generic "Servicio":
+                - generic [ref=f1e51]: Servicio
+                - generic: "*"
+              - combobox [ref=f1e53] [cursor=pointer]:
+                - option "Servicio" [selected]
+                - option "Administración redes sociales"
+                - option "Posicionamiento SEO"
+                - option "Diseño web"
+                - option "Aumento de ventas"
+                - option "Branding"
+                - option "Creación Audiovisual"
+              - generic [ref=f1e54]: "*"
+            - button "ENVIAR" [ref=f1e57] [cursor=pointer]:
+              - generic [ref=f1e58]: ENVIAR
+        - generic [ref=f1e61]:
+          - paragraph [ref=f1e62]: Energizado por
+          - link "Kommo" [ref=f1e63] [cursor=pointer]:
+            - /url: https://kommo.com/?utm_source=forms&utm_medium=client&utm_campaign=forms
+  - contentinfo [ref=e364]:
+    - generic [ref=e365]:
+      - img "Logo de Since Agencia de Marketing Digital" [ref=e366]
+      - list [ref=e367]:
+        - listitem [ref=e368]:
+          - link "Contacto" [ref=e369] [cursor=pointer]:
+            - /url: /contacto/
+        - listitem [ref=e370]:
+          - link "Blog" [ref=e371] [cursor=pointer]:
+            - /url: /blog/
+        - listitem [ref=e372]:
+          - link "Aviso Legal" [ref=e373] [cursor=pointer]:
+            - /url: /aviso-legal/
+        - listitem [ref=e374]:
+          - link "P. Cookies" [ref=e375] [cursor=pointer]:
+            - /url: /politicas-cookies/
+        - listitem [ref=e376]:
+          - link "P. Privacidad" [ref=e377] [cursor=pointer]:
+            - /url: /politica-privacidad/
+        - listitem [ref=e378]:
+          - link "T. y Condiciones" [ref=e379] [cursor=pointer]:
+            - /url: /terminos-condiciones/
+      - generic [ref=e380]:
+        - link "Ícono de la red social Facebook para dirigir al perfil de Since Agencia de Marketing Digital" [ref=e381] [cursor=pointer]:
+          - /url: ""
+          - img "Ícono de la red social Facebook para dirigir al perfil de Since Agencia de Marketing Digital" [ref=e382]
+        - link "Ícono de la red social Facebook para dirigir al perfil de Since Agencia de Marketing Digital" [ref=e383] [cursor=pointer]:
+          - /url: ""
+          - img "Ícono de la red social Facebook para dirigir al perfil de Since Agencia de Marketing Digital" [ref=e384]
+        - link "Ícono de la red social Facebook para dirigir al perfil de Since Agencia de Marketing Digital" [ref=e385] [cursor=pointer]:
+          - /url: ""
+          - img "Ícono de la red social Facebook para dirigir al perfil de Since Agencia de Marketing Digital" [ref=e386]
+        - link "Ícono de la red social Facebook para dirigir al perfil de Since Agencia de Marketing Digital" [ref=e387] [cursor=pointer]:
+          - /url: https://web.whatsapp.com/send?phone=593995171362&text=¡Hola! Necesito más información sobre los servicios que vi en tu página web 🌐
+          - img "Ícono de la red social Facebook para dirigir al perfil de Since Agencia de Marketing Digital" [ref=e388]
+        - link "Ícono de la red social Facebook para dirigir al perfil de Since Agencia de Marketing Digital" [ref=e389] [cursor=pointer]:
+          - /url: ""
+          - img "Ícono de la red social Facebook para dirigir al perfil de Since Agencia de Marketing Digital" [ref=e390]
+      - generic [ref=e391]:
+        - generic [ref=e392]: ©Agencia Since Marketing 2026 Todos los derechos reservados
+        - generic [ref=e393]:
+          - text: Web puesta en órbita por
+          - link "juli.com.co" [ref=e394] [cursor=pointer]:
+            - /url: https://juli.com.co
+  - generic [ref=e396]:
+    - paragraph [ref=e397]:
+      - text: Este sitio web utiliza cookies propias y de terceros para mejorar la experiencia de usuario y obtener estadísticas de navegación.
+      - link "Más información" [ref=e398] [cursor=pointer]:
+        - /url: /politica-privacidad/
+    - generic [ref=e399]:
+      - button "Aceptar todas" [ref=e400] [cursor=pointer]
+      - button "Solo esenciales" [ref=e401] [cursor=pointer]
+  - link "Contactar por WhatsApp" [ref=e403] [cursor=pointer]:
+    - /url: https://web.whatsapp.com/send?phone=593995171362&text=¡Hola! Necesito más información sobre los servicios que vi en tu página web 🌐
+    - img [ref=e404]
+  - generic [ref=e407]:
+    - generic [ref=e408]:
+      - strong [ref=e409]: ¿Tienes preguntas?
+      - text: Escríbenos por WhatsApp
+    - button "×" [ref=e410] [cursor=pointer]

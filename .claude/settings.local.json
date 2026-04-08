@@ -15,7 +15,8 @@
       "mcp__claude_ai_Canva__create-design-from-candidate",
       "mcp__claude_ai_Canva__start-editing-transaction",
       "mcp__claude_ai_Canva__cancel-editing-transaction",
-      "mcp__claude_ai_Canva__export-design"
+      "mcp__claude_ai_Canva__export-design",
+      "mcp__playwright__browser_navigate"
     ]
   }
 }

@@ -288,38 +288,26 @@ slider:
   <img src="{{ 'img/cliente-gurcoff.avif' | relative_url }}" width="320" height="425" alt="Cliente Gurcoff de Since" class="team-img-card animate-element slide-from-right" loading="lazy" />
 </section>
 
-<section class="wrapper">
-  <div class="highlighted-title text_center">
-    <h2>Presencia en Ecuador y toda Latinoamérica</h2>
-  </div>
-  <div class="three_columns">
-    <div class="flow">
-      <h4>🇪🇨 Ecuador</h4>
-      <p>Presencia en todo el Ecuador. Estrategias digitales adaptadas al mercado de cada ciudad con resultados medibles en cada proyecto.</p>
-      <div class="text_center" style="margin-top: 1rem;">
-        <a href="{{'/marketing-digital-quito/'|relative_url}}" class="btn btn-secondary" title="Marketing digital en Quito">Quito</a>
-        <a href="{{'/marketing-digital-guayaquil/'|relative_url}}" class="btn btn-secondary" title="Marketing digital en Guayaquil">Guayaquil</a>
-        <a href="{{'/marketing-digital-cuenca/'|relative_url}}" class="btn btn-secondary" title="Marketing digital en Cuenca">Cuenca</a>
-        <a href="{{'/marketing-digital-manta/'|relative_url}}" class="btn btn-secondary" title="Marketing digital en Manta">Manta</a>
-        <a href="{{'/marketing-digital-ambato/'|relative_url}}" class="btn btn-secondary" title="Marketing digital en Ambato">Ambato</a>
-      </div>
-    </div>
-    <div class="flow">
-      <h4>🇨🇴 Colombia</h4>
-      <p>Más de 50 empresas en Bogotá, Medellín, Cali y Barranquilla confían en nuestras estrategias digitales.</p>
-    </div>
-    <div class="flow">
-      <h4>🇻🇪 Venezuela | 🇵🇦 Panamá</h4>
-      <p>Ayudamos a empresas en Venezuela y Panamá a expandir su presencia digital con estrategias adaptadas al mercado local.</p>
-    </div>
-  </div>
-</section>
-
-<aside class="wrapper_no_padding text_center">
+<div class="wrapper_no_padding text_center">
   <a href="{{'/testimonios-de-clientes/'|relative_url}}" class="btn btn-secondary" title="Clientes de Since en Ecuador">
     <span class="text">Más clientes felices</span><span class="text-decoration"> _</span><span class="decoration">⇒</span>
   </a>
-</aside>
+</div>
+
+<section class="wrapper">
+  <div class="highlighted-title text_center">
+    <h2>Marketing digital en Ecuador: estamos en tu ciudad</h2>
+    <p>Más de 7 años generando resultados para empresas en Quito, Guayaquil, Cuenca y todo el país.</p>
+  </div>
+  <nav class="ciudades-grid" aria-label="Ciudades donde trabajamos en Ecuador">
+    <a href="{{'/marketing-digital-quito/'|relative_url}}" class="btn btn-secondary" title="Marketing digital en Quito">Quito</a>
+    <a href="{{'/marketing-digital-guayaquil/'|relative_url}}" class="btn btn-secondary" title="Marketing digital en Guayaquil">Guayaquil</a>
+    <a href="{{'/marketing-digital-cuenca/'|relative_url}}" class="btn btn-secondary" title="Marketing digital en Cuenca">Cuenca</a>
+    <a href="{{'/marketing-digital-manta/'|relative_url}}" class="btn btn-secondary" title="Marketing digital en Manta">Manta</a>
+    <a href="{{'/marketing-digital-ambato/'|relative_url}}" class="btn btn-secondary" title="Marketing digital en Ambato">Ambato</a>
+    <a href="{{'/marketing-digital-loja/'|relative_url}}" class="btn btn-secondary" title="Marketing digital en Loja">Loja</a>
+  </nav>
+</section>
 
 <section class="wrapper">
   <div class="two_columns">
@@ -329,6 +317,13 @@ slider:
       <p>Si estás buscando los precios más económicos o una fórmula mágica que te genere resultados de un día para otro, nuestros servicios no son para ti.</p>
       <p>Pero si lo que buscas es invertir en profesionales experimentados, pero que funcionan, es aquí 👉</p>
     </div>
-    {% include formulario.html %}
+    <div class="flow cta-contacto">
+      <img src="{{ 'img/garantias-since-ecuador.avif' | relative_url }}"
+           width="600" height="800"
+           alt="Equipo de Since Agencia de Marketing Digital Ecuador"
+           loading="lazy" decoding="async" />
+      <p>Sin formularios. Sin esperas. Habla directo con el estratega que escala tu marca.</p>
+      {% include button-whatsapp.html text="Escríbenos por WhatsApp" %}
+    </div>
   </div>
 </section>
