@@ -11,7 +11,7 @@
   <!-- Página principal -->
   <url>
     <loc>http://localhost:4000/</loc>
-    <lastmod>2026-03-30T19:27:40-05:00</lastmod>
+    <lastmod>2026-04-08T13:24:44-05:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -31,7 +31,7 @@
         <loc>http://localhost:4000/aviso-legal/</loc>
         <lastmod>
           
-            2026-03-30T19:27:40-05:00
+            2026-04-08T13:24:44-05:00
           
         </lastmod>
         <changefreq>
@@ -61,7 +61,7 @@
         <loc>http://localhost:4000/casos-exito/</loc>
         <lastmod>
           
-            2026-03-30T19:27:40-05:00
+            2026-04-08T13:24:44-05:00
           
         </lastmod>
         <changefreq>
@@ -91,7 +91,7 @@
         <loc>http://localhost:4000/contacto/</loc>
         <lastmod>
           
-            2026-03-30T19:27:40-05:00
+            2026-04-08T13:24:44-05:00
           
         </lastmod>
         <changefreq>
@@ -126,7 +126,7 @@
         <loc>http://localhost:4000/gracias/</loc>
         <lastmod>
           
-            2026-03-30T19:27:40-05:00
+            2026-04-08T13:24:44-05:00
           
         </lastmod>
         <changefreq>
@@ -158,10 +158,40 @@
     
     
       <url>
+        <loc>http://localhost:4000/blog/</loc>
+        <lastmod>
+          
+            2026-04-08T13:24:44-05:00
+          
+        </lastmod>
+        <changefreq>
+          
+            monthly
+          
+        </changefreq>
+        <priority>
+          
+            0.7
+          
+        </priority>
+        
+          <image:image>
+            <image:loc>http://localhost:4000img/blog-since.avif</image:loc>
+            <image:title>Blog de marketing digital | Estrategias y guías para Ecuador</image:title>
+          </image:image>
+        
+      </url>
+    
+  
+    
+    
+    
+    
+      <url>
         <loc>http://localhost:4000/blog/categoria/estrategias-marketing/</loc>
         <lastmod>
           
-            2026-03-30T19:27:40-05:00
+            2026-04-08T13:24:44-05:00
           
         </lastmod>
         <changefreq>
@@ -186,7 +216,7 @@
         <loc>http://localhost:4000/blog/categoria/casos-estudio/</loc>
         <lastmod>
           
-            2026-03-30T19:27:40-05:00
+            2026-04-08T13:24:44-05:00
           
         </lastmod>
         <changefreq>
@@ -199,36 +229,6 @@
             0.7
           
         </priority>
-        
-      </url>
-    
-  
-    
-    
-    
-    
-      <url>
-        <loc>http://localhost:4000/blog/</loc>
-        <lastmod>
-          
-            2026-03-30T19:27:40-05:00
-          
-        </lastmod>
-        <changefreq>
-          
-            monthly
-          
-        </changefreq>
-        <priority>
-          
-            0.7
-          
-        </priority>
-        
-          <image:image>
-            <image:loc>http://localhost:4000img/blog-since.avif</image:loc>
-            <image:title>Blog de marketing digital | Estrategias y guías para Ecuador</image:title>
-          </image:image>
         
       </url>
     
@@ -271,7 +271,7 @@
         <loc>http://localhost:4000/marketing-digital-ambato/</loc>
         <lastmod>
           
-            2026-03-30T19:27:40-05:00
+            2026-04-08T13:24:44-05:00
           
         </lastmod>
         <changefreq>
@@ -301,7 +301,7 @@
         <loc>http://localhost:4000/marketing-digital-clinicas-ecuador/</loc>
         <lastmod>
           
-            2026-03-30T19:27:40-05:00
+            2026-04-08T13:24:44-05:00
           
         </lastmod>
         <changefreq>
@@ -331,7 +331,7 @@
         <loc>http://localhost:4000/marketing-digital-cuenca/</loc>
         <lastmod>
           
-            2026-03-30T19:27:40-05:00
+            2026-04-08T13:24:44-05:00
           
         </lastmod>
         <changefreq>
@@ -361,7 +361,7 @@
         <loc>http://localhost:4000/marketing-digital-guayaquil/</loc>
         <lastmod>
           
-            2026-03-30T19:27:40-05:00
+            2026-04-08T13:24:44-05:00
           
         </lastmod>
         <changefreq>
@@ -391,7 +391,7 @@
         <loc>http://localhost:4000/marketing-digital-hoteles-ecuador/</loc>
         <lastmod>
           
-            2026-03-30T19:27:40-05:00
+            2026-04-08T13:24:44-05:00
           
         </lastmod>
         <changefreq>
@@ -421,7 +421,7 @@
         <loc>http://localhost:4000/marketing-digital-loja/</loc>
         <lastmod>
           
-            2026-03-30T19:27:40-05:00
+            2026-04-08T13:24:44-05:00
           
         </lastmod>
         <changefreq>
@@ -451,7 +451,7 @@
         <loc>http://localhost:4000/marketing-digital-manta/</loc>
         <lastmod>
           
-            2026-03-30T19:27:40-05:00
+            2026-04-08T13:24:44-05:00
           
         </lastmod>
         <changefreq>
@@ -481,7 +481,7 @@
         <loc>http://localhost:4000/marketing-digital-quito/</loc>
         <lastmod>
           
-            2026-03-30T19:27:40-05:00
+            2026-04-08T13:24:44-05:00
           
         </lastmod>
         <changefreq>
@@ -511,7 +511,7 @@
         <loc>http://localhost:4000/nosotros/</loc>
         <lastmod>
           
-            2026-03-30T19:27:40-05:00
+            2026-04-08T13:24:44-05:00
           
         </lastmod>
         <changefreq>
@@ -541,7 +541,7 @@
         <loc>http://localhost:4000/politica-privacidad/</loc>
         <lastmod>
           
-            2026-03-30T19:27:40-05:00
+            2026-04-08T13:24:44-05:00
           
         </lastmod>
         <changefreq>
@@ -571,7 +571,7 @@
         <loc>http://localhost:4000/politicas-cookies/</loc>
         <lastmod>
           
-            2026-03-30T19:27:40-05:00
+            2026-04-08T13:24:44-05:00
           
         </lastmod>
         <changefreq>
@@ -601,7 +601,7 @@
         <loc>http://localhost:4000/precios-redes-sociales-ecuador/</loc>
         <lastmod>
           
-            2026-03-30T19:27:40-05:00
+            2026-04-08T13:24:44-05:00
           
         </lastmod>
         <changefreq>
@@ -631,7 +631,7 @@
         <loc>http://localhost:4000/publicidad-digital-cuenca</loc>
         <lastmod>
           
-            2026-03-30T19:27:40-05:00
+            2026-04-08T13:24:44-05:00
           
         </lastmod>
         <changefreq>
@@ -644,6 +644,36 @@
             0.7
           
         </priority>
+        
+      </url>
+    
+  
+    
+    
+    
+    
+      <url>
+        <loc>http://localhost:4000/recursos-gratuitos/</loc>
+        <lastmod>
+          
+            2026-04-08T13:24:44-05:00
+          
+        </lastmod>
+        <changefreq>
+          
+            monthly
+          
+        </changefreq>
+        <priority>
+          
+            0.7
+          
+        </priority>
+        
+          <image:image>
+            <image:loc>http://localhost:4000/img/since-contacto.avif</image:loc>
+            <image:title>Recursos Gratuitos de Marketing Digital | Since Marketing Ecuador</image:title>
+          </image:image>
         
       </url>
     
@@ -666,7 +696,7 @@
         <loc>http://localhost:4000/servicios/</loc>
         <lastmod>
           
-            2026-03-30T19:27:40-05:00
+            2026-04-08T13:24:44-05:00
           
         </lastmod>
         <changefreq>
@@ -716,7 +746,7 @@
         <loc>http://localhost:4000/terminos-condiciones/</loc>
         <lastmod>
           
-            2026-03-30T19:27:40-05:00
+            2026-04-08T13:24:44-05:00
           
         </lastmod>
         <changefreq>
@@ -746,7 +776,7 @@
         <loc>http://localhost:4000/testimonios-de-clientes/</loc>
         <lastmod>
           
-            2026-03-30T19:27:40-05:00
+            2026-04-08T13:24:44-05:00
           
         </lastmod>
         <changefreq>
@@ -770,6 +800,30 @@
   
   
   <!-- Posts del blog -->
+  
+    <url>
+      <loc>http://localhost:4000/blog/marketing-digital-consultorios-ecuador/</loc>
+      <lastmod>
+        
+          2026-04-04T10:00:00-05:00
+        
+      </lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.8</priority>
+      
+    </url>
+  
+    <url>
+      <loc>http://localhost:4000/blog/captacion-pacientes-redes-sociales-ecuador/</loc>
+      <lastmod>
+        
+          2026-04-01T10:00:00-05:00
+        
+      </lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.8</priority>
+      
+    </url>
   
     <url>
       <loc>http://localhost:4000/blog/redes-sociales-hoteles-ecuador/</loc>
@@ -1018,7 +1072,7 @@
       <loc>http://localhost:4000/servicios/administracion-redes-sociales/</loc>
       <lastmod>
         
-          2026-03-30T19:27:40-05:00
+          2026-04-08T13:24:44-05:00
         
       </lastmod>
       <changefreq>weekly</changefreq>
@@ -1036,7 +1090,7 @@
       <loc>http://localhost:4000/servicios/branding/</loc>
       <lastmod>
         
-          2026-03-30T19:27:40-05:00
+          2026-04-08T13:24:44-05:00
         
       </lastmod>
       <changefreq>weekly</changefreq>
@@ -1054,7 +1108,7 @@
       <loc>http://localhost:4000/servicios/campanas-ads-y-embudos-de-venta/</loc>
       <lastmod>
         
-          2026-03-30T19:27:40-05:00
+          2026-04-08T13:24:44-05:00
         
       </lastmod>
       <changefreq>weekly</changefreq>
@@ -1072,7 +1126,7 @@
       <loc>http://localhost:4000/servicios/creacion-audiovisual/</loc>
       <lastmod>
         
-          2026-03-30T19:27:40-05:00
+          2026-04-08T13:24:44-05:00
         
       </lastmod>
       <changefreq>weekly</changefreq>
@@ -1090,7 +1144,7 @@
       <loc>http://localhost:4000/servicios/creacion-paginas-web/</loc>
       <lastmod>
         
-          2026-03-30T19:27:40-05:00
+          2026-04-08T13:24:44-05:00
         
       </lastmod>
       <changefreq>weekly</changefreq>
@@ -1108,7 +1162,7 @@
       <loc>http://localhost:4000/servicios/marketing-b2b/</loc>
       <lastmod>
         
-          2026-03-30T19:27:40-05:00
+          2026-04-08T13:24:44-05:00
         
       </lastmod>
       <changefreq>weekly</changefreq>
@@ -1126,7 +1180,7 @@
       <loc>http://localhost:4000/servicios/posicionamiento-web-seo/</loc>
       <lastmod>
         
-          2026-03-30T19:27:40-05:00
+          2026-04-08T13:24:44-05:00
         
       </lastmod>
       <changefreq>weekly</changefreq>
@@ -1145,14 +1199,14 @@
   
     <url>
       <loc>http://localhost:4000/blog/categoria/estrategias-marketing/</loc>
-      <lastmod>2026-03-30T19:27:40-05:00</lastmod>
+      <lastmod>2026-04-08T13:24:44-05:00</lastmod>
       <changefreq>weekly</changefreq>
       <priority>0.6</priority>
     </url>
   
     <url>
       <loc>http://localhost:4000/blog/categoria/casos-estudio/</loc>
-      <lastmod>2026-03-30T19:27:40-05:00</lastmod>
+      <lastmod>2026-04-08T13:24:44-05:00</lastmod>
       <changefreq>weekly</changefreq>
       <priority>0.6</priority>
     </url>
