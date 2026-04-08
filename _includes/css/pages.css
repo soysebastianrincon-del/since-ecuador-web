@@ -8,6 +8,30 @@
   --transform-scale: translateY(-5px) scale(1.02);
 }
 
+/* Estilos para sección de estadísticas destacadas */
+.stat-number {
+  font-size: 4.5rem;
+  font-weight: 900;
+  color: var(--color-primary, #ddb308);
+  display: block;
+  margin-bottom: 0.75rem;
+  line-height: 1;
+  text-shadow: 0 2px 8px rgba(221, 179, 8, 0.3);
+  letter-spacing: -0.05em;
+}
+
+@media (max-width: 768px) {
+  .stat-number {
+    font-size: 3.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .stat-number {
+    font-size: 2.8rem;
+  }
+}
+
 /* Selectores base para elementos comunes */
 .breadcrumbs span {
   font-size: 18px;
