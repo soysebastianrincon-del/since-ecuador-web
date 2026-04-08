@@ -18,17 +18,49 @@
   line-height: 1;
   text-shadow: 0 2px 8px rgba(221, 179, 8, 0.3);
   letter-spacing: -0.05em;
+  animation: fadeInScale 0.6s ease-out;
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+section#resultados .stat-number {
+  transition: all 0.3s ease;
+}
+
+section#resultados .hover:hover .stat-number {
+  transform: scale(1.05);
 }
 
 @media (max-width: 768px) {
   .stat-number {
     font-size: 3.5rem;
   }
+
+  section#resultados .hover {
+    padding: 1.5rem 1rem;
+  }
 }
 
 @media (max-width: 480px) {
   .stat-number {
     font-size: 2.8rem;
+  }
+
+  section#resultados .hover h4 {
+    font-size: 1.1rem;
+  }
+
+  section#resultados .hover p {
+    font-size: 0.85rem;
   }
 }
 
@@ -118,6 +150,42 @@
     p {
       color: var(--text-grey-dark);
     }
+  }
+}
+
+/* Estilos específicos para sección de resultados estadísticos */
+section#resultados {
+  padding: 4rem 0;
+  margin: 2rem auto;
+}
+
+section#resultados .hover {
+  padding: 2rem 1.5rem;
+  border-radius: var(--radius-sm, 24px);
+  border: 2px solid transparent;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+  h4 {
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+    color: var(--color-white, #fbfbfb);
+    font-weight: 700;
+  }
+
+  p {
+    font-size: 0.95rem;
+    color: var(--color-white, #fbfbfb);
+    line-height: 1.5;
+    margin: 0;
+  }
+}
+
+section#resultados .hover:hover {
+  border-color: var(--color-primary, #ddb308);
+  box-shadow: 0 8px 24px rgba(221, 179, 8, 0.15);
+
+  .stat-number {
+    text-shadow: 0 4px 12px rgba(221, 179, 8, 0.5);
   }
 }
 
