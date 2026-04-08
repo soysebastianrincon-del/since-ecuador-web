@@ -1,14 +1,12 @@
 <section class="slider">
   <div class="gallery-slider">
-    <!-- Calcular cantidad de items para Safari -->
     {% assign total_items = 0 %}
     {% for client in page.slider %}
       {% assign total_items = total_items | plus: client.size %}
     {% endfor %}
-    
+
     <div class="slide-container" style="--items-count: {{ total_items | times: 2 }};">
-      
-      <!-- Set original -->
+
       {% for client in page.slider %}
         {% for item in client %}
           <figure>
@@ -22,8 +20,7 @@
           </figure>
         {% endfor %}
       {% endfor %}
-      
-      <!-- Set duplicado para loop -->
+
       {% for client in page.slider %}
         {% for item in client %}
           <figure>
@@ -37,7 +34,7 @@
           </figure>
         {% endfor %}
       {% endfor %}
-      
+
     </div>
   </div>
 </section>

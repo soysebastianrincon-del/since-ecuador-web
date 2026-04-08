@@ -1,0 +1,9 @@
+{% assign bar_text = include.text | default: "¿Listo para que tu negocio crezca? El primer paso es una conversación sin compromiso." %}
+{% assign bar_cta = include.cta | default: "Clic y empecemos" %}
+
+<section class="barra-bottom">
+  <div class="wrapper barra-bottom__inner">
+    <p>{{ bar_text }}</p>
+    {% include button.html text=bar_cta %}
+  </div>
+</section>

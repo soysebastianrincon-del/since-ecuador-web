@@ -6,8 +6,8 @@
     <link>http://localhost:4000</link>
     <atom:link href="http://localhost:4000/feed.xml" rel="self" type="application/rss+xml" />
     <language>es</language>
-    <lastBuildDate>Wed, 08 Apr 2026 13:23:57 -0500</lastBuildDate>
-    <pubDate>Wed, 08 Apr 2026 13:23:57 -0500</pubDate>
+    <lastBuildDate>Wed, 08 Apr 2026 13:24:44 -0500</lastBuildDate>
+    <pubDate>Wed, 08 Apr 2026 13:24:44 -0500</pubDate>
     <generator>Jekyll v4.3.4</generator>
     <copyright>Copyright © 2026 Since Marketing Ecuador</copyright>
     <managingEditor>contacto@agenciasinceecuador.com (Since Marketing Ecuador)</managingEditor>
@@ -2871,6 +2871,8 @@ Depende del objetivo. Para anuncios en redes: 15–30 segundos. Para videos inst
   </ul>
 </div>
 
+<p>Si quieres un punto de partida concreto, descarga gratis nuestra <a href="/recursos-gratuitos/">guía de pautas publicitarias</a> para estructurar campañas que no quemen presupuesto.</p>
+
 <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -4591,6 +4593,8 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
     <li><a href="/servicios/posicionamiento-web-seo/">Posicionamiento SEO local</a></li>
   </ul>
 </div>
+
+<p>Si quieres un punto de partida concreto, descarga gratis nuestra <a href="/recursos-gratuitos/">guía de estrategia de marketing digital</a>.</p>
 
 <script type="application/ld+json">
   {

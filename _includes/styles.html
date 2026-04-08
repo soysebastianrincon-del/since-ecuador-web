@@ -1,6 +1,6 @@
 <style>
   {% include css/critical.css %}
-  {% if page.url == '/nosotros/' %}
+  {% if page.slider or page.url == '/nosotros/' %}
   {% include css/slider.css %}
   {% endif %}
   {% if page.url == '/testimonios-de-clientes/' %}
@@ -8,6 +8,9 @@
   {% endif %}
   {% if page.url == '/contacto/' %}
   {% include css/contacto.css %}
+  {% endif %}
+  {% if page.url == '/recursos-gratuitos/' %}
+  {% include css/recursos.css %}
   {% endif %}
 </style>
 {% if page.url == '/' %}

@@ -1,4 +1,10 @@
 ---
 layout: default
 ---
-  {{ content}}
+  {{ content }}
+
+{% include barra-bottom.html text="¿Tu empresa necesita más clientes? Cuéntanos tu situación y te decimos cómo podemos ayudarte." cta="Consulta gratuita" %}
+
+{% if page.slider %}
+{% include slider.html %}
+{% endif %}
