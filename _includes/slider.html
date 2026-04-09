@@ -1,40 +1,40 @@
+{% assign slider_items = "" | split: "" %}
+{% for set_name in page.slider_set %}
+  {% assign set_data = site.data[set_name] %}
+  {% assign slider_items = slider_items | concat: set_data %}
+{% endfor %}
+
+{% if slider_items.size > 0 %}
 <section class="slider">
   <div class="gallery-slider">
-    {% assign total_items = 0 %}
-    {% for client in page.slider %}
-      {% assign total_items = total_items | plus: client.size %}
-    {% endfor %}
-
+    {% assign total_items = slider_items | size %}
     <div class="slide-container" style="--items-count: {{ total_items | times: 2 }};">
 
-      {% for client in page.slider %}
-        {% for item in client %}
-          <figure>
-            <img
-              src="{{ item[1] | relative_url }}"
-              alt="{{ item[0] }}"
-              loading="lazy"
-              decoding="async"
-              width="120"
-              height="120">
-          </figure>
-        {% endfor %}
+      {% for item in slider_items %}
+        <figure>
+          <img
+            src="{{ item.logo | relative_url }}"
+            alt="{{ item.name }}"
+            loading="lazy"
+            decoding="async"
+            width="120"
+            height="120">
+        </figure>
       {% endfor %}
 
-      {% for client in page.slider %}
-        {% for item in client %}
-          <figure>
-            <img
-              src="{{ item[1] | relative_url }}"
-              alt="{{ item[0] }}"
-              loading="lazy"
-              decoding="async"
-              width="120"
-              height="120">
-          </figure>
-        {% endfor %}
+      {% for item in slider_items %}
+        <figure>
+          <img
+            src="{{ item.logo | relative_url }}"
+            alt="{{ item.name }}"
+            loading="lazy"
+            decoding="async"
+            width="120"
+            height="120">
+        </figure>
       {% endfor %}
 
     </div>
   </div>
 </section>
+{% endif %}
