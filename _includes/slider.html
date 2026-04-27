@@ -1,8 +1,12 @@
-{% assign slider_items = "" | split: "" %}
-{% for set_name in page.slider_set %}
-  {% assign set_data = site.data[set_name] %}
-  {% assign slider_items = slider_items | concat: set_data %}
-{% endfor %}
+{% if page.logo_group %}
+  {% assign slider_items = site.data.logos[page.logo_group] %}
+{% elsif page.slider_set %}
+  {% assign slider_items = "" | split: "" %}
+  {% for set_name in page.slider_set %}
+    {% assign set_data = site.data[set_name] %}
+    {% assign slider_items = slider_items | concat: set_data %}
+  {% endfor %}
+{% endif %}
 
 {% if slider_items.size > 0 %}
 <section class="slider">

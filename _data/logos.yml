@@ -1,0 +1,105 @@
+todos:
+  - name: Almo Clinic
+    logo: /img/logos-pauta/almo-clinic.avif
+  - name: Camargo y Fonseca
+    logo: /img/logos-pauta/camargo-y-fonseca.avif
+  - name: Cirugía Plástica Renacer
+    logo: /img/logos-pauta/cirujia-plastica-renacer.avif
+  - name: Cristhian Figueroa
+    logo: /img/logos-pauta/cristhian-figueroa.avif
+  - name: Dra. Laura Pérez
+    logo: /img/logos-pauta/dra-laura-perez.avif
+  - name: Dra. Olga Cuello
+    logo: /img/logos-pauta/dra-olga-cuello.avif
+  - name: Mafe Gutiérrez
+    logo: /img/logos-pauta/mafe-gutierrez.avif
+  - name: Rinasci
+    logo: /img/logos-pauta/rinasci.avif
+  - name: Smart Cerrajerías
+    logo: /img/logos-pauta/smart-cerrajerias.avif
+  - name: Aledico
+    logo: /img/logos-social-media/aledico.avif
+  - name: Ballet Creativo
+    logo: /img/logos-social-media/ballet-creativo.avif
+  - name: Belleza Vital
+    logo: /img/logos-social-media/belleza-vital.avif
+  - name: Dr. Daniel Cardona
+    logo: /img/logos-social-media/dr-daniel-cardona.avif
+  - name: Dra. Flor Arias
+    logo: /img/logos-social-media/dra-flor-arias.avif
+  - name: Dra. Jazmín Landazábal
+    logo: /img/logos-social-media/dra-jazmin-landazabal.avif
+  - name: Dra. Lauren Castañeda
+    logo: /img/logos-social-media/dra-lauren-castaneda.avif
+  - name: Dra. Tatiana Leal
+    logo: /img/logos-social-media/dra-tatiana-leal.avif
+  - name: Holographic
+    logo: /img/logos-social-media/holographic.avif
+  - name: Improinde Energy
+    logo: /img/logos-social-media/improinde-energy.avif
+  - name: IVLU
+    logo: /img/logos-social-media/ivlu.avif
+  - name: Dra. Raquel
+    logo: /img/logos-social-media/logo-dra-raquel.avif
+  - name: Lorenalisados
+    logo: /img/logos-social-media/lorenalisados.avif
+  - name: Lympha
+    logo: /img/logos-social-media/lympha.avif
+  - name: Mia Al
+    logo: /img/logos-social-media/mia-al.avif
+  - name: Por Planeta
+    logo: /img/logos-social-media/por-planeta.avif
+
+pauta:
+  - name: Almo Clinic
+    logo: /img/logos-pauta/almo-clinic.avif
+  - name: Camargo y Fonseca
+    logo: /img/logos-pauta/camargo-y-fonseca.avif
+  - name: Cirugía Plástica Renacer
+    logo: /img/logos-pauta/cirujia-plastica-renacer.avif
+  - name: Cristhian Figueroa
+    logo: /img/logos-pauta/cristhian-figueroa.avif
+  - name: Dra. Laura Pérez
+    logo: /img/logos-pauta/dra-laura-perez.avif
+  - name: Dra. Olga Cuello
+    logo: /img/logos-pauta/dra-olga-cuello.avif
+  - name: Mafe Gutiérrez
+    logo: /img/logos-pauta/mafe-gutierrez.avif
+  - name: Rinasci
+    logo: /img/logos-pauta/rinasci.avif
+  - name: Smart Cerrajerías
+    logo: /img/logos-pauta/smart-cerrajerias.avif
+
+redes:
+  - name: Aledico
+    logo: /img/logos-social-media/aledico.avif
+  - name: Ballet Creativo
+    logo: /img/logos-social-media/ballet-creativo.avif
+  - name: Belleza Vital
+    logo: /img/logos-social-media/belleza-vital.avif
+  - name: Dr. Daniel Cardona
+    logo: /img/logos-social-media/dr-daniel-cardona.avif
+  - name: Dra. Flor Arias
+    logo: /img/logos-social-media/dra-flor-arias.avif
+  - name: Dra. Jazmín Landazábal
+    logo: /img/logos-social-media/dra-jazmin-landazabal.avif
+  - name: Dra. Lauren Castañeda
+    logo: /img/logos-social-media/dra-lauren-castaneda.avif
+  - name: Dra. Tatiana Leal
+    logo: /img/logos-social-media/dra-tatiana-leal.avif
+  - name: Holographic
+    logo: /img/logos-social-media/holographic.avif
+  - name: Improinde Energy
+    logo: /img/logos-social-media/improinde-energy.avif
+  - name: IVLU
+    logo: /img/logos-social-media/ivlu.avif
+  - name: Dra. Raquel
+    logo: /img/logos-social-media/logo-dra-raquel.avif
+  - name: Lorenalisados
+    logo: /img/logos-social-media/lorenalisados.avif
+  - name: Lympha
+    logo: /img/logos-social-media/lympha.avif
+  - name: Mia Al
+    logo: /img/logos-social-media/mia-al.avif
+  - name: Por Planeta
+    logo: /img/logos-social-media/por-planeta.avif
