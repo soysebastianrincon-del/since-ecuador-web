@@ -2,46 +2,205 @@
 layout: default
 ---
 
-<section class="bg-blog ">
-  <div class="wrapper flow">
+{% comment %} Conteo de posts de esta categoría {% endcomment %}
+{% assign category_posts = site.posts | where: "category", page.category %}
+{% assign post_count = category_posts | size %}
 
-    <div class="card-content">
-      <img src="{{ 'img/contacto-since.avif' | relative_url }}" alt="Equipo de trabajo" class="team-img" width="1320"
-        height="440">
-    </div>
-    <div class="two_columns">
-      <div>
-        <h3 class="text-black">{{ page.h1 }}</h3>
-        <p>{{ page.excerpt }}</p>
+{% comment %} Mapa de emojis/iconos por categoría {% endcomment %}
+{% case page.category %}
+  {% when "estrategias-marketing" %}
+    {% assign cat_icon = "📈" %}
+  {% when "casos-estudio" %}
+    {% assign cat_icon = "🎯" %}
+  {% when "herramientas-profesionales" %}
+    {% assign cat_icon = "🔧" %}
+  {% when "optimizacion-resultados" %}
+    {% assign cat_icon = "⚡" %}
+  {% else %}
+    {% assign cat_icon = "📚" %}
+{% endcase %}
+
+<!-- Breadcrumbs -->
+<div class="wrapper wrapper_no_padding" style="padding-top: 2em; padding-bottom: 0;">
+  <nav class="breadcrumbs" aria-label="Ruta de navegación">
+    <ol>
+      <li><a href="{{ '/' | relative_url }}">Inicio</a></li>
+      <li><a href="{{ '/blog/' | relative_url }}">Blog</a></li>
+      <li>{{ page.category | replace: '-', ' ' | capitalize }}</li>
+    </ol>
+  </nav>
+</div>
+
+<!-- Encabezado de categoría -->
+<section class="wrapper" style="padding-top: 3em; padding-bottom: 2em;">
+  <div class="two_columns" style="align-items: flex-start; gap: 2rem;">
+
+    <div class="flow">
+      <div style="display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
+        <span style="font-size: 2.5rem;" aria-hidden="true">{{ cat_icon }}</span>
+        <span style="
+          background: var(--color-primary);
+          color: var(--text-black);
+          font-size: 0.75rem;
+          font-weight: 900;
+          text-transform: uppercase;
+          letter-spacing: 1px;
+          padding: 0.3rem 0.8rem;
+          border-radius: 6px;">
+          {{ post_count }} artículo{% if post_count != 1 %}s{% endif %}
+        </span>
       </div>
-      <div>
-        {% include button-secondary.html text= "leer más" %}
-      </div>
+      <h1 class="text-primary" style="width: min(100%, 700px); margin-inline: 0;">
+        {{ page.h1 | default: page.category | replace: '-', ' ' | capitalize }}
+      </h1>
+      <p>{{ page.excerpt }}</p>
+      {% include button.html text="Clic y empecemos" %}
     </div>
+
+    <!-- Navegar a otras categorías -->
+    <nav aria-label="Otras categorías">
+      <p style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; color: var(--text-grey); margin-bottom: 1rem;">
+        Explorar otras categorías
+      </p>
+      <ul style="display: grid; gap: 0.5rem; list-style: none; padding: 0; margin: 0;">
+        {% unless page.category == "estrategias-marketing" %}
+        <li>
+          <a href="{{ '/blog/categoria/estrategias-marketing/' | relative_url }}"
+             style="display: flex; align-items: center; gap: 0.5rem; text-decoration: none;
+                    background: var(--bg-grey); padding: 0.6rem 1rem; border-radius: var(--radius-sm);
+                    font-size: 0.9rem; font-weight: 700; transition: all 0.2s ease;"
+             onmouseover="this.style.borderLeft='3px solid var(--color-primary)'; this.style.paddingLeft='1.25rem';"
+             onmouseout="this.style.borderLeft='none'; this.style.paddingLeft='1rem';">
+            📈 Estrategias de Marketing
+          </a>
+        </li>
+        {% endunless %}
+        {% unless page.category == "casos-estudio" %}
+        <li>
+          <a href="{{ '/blog/categoria/casos-estudio/' | relative_url }}"
+             style="display: flex; align-items: center; gap: 0.5rem; text-decoration: none;
+                    background: var(--bg-grey); padding: 0.6rem 1rem; border-radius: var(--radius-sm);
+                    font-size: 0.9rem; font-weight: 700; transition: all 0.2s ease;"
+             onmouseover="this.style.borderLeft='3px solid var(--color-primary)'; this.style.paddingLeft='1.25rem';"
+             onmouseout="this.style.borderLeft='none'; this.style.paddingLeft='1rem';">
+            🎯 Casos de Éxito
+          </a>
+        </li>
+        {% endunless %}
+        {% unless page.category == "herramientas-profesionales" %}
+        <li>
+          <a href="{{ '/blog/categoria/herramientas-profesionales/' | relative_url }}"
+             style="display: flex; align-items: center; gap: 0.5rem; text-decoration: none;
+                    background: var(--bg-grey); padding: 0.6rem 1rem; border-radius: var(--radius-sm);
+                    font-size: 0.9rem; font-weight: 700; transition: all 0.2s ease;"
+             onmouseover="this.style.borderLeft='3px solid var(--color-primary)'; this.style.paddingLeft='1.25rem';"
+             onmouseout="this.style.borderLeft='none'; this.style.paddingLeft='1rem';">
+            🔧 Herramientas Profesionales
+          </a>
+        </li>
+        {% endunless %}
+        {% unless page.category == "optimizacion-resultados" %}
+        <li>
+          <a href="{{ '/blog/categoria/optimizacion-resultados/' | relative_url }}"
+             style="display: flex; align-items: center; gap: 0.5rem; text-decoration: none;
+                    background: var(--bg-grey); padding: 0.6rem 1rem; border-radius: var(--radius-sm);
+                    font-size: 0.9rem; font-weight: 700; transition: all 0.2s ease;"
+             onmouseover="this.style.borderLeft='3px solid var(--color-primary)'; this.style.paddingLeft='1.25rem';"
+             onmouseout="this.style.borderLeft='none'; this.style.paddingLeft='1rem';">
+            ⚡ Optimización de Resultados
+          </a>
+        </li>
+        {% endunless %}
+      </ul>
+    </nav>
+
   </div>
 </section>
 
-<section class="wrapper text-center highlighted-title">
-  <h1>Artículos en la categoría {{ page.category | replace: '-', ' ' | capitalize }}</h1>
-  <div class="center">
-    {% include button.html text= "Clic y empecemos" %}
-  </div>
-</section>
+<!-- Grid de posts -->
+<section class="wrapper" style="padding-top: 1em;">
 
-<section class="categories-container wrapper {{ include.css_class }}">
-  <a href="{{ 'blog' | relative_url }}">
-  </a>
-    <div class="three_columns">
-      {% for post in site.posts %}
-        {% if post.category == page.category %}
-        <div class="digital-item" style="background-image: url('{{ post.hero | relative_url }}');">
-          <div class="excerpt-overlay">
-            <h4>{{ post.title }}</h4>
-            <!-- <p>{{ post.excerpt | strip_html | truncate: 150 }}</p> -->
-            <a href="{{ post.url | relative_url }}" class="btn-glitch-fill">Clic para leer más</a>
-          </div>
+  {% if post_count == 0 %}
+  <div class="text_center" style="padding: 6rem 0;">
+    <span style="font-size: 4rem;">🔍</span>
+    <h2>Aún no hay artículos en esta categoría</h2>
+    <p>Estamos trabajando en contenido de calidad para ti. Mientras tanto, explora otras categorías.</p>
+    <a href="{{ '/blog/' | relative_url }}" class="btn">Ver todos los artículos</a>
+  </div>
+
+  {% else %}
+
+  <div class="blog-posts-grid" id="categoryPostsGrid">
+    {% for post in category_posts %}
+    <article class="blog-post-card card-visible" data-category="{{ post.category }}">
+      {% if post.hero %}
+      <div class="blog-card-image">
+        <a href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">
+          <img
+            src="{{ post.hero | relative_url }}"
+            alt="{{ post.alt | default: post.title }}"
+            loading="lazy"
+            width="400"
+            height="225"
+          />
+        </a>
+        <span class="blog-card-category">
+          {{ cat_icon }} {{ post.category | replace: '-', ' ' | capitalize }}
+        </span>
+      </div>
+      {% endif %}
+      <div class="blog-card-body">
+        <div class="blog-card-meta">
+          <time datetime="{{ post.date | date_to_xmlschema }}">
+            {{ post.date | date: "%d %b %Y" }}
+          </time>
+          <span>·</span>
+          <span>{{ post.content | number_of_words | divided_by: 200 }} min lectura</span>
         </div>
-        {% endif %}
-      {% endfor %}
+        <h2 class="blog-card-title">
+          <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        </h2>
+        <p class="blog-card-desc">{{ post.description | default: post.excerpt | strip_html | truncate: 130 }}</p>
+        <div class="blog-card-footer">
+          <img
+            src="{{ '/img/sebastian-rincon-since.avif' | relative_url }}"
+            alt="{{ post.author | default: 'Sebastián Rincón' }}"
+            width="32"
+            height="32"
+            class="blog-card-avatar"
+          />
+          <span>{{ post.author | default: "Sebastián Rincón" }}</span>
+          <a href="{{ post.url | relative_url }}" class="blog-card-link">Leer artículo →</a>
+        </div>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+
+  {% endif %}
+
+</section>
+
+<!-- CTA final -->
+<section class="wrapper" style="padding-top: 0;">
+  <div class="blog-newsletter-cta">
+    <div class="newsletter-content">
+      <h2>¿Listo para implementar estas estrategias?</h2>
+      <p class="text_center">
+        No necesitas más contenido teórico. Necesitas a alguien que implemente estas estrategias en tu empresa y genere resultados medibles.
+      </p>
+      <div class="cta-options">
+        <div class="cta-option">
+          <h3>Consultoría estratégica</h3>
+          <p>Análisis personalizado de tu situación actual y plan de acción específico</p>
+          <a href="{{ '/contacto/' | relative_url }}" class="cta-btn primary">Solicitar consultoría</a>
+        </div>
+        <div class="cta-option">
+          <h3>Ver todos los artículos</h3>
+          <p>Explora todo el contenido del blog de marketing digital de Since</p>
+          <a href="{{ '/blog/' | relative_url }}" class="cta-btn secondary">Ir al blog →</a>
+        </div>
+      </div>
     </div>
+  </div>
 </section>

@@ -110,36 +110,41 @@
   
 </header>
 {% when "categoria" %}
-<header class="hero-space wrapper">
+<header class="hero-services">
 
   <picture>
-    <source 
-      media="(max-width: 559px)" 
+    <!-- Móviles pequeños (hasta 599px) -->
+    <source
+      media="(max-width: 599px)"
       type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-440.avif' | relative_url }}" 
+      srcset="{{ page.hero | replace: '.avif', '-440.avif' | relative_url }}"
       sizes="100vw">
-  
-    <source 
-      media="(max-width: 992px)" 
+
+    <!-- Tabletas (600px - 991px) -->
+    <source
+      media="(min-width: 600px) and (max-width: 991px)"
       type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-768.avif' | relative_url }}" 
-      sizes="768px">
-  
-    <source 
-      media="(max-width: 1439px)" 
+      srcset="{{ page.hero | replace: '.avif', '-768.avif' | relative_url }}"
+      sizes="100vw">
+
+    <!-- Laptops (992px - 1439px) -->
+    <source
+      media="(min-width: 992px) and (max-width: 1439px)"
       type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-1024.avif' | relative_url }}" 
-      sizes="1024px">
-  
-    <source 
-      media="(min-width: 1440px)" 
-      type="image/avif" 
-      srcset="{{ page.hero | relative_url }}" 
-      sizes="1920px">
-  
-    <img 
+      srcset="{{ page.hero | replace: '.avif', '-1024.avif' | relative_url }}"
+      sizes="100vw">
+
+    <!-- Escritorio HD (1440px - 1919px) -->
+    <source
+      media="(min-width: 1440px) and (max-width: 1919px)"
+      type="image/avif"
+      srcset="{{ page.hero | replace: '.avif', '-1440.avif' | relative_url }}"
+      sizes="100vw">
+
+    <!-- Escritorio Full HD (1920px+) e imagen por defecto -->
+    <img
       src="{{ page.hero | replace: '.avif', '-1920.avif' | relative_url }}"
-      alt="{{page.alt}}"
+      alt="{{ page.alt | default: page.h1 }}"
       width="1920"
       height="1080"
       loading="eager"
@@ -148,9 +153,14 @@
       class="hero-background">
   </picture>
 
-  <div class="text-overlay">
-    <h1>Aprende con el blog de<br>marketing de Since</h1>
+  <div class="header_general wrapper flow">
+    <h1>{{ page.h1 | default: page.category | replace: '-', ' ' | capitalize }}</h1>
+    {% if page.excerpt %}
+    <p>{{ page.excerpt }}</p>
+    {% endif %}
+    {% include button.html text="Clic y empecemos" %}
   </div>
+
 </header>
 
 {% when "post" %}
