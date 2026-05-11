@@ -142,7 +142,7 @@
     <meta property="og:image:height" content="630" >
     <meta
       property="og:image:alt"
-      content="{% if page.alt %}{{ page.alt }}{% else %}{{ page.title }}{% endif %}"
+      content="{% if page.alt %}{{ page.alt }}{% elsif page.jpg %}{{ page.title }}{% elsif page.featured_image %}{{ page.title }}{% elsif page.hero %}{{ page.title }}{% else %}{{ site.title }}{% endif %}"
     >
     <meta
       property="og:image:type"
@@ -210,17 +210,10 @@
     {% include schema.html %}
 
     <!-- Google Tag Manager -->
-    <script>
-      (function (w, d, s, l, i) {
-        w[l] = w[l] || [];
-        w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
-        var f = d.getElementsByTagName(s)[0],
-          j = d.createElement(s),
-          dl = l != "dataLayer" ? "&l=" + l : "";
-        j.async = true;
-        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
-        f.parentNode.insertBefore(j, f);
-      })(window, document, "script", "dataLayer", "GTM-KMQGBW4K");
-    </script>
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-KMQGBW4K');</script>
     <!-- End Google Tag Manager -->
   </head>

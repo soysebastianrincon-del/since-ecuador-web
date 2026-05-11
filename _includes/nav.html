@@ -13,13 +13,13 @@
     
     <ul class="navegacion">
       <li class="dropdown">
-        <button class="dropdown-toggle" aria-expanded="false">
+        <button class="dropdown-toggle" aria-expanded="false" aria-controls="servicios-dropdown-menu" aria-haspopup="true">
           Servicios
           <svg class="arrow" viewBox="0 0 12 8" aria-hidden="true">
             <path d="M6 8L0 2l1.5-1.5L6 5 10.5.5 12 2z"/>
           </svg>
         </button>
-        <ul class="dropdown-menu">
+        <ul class="dropdown-menu" id="servicios-dropdown-menu" aria-label="Menú de servicios">
           <li><a href="{{ '/servicios/administracion-redes-sociales/' | relative_url }}" title="Administración de redes sociales">Administración de redes sociales</a></li>
           <li><a href="{{ '/servicios/creacion-paginas-web/' | relative_url }}" title="Diseño páginas web">Diseño páginas web</a></li>
           <li><a href="{{ '/servicios/posicionamiento-web-seo/' | relative_url }}" title="Posicionamiento SEO">Posicionamiento SEO</a></li>
@@ -30,13 +30,13 @@
       </li>
       
       <li class="dropdown">
-        <button class="dropdown-toggle" aria-expanded="false">
+        <button class="dropdown-toggle" aria-expanded="false" aria-controls="ciudades-dropdown-menu" aria-haspopup="true">
           Ciudades
           <svg class="arrow" viewBox="0 0 12 8" aria-hidden="true">
             <path d="M6 8L0 2l1.5-1.5L6 5 10.5.5 12 2z"/>
           </svg>
         </button>
-        <ul class="dropdown-menu">
+        <ul class="dropdown-menu" id="ciudades-dropdown-menu" aria-label="Menú de ciudades">
           <li><a href="{{ '/marketing-digital-quito/' | relative_url }}" title="Marketing digital en Quito">Marketing digital en Quito</a></li>
           <li><a href="{{ '/marketing-digital-guayaquil/' | relative_url }}" title="Marketing digital en Guayaquil">Marketing digital en Guayaquil</a></li>
           <li><a href="{{ '/marketing-digital-cuenca/' | relative_url }}" title="Marketing digital en Cuenca">Marketing digital en Cuenca</a></li>
@@ -47,26 +47,26 @@
       </li>
 
       <li class="dropdown">
-        <button class="dropdown-toggle" aria-expanded="false">
+        <button class="dropdown-toggle" aria-expanded="false" aria-controls="industrias-dropdown-menu" aria-haspopup="true">
           Industrias
           <svg class="arrow" viewBox="0 0 12 8" aria-hidden="true">
             <path d="M6 8L0 2l1.5-1.5L6 5 10.5.5 12 2z"/>
           </svg>
         </button>
-        <ul class="dropdown-menu">
+        <ul class="dropdown-menu" id="industrias-dropdown-menu" aria-label="Menú de industrias">
           <li><a href="{{ '/marketing-digital-hoteles-ecuador/' | relative_url }}" title="Marketing digital para hoteles en Ecuador">Hoteles y turismo</a></li>
           <li><a href="{{ '/marketing-digital-clinicas-ecuador/' | relative_url }}" title="Marketing digital para clínicas en Ecuador">Clínicas y salud</a></li>
         </ul>
       </li>
 
       <li class="dropdown">
-        <button class="dropdown-toggle" aria-expanded="false">
+        <button class="dropdown-toggle" aria-expanded="false" aria-controls="recursos-dropdown-menu" aria-haspopup="true">
           Recursos
           <svg class="arrow" viewBox="0 0 12 8" aria-hidden="true">
             <path d="M6 8L0 2l1.5-1.5L6 5 10.5.5 12 2z"/>
           </svg>
         </button>
-        <ul class="dropdown-menu">
+        <ul class="dropdown-menu" id="recursos-dropdown-menu" aria-label="Menú de recursos">
           <li><a href="{{ '/testimonios-de-clientes/' | relative_url }}" title="Testimonios de clientes de Since">Testimonios de clientes</a></li>
           <li><a href="{{ '/casos-exito/' | relative_url }}" title="Casos de éxito de Since">Casos de éxito</a></li>
           <li><a href="{{ '/blog/' | relative_url }}" title="Blog de marketing digital">Blog de marketing</a></li>

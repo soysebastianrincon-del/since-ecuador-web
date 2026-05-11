@@ -10,7 +10,7 @@ layout: compress
   <!-- End Google Tag Manager (noscript) -->
   {% include nav.html %}
   {% include header.html %}
-  {{ content }}
+  <main id="main-content">{{ content }}</main>
   {% include footer.html %}
   {% if jekyll.environment == 'production' %}
   {% include scripts.html %}

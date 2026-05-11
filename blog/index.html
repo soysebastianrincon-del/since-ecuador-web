@@ -42,32 +42,32 @@ excerpt: Contenido profesional para empresarios que toman en serio su crecimient
 
 <!-- Filtros de categoría -->
 <section class="section blog-filter-section">
-  <div class="blog-filter-bar">
-    <button class="blog-filter-btn active" data-filter="all">
+  <div class="blog-filter-bar" role="group" aria-label="Filtrar artículos por categoría">
+    <button class="blog-filter-btn active" data-filter="all" aria-pressed="true">
       Todos los artículos
       <span class="filter-count">{{ site.posts | size }}</span>
     </button>
-    <button class="blog-filter-btn" data-filter="estrategias-marketing">
+    <button class="blog-filter-btn" data-filter="estrategias-marketing" aria-pressed="false">
       <span>📈</span> Estrategias
       <span class="filter-count"
         >{{ site.posts | where: "category", "estrategias-marketing" | size
         }}</span
       >
     </button>
-    <button class="blog-filter-btn" data-filter="casos-estudio">
+    <button class="blog-filter-btn" data-filter="casos-estudio" aria-pressed="false">
       <span>🎯</span> Casos de éxito
       <span class="filter-count"
         >{{ site.posts | where: "category", "casos-estudio" | size }}</span
       >
     </button>
-    <button class="blog-filter-btn" data-filter="herramientas-profesionales">
+    <button class="blog-filter-btn" data-filter="herramientas-profesionales" aria-pressed="false">
       <span>🔧</span> Herramientas
       <span class="filter-count"
         >{{ site.posts | where: "category", "herramientas-profesionales" | size
         }}</span
       >
     </button>
-    <button class="blog-filter-btn" data-filter="optimizacion-resultados">
+    <button class="blog-filter-btn" data-filter="optimizacion-resultados" aria-pressed="false">
       <span>⚡</span> Optimización
       <span class="filter-count"
         >{{ site.posts | where: "category", "optimizacion-resultados" | size
@@ -84,11 +84,7 @@ excerpt: Contenido profesional para empresarios que toman en serio su crecimient
     <article class="blog-post-card" data-category="{{ post.category }}">
       {% if post.hero %}
       <div class="blog-card-image">
-        <a
-          href="{{ post.url | relative_url }}"
-          tabindex="-1"
-          aria-hidden="true"
-        >
+        <a href="{{ post.url | relative_url }}">
           <img
             src="{{ post.hero | relative_url }}"
             alt="{{ post.alt | default: post.title }}"
@@ -236,8 +232,12 @@ excerpt: Contenido profesional para empresarios que toman en serio su crecimient
 
     filterBtns.forEach((btn) => {
       btn.addEventListener("click", function () {
-        filterBtns.forEach((b) => b.classList.remove("active"));
+        filterBtns.forEach((b) => {
+          b.classList.remove("active");
+          b.setAttribute("aria-pressed", "false");
+        });
         this.classList.add("active");
+        this.setAttribute("aria-pressed", "true");
         applyFilter(this.dataset.filter);
       });
     });
