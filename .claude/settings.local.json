@@ -21,7 +21,8 @@
       "Bash(head:*)",
       "Bash(find:*)",
       "Bash(git:*)",
-      "Bash(jekyll build:*)"
+      "Bash(jekyll build:*)",
+      "Bash(curl:*)"
     ]
   }
 }

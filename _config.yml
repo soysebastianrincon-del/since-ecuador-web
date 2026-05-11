@@ -15,6 +15,7 @@ social:
   tiktok: https://www.tiktok.com/@sincemarketingecuador
 
 # Jekyll configuración
+paginate: 9
 paginate_path: "/blog/page/:num/"
 
 permalink: :slug/
