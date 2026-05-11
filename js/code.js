@@ -155,6 +155,7 @@ class WhatsAppModule {
     this.phone = "593995171362";
     this.hasClickedWhatsApp = false;
     this.exitIntentShown = false;
+    this.whatsappClickTime = null;
   }
 
   async init() {
@@ -172,9 +173,8 @@ class WhatsAppModule {
     const message =
       "¡Hola! Necesito más información sobre los servicios que vi en tu página web 🌐";
 
-    const url = this.isMobile
-      ? `https://wa.me/${this.phone}?text=${message}`
-      : `https://web.whatsapp.com/send?phone=${this.phone}&text=${message}`;
+    // Generar URL directa según el dispositivo - sin modal inmediato
+    const url = this.generateWhatsAppUrl(message);
 
     links.forEach((link) => {
       link.setAttribute("href", url);
@@ -188,13 +188,36 @@ class WhatsAppModule {
         // Ocultar tooltip si existe
         this.hideTooltip();
 
-        // Para desktop, intentar protocolo nativo primero
+        // Para desktop, intentar detectar preferencia del usuario antes de abrir
         if (!this.isMobile) {
           e.preventDefault();
-          this.tryNativeWhatsApp(message);
+          this.openWhatsAppWithFallback(message);
         }
       });
     });
+  }
+
+  generateWhatsAppUrl(message) {
+    // Móvil: siempre usa wa.me que abre la app si está instalada
+    if (this.isMobile) {
+      return `https://wa.me/${this.phone}?text=${message}`;
+    }
+
+    // Desktop: usar enfoque inteligente que deja al usuario elegir
+    return `https://wa.me/${this.phone}?text=${message}`;
+  }
+
+  openWhatsAppWithFallback(message) {
+    // Enfoque: abrir directamente wa.me (funciona para desktop también)
+    // wa.me detectará automáticamente si el usuario quiere WhatsApp Web o la app
+    const waMeUrl = `https://wa.me/${this.phone}?text=${encodeURIComponent(message)}`;
+    window.open(waMeUrl, "_blank");
+
+    // Marcar tiempo para posible recuperación de lead
+    this.whatsappClickTime = Date.now();
+
+    // NO abrir modal automáticamente - solo si el usuario regresa
+    // La lógica de recuperación está en setupExitIntent y setupVisibilityTracking
   }
 
   setupFloatingButton() {
@@ -275,33 +298,24 @@ class WhatsAppModule {
     }
   }
 
-  tryNativeWhatsApp(message) {
-    // Intentar protocolo nativo
-    const nativeUrl = `whatsapp://send?phone=${this.phone}&text=${encodeURIComponent(message)}`;
-    window.location.href = nativeUrl;
-
-    // Fallback a WhatsApp Web después de 2 segundos
-    this.app.addTimer(() => {
-      if (document.visibilityState === "visible") {
-        const webUrl = `https://web.whatsapp.com/send?phone=${this.phone}&text=${encodeURIComponent(message)}`;
-        window.open(webUrl, "_blank");
-      }
-    }, 2000);
-  }
-
   setupExitIntent() {
     let exitIntentTimer = null;
 
     document.addEventListener("mouseleave", (e) => {
-      // Solo mostrar si YA hizo clic en WhatsApp pero no parece haber sido efectivo
+      // Solo mostrar si YA hizo clic en WhatsApp y está intentando abandonar sin completar
       if (e.clientY <= 0 && this.hasClickedWhatsApp && !this.exitIntentShown) {
-        if (exitIntentTimer) {
-          clearTimeout(exitIntentTimer);
-        }
+        // Verificar si pasó tiempo suficiente desde el clic en WhatsApp (mínimo 5 segundos)
+        const timeSinceClick = this.whatsappClickTime ? Date.now() - this.whatsappClickTime : Infinity;
 
-        exitIntentTimer = this.app.addTimer(() => {
-          this.showExitIntentPopup();
-        }, 500);
+        if (timeSinceClick > 5000) {
+          if (exitIntentTimer) {
+            clearTimeout(exitIntentTimer);
+          }
+
+          exitIntentTimer = this.app.addTimer(() => {
+            this.showExitIntentPopup();
+          }, 500);
+        }
       }
     });
 
@@ -315,14 +329,20 @@ class WhatsAppModule {
 
   setupVisibilityTracking() {
     let pageStartTime = Date.now();
+    let wasHidden = false;
 
     document.addEventListener("visibilitychange", () => {
       if (document.hidden) {
-        const timeSpent = Date.now() - pageStartTime;
+        wasHidden = true;
+      } else if (wasHidden) {
+        // El usuario regresa a la página después de estar en otra pestaña
 
-        // Solo mostrar si YA hizo clic en WhatsApp, pasó tiempo suficiente, y vuelve a la pestaña
+        // Solo mostrar si YA hizo clic en WhatsApp, estuvo fuera suficiente tiempo,
+        // y vuelve a la pestaña
+        const timeSinceClick = this.whatsappClickTime ? Date.now() - this.whatsappClickTime : 0;
+
         if (
-          timeSpent > 30000 &&
+          timeSinceClick > 10000 && // Mínimo 10 segundos desde el clic
           this.hasClickedWhatsApp &&
           !this.exitIntentShown
         ) {
@@ -330,10 +350,10 @@ class WhatsAppModule {
             if (!document.hidden) {
               this.showRecoveryPopup();
             }
-          }, 3000);
+          }, 2000);
         }
-      } else {
-        pageStartTime = Date.now();
+
+        wasHidden = false;
       }
     });
   }

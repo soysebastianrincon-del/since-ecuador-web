@@ -19,10 +19,14 @@ todos:
     logo: /img/logos-pauta/smart-cerrajerias.avif
   - name: Aledico
     logo: /img/logos-social-media/aledico.avif
+  - name: Almo
+    logo: /img/logos-social-media/almo.avif
   - name: Ballet Creativo
     logo: /img/logos-social-media/ballet-creativo.avif
   - name: Belleza Vital
     logo: /img/logos-social-media/belleza-vital.avif
+  - name: Ceslac
+    logo: /img/logos-social-media/ceslac.avif
   - name: Dr. Daniel Cardona
     logo: /img/logos-social-media/dr-daniel-cardona.avif
   - name: Dra. Flor Arias
@@ -31,6 +35,8 @@ todos:
     logo: /img/logos-social-media/dra-jazmin-landazabal.avif
   - name: Dra. Lauren Castañeda
     logo: /img/logos-social-media/dra-lauren-castaneda.avif
+  - name: Dra. Paola
+    logo: /img/logos-social-media/dra-paola.avif
   - name: Dra. Tatiana Leal
     logo: /img/logos-social-media/dra-tatiana-leal.avif
   - name: Holographic
@@ -73,10 +79,14 @@ pauta:
 redes:
   - name: Aledico
     logo: /img/logos-social-media/aledico.avif
+  - name: Almo
+    logo: /img/logos-social-media/almo.avif
   - name: Ballet Creativo
     logo: /img/logos-social-media/ballet-creativo.avif
   - name: Belleza Vital
     logo: /img/logos-social-media/belleza-vital.avif
+  - name: Ceslac
+    logo: /img/logos-social-media/ceslac.avif
   - name: Dr. Daniel Cardona
     logo: /img/logos-social-media/dr-daniel-cardona.avif
   - name: Dra. Flor Arias
@@ -85,6 +95,8 @@ redes:
     logo: /img/logos-social-media/dra-jazmin-landazabal.avif
   - name: Dra. Lauren Castañeda
     logo: /img/logos-social-media/dra-lauren-castaneda.avif
+  - name: Dra. Paola
+    logo: /img/logos-social-media/dra-paola.avif
   - name: Dra. Tatiana Leal
     logo: /img/logos-social-media/dra-tatiana-leal.avif
   - name: Holographic
