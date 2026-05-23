@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Cómo conseguir pacientes con redes sociales en Ecuador (2026)"
+title: "Cómo conseguir pacientes con redes sociales en Ecuador 2026"
 description: "Guía práctica para clínicas y consultorios en Ecuador que quieren captar pacientes con Instagram, Facebook y Google sin violar regulaciones de salud."
 h1: "Cómo conseguir pacientes con redes sociales en Ecuador sin violar las regulaciones de salud"
 category: estrategias-marketing
@@ -134,7 +134,7 @@ El punto donde más clínicas pierden pacientes es el paso 3 al 4: el contacto n
 
 Para entender el panorama completo de marketing digital para el sector salud en Ecuador, lee: [Marketing digital para clínicas y consultorios en Ecuador](/marketing-digital-clinicas-ecuador/).
 
-Y si quieres ver cuánto debería invertir tu clínica en marketing digital, el artículo de [cuánto invertir en marketing digital para una clínica en Ecuador](/blog/cuanto-invertir-marketing-clinica-ecuador/) da rangos específicos por especialidad.
+Y si quieres ver cuánto debería invertir tu clínica en marketing digital, el artículo de [marketing digital para consultorios médicos en Ecuador](/blog/marketing-digital-consultorios-ecuador/) da rangos específicos por especialidad.
 
 ---
 

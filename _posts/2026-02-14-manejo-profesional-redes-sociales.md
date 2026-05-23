@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Pagas $300 por redes sociales y no vendes nada: aquí está el problema"
+title: "Pagas $300 en redes sociales y no vendes nada: el problema"
 description: "¿Cuánto cuesta realmente un manejo de redes sociales profesional en Ecuador? Te revelamos precios reales 2026, qué incluye cada nivel y cómo distinguir una agencia estratégica del 'sobrinity manager'."
 h1: "Manejo de redes sociales en Ecuador: precios reales y qué incluye cada nivel"
 excerpt: "No todas las agencias que administran tus redes te hacen crecer. La diferencia entre estrategia real y 'sobrinity manager' se nota en los resultados."

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Tus anuncios en Ecuador no venden: el Framework ROCO para multiplicar tu ROI x2.5"
-seo_title: "Framework ROCO: multiplica el ROI de tus anuncios en Ecuador x2.5"
+seo_title: "Framework ROCO: dobla el ROI de tus anuncios en Ecuador"
 description: "¿Estás quemando presupuesto en Google o Meta Ads sin resultados? Descubre el sistema exacto (Framework ROCO) que usamos para aumentar de 1.8x a 4.5x el retorno de un retail en Guayaquil en 6 semanas."
 h1: "Optimización de ROI en Google Ads y Meta Ads para Ecuador: Framework ROCO"
 excerpt: "¿Pagas anuncios y el dinero desaparece sin resultados claros? El problema no es la plataforma. Es el framework que estás usando."

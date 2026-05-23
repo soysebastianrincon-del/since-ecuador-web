@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Redes sociales para hoteles en Ecuador: estrategia que reserva"
+title: "Redes sociales para hoteles en Ecuador: reservas directas"
 description: "Cómo manejar las redes sociales de un hotel en Ecuador para generar reservas directas. Instagram, Facebook y TikTok con estrategia real, no solo fotos bonitas."
 h1: "Redes sociales para hoteles en Ecuador: cómo pasar de fotos bonitas a reservas directas"
 category: estrategias-marketing

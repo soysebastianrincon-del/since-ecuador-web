@@ -1,6 +1,6 @@
 ---
 layout: legal
-title: Política de Cookies - Since Agencia de Marketing Digital | Agencia Digital en Latinoamérica
+title: "Política de Cookies | Since Marketing Ecuador"
 description: "Información detallada sobre el uso de cookies en nuestro sitio web. Since Agencia de Marketing Digital asegura una experiencia transparente en la navegación."
 hero: /img/nosotros-since-marketing-digital.avif
 h1: Política de Cookies

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Video corporativo en Ecuador: qué incluye y cuándo vale la pena"
+title: "Video corporativo en Ecuador: cuándo vale la pena invertir"
 description: "¿Vale la pena hacer un video corporativo en Ecuador? Qué incluye, cuánto cuesta según tu sector y cuándo el video es tu mejor inversión de marketing en 2026."
 h1: "Video corporativo en Ecuador: qué incluye, cuánto cuesta y cuándo vale la pena"
 category: estrategias-marketing

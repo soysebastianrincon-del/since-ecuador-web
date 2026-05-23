@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Marketing digital para consultorios médicos en Ecuador: guía 2026"
+title: "Marketing digital para consultorios médicos en Ecuador 2026"
 description: "Estrategia de marketing digital para consultorios y clínicas privadas en Ecuador. SEO local, redes sociales, gestión de reputación y captación de pacientes con presupuesto real."
 h1: "Marketing digital para consultorios médicos en Ecuador: cómo llenar la agenda sin aumentar el presupuesto publicitario"
 category: estrategias-marketing

@@ -47,14 +47,6 @@
       title="{{ site.title }} - Servicios"
       href="{{ '/servicios-feed.xml' | absolute_url }}"
     >
-    {% if page.category %}
-    <link
-      rel="alternate"
-      type="application/rss+xml"
-      title="{{ site.title }} - {{ page.category | capitalize }}"
-      href="{{ '/feeds/' | append: page.category | append: '.xml' | absolute_url }}"
-    >
-    {% endif %}
     <link
       rel="sitemap"
       type="application/xml"
@@ -72,18 +64,6 @@
     <link
       rel="shortcut icon"
       href="{{ '/img/iconified/favicon.ico' | relative_url }}"
-    >
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="32x32"
-      href="{{ '/img/iconified/favicon-32x32.png' | relative_url }}"
-    >
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="16x16"
-      href="{{ '/img/iconified/favicon-16x16.png' | relative_url }}"
     >
     <link
       rel="apple-touch-icon"
@@ -105,7 +85,6 @@
 
     <!-- Author and Optimization -->
     <link rel="author" href="{{ '/humans.txt' | relative_url }}" >
-    <link rel="ai-instructions" href="{{ '/ai.txt' | relative_url }}" >
 
     <!-- Author and Copyright -->
     <meta

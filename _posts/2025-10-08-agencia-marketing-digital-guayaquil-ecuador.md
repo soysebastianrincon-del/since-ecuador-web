@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Agencia de Marketing Digital en Guayaquil: guía completa para empresas [2025]"
-seo_title: "Agencia de marketing digital en Guayaquil: guía para empresas 2026"
+seo_title: "Agencia de marketing digital en Guayaquil: guía 2026"
 description: "Cómo elegir agencia de marketing digital en Guayaquil. Precios reales, servicios incluidos y caso de éxito: Holographic Ecuador (CTR 7%, 15+ leads/día)."
 h1: "Agencia de Marketing Digital en Guayaquil"
 category: estrategias-marketing
