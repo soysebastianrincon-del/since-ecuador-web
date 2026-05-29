@@ -27,7 +27,7 @@ layout: default
 
 {{ content }}
 
-{% include barra-bottom.html text="¿Listo para que este servicio trabaje para tu negocio? El primer paso es gratis." cta="Hablar con un estratega" %}
+{% include barra-bottom.html text="¿Listo para que este servicio trabaje para tu negocio? Cuéntanos qué necesitas y te damos una ruta concreta." cta="Hablar con un estratega" %}
 
 {% assign related_services = site.servicios | where_exp: "item", "item.url != page.url" | sample: 3 %}
 {% if related_services.size > 0 %}

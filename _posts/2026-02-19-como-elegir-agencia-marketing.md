@@ -1,13 +1,14 @@
 ---
 layout: post
-title: "Cómo detectar una agencia de marketing digital mala en Ecuador antes de pagarles"
-seo_title: "Señales de una mala agencia de marketing digital en Ecuador"
+title: "Cómo elegir agencia de marketing digital en Ecuador"
+seo_title: "Cómo elegir agencia de marketing digital en Ecuador"
 description: "Guía honesta para elegir agencia de marketing en Quito o Guayaquil. Las 3 mentiras más comunes, tipos de agencias y el checklist exacto para no tirar $1.500 en la agencia equivocada."
 h1: "Cómo elegir una agencia de marketing digital en Ecuador sin que te estafen"
 excerpt: "Hay más de 200 'agencias' de marketing en Quito y Guayaquil. Menos de 20 entregan resultados reales. Aquí está el filtro."
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-02-19 09:00:00 -0500
+last_modified_at: 2026-05-28 09:00:00 -0500
 hero: /img/agencias-marketing-digital-ecuador.avif
 jpg: /img/agencias-marketing-digital-ecuador.jpg
 alt: "Reunión estratégica en agencia de marketing digital ecuatoriana"

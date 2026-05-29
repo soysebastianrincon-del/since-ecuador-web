@@ -11,7 +11,7 @@
   <!-- Página principal -->
   <url>
     <loc>http://localhost:4000/</loc>
-    <lastmod>2026-05-11T06:33:24-05:00</lastmod>
+    <lastmod>2026-05-29T11:37:43-05:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -31,7 +31,7 @@
         <loc>http://localhost:4000/aviso-legal/</loc>
         <lastmod>
           
-            2026-05-11T06:33:24-05:00
+            2026-05-29T11:37:43-05:00
           
         </lastmod>
         <changefreq>
@@ -47,7 +47,7 @@
         
           <image:image>
             <image:loc>http://localhost:4000/img/nosotros-since-marketing-digital.avif</image:loc>
-            <image:title>Aviso Legal - Since Agencia de Marketing Digital | Agencia Digital en Latinoamérica</image:title>
+            <image:title>Aviso Legal | Since Agencia de Marketing Digital</image:title>
           </image:image>
         
       </url>
@@ -61,7 +61,7 @@
         <loc>http://localhost:4000/casos-exito/</loc>
         <lastmod>
           
-            2026-05-11T06:33:24-05:00
+            2026-05-29T11:37:43-05:00
           
         </lastmod>
         <changefreq>
@@ -91,7 +91,7 @@
         <loc>http://localhost:4000/contacto/</loc>
         <lastmod>
           
-            2026-05-11T06:33:24-05:00
+            2026-05-29T11:37:43-05:00
           
         </lastmod>
         <changefreq>
@@ -126,7 +126,7 @@
         <loc>http://localhost:4000/gracias/</loc>
         <lastmod>
           
-            2026-05-11T06:33:24-05:00
+            2026-05-29T11:37:43-05:00
           
         </lastmod>
         <changefreq>
@@ -158,10 +158,130 @@
     
     
       <url>
+        <loc>http://localhost:4000/blog/categoria/casos-estudio/</loc>
+        <lastmod>
+          
+            2026-05-29T11:37:43-05:00
+          
+        </lastmod>
+        <changefreq>
+          
+            monthly
+          
+        </changefreq>
+        <priority>
+          
+            0.7
+          
+        </priority>
+        
+          <image:image>
+            <image:loc>http://localhost:4000img/casos-exito-latinoamerica-since.avif</image:loc>
+            <image:title>Casos de éxito en marketing digital Ecuador | Since</image:title>
+          </image:image>
+        
+      </url>
+    
+  
+    
+    
+    
+    
+      <url>
+        <loc>http://localhost:4000/blog/categoria/herramientas-profesionales/</loc>
+        <lastmod>
+          
+            2026-05-29T11:37:43-05:00
+          
+        </lastmod>
+        <changefreq>
+          
+            monthly
+          
+        </changefreq>
+        <priority>
+          
+            0.7
+          
+        </priority>
+        
+          <image:image>
+            <image:loc>http://localhost:4000img/seo-posicionamiento-web-agencia-marketing-digital-since.avif</image:loc>
+            <image:title>Herramientas profesionales de marketing digital | Since</image:title>
+          </image:image>
+        
+      </url>
+    
+  
+    
+    
+    
+    
+      <url>
+        <loc>http://localhost:4000/blog/categoria/estrategias-marketing/</loc>
+        <lastmod>
+          
+            2026-05-29T11:37:43-05:00
+          
+        </lastmod>
+        <changefreq>
+          
+            monthly
+          
+        </changefreq>
+        <priority>
+          
+            0.7
+          
+        </priority>
+        
+          <image:image>
+            <image:loc>http://localhost:4000img/embudos-de-venta-agencia-marketing-digital-since.avif</image:loc>
+            <image:title>Estrategias de marketing digital en Ecuador | Since</image:title>
+          </image:image>
+        
+      </url>
+    
+  
+    
+    
+    
+    
+      <url>
+        <loc>http://localhost:4000/blog/categoria/optimizacion-resultados/</loc>
+        <lastmod>
+          
+            2026-05-29T11:37:43-05:00
+          
+        </lastmod>
+        <changefreq>
+          
+            monthly
+          
+        </changefreq>
+        <priority>
+          
+            0.7
+          
+        </priority>
+        
+          <image:image>
+            <image:loc>http://localhost:4000img/administracion-redes-sociales-agencia-marketing-digital-since.avif</image:loc>
+            <image:title>Optimización de resultados en marketing digital | Since</image:title>
+          </image:image>
+        
+      </url>
+    
+  
+    
+    
+    
+    
+      <url>
         <loc>http://localhost:4000/blog/</loc>
         <lastmod>
           
-            2026-05-11T06:33:24-05:00
+            2026-05-29T11:37:43-05:00
           
         </lastmod>
         <changefreq>
@@ -179,56 +299,6 @@
             <image:loc>http://localhost:4000img/blog-since.avif</image:loc>
             <image:title>Blog de marketing digital | Estrategias y guías para Ecuador</image:title>
           </image:image>
-        
-      </url>
-    
-  
-    
-    
-    
-    
-      <url>
-        <loc>http://localhost:4000/blog/categoria/estrategias-marketing/</loc>
-        <lastmod>
-          
-            2026-05-11T06:33:24-05:00
-          
-        </lastmod>
-        <changefreq>
-          
-            monthly
-          
-        </changefreq>
-        <priority>
-          
-            0.7
-          
-        </priority>
-        
-      </url>
-    
-  
-    
-    
-    
-    
-      <url>
-        <loc>http://localhost:4000/blog/categoria/casos-estudio/</loc>
-        <lastmod>
-          
-            2026-05-11T06:33:24-05:00
-          
-        </lastmod>
-        <changefreq>
-          
-            monthly
-          
-        </changefreq>
-        <priority>
-          
-            0.7
-          
-        </priority>
         
       </url>
     
@@ -257,7 +327,7 @@
         
           <image:image>
             <image:loc>http://localhost:4000/img/marketing-digital-since.avif</image:loc>
-            <image:title>Agencia de marketing digital en Ecuador | Since Marketing</image:title>
+            <image:title>Agencia de Marketing Digital en Ecuador | Resultados desde $550/mes</image:title>
           </image:image>
         
       </url>
@@ -271,7 +341,7 @@
         <loc>http://localhost:4000/marketing-digital-ambato/</loc>
         <lastmod>
           
-            2026-05-11T06:33:24-05:00
+            2026-05-29T11:37:43-05:00
           
         </lastmod>
         <changefreq>
@@ -287,7 +357,7 @@
         
           <image:image>
             <image:loc>http://localhost:4000/img/marketing-digital-ambato-ecuador.avif</image:loc>
-            <image:title>Marketing digital en Ambato | Manufactura, comercio y agroindustria</image:title>
+            <image:title>Marketing digital en Ambato | Manufactura y agroindustria</image:title>
           </image:image>
         
       </url>
@@ -301,7 +371,7 @@
         <loc>http://localhost:4000/marketing-digital-clinicas-ecuador/</loc>
         <lastmod>
           
-            2026-05-11T06:33:24-05:00
+            2026-05-29T11:37:43-05:00
           
         </lastmod>
         <changefreq>
@@ -331,7 +401,7 @@
         <loc>http://localhost:4000/marketing-digital-cuenca/</loc>
         <lastmod>
           
-            2026-05-11T06:33:24-05:00
+            2026-05-29T11:37:43-05:00
           
         </lastmod>
         <changefreq>
@@ -361,7 +431,7 @@
         <loc>http://localhost:4000/marketing-digital-guayaquil/</loc>
         <lastmod>
           
-            2026-05-11T06:33:24-05:00
+            2026-05-29T11:37:43-05:00
           
         </lastmod>
         <changefreq>
@@ -377,7 +447,7 @@
         
           <image:image>
             <image:loc>http://localhost:4000/img/marketing-digital-guayaquil-ecuador.avif</image:loc>
-            <image:title>Agencia de marketing digital en Guayaquil | Resultados medibles</image:title>
+            <image:title>Agencia de marketing digital en Guayaquil | Since</image:title>
           </image:image>
         
       </url>
@@ -391,7 +461,7 @@
         <loc>http://localhost:4000/marketing-digital-hoteles-ecuador/</loc>
         <lastmod>
           
-            2026-05-11T06:33:24-05:00
+            2026-05-29T11:37:43-05:00
           
         </lastmod>
         <changefreq>
@@ -407,7 +477,7 @@
         
           <image:image>
             <image:loc>http://localhost:4000/img/marketing-digital-hoteles-ecuador.avif</image:loc>
-            <image:title>Marketing digital para hoteles en Ecuador | Llena habitaciones</image:title>
+            <image:title>Marketing para hoteles en Ecuador | Reservas directas</image:title>
           </image:image>
         
       </url>
@@ -421,7 +491,7 @@
         <loc>http://localhost:4000/marketing-digital-loja/</loc>
         <lastmod>
           
-            2026-05-11T06:33:24-05:00
+            2026-05-29T11:37:43-05:00
           
         </lastmod>
         <changefreq>
@@ -451,7 +521,7 @@
         <loc>http://localhost:4000/marketing-digital-manta/</loc>
         <lastmod>
           
-            2026-05-11T06:33:24-05:00
+            2026-05-29T11:37:43-05:00
           
         </lastmod>
         <changefreq>
@@ -481,7 +551,7 @@
         <loc>http://localhost:4000/marketing-digital-quito/</loc>
         <lastmod>
           
-            2026-05-11T06:33:24-05:00
+            2026-05-29T11:37:43-05:00
           
         </lastmod>
         <changefreq>
@@ -497,7 +567,7 @@
         
           <image:image>
             <image:loc>http://localhost:4000/img/marketing-digital-quito-ecuador.avif</image:loc>
-            <image:title>Agencia de marketing digital en Quito | Resultados medibles</image:title>
+            <image:title>Marketing Digital en Quito | Agencia Since · Planes desde $550/mes</image:title>
           </image:image>
         
       </url>
@@ -511,7 +581,7 @@
         <loc>http://localhost:4000/nosotros/</loc>
         <lastmod>
           
-            2026-05-11T06:33:24-05:00
+            2026-05-29T11:37:43-05:00
           
         </lastmod>
         <changefreq>
@@ -541,7 +611,7 @@
         <loc>http://localhost:4000/politica-privacidad/</loc>
         <lastmod>
           
-            2026-05-11T06:33:24-05:00
+            2026-05-29T11:37:43-05:00
           
         </lastmod>
         <changefreq>
@@ -557,7 +627,7 @@
         
           <image:image>
             <image:loc>http://localhost:4000/img/nosotros-since-marketing-digital.avif</image:loc>
-            <image:title>Política de Privacidad - Since Marketing Digital | Agencia Digital en Latinoamérica</image:title>
+            <image:title>Política de Privacidad | Since Marketing Digital</image:title>
           </image:image>
         
       </url>
@@ -571,7 +641,7 @@
         <loc>http://localhost:4000/politicas-cookies/</loc>
         <lastmod>
           
-            2026-05-11T06:33:24-05:00
+            2026-05-29T11:37:43-05:00
           
         </lastmod>
         <changefreq>
@@ -587,7 +657,37 @@
         
           <image:image>
             <image:loc>http://localhost:4000/img/nosotros-since-marketing-digital.avif</image:loc>
-            <image:title>Política de Cookies - Since Agencia de Marketing Digital | Agencia Digital en Latinoamérica</image:title>
+            <image:title>Política de Cookies | Since Marketing Ecuador</image:title>
+          </image:image>
+        
+      </url>
+    
+  
+    
+    
+    
+    
+      <url>
+        <loc>http://localhost:4000/precios-google-ads-ecuador/</loc>
+        <lastmod>
+          
+            2026-05-29T11:37:43-05:00
+          
+        </lastmod>
+        <changefreq>
+          
+            monthly
+          
+        </changefreq>
+        <priority>
+          
+            0.9
+          
+        </priority>
+        
+          <image:image>
+            <image:loc>http://localhost:4000/img/optimizacion-roi-ads.avif</image:loc>
+            <image:title>Precios de Google Ads en Ecuador 2026 | Desde $220/mes</image:title>
           </image:image>
         
       </url>
@@ -601,7 +701,7 @@
         <loc>http://localhost:4000/precios-redes-sociales-ecuador/</loc>
         <lastmod>
           
-            2026-05-11T06:33:24-05:00
+            2026-05-29T11:37:43-05:00
           
         </lastmod>
         <changefreq>
@@ -631,7 +731,7 @@
         <loc>http://localhost:4000/publicidad-digital-cuenca</loc>
         <lastmod>
           
-            2026-05-11T06:33:24-05:00
+            2026-05-29T11:37:43-05:00
           
         </lastmod>
         <changefreq>
@@ -656,7 +756,7 @@
         <loc>http://localhost:4000/recursos-gratuitos/</loc>
         <lastmod>
           
-            2026-05-11T06:33:24-05:00
+            2026-05-29T11:37:43-05:00
           
         </lastmod>
         <changefreq>
@@ -672,7 +772,7 @@
         
           <image:image>
             <image:loc>http://localhost:4000/img/since-contacto.avif</image:loc>
-            <image:title>Recursos Gratuitos de Marketing Digital | Since Marketing Ecuador</image:title>
+            <image:title>Recursos de marketing digital gratis | Since Ecuador</image:title>
           </image:image>
         
       </url>
@@ -696,7 +796,7 @@
         <loc>http://localhost:4000/servicios/</loc>
         <lastmod>
           
-            2026-05-11T06:33:24-05:00
+            2026-05-29T11:37:43-05:00
           
         </lastmod>
         <changefreq>
@@ -712,7 +812,7 @@
         
           <image:image>
             <image:loc>http://localhost:4000/img/nosotros-since-marketing-digital.avif</image:loc>
-            <image:title>Servicios de marketing digital en Ecuador | Quito y Guayaquil</image:title>
+            <image:title>Servicios de marketing digital en Ecuador | Since</image:title>
           </image:image>
         
       </url>
@@ -746,7 +846,7 @@
         <loc>http://localhost:4000/terminos-condiciones/</loc>
         <lastmod>
           
-            2026-05-11T06:33:24-05:00
+            2026-05-29T11:37:43-05:00
           
         </lastmod>
         <changefreq>
@@ -762,7 +862,7 @@
         
           <image:image>
             <image:loc>http://localhost:4000/img/nosotros-since-marketing-digital.avif</image:loc>
-            <image:title>Términos y Condiciones - Since Agencia de Marketing Digital | Agencia Digital en Latinoamérica</image:title>
+            <image:title>Términos y Condiciones | Since Marketing Digital</image:title>
           </image:image>
         
       </url>
@@ -776,7 +876,7 @@
         <loc>http://localhost:4000/testimonios-de-clientes/</loc>
         <lastmod>
           
-            2026-05-11T06:33:24-05:00
+            2026-05-29T11:37:43-05:00
           
         </lastmod>
         <changefreq>
@@ -800,6 +900,30 @@
   
   
   <!-- Posts del blog -->
+  
+    <url>
+      <loc>http://localhost:4000/blog/cuanto-cuesta-google-ads-ecuador/</loc>
+      <lastmod>
+        
+          2026-05-29T10:00:00-05:00
+        
+      </lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.8</priority>
+      
+    </url>
+  
+    <url>
+      <loc>http://localhost:4000/blog/cuanto-cuesta-seo-ecuador/</loc>
+      <lastmod>
+        
+          2026-05-29T09:00:00-05:00
+        
+      </lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.8</priority>
+      
+    </url>
   
     <url>
       <loc>http://localhost:4000/blog/marketing-digital-consultorios-ecuador/</loc>
@@ -841,7 +965,7 @@
       <loc>http://localhost:4000/blog/marketing-restaurantes-ecuador/</loc>
       <lastmod>
         
-          2026-03-24T10:00:00-05:00
+          2026-05-28T09:00:00-05:00
         
       </lastmod>
       <changefreq>monthly</changefreq>
@@ -889,7 +1013,7 @@
       <loc>http://localhost:4000/blog/cuanto-cuesta-marketing-digital-ecuador/</loc>
       <lastmod>
         
-          2026-03-18T09:00:00-05:00
+          2026-05-28T09:00:00-05:00
         
       </lastmod>
       <changefreq>monthly</changefreq>
@@ -961,7 +1085,7 @@
       <loc>http://localhost:4000/blog/tipos-influencers-para-tu-marca/</loc>
       <lastmod>
         
-          2026-02-22T09:00:00-05:00
+          2026-05-28T09:00:00-05:00
         
       </lastmod>
       <changefreq>monthly</changefreq>
@@ -973,7 +1097,7 @@
       <loc>http://localhost:4000/blog/como-elegir-agencia-marketing/</loc>
       <lastmod>
         
-          2026-02-19T09:00:00-05:00
+          2026-05-28T09:00:00-05:00
         
       </lastmod>
       <changefreq>monthly</changefreq>
@@ -1072,7 +1196,7 @@
       <loc>http://localhost:4000/servicios/administracion-redes-sociales/</loc>
       <lastmod>
         
-          2026-05-11T06:33:24-05:00
+          2026-05-29T11:37:43-05:00
         
       </lastmod>
       <changefreq>weekly</changefreq>
@@ -1090,7 +1214,7 @@
       <loc>http://localhost:4000/servicios/branding/</loc>
       <lastmod>
         
-          2026-05-11T06:33:24-05:00
+          2026-05-29T11:37:43-05:00
         
       </lastmod>
       <changefreq>weekly</changefreq>
@@ -1108,7 +1232,7 @@
       <loc>http://localhost:4000/servicios/campanas-ads-y-embudos-de-venta/</loc>
       <lastmod>
         
-          2026-05-11T06:33:24-05:00
+          2026-05-29T11:37:43-05:00
         
       </lastmod>
       <changefreq>weekly</changefreq>
@@ -1126,7 +1250,7 @@
       <loc>http://localhost:4000/servicios/creacion-audiovisual/</loc>
       <lastmod>
         
-          2026-05-11T06:33:24-05:00
+          2026-05-29T11:37:43-05:00
         
       </lastmod>
       <changefreq>weekly</changefreq>
@@ -1144,7 +1268,7 @@
       <loc>http://localhost:4000/servicios/creacion-paginas-web/</loc>
       <lastmod>
         
-          2026-05-11T06:33:24-05:00
+          2026-05-29T11:37:43-05:00
         
       </lastmod>
       <changefreq>weekly</changefreq>
@@ -1162,7 +1286,7 @@
       <loc>http://localhost:4000/servicios/marketing-b2b/</loc>
       <lastmod>
         
-          2026-05-11T06:33:24-05:00
+          2026-05-29T11:37:43-05:00
         
       </lastmod>
       <changefreq>weekly</changefreq>
@@ -1180,7 +1304,7 @@
       <loc>http://localhost:4000/servicios/posicionamiento-web-seo/</loc>
       <lastmod>
         
-          2026-05-11T06:33:24-05:00
+          2026-05-29T11:37:43-05:00
         
       </lastmod>
       <changefreq>weekly</changefreq>
@@ -1199,14 +1323,14 @@
   
     <url>
       <loc>http://localhost:4000/blog/categoria/estrategias-marketing/</loc>
-      <lastmod>2026-05-11T06:33:24-05:00</lastmod>
+      <lastmod>2026-05-29T11:37:43-05:00</lastmod>
       <changefreq>weekly</changefreq>
       <priority>0.6</priority>
     </url>
   
     <url>
       <loc>http://localhost:4000/blog/categoria/casos-estudio/</loc>
-      <lastmod>2026-05-11T06:33:24-05:00</lastmod>
+      <lastmod>2026-05-29T11:37:43-05:00</lastmod>
       <changefreq>weekly</changefreq>
       <priority>0.6</priority>
     </url>

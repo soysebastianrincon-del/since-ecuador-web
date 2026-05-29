@@ -6,6 +6,7 @@ h1: "Marketing digital para restaurantes en Ecuador: cómo llenar mesas sin depe
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-03-24 10:00:00 -0500
+last_modified_at: 2026-05-28 09:00:00 -0500
 hero: /img/marketing-digital-restaurantes-ecuador.avif
 jpg: /img/marketing-digital-restaurantes-ecuador.jpg
 alt: "Marketing digital para restaurantes y gastronomía en Ecuador"
@@ -107,6 +108,20 @@ La estrategia para capturar ese segundo pedido:
 2. **Ofrece un beneficio para pedidos directos:** no un descuento (nunca ofrezcas descuentos como política permanente), sino un diferencial real. Puede ser la entrega más rápida, un producto de cortesía en pedidos superiores a $25 o acceso a platos que no están en las apps.
 
 3. **Crea una lista de WhatsApp Business para clientes frecuentes:** quien ya pidió una vez y quedó satisfecho es el cliente más fácil de retener. Una notificación semanal del menú del fin de semana o el especial del miércoles tiene tasas de apertura superiores al 60%.
+
+## Cuánto debería invertir un restaurante en marketing digital
+
+Un restaurante pequeño en Ecuador puede empezar con $550/mes en gestión de redes sociales y $150-$300/mes en pauta. Eso no convierte al negocio en una máquina de reservas, pero sí permite medir qué platos, horarios y promociones mueven gente.
+
+Para un restaurante mediano en Quito, Guayaquil o Cuenca, el rango sano está entre $900 y $1.800/mes sumando gestión, pauta y producción básica de contenido. Menos que eso obliga a elegir: o haces contenido constante, o haces pauta, o mejoras Google Maps. Las tres cosas a medias terminan en el mismo lugar: publicaciones bonitas y mesas vacías de lunes a jueves.
+
+| Etapa del restaurante | Inversión mensual sugerida | Prioridad |
+|-----------------------|----------------------------|-----------|
+| Nuevo o con poca presencia | $550 - $850 | Instagram, WhatsApp Business y Google Business Profile |
+| Ya tiene comunidad, pero pocas reservas | $900 - $1.300 | Meta Ads, contenido semanal y campañas por horario |
+| Restaurante con varias sedes | $1.500 - $3.000+ | Sistema multicanal, pauta por zona y reportes por sede |
+
+La pregunta no es si puedes pagar marketing. La pregunta es cuánto te cuesta seguir pagando comisiones de delivery mientras no construyes un canal propio.
 
 ## Resultados reales: qué se puede esperar en 90 días
 

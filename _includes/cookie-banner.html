@@ -91,58 +91,54 @@ button {
 </style>
 
 <script>
-function setCookie(name, value, days) {
-  var expires = "";
-  if (days) {
-      var date = new Date();
-      date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
-      expires = "; expires=" + date.toUTCString();
+  // gtag() está definida en el script inline de head.html (Consent Mode v2 default).
+  // Aquí la usamos SOLO para actualizar el estado — nunca para redefinirla.
+
+  var CONSENT_KEY = 'cookie-consent';
+
+  /**
+   * Actualiza el estado de consentimiento en GTM/GA4 mediante la API oficial.
+   * dataLayer.push plano NO es reconocido por Consent Mode v2 — solo gtag('consent','update').
+   */
+  function updateConsentState(status) {
+    var consentValue = (status === 'full') ? 'granted' : 'denied';
+    gtag('consent', 'update', {
+      'ad_storage':         consentValue,
+      'analytics_storage':  consentValue,
+      'ad_user_data':       consentValue,
+      'ad_personalization': consentValue
+    });
+    // Evento auxiliar para triggers personalizados en GTM
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      event:          'cookie_consent_choice',
+      consent_status: status
+    });
   }
-  document.cookie = name + "=" + (value || "") + expires + "; path=/";
-}
 
-function getCookie(name) {
-  var nameEQ = name + "=";
-  var ca = document.cookie.split(';');
-  for(var i=0; i < ca.length; i++) {
-      var c = ca[i];
-      while (c.charAt(0)==' ') c = c.substring(1,c.length);
-      if (c.indexOf(nameEQ) == 0) return c.substring(nameEQ.length,c.length);
+  function acceptCookies() {
+    localStorage.setItem(CONSENT_KEY, 'full');
+    document.getElementById('cookie-banner').style.display = 'none';
+    updateConsentState('full');
   }
-  return null;
-}
 
-function acceptCookies() {
-  setCookie('cookie-consent', 'full', 365);
-  document.getElementById('cookie-banner').style.display = 'none';
-  
-  window.dataLayer = window.dataLayer || [];
-  window.dataLayer.push({
-      'event': 'cookieConsentFull',
-      'cookieConsent': 'accepted'
-  });
-}
-
-function rejectCookies() {
-  setCookie('cookie-consent', 'essential', 365);
-  document.getElementById('cookie-banner').style.display = 'none';
-  
-  window.dataLayer = window.dataLayer || [];
-  window.dataLayer.push({
-      'event': 'cookieConsentEssential',
-      'cookieConsent': 'rejected'
-  });
-}
-
-window.onload = function() {
-  if (!getCookie('cookie-consent')) {
-      document.getElementById('cookie-banner').style.display = 'block';
-  } else {
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({
-          'event': 'cookieConsentExisting',
-          'cookieConsent': getCookie('cookie-consent')
-      });
+  function rejectCookies() {
+    localStorage.setItem(CONSENT_KEY, 'essential');
+    document.getElementById('cookie-banner').style.display = 'none';
+    updateConsentState('essential');
   }
-};
+
+  // Al cargar la página: restaurar elección previa o mostrar el banner.
+  // Crítico: se ejecuta en cada visita para que GA4 reciba el estado de
+  // consentimiento correcto desde el primer evento de sesión (junto con
+  // el wait_for_update: 500 definido en head.html).
+  (function initConsent() {
+    var saved = localStorage.getItem(CONSENT_KEY);
+    if (saved) {
+      updateConsentState(saved);
+    } else {
+      var banner = document.getElementById('cookie-banner');
+      if (banner) banner.style.display = 'block';
+    }
+  })();
 </script>

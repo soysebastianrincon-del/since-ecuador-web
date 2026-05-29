@@ -33,6 +33,7 @@
     <link rel="dns-prefetch" href="//www.googletagmanager.com" >
     <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin >
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin >
+    <link rel="preconnect" href="https://www.googletagmanager.com" >
 
     <!-- Feeds RSS -->
     <link
@@ -188,7 +189,24 @@
     <!-- Structured Data -->
     {% include schema.html %}
 
-    <!-- Google Tag Manager -->
+    <!-- ① Consent Mode v2 — DEBE IR ANTES DEL SNIPPET GTM -->
+    <!-- Define el estado inicial como "denied" para todos los usuarios.
+         Sin este bloque ANTES de GTM, los primeros hits de cada sesión
+         se procesan sin estado de consentimiento definido, lo que invalida
+         Consent Mode v2 ante Google y viola GDPR/ePrivacy. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      gtag('consent', 'default', {
+        'ad_storage':         'denied',
+        'analytics_storage':  'denied',
+        'ad_user_data':       'denied',
+        'ad_personalization': 'denied',
+        'wait_for_update':    500
+      });
+    </script>
+
+    <!-- ② Google Tag Manager — VA DESPUÉS DEL CONSENT DEFAULT -->
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
     new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
     j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=

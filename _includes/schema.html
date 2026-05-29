@@ -9,7 +9,7 @@
         "url": "{{ site.url }}",
         "logo": {
           "@type": "ImageObject",
-          "url": "{{ '/img/since-logo.avif' | absolute_url }}"
+          "url": "{{ '/img/since-logo.png' | absolute_url }}"
         },
         "sameAs": [
           "{{ site.social.facebook }}",
@@ -19,7 +19,7 @@
         "contactPoint": [
           {
             "@type": "ContactPoint",
-            "telephone": "+593983266789",
+            "telephone": "{{ site.telefono }}",
             "contactType": "customer service",
             "areaServed": "EC",
             "availableLanguage": "Spanish"
@@ -34,11 +34,6 @@
         "description": "{{ site.description }}",
         "publisher": {
           "@id": "{{ site.url }}/#organization"
-        },
-        "potentialAction": {
-          "@type": "SearchAction",
-          "target": "{{ site.url }}/search?q={search_term_string}",
-          "query-input": "required name=search_term_string"
         }
       }{% if page.layout == 'post' %},
       {
@@ -51,8 +46,7 @@
         "dateModified": "{% if page.last_modified_at %}{{ page.last_modified_at | date_to_xmlschema }}{% else %}{{ page.date | date_to_xmlschema }}{% endif %}",
         "author": {
           "@type": "Person",
-          "name": "{{ page.author | default: site.author }}",
-          "url": "{{ site.url }}/author/{{ page.author | slugify }}"
+          "name": "{{ page.author | default: site.author }}"
         },
         "publisher": {
           "@id": "{{ site.url }}/#organization"
@@ -68,7 +62,6 @@
           "@id": "{{ page.url | absolute_url }}"
         },
         "articleSection": "{{ page.category | default: 'Marketing Digital' }}",
-        "wordCount": "{{ page.wordcount | default: 1500 }}",
         "timeRequired": "PT{{ page.reading_time | default: 8 }}M"
       }{% elsif page.layout == 'servicios' %},
       {
@@ -140,6 +133,60 @@
             }
           ]
         }
+      }{% elsif page.layout == 'general' %},
+      {
+        "@type": ["LocalBusiness", "MarketingAgency"],
+        "@id": "{{ site.url }}/#localbusiness",
+        "name": "{{ site.title }}",
+        "url": "{{ site.url }}",
+        "telephone": "{{ site.telefono }}",
+        "email": "{{ site.email }}",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "{{ '/img/since-logo.png' | absolute_url }}"
+        },
+        "image": "{{ '/img/since-logo.png' | absolute_url }}",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "{% if page.ciudad %}{{ page.ciudad }}{% else %}Quito{% endif %}",
+          "addressRegion": "{% if page.ciudad == 'Guayaquil' %}Guayas{% elsif page.ciudad == 'Cuenca' %}Azuay{% elsif page.ciudad == 'Ambato' %}Tungurahua{% elsif page.ciudad == 'Loja' %}Loja{% elsif page.ciudad == 'Manta' %}Manabí{% else %}Pichincha{% endif %}",
+          "addressCountry": "EC"
+        },
+        "areaServed": ["Ecuador", "Colombia", "Venezuela", "Panamá"],
+        "priceRange": "$$$",
+        "openingHours": "Mo-Fr 09:00-18:00",
+        "sameAs": [
+          "{{ site.social.facebook }}",
+          "{{ site.social.instagram }}",
+          "{{ site.social.linkedin }}"
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "{{ page.url | absolute_url }}",
+        "url": "{{ page.url | absolute_url }}",
+        "name": "{{ page.title }}",
+        "description": "{{ page.description }}",
+        "isPartOf": {
+          "@id": "{{ site.url }}/#website"
+        },
+        "breadcrumb": {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "{{ site.url }}"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "{{ page.title }}",
+              "item": "{{ page.url | absolute_url }}"
+            }
+          ]
+        }
       }{% else %},
       {
         "@type": "WebPage",
@@ -167,6 +214,21 @@
             }
           ]
         }
+      }{% endif %}{% if page.faq %},
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {% for item in page.faq %}
+          {
+            "@type": "Question",
+            "name": "{{ item.pregunta | escape }}",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "{{ item.respuesta | escape }}"
+            }
+          }{% unless forloop.last %},{% endunless %}
+          {% endfor %}
+        ]
       }{% endif %}
     ]
   }

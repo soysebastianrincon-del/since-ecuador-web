@@ -3,7 +3,9 @@
 {% when "default" %}
 <header class="hero"> 
     <div class="hero-content wrapper">
-      <h1>SINCE<br>Agencia de Marketing Digital</h1>
+      {% if page.h1 %}
+      <h1>{{ page.h1 }}</h1>
+      {% endif %}
         <p>¡Te damos la bienvenida a <span class="highlight">Since</span>!</p>
         <p>Seguramente ya sabes a qué se dedica una agencia de marketing.</p>
         <p><i>«Nosotros lo hacemos muy bien»</i></p>
@@ -189,7 +191,7 @@
     {% if page.excerpt %}
     <p>{{ page.excerpt }}</p>
     {% endif %}
-    {% include button.html text="Consulta gratuita" %}
+    {% include button.html text="Hablar con un estratega" %}
   </div>
 
   <picture>

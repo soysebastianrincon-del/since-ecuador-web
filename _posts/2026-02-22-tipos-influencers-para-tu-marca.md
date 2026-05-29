@@ -8,6 +8,7 @@ excerpt: "Pagar $2.000 a un influencer famoso en Ecuador puede ser el peor negoc
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-02-22 09:00:00 -0500
+last_modified_at: 2026-05-28 09:00:00 -0500
 hero: /img/influencers-ecuador-guia.avif
 jpg: /img/influencers-ecuador-guia.jpg
 alt: "Influencer ecuatoriano creando contenido para marca"
@@ -52,6 +53,10 @@ El error más común de las marcas ecuatorianas: **pagar por tamaño de audienci
 | **Macro**              | 100k - 1M  | $500-2,500+          | Alcance masivo, lanzamiento de marca                     | Empresas con presupuesto de branding |
 | **Celebridad**         | +1M        | $3,000-10,000+       | Posicionamiento corporativo                              | Bancos, telefónicas, aseguradoras    |
 | **B2B Thought Leader** | Variable   | Variable             | Autoridad sectorial, generación de leads B2B             | Empresas industriales, fintech, SaaS |
+
+La tabla tiene una trampa útil: el precio sube con el alcance, pero la intención de compra no siempre sube con él. Para restaurantes, clínicas, gimnasios, marcas de alimentos, tiendas locales y servicios profesionales, el micro-influencer correcto suele vender más que la celebridad equivocada.
+
+Si vas a contratar uno solo, estás apostando. Si contratas 5 micro-influencers con audiencias distintas, estás probando mercado.
 
 ## Dónde está el oro: los micro-influencers de nicho
 
