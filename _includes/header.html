@@ -155,14 +155,6 @@
       class="hero-background">
   </picture>
 
-  <div class="header_general wrapper flow">
-    <h1>{{ page.h1 | default: page.category | replace: '-', ' ' | capitalize }}</h1>
-    {% if page.excerpt %}
-    <p>{{ page.excerpt }}</p>
-    {% endif %}
-    {% include button.html text="Clic y empecemos" %}
-  </div>
-
 </header>
 
 {% when "post" %}

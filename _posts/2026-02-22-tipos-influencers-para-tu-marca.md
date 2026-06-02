@@ -103,7 +103,7 @@ Las marcas amateur miden el éxito de influencers en likes y comentarios. Las ma
 
 La razón es matemática: con el mismo presupuesto de $2,000, puedes tener 5-10 micro-influencers publicando en la misma semana, creando **efecto de conversación masiva** alrededor de tu marca. Eso genera FOMO (miedo a perderse algo) y prueba social a escala.
 
-¿Necesitas una campaña de influencers que genere ventas medibles? En Since Marketing gestionamos la selección, el contrato, el brief y la medición para que no corras ningún riesgo. [Contáctanos](/contacto).
+¿Necesitas una campaña de influencers que genere ventas medibles? En Since Marketing gestionamos la selección, el contrato, el brief y la medición para que no corras ningún riesgo. [Contáctanos](/contacto/).
 
 <div class="related-links">
   <h3>Estrategias complementarias:</h3>

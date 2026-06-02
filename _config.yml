@@ -15,9 +15,6 @@ social:
   tiktok: https://www.tiktok.com/@sincemarketingecuador
 
 # Jekyll configuración
-paginate: 9
-paginate_path: "/blog/page/:num/"
-
 permalink: :slug/
 
 # Compresión HTML
@@ -85,6 +82,9 @@ exclude:
   - "**/nul"
   - "./nul"
   - plans
+  - reporte-hosting-actualizado.md
+  - instrucciones-rebuild.md
+  - reporte-hosting-categoria-404.md
 
 # Mantener archivos
 keep_files:

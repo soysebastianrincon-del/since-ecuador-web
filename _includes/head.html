@@ -6,7 +6,9 @@
       name="viewport"
       content="width=device-width, initial-scale=1.0, minimal-ui"
     >
-    {% if page.noindex or page.robots contains "noindex" %}
+    {% if page.robots %}
+    <meta name="robots" content="{{ page.robots }}" >
+    {% elsif page.noindex %}
     <meta name="robots" content="noindex, follow" >
     {% else %}
     <meta name="robots" content="index, follow" >

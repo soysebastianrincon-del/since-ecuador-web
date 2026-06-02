@@ -137,7 +137,7 @@ El mercado digital en Ecuador está madurando aceleradamente. **Las empresas que
 
 La brecha entre quien hace ads con método y quien los improvisa se cierra cada mes. La oportunidad está ahora.
 
-¿Quieres que auditemos tus campañas actuales y te digamos exactamente dónde estás perdiendo dinero? [Agenda tu sesión estratégica](/contacto).
+¿Quieres que auditemos tus campañas actuales y te digamos exactamente dónde estás perdiendo dinero? [Agenda tu sesión estratégica](/contacto/).
 
 <div class="related-links">
   <h3>Sigue aprendiendo sobre optimización:</h3>

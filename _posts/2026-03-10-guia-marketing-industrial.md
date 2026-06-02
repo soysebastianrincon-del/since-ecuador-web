@@ -112,7 +112,7 @@ El sector industrial en Ecuador tiene una ventaja competitiva digital **enorme**
 
 Esa visibilidad construida digitalmente genera leads calificados de forma predecible, **sin depender de que tu vendedor estrella no se enferme**.
 
-¿Necesitas digitalizar tus ventas industriales y construir un sistema de generación de leads para tu sector? [En Since Marketing hablamos tu idioma técnico](/contacto).
+¿Necesitas digitalizar tus ventas industriales y construir un sistema de generación de leads para tu sector? [En Since Marketing hablamos tu idioma técnico](/contacto/).
 
 <div class="related-links">
   <h3>Estrategias industriales:</h3>
