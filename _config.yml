@@ -73,6 +73,7 @@ exclude:
   - node_modules
   - vendor
   - .jekyll-cache
+  - .jekyll-metadata
   - .git
   - README.md
   - LICENSE
@@ -82,9 +83,9 @@ exclude:
   - "**/nul"
   - "./nul"
   - plans
-  - reporte-hosting-actualizado.md
-  - instrucciones-rebuild.md
-  - reporte-hosting-categoria-404.md
+  - .claude
+  - .agents
+  - .playwright-mcp
 
 # Mantener archivos
 keep_files:
