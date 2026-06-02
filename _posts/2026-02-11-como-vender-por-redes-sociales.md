@@ -114,7 +114,7 @@ Una tienda de ropa en Ambato con la que trabajamos aplicó estas 7 tácticas y p
 
 El cambio principal fue pasar de "postear bonito" a **diseñar el camino completo de la venta**.
 
-¿Sientes que tus redes sociales son un gasto y no una inversión? Déjanos auditar tu cuenta. [Agenda una revisión de 15 minutos](/contacto) y te decimos exactamente qué está fallando.
+¿Sientes que tus redes sociales son un gasto y no una inversión? Déjanos auditar tu cuenta. [Agenda una revisión de 15 minutos](/contacto/) y te decimos exactamente qué está fallando.
 
 <div class="related-links">
   <h3>Mejora tu presencia en redes:</h3>

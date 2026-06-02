@@ -103,7 +103,7 @@ En la primera reunión, haz esta pregunta: **"¿Qué pasa si en 3 meses no veo r
 
 En Since Marketing somos una agencia boutique especializada en B2B y empresas ecuatorianas que quieren escalar. No tomamos a todos los clientes —**solo a aquellos donde sabemos que podemos ganar**— porque nuestra reputación depende de los resultados de ellos.
 
-¿Quieres saber si hacemos match con tu empresa y tu proyecto? [Hablemos 15 minutos](/contacto).
+¿Quieres saber si hacemos match con tu empresa y tu proyecto? [Hablemos 15 minutos](/contacto/).
 
 <div class="related-links">
   <h3>Aprende más sobre nuestros servicios:</h3>

@@ -98,7 +98,7 @@ Lo barato sale caro. Un mal manejo de redes sociales no solo quema tu presupuest
 
 En Since Marketing no hacemos "paquetes de posts". Diseñamos ecosistemas de venta donde las redes sociales son el motor de adquisición de clientes, no el pizarrón de anuncios.
 
-Si estás listo para dejar de jugar a los likes y empezar a facturar, [agenda una auditoría gratuita de tu cuenta](/contacto).
+Si estás listo para dejar de jugar a los likes y empezar a facturar, [agenda una auditoría gratuita de tu cuenta](/contacto/).
 
 <div class="related-links">
   <h3>Complementa tu estrategia:</h3>

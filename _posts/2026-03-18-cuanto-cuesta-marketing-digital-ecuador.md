@@ -197,7 +197,7 @@ Esa es la matemática que importa. No el precio en el contrato.
 
 ---
 
-¿Quieres saber exactamente cuánto debería invertir tu empresa en marketing digital en Ecuador y en qué? [Escríbenos por WhatsApp](/contacto) y te respondemos con números concretos en menos de 24 horas.
+¿Quieres saber exactamente cuánto debería invertir tu empresa en marketing digital en Ecuador y en qué? [Escríbenos por WhatsApp](/contacto/) y te respondemos con números concretos en menos de 24 horas.
 
 ## Preguntas frecuentes sobre precios de marketing digital en Ecuador
 

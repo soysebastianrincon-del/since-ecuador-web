@@ -119,7 +119,7 @@ La diferencia entre WhatsApp usado como chat personal y WhatsApp usado como cana
 
 **No es el canal el que falla. Es la falta de protocolo.**
 
-¿Quieres implementar un sistema de ventas por WhatsApp escalable con CRM integrado y protocolo profesional? [Podemos diseñarlo contigo](/contacto).
+¿Quieres implementar un sistema de ventas por WhatsApp escalable con CRM integrado y protocolo profesional? [Podemos diseñarlo contigo](/contacto/).
 
 <div class="related-links">
   <h3>Complementa tu estrategia:</h3>

@@ -113,7 +113,7 @@ En 2020, Google Ads en Ecuador era barato. Hoy cuesta 3x más por el mismo clic 
 
 Si tu empresa hace B2B con ticket mayor a $500 y no estás en LinkedIn Ads, estás dejando que tu competencia acumule ventaja cada mes que pasa.
 
-¿Quieres lanzar tu primera campaña piloto con $300-500? Nosotros la configuramos desde cero. [Contáctanos y empezamos esta semana](/contacto).
+¿Quieres lanzar tu primera campaña piloto con $300-500? Nosotros la configuramos desde cero. [Contáctanos y empezamos esta semana](/contacto/).
 
 <div class="related-links">
   <h3>Domina el B2B:</h3>

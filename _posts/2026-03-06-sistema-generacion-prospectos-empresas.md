@@ -108,7 +108,7 @@ El sistema tarda en construirse, pero una vez que funciona, es **autónomo y esc
 
 **Construir este sistema toma tiempo, pero es un activo de la empresa.** Dejas de depender de la suerte de las llamadas frías y de las ferias anuales, y empiezas a predecir tus ingresos con precisión.
 
-¿Listo para dejar de llamar en frío y empezar a recibir leads calificados? [Hablemos de cómo construir tu sistema](/contacto).
+¿Listo para dejar de llamar en frío y empezar a recibir leads calificados? [Hablemos de cómo construir tu sistema](/contacto/).
 
 <div class="related-links">
   <h3>Lecturas para gerentes B2B:</h3>

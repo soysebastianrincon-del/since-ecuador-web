@@ -109,7 +109,7 @@ La tendencia para 2026 es la **eficiencia en lugar de presencia masiva**. No nec
 
 ¿Tu estrategia actual está adaptada a estas realidades o sigues aplicando tácticas de 2023?
 
-Si quieres que revisemos tu estrategia digital y te digamos honestamente qué está funcionando y qué no, [agenda una consultoría gratuita aquí](/contacto).
+Si quieres que revisemos tu estrategia digital y te digamos honestamente qué está funcionando y qué no, [agenda una consultoría gratuita aquí](/contacto/).
 
 <div class="related-links">
   <h3>Profundiza en estos canales:</h3>

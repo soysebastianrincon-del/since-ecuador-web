@@ -15,9 +15,6 @@ social:
   tiktok: https://www.tiktok.com/@sincemarketingecuador
 
 # Jekyll configuración
-paginate: 9
-paginate_path: "/blog/page/:num/"
-
 permalink: :slug/
 
 # Compresión HTML
@@ -76,6 +73,7 @@ exclude:
   - node_modules
   - vendor
   - .jekyll-cache
+  - .jekyll-metadata
   - .git
   - README.md
   - LICENSE
@@ -85,6 +83,9 @@ exclude:
   - "**/nul"
   - "./nul"
   - plans
+  - .claude
+  - .agents
+  - .playwright-mcp
 
 # Mantener archivos
 keep_files:
@@ -97,16 +98,3 @@ logo: /img/since-logo.avif
 twitter:
   username: sincemarketingec
   card: summary_large_image
-
-# Sitemap
-sitemap:
-  filename: sitemap.xml
-  exclude:
-    - "/404.html"
-    - "/css/**/*"
-    - "/js/**/*"
-    - "/gracias/"
-  include_posts:
-    - "/blog/"
-  change_frequency_name: "change_frequency"
-  priority_name: "priority"

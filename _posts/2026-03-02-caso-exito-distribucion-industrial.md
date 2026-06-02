@@ -118,7 +118,7 @@ No necesitas ser una multinacional para hacer marketing B2B de clase mundial en 
 
 La ventaja del mercado industrial ecuatoriano en 2026 es que la competencia digital sigue siendo muy baja. Tus competidores probablemente dependen del mismo modelo de vendedores de calle y boca a boca que tenía este cliente hace dos años.
 
-¿Tu empresa B2B necesita este tipo de sistema? [Hablemos de ingeniería de ventas para tu sector](/contacto).
+¿Tu empresa B2B necesita este tipo de sistema? [Hablemos de ingeniería de ventas para tu sector](/contacto/).
 
 <div class="related-links">
   <h3>Profundiza en ventas B2B:</h3>

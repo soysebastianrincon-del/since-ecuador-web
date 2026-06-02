@@ -5,7 +5,8 @@ description: "Información legal sobre Since Agencia de Marketing Digital, cumpl
 hero: /img/nosotros-since-marketing-digital.avif
 h1: Aviso Legal
 excerpt: Información legal y normativa sobre nuestra agencia y sus servicios
-noindex: true
+robots: "noindex, follow"
+sitemap: false
 ---
 **Última actualización:** 15 de abril de 2025
 

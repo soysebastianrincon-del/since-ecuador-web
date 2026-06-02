@@ -119,7 +119,7 @@ El mejor momento para hacer SEO en Ecuador fue hace 5 años. El segundo mejor mo
 
 Cada mes que pasa sin SEO es un mes que tu competidor puede adelantarte. Una vez que alguien domina una posición en Google, es muy costoso desplazarlo.
 
-¿Quieres saber por qué no apareces en Google para las búsquedas que más te interesan? [Contáctanos para una revisión SEO gratuita](/contacto). Te decimos exactamente qué está fallando y qué cambios generarían resultados más rápidos.
+¿Quieres saber por qué no apareces en Google para las búsquedas que más te interesan? [Contáctanos para una revisión SEO gratuita](/contacto/). Te decimos exactamente qué está fallando y qué cambios generarían resultados más rápidos.
 
 <div class="related-links">
   <h3>Aprende más sobre posicionamiento:</h3>

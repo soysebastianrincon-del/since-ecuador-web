@@ -4,7 +4,8 @@ title: "Política de Privacidad | Since Marketing Digital"
 description: "Conoce nuestra política de privacidad y cómo protegemos tus datos personales en Since Marketing Digital, cumpliendo con las normativas de protección de datos en Latinoamérica."
 hero: /img/nosotros-since-marketing-digital.avif
 h1: Política de Privacidad
-noindex: true
+robots: "noindex, follow"
+sitemap: false
 excerpt: Protegemos tu información personal con los más altos estándares de seguridad
 ---
 **Última actualización:** 15 de abril de 2025

@@ -164,7 +164,7 @@ La competencia digital en el sector de distribución e importación en Ecuador s
 
 En 2 o 3 años eso va a cambiar. El que llegue primero a los primeros resultados de Google para las keywords de su sector, el que tenga el proceso de WhatsApp más rápido y el que haya construido autoridad técnica con contenido, va a tener una ventaja difícil de superar.
 
-¿Tu distribuidora o importadora necesita un sistema como este? [Cuéntanos qué distribuyes y en qué mercado operas](/contacto) — te decimos en 24 horas si podemos ayudarte a construirlo.
+¿Tu distribuidora o importadora necesita un sistema como este? [Cuéntanos qué distribuyes y en qué mercado operas](/contacto/) — te decimos en 24 horas si podemos ayudarte a construirlo.
 
 <div class="related-links">
   <h3>Casos y estrategia B2B:</h3>
