@@ -97,16 +97,3 @@ logo: /img/since-logo.avif
 twitter:
   username: sincemarketingec
   card: summary_large_image
-
-# Sitemap
-sitemap:
-  filename: sitemap.xml
-  exclude:
-    - "/404.html"
-    - "/css/**/*"
-    - "/js/**/*"
-    - "/gracias/"
-  include_posts:
-    - "/blog/"
-  change_frequency_name: "change_frequency"
-  priority_name: "priority"

@@ -6,8 +6,8 @@
       name="viewport"
       content="width=device-width, initial-scale=1.0, minimal-ui"
     >
-    {% if page.noindex %}
-    <meta name="robots" content="noindex, nofollow" >
+    {% if page.noindex or page.robots contains "noindex" %}
+    <meta name="robots" content="noindex, follow" >
     {% else %}
     <meta name="robots" content="index, follow" >
     {% endif %}
@@ -58,7 +58,7 @@
     <!-- Idioma -->
     <meta
       property="og:locale"
-      content="{{ site.lang | default: 'es' }}_{% if site.lang == 'es' %}ES{% else %}US{% endif %}"
+      content="{{ site.lang | default: 'es' }}_EC"
     >
 
     <!-- Favicon y App Icons -->
@@ -106,7 +106,7 @@
       property="og:description"
       content="{% if page.description %}{{ page.description | strip_html | strip_newlines | truncate: 160 }}{% elsif page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.description }}{% endif %}"
     >
-    <meta property="og:url" content="{{ page.url | absolute_url }}" >
+    <meta property="og:url" content="{{ page.url | replace:'index.html','' | absolute_url }}" >
     <meta property="og:site_name" content="{{ site.title }}" >
 
     {% if page.image or page.hero or page.jpg or page.featured_image %}
@@ -152,6 +152,10 @@
 
     <!-- Twitter Card tags -->
     <meta name="twitter:card" content="summary_large_image" >
+    {% if site.twitter.username %}
+    <meta name="twitter:site" content="@{{ site.twitter.username }}" >
+    <meta name="twitter:creator" content="@{{ site.twitter.username }}" >
+    {% endif %}
     <meta
       name="twitter:title"
       content="{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}"
