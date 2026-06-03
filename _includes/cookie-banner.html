@@ -91,15 +91,8 @@ button {
 </style>
 
 <script>
-  // gtag() está definida en el script inline de head.html (Consent Mode v2 default).
-  // Aquí la usamos SOLO para actualizar el estado — nunca para redefinirla.
-
   var CONSENT_KEY = 'cookie-consent';
 
-  /**
-   * Actualiza el estado de consentimiento en GTM/GA4 mediante la API oficial.
-   * dataLayer.push plano NO es reconocido por Consent Mode v2 — solo gtag('consent','update').
-   */
   function updateConsentState(status) {
     var consentValue = (status === 'full') ? 'granted' : 'denied';
     gtag('consent', 'update', {
@@ -108,7 +101,6 @@ button {
       'ad_user_data':       consentValue,
       'ad_personalization': consentValue
     });
-    // Evento auxiliar para triggers personalizados en GTM
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push({
       event:          'cookie_consent_choice',
@@ -128,10 +120,6 @@ button {
     updateConsentState('essential');
   }
 
-  // Al cargar la página: restaurar elección previa o mostrar el banner.
-  // Crítico: se ejecuta en cada visita para que GA4 reciba el estado de
-  // consentimiento correcto desde el primer evento de sesión (junto con
-  // el wait_for_update: 500 definido en head.html).
   (function initConsent() {
     var saved = localStorage.getItem(CONSENT_KEY);
     if (saved) {
