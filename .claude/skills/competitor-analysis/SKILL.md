@@ -311,7 +311,7 @@ Con estos elementos diferenciadores ya identificados. Archivo se crea en `_posts
 ```
 "Crea landing page para publicidad digital en [ciudad]"
 ```
-Seguir estructura de `publicidad-digital-tunja.html` o `publicidad-digital-zipaquira.html`.
+Seguir estructura de `marketing-digital-quito.html` o `marketing-digital-cuenca.html`.
 
 **Opción C - Profundizar en un competidor específico:**
 ```

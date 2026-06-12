@@ -24,7 +24,7 @@ Optimizar contenido YA PUBLICADO para mejor posicionamiento en buscadores. Esta 
 ## Input requerido
 
 **Obligatorio:**
-- URL o ruta del archivo a optimizar (ej: `_posts/2026-01-27-seo-para-agencias-marketing-colombia.md` o `publicidad-digital-cali.html`)
+- URL o ruta del archivo a optimizar (ej: `_posts/2026-01-27-seo-para-agencias-marketing-ecuador.md` o `marketing-digital-quito.html`)
 - Keyword objetivo principal
 
 **Opcional pero recomendado:**

@@ -191,7 +191,7 @@ Si ya tienes claridad de la estrategia de contenido. El post se crea en `_posts/
 ```
 "Crea landing page para publicidad digital en [ciudad]"
 ```
-Seguir estructura de `publicidad-digital-tunja.html` (layout: general).
+Seguir estructura de `marketing-digital-quito.html` (layout: general).
 ```
 
 ## Reglas obligatorias
