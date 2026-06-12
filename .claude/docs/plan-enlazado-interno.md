@@ -1,186 +1,174 @@
-# Plan de enlazado interno — SR Expertos en Piel
+# Plan de enlazado interno — Since Marketing Ecuador
 
-Objetivo: distribuir autoridad, mejorar UX y SEO mediante enlaces internos entre **posts**, **páginas de servicio** y **páginas principales**.
+Objetivo: distribuir autoridad, mejorar UX y SEO mediante enlaces internos entre posts, páginas de servicio y landings de ciudad.
 
 ---
 
-## 0. Convenciones de enlaces (SEO y accesibilidad)
+## 0. Convenciones de enlaces
 
-Al añadir enlaces en el contenido (Markdown o HTML) hay que cumplir:
-
-- **URLs internas**: Usar Liquid para que la URL sea correcta con `baseurl`:
-  - En Markdown: `[texto]({{ "/ruta/" | relative_url }} "Título descriptivo")`
-  - En HTML/Liquid: `<a href="{{ '/ruta/' | relative_url }}" title="Título descriptivo">texto</a>`
-- **Atributo `title`**: Incluir en todos los enlaces un `title` descriptivo (qué encontrará el usuario y, si aplica, mención de SR Expertos en Piel / Bogotá). Mejora SEO y accesibilidad (tooltip y contexto para lectores de pantalla).
-- **Enlaces externos** (p. ej. WhatsApp): Añadir `target="_blank"` y `rel="noopener noreferrer"`. En Kramdown: `[texto](https://... "Título"){: target="_blank" rel="noopener noreferrer" }`.
-- **Texto del enlace**: Descriptivo (evitar "clic aquí"). Preferir anclas que describan el destino (ej. "tratamiento con Sculptra en Bogotá", "agenda tu valoración").
-- **Imágenes**: Usar `relative_url` en `src` cuando se use Liquid, y `alt` descriptivo siempre.
+- **URLs internas en Liquid:** `[texto]({{ '/ruta/' | relative_url }} "Título")`
+- **URLs internas en HTML:** `<a href="{{ '/ruta/' | relative_url }}" title="Título">texto</a>`
+- **Atributo `title`:** Siempre descriptivo. Mejora SEO y accesibilidad.
+- **Anchor text:** Descriptivo, nunca "clic aquí" o "leer más".
+- **Enlaces externos:** `target="_blank" rel="noopener noreferrer"`.
 
 ---
 
 ## 1. Inventario de URLs
 
-### 1.1 Páginas principales (hub / corporativas)
+### 1.1 Páginas de servicio
 
-| URL | Título / rol |
-|-----|----------------|
-| `/` | Inicio |
-| `/blog/` | Blog (hub de contenido) |
-| `/tratamientos-esteticos/` | Hub de tratamientos estéticos |
-| `/sobre-nosotros/` | Sobre nosotros |
-| `/contacto/` | Contacto |
-| `/medicina-funcional-y-homeopatica/` | Estética holística |
-| `/preguntas-frecuentes/` | FAQ |
-| `/testimonios/` | Testimonios |
-| `/landing/` | Landing (si se usa) |
+| URL | Servicio |
+| --- | --- |
+| `/servicios/administracion-redes-sociales/` | Administración de redes sociales |
+| `/servicios/campanas-ads-y-embudos-de-venta/` | Campañas Ads y embudos de venta |
+| `/servicios/posicionamiento-web-seo/` | Posicionamiento web SEO |
+| `/servicios/creacion-paginas-web/` | Creación de páginas web |
+| `/servicios/branding/` | Branding y manual de marca |
+| `/servicios/creacion-audiovisual/` | Creación audiovisual |
+| `/servicios/marketing-b2b/` | Marketing B2B |
 
-### 1.2 Páginas de servicio (por tema)
+### 1.2 Landings de ciudad / sector
 
-**Rejuvenecimiento / flacidez / bioestimuladores**
-
-| URL | Enlazar desde |
-|-----|----------------|
-| `/flacidez-facial/` | Ultherapy, rejuvenecimiento, Sculptra, Radiesse |
-| `/ultherapy-rejuvenecimiento-facial/` | Flacidez, post Ultherapy |
-| `/sculptra-rejuvenecimiento-natural-bogota/` | Flacidez, volumen, post Radiesse vs Sculptra |
-| `/radiesse-relleno-dermico-bioestimulador/` | Flacidez, volumen, post Radiesse vs Sculptra |
-| `/perdida-volumen-facial/` | Sculptra, Radiesse, líneas de expresión |
-| `/eliminacion-lineas-expresion/` | Toxina (post), rejuvenecimiento |
-| `/tensamax-rejuvenecimiento-facial/` | Flacidez, rejuvenecimiento |
-| `/casmara-rejuvenecimiento-facial/` | Rejuvenecimiento, cuidado facial |
-| `/skin-quality-renovacion-piel/` | Hidratación, piel porosa/opaca (post), manchas |
-| `/nanopore-renovacion-profunda/` | Acné/cicatrices, rejuvenecimiento, textura |
-| `/dermaplaning-exfoliacion-renovacion/` | Piel porosa/opaca, limpieza, textura |
-
-**Manchas / acné / cicatrices**
-
-| URL | Enlazar desde |
-|-----|----------------|
-| `/melan-sr-tratamiento-manchas/` | Manchas, piel opaca (post) |
-| `/colormax-laser-para-manchas/` | Manchas |
-| `/tratamiento-acne-y-cicatrices/` | Acné, Nanopore, iBlaze, limpieza |
-| `/iblaze-co2-cicatrices-acne/` | Acné, cicatrices, Nanopore |
-| `/limpieza-facial-medicalizada/` | Acné, cuidado facial, Dermaplaning |
-
-**Medicina funcional / bienestar**
-
-| URL | Enlazar desde |
-|-----|----------------|
-| `/homeopatia-y-sueroterapia-bogota/` | Post sueroterapia, medicina funcional |
-| `/slim-fit-perdida-peso/` | Medicina funcional |
-| `/medicina-funcional-y-homeopatica/` | Sueroterapia, Slim Fit, sobre nosotros |
+| URL | Mercado |
+| --- | --- |
+| `/marketing-digital-quito/` | Quito |
+| `/marketing-digital-guayaquil/` | Guayaquil |
+| `/marketing-digital-cuenca/` | Cuenca |
+| `/marketing-digital-ambato/` | Ambato |
+| `/marketing-digital-loja/` | Loja |
+| `/marketing-digital-manta/` | Manta |
+| `/marketing-digital-clinicas-ecuador/` | Clínicas y consultorios |
+| `/marketing-digital-hoteles-ecuador/` | Hoteles y turismo |
 
 ### 1.3 Posts del blog
 
-| URL | Tema principal | Servicios y páginas a enlazar |
-|-----|----------------|-------------------------------|
-| `/blog/ultherapy-lifting-sin-cirugia/` | Ultherapy | `/flacidez-facial/`, `/ultherapy-rejuvenecimiento-facial/`, `/tratamientos-esteticos/` |
-| `/blog/toxina-botulinica-dudas-frecuentes/` | Toxina botulínica | `/eliminacion-lineas-expresion/`, `/tratamientos-esteticos/` |
-| `/blog/sueroterapia-beneficios-salud-belleza/` | Sueroterapia | `/homeopatia-y-sueroterapia-bogota/`, `/medicina-funcional-y-homeopatica/` |
-| `/blog/radiesse-vs-sculptra-comparativa/` | Radiesse vs Sculptra | `/radiesse-relleno-dermico-bioestimulador/`, `/sculptra-rejuvenecimiento-natural-bogota/`, `/flacidez-facial/`, `/perdida-volumen-facial/`, `/tratamientos-esteticos/` |
-| `/blog/guia-piel-porosa-vs-opaca/` | Textura / brillo piel | `/skin-quality-renovacion-piel/`, `/dermaplaning-exfoliacion-renovacion/`, `/limpieza-facial-medicalizada/`, `/tratamientos-esteticos/` |
+| URL del blog | Tema | Servicios a enlazar |
+| --- | --- | --- |
+| `/blog/agencia-marketing-digital-guayaquil-ecuador/` | Agencia en Guayaquil | campanas-ads, redes sociales, `/marketing-digital-guayaquil/` |
+| `/blog/estrategias-marketing-digital/` | Estrategias generales | campanas-ads, posicionamiento-web-seo, redes sociales |
+| `/blog/optimizacion-roi-campanas-ads/` | ROI en Ads | campanas-ads-y-embudos-de-venta |
+| `/blog/como-vender-por-redes-sociales/` | Ventas por redes | administracion-redes-sociales |
+| `/blog/manejo-profesional-redes-sociales/` | Gestión redes | administracion-redes-sociales |
+| `/blog/publicidad-linkedin-ads-b2b/` | LinkedIn B2B | campanas-ads, marketing-b2b |
+| `/blog/marketing-b2b-empresas/` | Marketing B2B | marketing-b2b, campanas-ads |
+| `/blog/marketing-b2b-distribuidoras-importadoras-ecuador/` | B2B Ecuador | marketing-b2b |
+| `/blog/como-elegir-agencia-marketing/` | Elección de agencia | Todas las páginas de servicio |
+| `/blog/posicionamiento-seo-para-negocios/` | SEO | posicionamiento-web-seo |
+| `/blog/cuanto-cuesta-seo-ecuador/` | Precio SEO | posicionamiento-web-seo |
+| `/blog/cuanto-cuesta-google-ads-ecuador/` | Precio Ads | campanas-ads-y-embudos-de-venta |
+| `/blog/cuanto-cuesta-marketing-digital-ecuador/` | Precio marketing | Todas las páginas de servicio |
+| `/blog/caso-exito-distribucion-industrial/` | Caso de éxito | marketing-b2b, campanas-ads |
+| `/blog/sistema-generacion-prospectos-empresas/` | Lead generation | campanas-ads, marketing-b2b |
+| `/blog/guia-marketing-industrial/` | Marketing industrial | marketing-b2b |
+| `/blog/estrategia-ventas-whatsapp/` | WhatsApp ventas | administracion-redes-sociales, campanas-ads |
+| `/blog/tipos-influencers-para-tu-marca/` | Influencer marketing | administracion-redes-sociales, creacion-audiovisual |
+| `/blog/video-corporativo-ecuador/` | Video corporativo | creacion-audiovisual |
+| `/blog/cuanto-cuesta-video-corporativo-ecuador/` | Precio video | creacion-audiovisual |
+| `/blog/marketing-restaurantes-ecuador/` | Restaurantes | administracion-redes-sociales, campanas-ads |
+| `/blog/redes-sociales-hoteles-ecuador/` | Hoteles redes | administracion-redes-sociales, `/marketing-digital-hoteles-ecuador/` |
+| `/blog/captacion-pacientes-redes-sociales-ecuador/` | Clínicas | administracion-redes-sociales, `/marketing-digital-clinicas-ecuador/` |
+| `/blog/marketing-digital-consultorios-ecuador/` | Consultorios | campanas-ads, `/marketing-digital-clinicas-ecuador/` |
 
 ---
 
 ## 2. Reglas de enlazado
 
-### 2.1 Desde el sitio hacia el blog
+### 2.1 Desde blog hacia servicios y landings
 
-- **Inicio**: enlace a “Blog” (ya en nav) y opcionalmente 1–2 posts destacados o “Últimos artículos”.
-- **Tratamientos estéticos**: en la intro o al final, bloque “Lee en el blog” con posts relacionados (Ultherapy, Radiesse vs Sculptra, etc.).
-- **Cada página de servicio**: al menos 1 enlace contextual a un post relacionado (si existe) + “Más en el blog” → `/blog/`.
+- Cada post: mínimo **3 enlaces internos** (2 a servicios + 1 a landing o página principal)
+- Anchor text: descriptivo con keyword ("posicionamiento SEO en Ecuador", "campañas de Google Ads")
+- Al final de cada post: CTA a `/contacto/` o al servicio principal del tema
 
-### 2.2 Desde el blog hacia servicios y principales
+### 2.2 Desde servicios hacia blog y landings
 
-- **Cada post**: mínimo 2–3 enlaces internos a servicios o páginas principales (no solo “contacto”).
-- **Anchor text**: variado y descriptivo (ej. “tratamiento con Sculptra en Bogotá”, “Ultherapy y Bomba de Colágeno”, “agenda tu valoración”).
-- **Al final del post**: CTA a contacto/WhatsApp y, si aplica, a la página de servicio principal del tema.
+- Cada página de servicio: al menos 1 enlace a un post relacionado
+- Al menos 1 enlace a la landing de la ciudad más relevante (Quito o Guayaquil)
+- Bloque de FAQ si tiene preguntas frecuentes enlazando a posts relacionados
 
-### 2.3 Entre servicios (misma categoría o complementarios)
+### 2.3 Entre servicios complementarios
 
-- **Flacidez**: en flacidez-facial enlazar a Ultherapy, Sculptra, Radiesse, Tensamax.
-- **Bioestimuladores**: en Sculptra y Radiesse enlazar uno al otro y a flacidez-facial y volumen facial.
-- **Acné/cicatrices**: en tratamiento-acne-y-cicatrices enlazar a Nanopore, iBlaze, limpieza; en cada uno de esos enlazar de vuelta al hub de acné/cicatrices.
-- **Manchas**: en Melan SR y ColorMax enlazar entre sí y a limpieza / Skin Quality si aplica.
+| Servicio | Enlazar hacia |
+| --- | --- |
+| `administracion-redes-sociales` | campanas-ads, creacion-audiovisual, branding |
+| `campanas-ads-y-embudos-de-venta` | creacion-paginas-web, posicionamiento-web-seo |
+| `posicionamiento-web-seo` | creacion-paginas-web, campanas-ads |
+| `creacion-paginas-web` | posicionamiento-web-seo, branding |
+| `marketing-b2b` | campanas-ads, posicionamiento-web-seo |
+| `creacion-audiovisual` | administracion-redes-sociales, branding |
+| `branding` | creacion-paginas-web, administracion-redes-sociales |
 
-### 2.4 Hub → servicios
+### 2.4 Desde landings de ciudad hacia blog
 
-- **Tratamientos estéticos** (`/tratamientos-esteticos/`): ya enlaza a servicios vía `_data/tratamientos.yml`. Revisar que cada `url` sea la URL real del servicio (con `/`).
-- Añadir en la página, si no existe, un párrafo con enlace a “Blog” y a “Preguntas frecuentes”.
-
-### 2.5 Páginas principales entre sí
-
-- **Sobre nosotros**: enlace a medicina funcional, blog, tratamientos estéticos, contacto.
-- **Contacto**: enlace a tratamientos estéticos, preguntas frecuentes, blog.
-- **Blog**: en sidebar o al final, enlaces a tratamientos estéticos, testimonios, contacto.
-
----
-
-## 3. Matriz de enlaces por tipo de página
-
-### 3.1 Posts → Dónde enlazar (mínimo recomendado)
-
-| Post | Servicios a enlazar | Otras páginas |
-|------|---------------------|----------------|
-| Ultherapy lifting sin cirugía | flacidez-facial, ultherapy-rejuvenecimiento-facial | tratamientos-esteticos, blog, contacto |
-| Toxina botulínica | eliminacion-lineas-expresion | tratamientos-esteticos, blog, contacto |
-| Sueroterapia beneficios | homeopatia-y-sueroterapia-bogota | medicina-funcional-y-homeopatica, blog, contacto |
-| Radiesse vs Sculptra | radiesse, sculptra, flacidez-facial, perdida-volumen-facial | tratamientos-esteticos, testimonios, blog, contacto |
-| Piel porosa vs opaca | skin-quality-renovacion-piel, dermaplaning, limpieza-facial-medicalizada | tratamientos-esteticos, blog, contacto |
-
-### 3.2 Servicios → Dónde enlazar (mínimo recomendado)
-
-- **Todas**: Inicio (`/`), Tratamientos estéticos (`/tratamientos-esteticos/`), Contacto (o CTA).
-- **Por tema**: ver tabla de 1.2; además cada servicio enlaza a 1–2 servicios relacionados y, si hay post, al post.
-
-### 3.3 Principales → Dónde enlazar
-
-- **Inicio**: Blog, Tratamientos estéticos, Contacto, Testimonios (si están en nav o hero).
-- **Tratamientos estéticos**: Blog (bloque “Lee más”), cada servicio vía datos, Contacto.
-- **Blog**: Tratamientos estéticos, Contacto, Testimonios, Preguntas frecuentes.
-- **Sobre nosotros / Contacto**: Tratamientos estéticos, Blog, Medicina funcional (si aplica), Contacto/Sobre nosotros entre sí.
+- Cada landing: 2-3 enlaces a posts con keyword local (ej: "marketing digital en Quito")
+- Enlace al hub de blog `/blog/` como señal de autoridad
 
 ---
 
-## 4. Implementación técnica (Jekyll)
+## 3. Clusters de contenido
 
-### 4.1 Posts
+### Cluster: Campañas Ads y ROAS
 
-- Mantener en el contenido del post enlaces manuales en el cuerpo del texto (Markdown) a servicios y a `/tratamientos-esteticos/`, `/blog/`, `/contacto/`.
-- El layout `post.html` ya muestra “Artículos relacionados” por `category`; asegurar que cada post tenga `category` (singular) coherente para que ese bloque sea útil.
-- Opcional: en `post.html`, añadir sección “Tratamientos relacionados” que lea desde front matter, por ejemplo:
-  - `related_services: [flacidez-facial, sculptra-rejuvenecimiento-natural-bogota]`
-  - y se generen enlaces a `/flacidez-facial/`, etc.
+**Hub:** `/servicios/campanas-ads-y-embudos-de-venta/`
 
-### 4.2 Servicios
+Posts de soporte:
+- `/blog/optimizacion-roi-campanas-ads/`
+- `/blog/cuanto-cuesta-google-ads-ecuador/`
+- `/blog/publicidad-linkedin-ads-b2b/`
+- `/blog/sistema-generacion-prospectos-empresas/`
 
-- En cada servicio, en el HTML de contenido, añadir un bloque tipo “Tratamientos relacionados” o “Lee en el blog” con enlaces a 1–2 servicios y 0–1 post, ya sea con `include` parametrizado o con variables en front matter (ej. `related_services`, `related_posts`).
+### Cluster: Redes sociales
 
-### 4.3 Tratamientos estéticos (hub)
+**Hub:** `/servicios/administracion-redes-sociales/`
 
-- Comprobar que `_data/tratamientos.yml` use URLs correctas (ej. `url: /ultherapy-rejuvenecimiento-facial/` o el path que use el sitio).
-- Añadir sección “Artículos del blog” con enlaces a los 3–5 últimos posts o a posts con tag/categoría “rejuvenecimiento” / “tratamientos”.
+Posts de soporte:
+- `/blog/como-vender-por-redes-sociales/`
+- `/blog/manejo-profesional-redes-sociales/`
+- `/blog/tipos-influencers-para-tu-marca/`
+- `/blog/estrategia-ventas-whatsapp/`
 
-### 4.4 Navegación
+### Cluster: SEO
 
-- El menú (`nav.html`) ya enlaza a Blog, Tratamientos (vía dropdowns), Contacto, Sobre nosotros, Testimonios, Preguntas. Mantener y no duplicar enlaces en el mismo bloque.
+**Hub:** `/servicios/posicionamiento-web-seo/`
+
+Posts de soporte:
+- `/blog/posicionamiento-seo-para-negocios/`
+- `/blog/cuanto-cuesta-seo-ecuador/`
+- `/blog/estrategias-marketing-digital/`
+
+### Cluster: Marketing B2B
+
+**Hub:** `/servicios/marketing-b2b/`
+
+Posts de soporte:
+- `/blog/marketing-b2b-empresas/`
+- `/blog/marketing-b2b-distribuidoras-importadoras-ecuador/`
+- `/blog/guia-marketing-industrial/`
+- `/blog/publicidad-linkedin-ads-b2b/`
+- `/blog/caso-exito-distribucion-industrial/`
+
+### Cluster: Video y audiovisual
+
+**Hub:** `/servicios/creacion-audiovisual/`
+
+Posts de soporte:
+- `/blog/video-corporativo-ecuador/`
+- `/blog/cuanto-cuesta-video-corporativo-ecuador/`
+
+### Cluster: Sectores (clínicas y hoteles)
+
+**Hubs:** `/marketing-digital-clinicas-ecuador/` y `/marketing-digital-hoteles-ecuador/`
+
+Posts de soporte:
+- `/blog/captacion-pacientes-redes-sociales-ecuador/`
+- `/blog/marketing-digital-consultorios-ecuador/`
+- `/blog/redes-sociales-hoteles-ecuador/`
+- `/blog/marketing-restaurantes-ecuador/`
 
 ---
 
-## 5. Checklist por nuevo contenido
+## 4. Checklist por nuevo contenido
 
-- [ ] **Nuevo post**: Añadir 2–3 enlaces a servicios/páginas principales en el cuerpo; revisar `category` para “Artículos relacionados”.
-- [ ] **Nueva página de servicio**: Añadir enlaces a Inicio, Tratamientos estéticos, 1–2 servicios relacionados, 0–1 post relacionado, Contacto/CTA.
-- [ ] **Nueva página principal**: Enlazar a Blog, Tratamientos estéticos, Contacto y a la sección que corresponda (ej. Medicina funcional).
-
----
-
-## 6. Resumen de prioridades
-
-1. **Alta**: Posts con enlaces a servicios y a `/tratamientos-esteticos/` y `/contacto/`.
-2. **Alta**: Servicios con enlace a hub Tratamientos estéticos y a 1–2 servicios relacionados.
-3. **Media**: Bloque “Blog” / “Artículos relacionados” en Tratamientos estéticos y en servicios clave.
-4. **Media**: Coherencia de `category` en posts para el bloque “Artículos relacionados” del layout.
-5. **Baja**: Enlaces desde Sobre nosotros / FAQ a servicios y blog; revisar `tratamientos.yml` (URLs y categorías).
-
-Documento de referencia. Para aplicar enlaces concretos en cada post o servicio, usar este plan como guía y editar el contenido o el front matter según la tabla correspondiente.
+- [ ] **Nuevo post:** 3+ enlaces internos a servicios/landings en el cuerpo; `related_services` en front matter
+- [ ] **Nueva página de servicio:** Enlace a 2 servicios complementarios + 1-2 posts relacionados + landing ciudad
+- [ ] **Nueva landing de ciudad:** Enlace a servicios relevantes + 2-3 posts con datos locales

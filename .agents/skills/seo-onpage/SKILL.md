@@ -32,11 +32,11 @@ Optimizar contenido YA PUBLICADO para mejor posicionamiento en buscadores. Esta 
 - Keywords secundarias relacionadas
 - URLs de competencia en top 3 de Google para esa keyword
 
-**Contexto del proyecto:** Since Marketing es una agencia de marketing digital para Latinoamérica. Ver `.Codex/AGENTS.md` para servicios, URLs y estructura completa.
+**Contexto del proyecto:** Since Marketing es una agencia de marketing digital para Latinoamérica. Ver `.claude/CLAUDE.md` para servicios, URLs y estructura completa.
 
 ## Regla de redacción al modificar textos
 
-Cuando la optimización implique reescribir, reformular o crear párrafos nuevos, aplicar OBLIGATORIAMENTE las reglas de estilo definidas en `.Codex/assets/referencias/estilo-redaccion.md`.
+Cuando la optimización implique reescribir, reformular o crear párrafos nuevos, aplicar OBLIGATORIAMENTE las reglas de estilo definidas en `.claude/assets/referencias/estilo-redaccion.md`.
 
 Esto incluye:
 - Capitalización de subtítulos: solo primera palabra o nombre propio, nunca cada palabra
@@ -274,7 +274,7 @@ El marketing digital en Colombia ha crecido un 49% en inversión publicitaria. S
 - [publicidad digital en Bogotá](/publicidad-digital-bogota/)
 ```
 
-**Referencia:** Ver `.Codex/docs/plan-enlazado-interno.md` para la estrategia completa de enlaces internos.
+**Referencia:** Ver `.claude/docs/plan-enlazado-interno.md` para la estrategia completa de enlaces internos.
 
 **Dónde insertarlos:**
 - En contexto natural dentro del contenido
@@ -334,7 +334,7 @@ El marketing digital en Colombia ha crecido un 49% en inversión publicitaria. S
 ### 9. Falta FAQ schema para featured snippets
 **Acción:** Si tienes sección de preguntas frecuentes, agregar schema FAQ
 
-Referencia: `.Codex/assets/schemas/faq.json`
+Referencia: `.claude/assets/schemas/faq.json`
 
 ---
 

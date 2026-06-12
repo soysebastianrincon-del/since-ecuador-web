@@ -9,9 +9,9 @@ description: Investigación de keywords ANTES de crear contenido. Se activa con 
 Encontrar y priorizar keywords ANTES de crear contenido nuevo para posicionamiento SEO.
 
 ## Input esperado
-- Tema o servicio (ej: "marketing digital Bogotá", "publicidad digital Medellín", "manejo redes sociales empresas")
+- Tema o servicio (ej: "marketing digital Quito", "publicidad digital Guayaquil", "manejo redes sociales empresas Ecuador")
 - CSV de Ubersuggest (columnas: Keyword, Vol, CPC, PD, SD)
-- Contexto del proyecto: Since Marketing, agencia de marketing digital en Latinoamérica (referencia `.Codex/AGENTS.md`)
+- Contexto del proyecto: Since Marketing, agencia de marketing digital en Latinoamérica (referencia `.claude/CLAUDE.md`)
 
 ## Proceso de análisis
 
@@ -111,8 +111,8 @@ Estas keywords tienen el mejor balance volumen/dificultad para resultados rápid
 
 | Keyword | Vol | SD | Intent | CPC | Acción Recomendada |
 |---------|-----|----|----|-----|-------------------|
-| publicidad digital manizales | 480 | 28 | Comercial | $3.20 | Landing: publicidad-digital-manizales.html |
-| estrategias marketing digital colombia | 350 | 22 | Informacional | $1.80 | Post: "Estrategias Marketing Digital Colombia 2026" |
+| marketing digital quito | 480 | 28 | Comercial | $3.20 | Landing: marketing-digital-quito.html |
+| estrategias marketing digital ecuador | 350 | 22 | Informacional | $1.80 | Post: "Estrategias Marketing Digital Ecuador 2026" |
 
 **Estrategia Quick Wins:**
 - Crear contenido en los próximos 7-14 días
@@ -126,8 +126,8 @@ Keywords más competitivas que requieren autoridad de dominio.
 
 | Keyword | Vol | SD | Intent | CPC | Acción Recomendada |
 |---------|-----|----|----|-----|-------------------|
-| agencia marketing digital bogota | 2400 | 58 | Transaccional | $8.50 | Página servicio: /servicios/campanas-ads-y-embudos-de-venta/ |
-| empresas marketing digital colombia | 1200 | 52 | Comercial | $5.20 | Post blog: comparativa con competencia |
+| agencia marketing digital quito | 1800 | 52 | Transaccional | $7.50 | Página servicio: /servicios/campanas-ads-y-embudos-de-venta/ |
+| empresas marketing digital ecuador | 900 | 48 | Comercial | $4.80 | Post blog: comparativa con competencia |
 
 **Estrategia Medio Plazo:**
 - Construir autoridad con Quick Wins primero
@@ -142,7 +142,7 @@ Alto potencial de conversión por especificidad, bajo volumen.
 | Keyword | Vol | SD | Intent | Acción Recomendada |
 |---------|-----|----|----|-------------------|
 | cómo elegir agencia de marketing digital | 90 | 15 | Informacional | FAQ / Sección en post principal |
-| publicidad digital zipaquirá | 60 | 12 | Comercial | Landing: publicidad-digital-zipaquira.html |
+| marketing digital cuenca ecuador | 60 | 12 | Comercial | Landing: marketing-digital-cuenca.html |
 
 **Estrategia Long-Tail:**
 - Usar como H2/H3 en contenido principal
@@ -213,14 +213,14 @@ Seguir estructura de `publicidad-digital-tunja.html` (layout: general).
 ### ⚠️ Advertencias críticas:
 - **No confundir volumen con oportunidad:** Una keyword de 5000/mes con SD 85 es peor que una de 400/mes con SD 25
 - **Intent > Volumen:** Una keyword transaccional de 200/mes vale más que una informacional de 2000/mes
-- **Contexto del proyecto importa:** Revisa `.Codex/AGENTS.md` para entender que Since Marketing es una agencia de marketing digital para Latinoamérica
+- **Contexto del proyecto importa:** Revisa `.claude/CLAUDE.md` para entender que Since Marketing es una agencia de marketing digital para Latinoamérica
 
 ## Formato de datos esperado (CSV Ubersuggest)
 
 ```csv
 Keyword,Vol,CPC,PD,SD
-publicidad digital manizales,480,3.20,45,28
-agencia marketing digital bogota,2400,8.50,78,58
+marketing digital quito,480,3.20,45,28
+agencia marketing digital quito,1800,7.50,72,52
 como elegir agencia marketing digital,90,1.80,12,15
 ```
 

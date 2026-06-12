@@ -33,13 +33,14 @@ _includes/
     ├── critical.css      ← CSS crítico above-the-fold (inline en head)
     ├── universal.css     ← Variables globales, base, tipografía
     ├── header.css        ← Hero, h1-h6, excerpt
-    ├── nav.css           ← Navegación
     ├── footer.css        ← Footer, links, social icons
     ├── buttons.css       ← Variantes de botones
-    ├── pages.css         ← Blog, servicios, utilidades de layout
+    ├── pages.css         ← Blog, servicios, tablas, utilidades de layout
     ├── slider.css        ← Carousel/slider
     ├── testimonios.css   ← Tarjetas de testimonios
-    └── queries.css       ← Media queries, responsive
+    ├── queries.css       ← Media queries, responsive
+    ├── contacto.css      ← Página y formulario de contacto
+    └── recursos.css      ← Páginas de recursos
 
 css/                       ← Archivos CSS compilados en raíz
 ├── styles.css             ← CSS principal

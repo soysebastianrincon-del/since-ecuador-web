@@ -30,7 +30,7 @@ Crear contenido NUEVO optimizado para SEO y persuasión. Esta skill genera conte
 
 - Keyword principal objetivo
 - Tipo de contenido (blog post / página servicio / landing page)
-- Contexto del proyecto (leer `.Codex/AGENTS.md` → Since Marketing, agencia de marketing digital en Latinoamérica)
+- Contexto del proyecto (leer `.claude/CLAUDE.md` → Since Marketing, agencia de marketing digital en Latinoamérica)
 
 **Altamente recomendado:**
 
@@ -49,9 +49,9 @@ Crear contenido NUEVO optimizado para SEO y persuasión. Esta skill genera conte
 **SIEMPRE revisar antes de escribir:**
 
 ```
-.Codex/AGENTS.md              ← Contexto completo del proyecto Since Marketing
-.Codex/assets/ejemplos/       ← Ejemplos de posts y páginas
-.Codex/docs/
+.claude/CLAUDE.md              ← Contexto completo del proyecto Since Marketing
+.claude/assets/ejemplos/       ← Ejemplos de posts y páginas
+.claude/docs/
 ├── frontmatter-variables.md   ← Referencia de variables front matter
 ├── plan-enlazado-interno.md   ← Estrategia de enlaces internos
 └── guia-tablas-blog.md        ← Guía de tablas en blog
@@ -73,8 +73,8 @@ publicidad-digital-*.html      ← Landing pages por ciudad (layout: general)
 ```markdown
 - [ ] ¿Ya se hizo keyword-research? (Si NO → hacer primero)
 - [ ] ¿Ya se analizó competencia? (Recomendado para contenido estratégico)
-- [ ] ¿Revisé ejemplos del cliente en .Codex/assets/ejemplos/?
-- [ ] ¿Leí el AGENTS.md del proyecto para entender nicho?
+- [ ] ¿Revisé ejemplos del cliente en .claude/assets/ejemplos/?
+- [ ] ¿Leí el CLAUDE.md del proyecto para entender nicho?
 - [ ] ¿Tengo claro el search intent de la keyword?
 ```
 
@@ -257,7 +257,7 @@ sitemap: {changefreq: monthly, priority: 0.9}
 
 ### 3. Estilo de redacción
 
-**REFERENCIA OBLIGATORIA:** Antes de escribir cualquier texto, leer `.Codex/assets/referencias/estilo-redaccion.md`. Ese archivo define la voz, tono, reglas de capitalización, patrones a evitar y técnicas de persuasión de Since Marketing.
+**REFERENCIA OBLIGATORIA:** Antes de escribir cualquier texto, leer `.claude/assets/referencias/estilo-redaccion.md`. Ese archivo define la voz, tono, reglas de capitalización, patrones a evitar y técnicas de persuasión de Since Marketing.
 
 **Resumen ejecutivo de la voz de Since:**
 

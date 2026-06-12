@@ -31,15 +31,15 @@ Setup técnico del sitio y auditorías de infraestructura SEO. Garantizar que el
 
 ```yaml
 # URLs
-url: "https://agenciasincemarketing.com"
+url: "https://agenciamarketingecuador.com"
 baseurl: ""
 
 # Identidad
 title: Since Marketing
 description: "Agencia de Marketing Digital especializada en estrategias de crecimiento para empresas en Latinoamérica."
 lang: "es"
-email: contacto@agenciasincemarketing.com
-telefono: 3160520942
+email: contacto@agenciasinceecuador.com
+telefono: "+593995171362"
 logo: /img/since-logo.avif
 
 # Social Media
@@ -95,7 +95,7 @@ paginate_path: "/blog/page/:num/"
 
 **El proyecto ya tiene `_includes/head.html` completo con:**
 
-- Meta tags dinámicos (charset, viewport, robots, geo.region=CO)
+- Meta tags dinámicos (charset, viewport, robots, geo.region=EC)
 - Title dinámico con fallback a `site.title`
 - Meta description con fallback (page.description → page.excerpt → site.description)
 - Canonical URL
@@ -109,7 +109,7 @@ paginate_path: "/blog/page/:num/"
 - Favicons múltiples tamaños
 - Theme color: #ddb308
 
-**Referencia:** Ver `_includes/head.html` y `.Codex/docs/frontmatter-variables.md` para variables disponibles.
+**Referencia:** Ver `_includes/head.html` y `.claude/docs/frontmatter-variables.md` para variables disponibles.
 
 **Validación obligatoria:**
 - [ ] Canonical tag presente en TODAS las páginas
@@ -152,12 +152,12 @@ paginate_path: "/blog/page/:num/"
 Verificar que:
 - Permite acceso a todas las páginas importantes
 - Bloquea /404.html y páginas de gracias
-- Incluye referencia al sitemap: `Sitemap: https://agenciasincemarketing.com/sitemap.xml`
+- Incluye referencia al sitemap: `Sitemap: https://agenciamarketingecuador.com/sitemap.xml`
 
 **Validación:**
-- [ ] Sitemap URL es absoluta (con https://agenciasincemarketing.com)
+- [ ] Sitemap URL es absoluta (con https://agenciamarketingecuador.com)
 - [ ] No está bloqueando servicios, posts ni landing pages de ciudades
-- [ ] Accesible en https://agenciasincemarketing.com/robots.txt
+- [ ] Accesible en https://agenciamarketingecuador.com/robots.txt
 
 ---
 
@@ -287,7 +287,7 @@ img {
 
 ```yaml
 # En _config.yml
-url: "https://agenciasincemarketing.com"  # Siempre HTTPS
+url: "https://agenciamarketingecuador.com"  # Siempre HTTPS
 
 # Verificar:
 # - Certificado SSL válido y activo

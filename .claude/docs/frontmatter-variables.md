@@ -1,99 +1,166 @@
-# Variables de front matter para head y schema
+# Variables de front matter — Since Marketing Ecuador
 
-Referencia de las variables que utilizan `_includes/head.html` y los includes de schema para aprovechar al máximo el SEO y los datos estructurados.
+Referencia de las variables que usan `_includes/head.html`, `_includes/schema-article.html`, `_includes/schema.html` y los layouts del sitio.
 
 ---
 
-## 1. head.html (meta tags y Open Graph)
+## 1. Variables universales (todos los layouts)
 
 | Variable | Uso | Obligatorio | Notas |
-|----------|-----|-------------|--------|
-| **title** | `<title>`, fallback og:title | Sí (o site.title) | Sin HTML. 50-60 caracteres para CTR. |
-| **title_append_site_name** | Añade " \| {{ site.name }}" al title | No | `true` cuando quieras marca en el title. |
-| **description** | meta description, og:description | Sí (o site.description) | 150-160 caracteres, única, con CTA. |
-| **h1** | og:title cuando existe; H1 en header (main/landing/corporate/service) | Recomendado | Coherente con title. |
-| **noindex** | meta robots noindex, nofollow | No | `true` en 404, páginas privadas. |
-| **author** / **autor** | meta author, article:author (posts) | No (fallback site.author) | Preferir `author`. |
-| **copyright** | meta copyright | No | Fallback site.name. |
-| **jpg** | Imagen OG (prioridad 1). 1200×630 px | No | Para redes; si no hay, se usa hero/image/site.logo. |
-| **hero** | Imagen OG (prioridad 2), header, schema | Según layout | Ruta relativa o absoluta. |
-| **image** | Imagen OG (prioridad 3); posts: schema y featured | No | En posts puede sustituir a hero. |
-| **alt** | og:image:alt, alt de imagen en header | Recomendado si hay imagen | Descripción breve de la imagen. |
-| **breadcrumb** | JSON-LD BreadcrumbList | No | Array: `[{ name: "...", url: "/ruta/" }, ...]`. |
-| **date** | article:published_time (posts) | Sí en posts | Formato Jekyll. |
-| **last_modified_at** / **update_date** | article:modified_time (posts) | No | update_date lo usa schema/article. |
-
-**Config (_config.yml):**  
-- **site.description**: fallback cuando la página no tiene description.  
-- **site.logo**: imagen OG por defecto si la página no define jpg/hero/image (opcional, 1200×630 px).
+| --- | --- | --- | --- |
+| **layout** | Define el layout Jekyll | Sí | Ver sección 2 |
+| **title** | `<title>`, og:title, schema name | Sí | Sin HTML. 50-60 chars para CTR. |
+| **description** | meta description, og:description | Sí | 150-155 chars, única, con CTA. |
+| **h1** | Encabezado principal de la página | Recomendado | Puede diferir del title |
+| **hero** | Imagen principal avif. og:image fallback | Recomendado | `/img/nombre.avif` |
+| **jpg** | Imagen OG (prioridad sobre hero) | Recomendado | `/img/nombre-1440.jpg` — 1200×630 px |
+| **alt** | alt text de hero + og:image:alt | Recomendado | Descriptivo, sin "imagen de..." |
+| **excerpt** | Subtítulo debajo del H1 en header | No | Layouts general y servicios |
+| **sitemap** | Configuración del sitemap.xml | No | `{changefreq: monthly, priority: 0.8}` |
+| **canonical** | URL canónica sin dominio | No | Solo si difiere de la URL de Jekyll |
+| **noindex** | Excluye de indexación | No | `true` en páginas de prueba |
 
 ---
 
-## 2. Schema: article.html (layout: post)
+## 2. Layouts disponibles
+
+| Layout | Tipo de página | Hero | Excerpt |
+| --- | --- | --- | --- |
+| **post** | Artículos del blog | Sí | Sí |
+| **servicios** | Páginas de servicio | Sí | Sí |
+| **general** | Landings de ciudad | Sí | Sí |
+| **default** | Páginas corporativas | Opcional | Opcional |
+| **legal** | Política de privacidad, términos | No | No |
+| **categoria** | Índice de categoría de blog | No | No |
+| **redirections** | Redirecciones 301 | No | No |
+| **compress** | Compresión HTML (interno) | — | — |
+
+---
+
+## 3. Variables exclusivas de posts (`layout: post`)
 
 | Variable | Uso | Obligatorio |
-|----------|-----|-------------|
-| **title** | name | Sí |
-| **description** | description | Sí |
-| **date** | datePublished | Sí |
-| **update_date** | dateModified | No (fallback date) |
-| **author** | author.name | No (fallback "Dra. Stefania Rincón") |
-| **hero** o **image** | image.url | Recomendado |
-| **image_alt** | image.caption | No (fallback title) |
-| **structured_data.about** | about (MedicalProcedure, etc.) | No |
+| --- | --- | --- |
+| **category** | Categoría del post (una sola) | Sí |
+| **author** | Nombre del autor | Sí — default: Sebastián Rincón |
+| **date** | Fecha de publicación | Sí — `YYYY-MM-DD HH:MM:SS -0500` |
+| **last_modified_at** | Fecha de última actualización | No — schema dateModified |
+| **tags** | Array de etiquetas | Recomendado — `[tag1, tag2]` |
+| **related_services** | Slugs de servicios relacionados | Recomendado |
+| **related_categories** | Categorías relacionadas | No |
+| **jpg** | Imagen OG y schema image (prioridad) | Recomendado |
+| **seo_title** | Title alternativo solo para SEO | No — rara vez necesario |
+
+Categorías válidas:
+
+| Slug | Nombre visible | Color |
+| --- | --- | --- |
+| `estrategias-marketing` | Estrategias de Marketing Digital | #ddb308 |
+| `casos-estudio` | Casos de Éxito | #2563eb |
+
+**Schema generado:** `BlogPosting` via `_includes/schema-article.html`
 
 ---
 
-## 3. Schema: medical-procedure.html (layout: service)
+## 4. Variables exclusivas de servicios (`layout: servicios`)
 
 | Variable | Uso | Obligatorio |
-|----------|-----|-------------|
-| **title** | name | Sí |
-| **description** | description | Sí |
-| **hero** | image | Sí |
-| **excerpt** | offers.description | Sí |
-| **faqs** | mainEntity (FAQPage) | No | Array: `[{ pregunta: "...", respuesta: "..." }, ...]` |
+| --- | --- | --- |
+| **excerpt** | Subtítulo del servicio en header | Sí |
+| **testimonios** | Array de testimonios con imagen | No |
+| **faq** | Array pregunta/respuesta para schema FAQ | No |
+
+Estructura de `faq`:
+
+```yaml
+faq:
+  - pregunta: "¿Cuánto cuesta el servicio?"
+    respuesta: "Los planes parten desde $200/mes..."
+  - pregunta: "¿En cuánto tiempo se ven resultados?"
+    respuesta: "Entre 60 y 90 días para los primeros movimientos..."
+```
+
+**Schema generado:** `Organization` + `WebSite` via `_includes/schema.html`
 
 ---
 
-## 4. Schema: medical-business.html
+## 5. Variables exclusivas de landings de ciudad (`layout: general`)
 
-Solo se incluye en **layout: service** o **url == '/'** (home).  
-No usa variables de página; todo sale de `site` y del propio include.
-
----
-
-## 5. Header (_includes/header.html)
-
-| Layout | Variables que usa el header |
-|--------|-----------------------------|
-| **main** / **landing** | **h1** (opcional; si no hay, "SR Expertos en Piel & Metabolismo"). |
-| **corporate** | **h1**, **excerpt**, **hero**, **alt**. |
-| **service** | **h1**, **excerpt**, **hero**, **alt**. |
-| **default** (resto) | **h1**, **excerpt** (opcional), **hero**, **alt**. |
+| Variable | Uso | Obligatorio |
+| --- | --- | --- |
+| **ciudad** | Nombre de la ciudad | No |
+| **canonical** | URL canónica sin dominio | Sí — ej: `/marketing-digital-quito` |
+| **excerpt** | Frase de apoyo en el header | Recomendado |
 
 ---
 
-## 6. Resumen por tipo de contenido
+## 6. Schema includes disponibles
 
-### Páginas con layout **main** o **landing** (home, landing)
-- title, description, **h1** (para alinear H1 con title).
+| Include | Cuándo usar |
+| --- | --- |
+| `{% include schema-article.html %}` | Al final de cada post (layout: post) |
+| `{% include schema.html %}` | Incluido automáticamente en servicios y general |
 
-### Páginas con layout **corporate** (contacto, sobre-nosotros, blog)
-- title, description, **h1**, **excerpt**, **hero**, **alt**.
+---
 
-### Páginas con layout **service** (servicios, tratamientos-esteticos, medicina-funcional)
-- title, description, **h1**, **excerpt**, **hero**, **alt**.  
-- Opcional: **jpg** (OG), **faqs** (schema FAQ en MedicalProcedure), **breadcrumb** (recomendado: Inicio → Tratamientos estéticos → [Servicio]; ya implementado en todos).
+## 7. Plantillas completas por tipo
 
-### Páginas con layout **default** (legales, preguntas-frecuentes, testimonios)
-- title, description, **h1**.  
-- Recomendado: **excerpt**, **hero**, **alt** (el header las usa si existen), **breadcrumb** (ya en legales, preguntas-frecuentes, testimonios).
+### Post de blog
 
-### Posts (layout **post**)
-- title, description, **date**, **author**.  
-- **hero** o **image** (uno u otro), **image_alt**.  
-- Opcional: **update_date**, **structured_data**, **excerpt**.
+```yaml
+---
+layout: post
+title: "Keyword principal: beneficio claro | Año"
+description: "Meta description 150-155 chars con keyword + CTA →"
+h1: "H1 con keyword principal y propuesta de valor"
+excerpt: "Frase corta de apoyo (opcional en posts)"
+category: estrategias-marketing
+author: "Sebastián Rincón"
+date: 2026-06-12 09:00:00 -0500
+last_modified_at: 2026-06-12
+hero: /img/nombre-imagen.avif
+jpg: /img/nombre-imagen.jpg
+alt: "Descripción de la imagen para SEO"
+tags: [tag1, tag2, tag3]
+sitemap: {changefreq: monthly, priority: 0.8}
+related_services: [campanas-ads-y-embudos-de-venta, posicionamiento-web-seo]
+related_categories: [estrategias-marketing]
+---
+```
 
-### Colección **redirects**
-Solo redirecciones; no usan head ni schema de contenido. Sin requisitos de estas variables.
+### Página de servicio
+
+```yaml
+---
+layout: servicios
+title: "Título SEO del servicio | Since Marketing Ecuador"
+description: "Meta description 150-155 chars con propuesta de valor →"
+h1: "H1 con servicio + beneficio diferencial"
+hero: /img/nombre-servicio.avif
+jpg: /img/nombre-servicio-1440.jpg
+alt: "Descripción de la imagen del servicio"
+excerpt: "Frase corta de beneficio principal"
+sitemap: {changefreq: monthly, priority: 0.9}
+faq:
+  - pregunta: "¿Cuánto cuesta?"
+    respuesta: "..."
+---
+```
+
+### Landing de ciudad
+
+```yaml
+---
+layout: general
+title: "Marketing Digital en [Ciudad] | Agencia Since Marketing"
+description: "Meta description con propuesta de valor local →"
+h1: "Marketing digital en [Ciudad] para empresas que miden resultados"
+hero: /img/marketing-digital-[ciudad]-ecuador.avif
+jpg: /img/marketing-digital-[ciudad]-ecuador.jpg
+alt: "Marketing digital en [Ciudad] Ecuador"
+excerpt: "Hook persuasivo con dato local o diferenciador"
+canonical: /marketing-digital-[ciudad]
+ciudad: "[Ciudad]"
+sitemap: {changefreq: monthly, priority: 0.9}
+---
+```

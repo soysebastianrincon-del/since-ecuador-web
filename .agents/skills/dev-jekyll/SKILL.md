@@ -700,7 +700,7 @@ Componentes reutilizables en _includes/:
 ```
 
 **Propósito:** Mantener consistencia con el diseño existente de Since Marketing.
-**Referencia:** Ver `.Codex/docs/frontmatter-variables.md` para todas las variables disponibles.
+**Referencia:** Ver `.claude/docs/frontmatter-variables.md` para todas las variables disponibles.
 
 ---
 
@@ -712,7 +712,7 @@ Componentes reutilizables en _includes/:
 
 ```markdown
 - [ ] ¿Qué tipo de página/componente es? (layout, include, página)
-- [ ] ¿Ya existe plantilla similar en .Codex/assets/plantillas/?
+- [ ] ¿Ya existe plantilla similar en .claude/assets/plantillas/?
 - [ ] ¿Qué layout usará? (define qué CSS se cargará)
 - [ ] ¿Necesita CSS nuevo o puedo usar existente?
 - [ ] ¿Requiere JavaScript? (intentar evitar)
