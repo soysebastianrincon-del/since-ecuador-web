@@ -199,7 +199,7 @@ image: /assets/images/[keyword-slug]-featured.webp
 ```markdown
 ---
 layout: servicios
-title: "Posicionamiento SEO en Bogotá | Agencia Since"
+title: "Posicionamiento SEO en Ecuador | Agencia Since"
 description: "Posicionamiento web SEO que genera resultados. Auditoría técnica de 200+ puntos, estrategia de contenidos y autoridad ética. Cotiza ahora →"
 h1: "Posicionamiento web SEO que genera resultados"
 hero: /img/posicionamiento-web-seo.avif
@@ -264,7 +264,7 @@ sitemap: {changefreq: monthly, priority: 0.9}
 Since no habla como una agencia corporativa. Habla como alguien que conoce la industria por dentro y le dice al cliente lo que nadie más se atreve a decirle. El estilo es irreverente, autoritario y empático al mismo tiempo.
 
 - **Irreverente:** expone contradicciones de la industria sin pudor. "La ironía es obvia: vendemos posicionamiento web pero no nos posicionamos nosotros mismos."
-- **Autoritario:** afirma con convicción, sin pedir permiso. "No compitas por 'marketing digital'. Compite por 'agencia de marketing en Bogotá'."
+- **Autoritario:** afirma con convicción, sin pedir permiso. "No compitas por 'marketing digital'. Compite por 'agencia de marketing en Quito'."
 - **Empático con datos:** "Entiendo tu frustración" solo funciona seguido de un diagnóstico concreto, nunca solo.
 
 **Capitalización de subtítulos (regla fija):**
@@ -393,7 +393,7 @@ Since no habla como una agencia corporativa. Habla como alguien que conoce la in
 **Input:**
 
 ```
-Keyword: "estrategias marketing digital colombia"
+Keyword: "estrategias marketing digital ecuador"
 Proyecto: Since Marketing
 Intent: Informacional
 Competencia: Promedio 2,000 palabras
@@ -404,29 +404,29 @@ Competencia: Promedio 2,000 palabras
 ```markdown
 ---
 layout: post
-title: "Estrategias de Marketing Digital en Colombia: Guía 2026"
-description: "Las 7 estrategias de marketing digital que realmente funcionan en Colombia. Datos reales, casos de éxito y pasos accionables →"
-h1: "Estrategias de Marketing Digital en Colombia que Generan Resultados"
+title: "Estrategias de Marketing Digital en Ecuador: Guía 2026"
+description: "Las 7 estrategias de marketing digital que realmente funcionan en Ecuador. Datos reales, casos de éxito y pasos accionables →"
+h1: "Estrategias de Marketing Digital en Ecuador que Generan Resultados"
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-02-17 09:00:00 -0500
-hero: /img/estrategias-marketing-digital-colombia.avif
-jpg: /img/estrategias-marketing-digital-colombia.jpg
-alt: "Estrategias de marketing digital en Colombia"
-tags: [marketing-digital-colombia, estrategias-marketing, agencia-marketing]
+hero: /img/estrategias-marketing-digital-ecuador.avif
+jpg: /img/estrategias-marketing-digital-ecuador.jpg
+alt: "Estrategias de marketing digital en Ecuador"
+tags: [marketing-digital-ecuador, estrategias-marketing, agencia-marketing]
 sitemap: {changefreq: monthly, priority: 0.8}
 related_services: [campanas-ads-y-embudos-de-venta, posicionamiento-web-seo]
 ---
 
-# Estrategias de Marketing Digital en Colombia que Generan Resultados
+# Estrategias de Marketing Digital en Ecuador que Generan Resultados
 
-El 70% de las búsquedas locales en Colombia terminan en una visita o contacto en las primeras 24 horas. Sin embargo, menos del 3% de las empresas colombianas invierten en una estrategia digital real.
+El 74% de las búsquedas locales en Ecuador terminan en una visita o contacto en las primeras 24 horas. Sin embargo, menos del 4% de las empresas ecuatorianas invierten en una estrategia digital real.
 
-En esta guía encontrarás las estrategias que realmente funcionan en el mercado colombiano, con datos concretos y casos de éxito.
+En esta guía encontrarás las estrategias que realmente funcionan en el mercado ecuatoriano, con datos concretos y casos de éxito.
 
 ## Campañas de Ads Segmentadas por Ciudad
 
-[Contenido detallado con datos de Bogotá, Medellín, Cali...]
+[Contenido detallado con datos de Quito, Guayaquil, Cuenca...]
 
 ## SEO Local: Domina las Búsquedas en tu Ciudad
 
@@ -434,9 +434,9 @@ En esta guía encontrarás las estrategias que realmente funcionan en el mercado
 
 ## Preguntas Frecuentes
 
-### ¿Cuánto cuesta una estrategia de marketing digital en Colombia?
+### ¿Cuánto cuesta una estrategia de marketing digital en Ecuador?
 
-[Respuesta con rangos reales...]
+[Respuesta con rangos reales en USD...]
 
 [8 FAQs más]
 
@@ -462,16 +462,16 @@ Intent: Comercial/Transaccional
 ```html
 ---
 layout: general
-title: "Publicidad Digital en Cali | Agencia Since Marketing"
-description: "Estrategias digitales para la capital de la salsa. Con solo 3 agencias especializadas para 3 millones de personas, tu oportunidad es ahora."
-hero: /img/publicidad-digital-cali.avif
-h1: "Publicidad Digital en Cali con la energía de la capital mundial de la salsa"
-excerpt: "Una ciudad de 3 millones con solo 3 agencias digitales especializadas"
-canonical: /publicidad-digital-cali
+title: "Marketing Digital en Guayaquil | Agencia Since Marketing"
+description: "Estrategias digitales para el motor comercial de Ecuador. La ciudad con mayor actividad empresarial del país y alta demanda de marketing efectivo."
+hero: /img/marketing-digital-guayaquil-ecuador.avif
+h1: "Marketing digital en Guayaquil para empresas que miden resultados"
+excerpt: "El centro financiero de Ecuador con millones de personas buscando servicios"
+canonical: /marketing-digital-guayaquil
 ---
 
 [Secciones: razones, highlight card, servicios, resultados, diferenciadores, sectores, CTA con formulario]
-[Seguir estructura de publicidad-digital-tunja.html o publicidad-digital-zipaquira.html]
+[Seguir estructura de marketing-digital-quito.html o marketing-digital-cuenca.html]
 ```
 
 ---
@@ -515,4 +515,4 @@ canonical: /publicidad-digital-cali
 ✅ **Correcto:** "Agenda tu consultoría. Disponibilidad limitada este mes."
 
 ❌ **Contenido genérico que aplica a cualquier agencia**
-✅ **Correcto:** "Since Marketing ha posicionado más de 50 empresas en Colombia con estrategias de SEO y campañas Ads con ROAS medible" (específico de Since)
+✅ **Correcto:** "Since Marketing ha posicionado más de 50 empresas en Ecuador con estrategias de SEO y campañas Ads con ROAS medible" (específico de Since)

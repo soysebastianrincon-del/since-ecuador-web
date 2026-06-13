@@ -393,7 +393,7 @@ Since no habla como una agencia corporativa. Habla como alguien que conoce la in
 **Input:**
 
 ```
-Keyword: "estrategias marketing digital colombia"
+Keyword: "estrategias marketing digital ecuador"
 Proyecto: Since Marketing
 Intent: Informacional
 Competencia: Promedio 2,000 palabras
@@ -462,16 +462,16 @@ Intent: Comercial/Transaccional
 ```html
 ---
 layout: general
-title: "Publicidad Digital en Cali | Agencia Since Marketing"
-description: "Estrategias digitales para la capital de la salsa. Con solo 3 agencias especializadas para 3 millones de personas, tu oportunidad es ahora."
-hero: /img/publicidad-digital-cali.avif
-h1: "Publicidad Digital en Cali con la energía de la capital mundial de la salsa"
-excerpt: "Una ciudad de 3 millones con solo 3 agencias digitales especializadas"
-canonical: /publicidad-digital-cali
+title: "Marketing Digital en Guayaquil | Agencia Since Marketing"
+description: "Estrategias digitales para el motor comercial de Ecuador. La ciudad con mayor actividad empresarial del país y alta demanda de marketing efectivo."
+hero: /img/marketing-digital-guayaquil-ecuador.avif
+h1: "Marketing digital en Guayaquil para empresas que miden resultados"
+excerpt: "El centro financiero de Ecuador con millones de personas buscando servicios"
+canonical: /marketing-digital-guayaquil
 ---
 
 [Secciones: razones, highlight card, servicios, resultados, diferenciadores, sectores, CTA con formulario]
-[Seguir estructura de publicidad-digital-tunja.html o publicidad-digital-zipaquira.html]
+[Seguir estructura de marketing-digital-quito.html o marketing-digital-cuenca.html]
 ```
 
 ---
