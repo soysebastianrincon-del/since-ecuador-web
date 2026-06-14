@@ -7,8 +7,8 @@ excerpt: "El sector más desatendido del marketing digital en Ecuador tiene el r
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-03-18 10:00:00 -0500
-hero: /img/caso-exito-distribucion-industrial-b2b.avif
-jpg: /img/caso-exito-distribucion-industrial-b2b.jpg
+hero: /img/marketing-b2b-para-distribuidoras-impotadoras-ecuador.avif
+jpg: /img/marketing-b2b-para-distribuidoras-impotadoras-ecuador.jpg
 alt: "Bodega de distribuidora en Ecuador con sistema de marketing digital B2B"
 tags: [marketing-b2b, distribuidoras-ecuador, importadoras-ecuador, ventas-b2b-ecuador]
 sitemap: { changefreq: monthly, priority: 0.8 }
