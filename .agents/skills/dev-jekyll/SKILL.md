@@ -700,7 +700,7 @@ Componentes reutilizables en _includes/:
 ```
 
 **Propósito:** Mantener consistencia con el diseño existente de Since Marketing.
-**Referencia:** Ver `.Codex/docs/frontmatter-variables.md` para todas las variables disponibles.
+**Referencia:** Ver `.claude/docs/frontmatter-variables.md` para todas las variables disponibles.
 
 ---
 
@@ -712,7 +712,7 @@ Componentes reutilizables en _includes/:
 
 ```markdown
 - [ ] ¿Qué tipo de página/componente es? (layout, include, página)
-- [ ] ¿Ya existe plantilla similar en .Codex/assets/plantillas/?
+- [ ] ¿Ya existe plantilla similar en .claude/assets/plantillas/?
 - [ ] ¿Qué layout usará? (define qué CSS se cargará)
 - [ ] ¿Necesita CSS nuevo o puedo usar existente?
 - [ ] ¿Requiere JavaScript? (intentar evitar)
@@ -734,29 +734,29 @@ Componentes reutilizables en _includes/:
 ```html
 ---
 layout: general
-title: "Publicidad Digital en [Ciudad] | Agencia Since Marketing"
+title: "Marketing Digital en [Ciudad] | Agencia Since Marketing"
 description: "Meta description con propuesta de valor local (150-155 chars)"
-hero: /img/publicidad-digital-[ciudad].avif
-h1: "Publicidad Digital en [Ciudad] que [beneficio único]"
+hero: /img/marketing-digital-[ciudad]-ecuador.avif
+h1: "Marketing digital en [Ciudad] para empresas que miden resultados"
 excerpt: "Hook persuasivo con dato concreto"
-canonical: /publicidad-digital-[ciudad]
+canonical: /marketing-digital-[ciudad]
 ---
 
 <section class="scroll-animations">
   <div class="wrapper two_columns">
     <article class="flow">
       <header class="highlighted-title animate-element slide-from-left">
-        <h2>Por esto somos la mejor opción para tu publicidad digital en [Ciudad]</h2>
+        <h2>Por esto somos la mejor opción para tu marketing digital en [Ciudad]</h2>
       </header>
       <!-- Secciones numeradas con datos específicos de la ciudad -->
     </article>
     <div class="image-container">
-      <img src="{{ 'img/publicidad-digital-[ciudad].avif' | relative_url }}" width="600" height="400" alt="Publicidad digital en [Ciudad]" loading="lazy" class="animate-element slide-from-right">
+      <img src="{{ 'img/marketing-digital-[ciudad]-ecuador.avif' | relative_url }}" width="600" height="400" alt="Marketing digital en [Ciudad] Ecuador" loading="lazy" class="animate-element slide-from-right">
     </div>
   </div>
 </section>
 
-<!-- Seguir estructura de publicidad-digital-tunja.html:
+<!-- Seguir estructura de marketing-digital-quito.html:
      highlight-card → services → resultados → diferenciadores → sectores → CTA con formulario -->
 
 <section class="wrapper">

@@ -24,7 +24,7 @@ Optimizar contenido YA PUBLICADO para mejor posicionamiento en buscadores. Esta 
 ## Input requerido
 
 **Obligatorio:**
-- URL o ruta del archivo a optimizar (ej: `_posts/2026-01-27-seo-para-agencias-marketing-colombia.md` o `publicidad-digital-cali.html`)
+- URL o ruta del archivo a optimizar (ej: `_posts/2026-01-27-seo-para-agencias-marketing-ecuador.md` o `marketing-digital-quito.html`)
 - Keyword objetivo principal
 
 **Opcional pero recomendado:**
@@ -32,11 +32,11 @@ Optimizar contenido YA PUBLICADO para mejor posicionamiento en buscadores. Esta 
 - Keywords secundarias relacionadas
 - URLs de competencia en top 3 de Google para esa keyword
 
-**Contexto del proyecto:** Since Marketing es una agencia de marketing digital para Latinoamérica. Ver `.Codex/AGENTS.md` para servicios, URLs y estructura completa.
+**Contexto del proyecto:** Since Marketing es una agencia de marketing digital para Latinoamérica. Ver `.claude/CLAUDE.md` para servicios, URLs y estructura completa.
 
 ## Regla de redacción al modificar textos
 
-Cuando la optimización implique reescribir, reformular o crear párrafos nuevos, aplicar OBLIGATORIAMENTE las reglas de estilo definidas en `.Codex/assets/referencias/estilo-redaccion.md`.
+Cuando la optimización implique reescribir, reformular o crear párrafos nuevos, aplicar OBLIGATORIAMENTE las reglas de estilo definidas en `.claude/assets/referencias/estilo-redaccion.md`.
 
 Esto incluye:
 - Capitalización de subtítulos: solo primera palabra o nombre propio, nunca cada palabra
@@ -197,12 +197,12 @@ Tráfico bonus que podemos capitalizar:
 
 **Actual:**
 ```yaml
-title: "Agencia de Marketing Digital en Colombia: Todo lo que Necesitas Saber para tu Empresa"
+title: "Agencia de Marketing Digital en Ecuador: Todo lo que Necesitas Saber para tu Empresa"
 ```
 
 **Sugerido:**
 ```yaml
-title: "Agencia Marketing Digital Colombia | Since Marketing"
+title: "Agencia Marketing Digital Ecuador | Since Marketing"
 ```
 
 **Impacto esperado:** +2-3% CTR en SERPs (más visible y directo)
@@ -219,7 +219,7 @@ title: "Agencia Marketing Digital Colombia | Since Marketing"
 
 **Sugerido:**
 ```markdown
-# Agencia de Marketing Digital en Colombia con Resultados Medibles
+# Agencia de Marketing Digital en Ecuador con Resultados Medibles
 ```
 
 **Impacto esperado:** Mejora relevancia para algoritmo, puede subir 3-5 posiciones
@@ -231,12 +231,12 @@ title: "Agencia Marketing Digital Colombia | Since Marketing"
 
 **Actual:**
 ```yaml
-description: "Servicios de marketing digital en Colombia"
+description: "Servicios de marketing digital en Ecuador"
 ```
 
 **Sugerido:**
 ```yaml
-description: "Agencia de marketing digital en Colombia. Campañas Ads, SEO, redes sociales y web con resultados medibles. Cotiza tu estrategia →"
+description: "Agencia de marketing digital en Ecuador. Campañas Ads, SEO, redes sociales y web con resultados medibles. Cotiza tu estrategia →"
 ```
 
 **Impacto esperado:** +1-2% CTR por ser más específico y tener CTA claro
@@ -255,7 +255,7 @@ Queremos ayudarte a crecer en el mundo digital...
 
 **Sugerido:**
 ```markdown
-El marketing digital en Colombia ha crecido un 49% en inversión publicitaria. Sin embargo, el 91% de las empresas son PyMEs que aún no aprovechan las estrategias digitales correctas...
+El marketing digital en Ecuador ha crecido un 49% en inversión publicitaria. Sin embargo, el 91% de las empresas son PyMEs que aún no aprovechan las estrategias digitales correctas...
 ```
 
 **Impacto esperado:** Mejora relevancia inicial de la página
@@ -271,10 +271,10 @@ El marketing digital en Colombia ha crecido un 49% en inversión publicitaria. S
 - [posicionamiento web SEO](/servicios/posicionamiento-web-seo/)
 - [administración de redes sociales](/servicios/administracion-redes-sociales/)
 - [creación de páginas web](/servicios/creacion-paginas-web/)
-- [publicidad digital en Bogotá](/publicidad-digital-bogota/)
+- [marketing digital en Quito](/marketing-digital-quito/)
 ```
 
-**Referencia:** Ver `.Codex/docs/plan-enlazado-interno.md` para la estrategia completa de enlaces internos.
+**Referencia:** Ver `.claude/docs/plan-enlazado-interno.md` para la estrategia completa de enlaces internos.
 
 **Dónde insertarlos:**
 - En contexto natural dentro del contenido
@@ -286,7 +286,7 @@ El marketing digital en Colombia ha crecido un 49% en inversión publicitaria. S
 ### 6. Densidad de keyword: 0.8% (objetivo: 1.5-2%)
 **Problema:** Keyword aparece solo 6 veces en 750 palabras
 
-**Acción:** Agregar 3-4 menciones naturales de "marketing digital Colombia" en:
+**Acción:** Agregar 3-4 menciones naturales de "marketing digital Ecuador" en:
 - H2 de sección de servicios
 - Párrafo de conclusión/CTA
 - En descripción de resultados
@@ -307,7 +307,7 @@ El marketing digital en Colombia ha crecido un 49% en inversión publicitaria. S
 <img src="foto1.avif" alt="imagen1">
 
 <!-- Después -->
-<img src="foto1.avif" alt="Resultados de marketing digital para empresas en Colombia" width="800" height="600">
+<img src="foto1.avif" alt="Resultados de marketing digital para empresas en Ecuador" width="800" height="600">
 ```
 
 ---
@@ -322,7 +322,7 @@ El marketing digital en Colombia ha crecido un 49% en inversión publicitaria. S
 
 **Sugerido (No utilizar siempre la misma estructura. Es mejor ser disruptivo al redactar, pero siempre utilizando keywords):**
 ```markdown
-## Por qué necesitas marketing digital en Colombia
+## Por qué necesitas marketing digital en Ecuador
 ## Estrategias que generan resultados medibles
 ## Campañas Ads vs SEO: ¿Qué conviene más?
 ## Preguntas frecuentes sobre marketing digital
@@ -334,7 +334,7 @@ El marketing digital en Colombia ha crecido un 49% en inversión publicitaria. S
 ### 9. Falta FAQ schema para featured snippets
 **Acción:** Si tienes sección de preguntas frecuentes, agregar schema FAQ
 
-Referencia: `.Codex/assets/schemas/faq.json`
+Referencia: `.claude/assets/schemas/faq.json`
 
 ---
 
@@ -357,19 +357,19 @@ Estos elementos están bien optimizados, no cambiar:
 ```yaml
 ---
 # ANTES
-title: "Servicios de publicidad para empresas en Colombia"
-description: "Servicios de marketing digital en Colombia"
+title: "Servicios de publicidad para empresas en Ecuador"
+description: "Servicios de marketing digital en Ecuador"
 date: 2025-08-03
 
 # DESPUÉS (optimizado)
-title: "Agencia Marketing Digital Colombia | Since Marketing"
-description: "Agencia de marketing digital en Colombia. Campañas Ads, SEO, redes sociales y web con resultados medibles. Cotiza tu estrategia →"
-h1: "Agencia de Marketing Digital en Colombia con Resultados Medibles"
+title: "Agencia Marketing Digital Ecuador | Since Marketing"
+description: "Agencia de marketing digital en Ecuador. Campañas Ads, SEO, redes sociales y web con resultados medibles. Cotiza tu estrategia →"
+h1: "Agencia de Marketing Digital en Ecuador con Resultados Medibles"
 date: 2026-02-17
 last_modified_at: 2026-02-17
-hero: /img/marketing-digital-colombia.avif
-jpg: /img/marketing-digital-colombia.jpg
-alt: "Marketing digital para empresas en Colombia"
+hero: /img/marketing-digital-ecuador.avif
+jpg: /img/marketing-digital-ecuador.jpg
+alt: "Marketing digital para empresas en Ecuador"
 ---
 ```
 
@@ -382,9 +382,9 @@ alt: "Marketing digital para empresas en Colombia"
 Queremos ayudarte a crecer en el mundo digital...
 
 # DESPUÉS (optimizado)
-# Agencia de Marketing Digital en Colombia con Resultados Medibles
+# Agencia de Marketing Digital en Ecuador con Resultados Medibles
 
-El marketing digital en Colombia ha crecido un 49% en inversión publicitaria. Sin embargo, el 91% de las empresas son PyMEs que aún no aprovechan las estrategias digitales correctas. En Since Marketing convertimos esa brecha en oportunidad para tu negocio...
+El marketing digital en Ecuador ha crecido un 49% en inversión publicitaria. Sin embargo, el 91% de las empresas son PyMEs que aún no aprovechan las estrategias digitales correctas. En Since Marketing convertimos esa brecha en oportunidad para tu negocio...
 ```
 
 ---

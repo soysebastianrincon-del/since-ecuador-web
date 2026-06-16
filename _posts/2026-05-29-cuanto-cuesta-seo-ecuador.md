@@ -7,8 +7,8 @@ excerpt: "El SEO barato suele salir caro. Aquí tienes rangos reales, qué inclu
 category: estrategias-marketing
 author: "Julián Franco"
 date: 2026-05-29 09:00:00 -0500
-hero: /img/seo-ecuador-posicionamiento.avif
-jpg: /img/seo-posicionamiento-web-agencia-marketing-digital-since-1440.jpg
+hero: /img/seo-ecuador-posicionamiento-precio.avif
+jpg: /img/seo-ecuador-posicionamiento-precio.jpg
 alt: "Precios de SEO en Ecuador para empresas"
 tags: [precio-seo-ecuador, posicionamiento-web-ecuador, tarifas-seo]
 sitemap: {changefreq: monthly, priority: 0.8}

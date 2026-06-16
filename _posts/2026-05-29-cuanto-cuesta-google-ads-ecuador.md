@@ -7,8 +7,8 @@ excerpt: "Google Ads no cuesta lo que cobra la agencia. Cuesta lo que inviertes 
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-05-29 10:00:00 -0500
-hero: /img/optimizacion-roi-ads.avif
-jpg: /img/optimizacion-roi-ads.jpg
+hero: /img/precio-google-ads-ecuador.avif
+jpg: /img/precio-google-ads-ecuador.jpg
 alt: "Costo de Google Ads en Ecuador y retorno de inversión"
 tags: [google-ads-ecuador, precio-publicidad-google, inversion-google-ads]
 sitemap: {changefreq: monthly, priority: 0.8}

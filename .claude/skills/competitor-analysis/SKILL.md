@@ -9,8 +9,8 @@ description: Análisis de competencia en SERPs para una keyword específica. Se 
 Analizar qué está rankeando en top 10 de Google para una keyword específica y encontrar gaps de oportunidad para superarlos.
 
 ## Input requerido
-- **Keyword específica** a analizar (ej: "agencia marketing digital Bogotá", "publicidad digital Medellín", "manejo redes sociales Colombia")
-- **Ubicación geográfica** si es búsqueda local (ej: "co" para Colombia, "ec" para Ecuador, "ve" para Venezuela)
+- **Keyword específica** a analizar (ej: "agencia marketing digital Quito", "publicidad digital Guayaquil", "manejo redes sociales Ecuador")
+- **Ubicación geográfica** si es búsqueda local (ej: "ec" para Ecuador, "co" para Colombia, "ve" para Venezuela)
 - *(Opcional)* Número de resultados a analizar (default: top 5, máximo: top 10)
 
 ## Proceso de análisis
@@ -262,8 +262,8 @@ Imágenes: 12-15 (más que promedio)
 ```
 Propuesta: "[Keyword] [Ciudad]: [Beneficio Específico] + [Año]"
 
-Ejemplo: "Marketing Digital Bogotá: Resultados Medibles + Casos 2026"
-vs genérico: "Agencia de Marketing Digital en Bogotá: Guía Completa 2026"
+Ejemplo: "Marketing Digital Quito: Resultados Medibles + Casos 2026"
+vs genérico: "Agencia de Marketing Digital en Quito: Guía Completa 2026"
 
 Diferenciador: Menciona "Resultados Medibles" (credibilidad) + casos reales
 ```
@@ -288,10 +288,10 @@ Diferenciador: Menciona "Resultados Medibles" (credibilidad) + casos reales
 ```
 Propuesta: "[Beneficio] + [Datos concretos] + [CTA claro]"
 
-Ejemplo: "Marketing digital en Bogotá con resultados medibles. Campañas Ads,
+Ejemplo: "Marketing digital en Quito con resultados medibles. Campañas Ads,
 SEO y redes sociales que generan clientes reales. Cotiza ahora →"
 
-vs genérico: "Descubre todo sobre marketing digital en Bogotá. Servicios,
+vs genérico: "Descubre todo sobre marketing digital en Quito. Servicios,
 información y más aquí."
 ```
 
@@ -311,7 +311,7 @@ Con estos elementos diferenciadores ya identificados. Archivo se crea en `_posts
 ```
 "Crea landing page para publicidad digital en [ciudad]"
 ```
-Seguir estructura de `publicidad-digital-tunja.html` o `publicidad-digital-zipaquira.html`.
+Seguir estructura de `marketing-digital-quito.html` o `marketing-digital-cuenca.html`.
 
 **Opción C - Profundizar en un competidor específico:**
 ```

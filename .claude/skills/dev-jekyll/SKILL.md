@@ -33,13 +33,14 @@ _includes/
     ├── critical.css      ← CSS crítico above-the-fold (inline en head)
     ├── universal.css     ← Variables globales, base, tipografía
     ├── header.css        ← Hero, h1-h6, excerpt
-    ├── nav.css           ← Navegación
     ├── footer.css        ← Footer, links, social icons
     ├── buttons.css       ← Variantes de botones
-    ├── pages.css         ← Blog, servicios, utilidades de layout
+    ├── pages.css         ← Blog, servicios, tablas, utilidades de layout
     ├── slider.css        ← Carousel/slider
     ├── testimonios.css   ← Tarjetas de testimonios
-    └── queries.css       ← Media queries, responsive
+    ├── queries.css       ← Media queries, responsive
+    ├── contacto.css      ← Página y formulario de contacto
+    └── recursos.css      ← Páginas de recursos
 
 css/                       ← Archivos CSS compilados en raíz
 ├── styles.css             ← CSS principal
@@ -734,29 +735,29 @@ Componentes reutilizables en _includes/:
 ```html
 ---
 layout: general
-title: "Publicidad Digital en [Ciudad] | Agencia Since Marketing"
+title: "Marketing Digital en [Ciudad] | Agencia Since Marketing"
 description: "Meta description con propuesta de valor local (150-155 chars)"
-hero: /img/publicidad-digital-[ciudad].avif
-h1: "Publicidad Digital en [Ciudad] que [beneficio único]"
+hero: /img/marketing-digital-[ciudad]-ecuador.avif
+h1: "Marketing digital en [Ciudad] para empresas que miden resultados"
 excerpt: "Hook persuasivo con dato concreto"
-canonical: /publicidad-digital-[ciudad]
+canonical: /marketing-digital-[ciudad]
 ---
 
 <section class="scroll-animations">
   <div class="wrapper two_columns">
     <article class="flow">
       <header class="highlighted-title animate-element slide-from-left">
-        <h2>Por esto somos la mejor opción para tu publicidad digital en [Ciudad]</h2>
+        <h2>Por esto somos la mejor opción para tu marketing digital en [Ciudad]</h2>
       </header>
       <!-- Secciones numeradas con datos específicos de la ciudad -->
     </article>
     <div class="image-container">
-      <img src="{{ 'img/publicidad-digital-[ciudad].avif' | relative_url }}" width="600" height="400" alt="Publicidad digital en [Ciudad]" loading="lazy" class="animate-element slide-from-right">
+      <img src="{{ 'img/marketing-digital-[ciudad]-ecuador.avif' | relative_url }}" width="600" height="400" alt="Marketing digital en [Ciudad] Ecuador" loading="lazy" class="animate-element slide-from-right">
     </div>
   </div>
 </section>
 
-<!-- Seguir estructura de publicidad-digital-tunja.html:
+<!-- Seguir estructura de marketing-digital-quito.html:
      highlight-card → services → resultados → diferenciadores → sectores → CTA con formulario -->
 
 <section class="wrapper">
