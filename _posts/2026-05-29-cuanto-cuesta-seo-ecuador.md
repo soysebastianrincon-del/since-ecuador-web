@@ -5,7 +5,7 @@ description: "Precios reales de SEO en Ecuador: planes desde $300/mes, qué incl
 h1: "Cuánto cuesta el SEO en Ecuador en 2026: precios reales sin humo"
 excerpt: "El SEO barato suele salir caro. Aquí tienes rangos reales, qué incluye un plan serio y cómo saber si te están vendiendo humo con palabras bonitas."
 category: estrategias-marketing
-author: "Sebastián Rincón"
+author: "Julián Franco"
 date: 2026-05-29 09:00:00 -0500
 hero: /img/seo-ecuador-posicionamiento.avif
 jpg: /img/seo-posicionamiento-web-agencia-marketing-digital-since-1440.jpg

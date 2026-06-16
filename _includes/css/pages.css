@@ -2373,3 +2373,47 @@ details p {
     animation: none;
   }
 }
+
+}
+
+/* =========================================
+   AUTHOR BIO
+   ========================================= */
+
+.author-bio {
+  margin-block: 2rem;
+
+  .author-bio__header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .author-bio__photo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+  }
+
+  .author-bio__label {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-grey-dark);
+    margin: 0;
+  }
+
+  strong {
+    display: block;
+    font-size: 1.1rem;
+  }
+
+  p[itemprop="jobTitle"] {
+    font-size: 0.9rem;
+    color: var(--text-grey-dark);
+    margin: 0;
+  }
+}

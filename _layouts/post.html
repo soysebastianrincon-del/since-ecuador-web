@@ -39,4 +39,38 @@ layout: default
   </footer>
 </article>
 
+{% if page.author %}
+{% assign author = site.data.authors[page.author] %}
+<section class="wrapper author-bio" itemscope itemtype="https://schema.org/Person">
+  <div class="highlight-card">
+    <div class="card-content flow">
+      <div class="author-bio__header">
+        <img
+          src="{{ author.photo }}"
+          alt="Foto de {{ page.author }}, {{ author.job_title }}"
+          width="80"
+          height="80"
+          loading="lazy"
+          decoding="async"
+          class="author-bio__photo"
+          onerror="this.style.display='none'"
+        >
+        <div>
+          <p class="author-bio__label">Escrito por</p>
+          <a href="{{ author.page | relative_url }}" title="Ver página de {{ page.author }}"><strong itemprop="name">{{ page.author }}</strong></a>
+          <p itemprop="jobTitle">{{ author.job_title }}</p>
+        </div>
+      </div>
+      <p itemprop="description">{{ author.description }}</p>
+      {% if author.linkedin %}
+      <a href="{{ author.linkedin }}" rel="nofollow noreferrer noopener" target="_blank" class="btn btn-secondary" itemprop="sameAs" title="Perfil de {{ page.author }} en LinkedIn">Ver perfil en LinkedIn</a>
+      {% endif %}
+      {% if author.website %}
+      <a href="{{ author.website }}" rel="noopener noreferrer" target="_blank" class="btn btn-primary" itemprop="url" title="Mira la web del SEO Julián Franco">Mira la web del SEO Julián Franco</a>
+      {% endif %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
 {% include blog-related-posts.html %}

@@ -6,7 +6,7 @@ description: "Posicionar en Google Ecuador es 5 veces más fácil que en Colombi
 h1: "SEO en Ecuador: el posicionamiento web que tu competencia todavía no aprovecha"
 excerpt: "Posicionar en Google Ecuador es 5 veces más fácil que en Colombia o España. El problema es que casi nadie lo sabe todavía."
 category: estrategias-marketing
-author: "Sebastián Rincón"
+author: "Julián Franco"
 date: 2026-02-25 09:00:00 -0500
 hero: /img/seo-ecuador-posicionamiento.avif
 jpg: /img/seo-ecuador-posicionamiento.jpg
