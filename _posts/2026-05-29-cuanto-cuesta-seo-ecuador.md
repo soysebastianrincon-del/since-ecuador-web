@@ -31,6 +31,8 @@ La promesa peligrosa es esta: "te posicionamos en Google rápido". Rápido suele
 
 Si estás evaluando contratar posicionamiento web, esta es la cuenta real.
 
+> **En resumen:** El SEO en Ecuador cuesta entre **$300 y $600/mes** en planes iniciales y entre **$800 y $3.000+/mes** en estrategias completas. El precio depende del estado técnico del sitio, la competencia del sector y la cantidad de contenido mensual. Nadie serio garantiza el #1 en Google en un mes: los resultados medibles llegan entre 3 y 6 meses.
+
 ## Rangos de precios SEO en Ecuador
 
 | Nivel | Precio mensual | Qué incluye normalmente | Para quién sirve |
