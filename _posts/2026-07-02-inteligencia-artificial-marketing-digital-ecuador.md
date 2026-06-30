@@ -13,7 +13,7 @@ jpg: /img/marketing-b2b-ecuador.jpg
 alt: "Inteligencia artificial aplicada al marketing digital en Ecuador"
 tags: [inteligencia-artificial-marketing, marketing-digital-ecuador, automatizacion]
 sitemap: { changefreq: monthly, priority: 0.8 }
-related_services: [administracion-redes-sociales, campanas-ads-y-embudos-de-venta, creacion-audiovisual]
+related_services: [administracion-redes-sociales, campanas-ads-y-embudos-de-venta]
 related_categories: [estrategias-marketing]
 faq:
   - pregunta: "¿Para qué sirve la inteligencia artificial en el marketing digital?"
@@ -94,7 +94,6 @@ El contenido con IA no se penaliza por sí mismo, pero el contenido genérico si
   <h3>Servicios relacionados:</h3>
   <ul>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Campañas Ads y embudos de venta</a></li>
-    <li><a href="/servicios/creacion-audiovisual/">Creación audiovisual</a></li>
   </ul>
 </div>
 
