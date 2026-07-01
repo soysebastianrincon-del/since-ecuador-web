@@ -53,7 +53,6 @@ La tabla te da el mapa. El presupuesto correcto depende de una pregunta menos c�
 - [Posicionamiento SEO](#3-posicionamiento-seo-en-ecuador)
 - [Diseño de páginas web](#4-diseño-de-páginas-web-en-ecuador)
 - [Branding y manual de marca](#5-branding-y-manual-de-marca-en-ecuador)
-- [Producción audiovisual](#6-producción-audiovisual-en-ecuador)
 - [¿Cuánto debería invertir en total?](#cuánto-debería-invertir-en-total-según-el-tamaño-de-tu-empresa)
 
 > **Lo esencial:**
@@ -72,11 +71,11 @@ Es el servicio más contratado y el que mayor dispersión de precios tiene en el
 |-------|---------------|-------------|
 | Básico | $150 – $350 | 4–8 publicaciones, 1 red, sin estrategia documentada, sin reporte |
 | Intermedio | $400 – $800 | 12–20 publicaciones, 2 redes, parrilla de contenido, reporte básico |
-| Completo | $900 – $2.000+ | 25–35 publicaciones, 3–4 redes, producción audiovisual, funnels, reporte de negocio |
+| Completo | $900 – $2.000+ | 25–35 publicaciones, 3–4 redes, funnels, reporte de negocio |
 
 **Lo que no te dicen en el plan básico:** Un plan de $150–$200 generalmente lo ejecuta una sola persona para 20–30 clientes en simultáneo. El resultado es contenido genérico, sin investigación del mercado ni del sector, sin ajuste según lo que funciona y lo que no.
 
-**En Since** el plan más básico parte desde **$550/mes** (Plan Mercurio) porque incluye equipo con roles separados, estrategia documentada y una campaña publicitaria activa. El plan completo (Júpiter) es **$1.140/mes** e incluye 7 horas de producción audiovisual mensual.
+**En Since** el plan más básico parte desde **$550/mes** (Plan Mercurio) porque incluye equipo con roles separados, estrategia documentada y una campaña publicitaria activa. El plan completo (Júpiter) es **$1.140/mes**.
 
 → [Ver todos los planes de manejo de redes sociales con precios](/precios-redes-sociales-ecuador/)
 
@@ -156,20 +155,6 @@ El branding es el servicio donde más diferencia hay entre lo que venden freelan
 
 ---
 
-## 6. Producción audiovisual en Ecuador
-
-El video es el formato con mayor alcance orgánico en redes sociales. Y también el que más varía en precio según calidad.
-
-| Tipo | Precio aproximado | Descripción |
-|------|------------------|-------------|
-| Sesión de reels para redes | $200 – $600 | 3–6 videos cortos (30–60 seg) con guión básico |
-| Video corporativo 2–3 min | $800 – $2.000 | Guión, producción profesional, edición, animaciones básicas |
-| Video institucional completo | $2.000 – $6.000+ | Producción de alto nivel, locaciones, voz en off, animaciones avanzadas |
-
-**Lo que diferencia el video que convierte del que solo "se ve bonito":** El hook de los primeros 3 segundos. El 70% de los usuarios de Instagram y TikTok deciden en 3 segundos si siguen viendo o hacen scroll. Un video de $5.000 con un mal arranque convierte menos que un video de $300 con un hook bien pensado.
-
----
-
 ## ¿Cuánto debería invertir en total según el tamaño de tu empresa?
 
 Esta es la pregunta real detrás de todas las anteriores.
@@ -178,7 +163,7 @@ Esta es la pregunta real detrás de todas las anteriores.
 |---------------------|------------------------------|---------------|
 | Emprendimiento (menos de 1 año) | $500 – $1.000 | Redes sociales + pauta básica en Meta |
 | Pyme en crecimiento (1–3 años) | $1.000 – $2.500 | Redes + Google/Meta Ads + inicio de SEO |
-| Empresa establecida (3+ años) | $2.500 – $6.000 | Redes + Ads + SEO + producción audiovisual |
+| Empresa establecida (3+ años) | $2.500 – $6.000 | Redes + Ads + SEO |
 | Empresa en expansión | $6.000+ | Sistema completo con todas las palancas activas |
 
 **Una regla práctica:** El marketing digital debería representar entre el 5% y el 15% de tu facturación anual. Si facturas $200.000 al año y estás invirtiendo $300/mes en marketing digital, es probable que estés dejando dinero sobre la mesa.

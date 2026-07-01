@@ -45,7 +45,6 @@ Esa diferencia es la que separa a las empresas que ganan eficiencia de las que l
 | Investigación y análisis | Entender audiencias, resumir datos, detectar patrones | Equipos que toman decisiones con datos, no con corazonadas |
 | Generación de borradores | Primeras versiones de textos, guiones y correos | Equipos de contenido que luego editan con criterio humano |
 | Optimización de pauta | Segmentación, pujas y creativos en Google y Meta Ads | Campañas que necesitan rendir más con el mismo presupuesto |
-| Producción audiovisual | Edición, subtítulos, variaciones de video | Marcas que producen reels y video a escala |
 | Atención y ventas | Respuestas automáticas y calificación de contactos | Negocios con alto volumen de mensajes por WhatsApp |
 
 El patrón es claro: la IA brilla en lo repetitivo y lo analítico. Lo estratégico y lo creativo siguen necesitando criterio humano.
