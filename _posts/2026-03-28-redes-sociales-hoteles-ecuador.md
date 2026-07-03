@@ -11,7 +11,7 @@ jpg: /img/redes-sociales-hoteles-ecuador.jpg
 alt: "Manejo de redes sociales para hoteles y turismo en Ecuador"
 tags: [redes sociales hoteles, turismo digital Ecuador, Instagram hoteles]
 sitemap: {changefreq: monthly, priority: 0.8}
-related_services: [administracion-redes-sociales, creacion-audiovisual]
+related_services: [administracion-redes-sociales]
 related_categories: [estrategias-marketing]
 ---
 

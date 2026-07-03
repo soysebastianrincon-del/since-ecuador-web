@@ -11,7 +11,7 @@ jpg: /img/cuanto-cuesta-video-corporativo-ecuador.jpg
 alt: "Precios de producción audiovisual y video corporativo en Ecuador 2026"
 tags: [video corporativo, producción audiovisual, precios, Ecuador]
 sitemap: {changefreq: monthly, priority: 0.8}
-related_services: [creacion-audiovisual]
+related_services: [administracion-redes-sociales]
 related_categories: [estrategias-marketing]
 ---
 
@@ -150,7 +150,7 @@ Depende de para qué lo vas a usar:
 
 Si quieres entender qué tipo de video necesita tu empresa antes de cotizar, lee primero: [Video corporativo en Ecuador: qué incluye y cuándo vale la pena](/blog/video-corporativo-ecuador/).
 
-¿Ya tienes claro que necesitas producción audiovisual profesional? Conoce nuestro servicio de [creación audiovisual en Ecuador](/servicios/creacion-audiovisual/) y cotiza sin compromiso.
+¿Ya tienes claro que necesitas producción audiovisual profesional? Conoce nuestro servicio de [manejo de redes sociales en Ecuador](/servicios/administracion-redes-sociales/), donde la producción de video y fotografía está incluida en los planes superiores, y cotiza sin compromiso.
 
 ---
 
