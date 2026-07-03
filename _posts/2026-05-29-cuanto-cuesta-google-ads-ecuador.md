@@ -31,6 +31,8 @@ La pauta compra clics. La gestión evita que esos clics se conviertan en visitas
 
 Si quieres saber cuánto invertir, separa la cuenta.
 
+> **En resumen:** En Ecuador, Google Ads tiene dos costos separados: la **gestión de la agencia** ($200–$1.500/mes según complejidad) y el **presupuesto de pauta** que pagas directo a Google (desde $200–$500/mes para empezar). Una agencia seria nunca cobra margen sobre la pauta. Con una gestión profesional, el ROAS de referencia en Ecuador ronda 3x–5x.
+
 ## Pauta vs gestión: la diferencia que evita malos contratos
 
 **Presupuesto de pauta:** es el dinero que Google cobra por mostrar tus anuncios. Sale de tu tarjeta, desde tu cuenta publicitaria, y depende de clics, competencia y calidad del anuncio.
