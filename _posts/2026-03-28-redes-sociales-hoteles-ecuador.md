@@ -141,8 +141,8 @@ El manejo profesional de redes sociales para un hotel en Ecuador con una estrate
 | Nivel | Costo mensual | Incluye |
 |-------|--------------|---------|
 | Básico | $550/mes | 1 red social, estrategia, 16 publicaciones/mes, gestión de comunidad |
-| Profesional | $750/mes | 2 redes sociales, estrategia, 24 publicaciones/mes, producción de contenido básica |
-| Completo | $1.140/mes | 3 redes sociales, 32+ publicaciones, reportes de reservas |
+| Completo | $650/mes | 3 redes sociales, 32+ publicaciones, reportes de reservas |
+| Profesional | $750/mes | 2 redes sociales, estrategia, 24 publicaciones/mes, diseño y copies estratégicos |
 
 Estos son los precios de nuestros planes [Mercurio, Urano y Júpiter](/servicios/administracion-redes-sociales/) adaptados al sector hotelero.
 

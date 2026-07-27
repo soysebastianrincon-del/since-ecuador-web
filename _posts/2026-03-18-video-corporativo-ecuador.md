@@ -136,7 +136,7 @@ Cuando le pides un video "económico" a alguien que trabaja solo con el celular 
 
 Si quieres entender cuánto cuesta una producción audiovisual en Ecuador según el tipo de video y nivel de producción, lee el siguiente artículo: [Cuánto cuesta un video corporativo en Ecuador: precios reales 2026](/blog/cuanto-cuesta-video-corporativo-ecuador/).
 
-Y si ya tienes claro que necesitas producción audiovisual profesional, conoce nuestro servicio de [manejo de redes sociales en Ecuador](/servicios/administracion-redes-sociales/), donde la producción de video y fotografía está incluida en los planes superiores.
+Y si ya tienes claro que necesitas producción audiovisual profesional, la cotizamos como proyecto independiente y la conectamos con tu estrategia de contenido: conoce nuestro servicio de [manejo de redes sociales en Ecuador](/servicios/administracion-redes-sociales/).
 
 ---
 

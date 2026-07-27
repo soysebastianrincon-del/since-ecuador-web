@@ -41,7 +41,7 @@ Incluye:
 - Edición básica con música de biblioteca
 - Entrega en formato para Instagram/TikTok
 
-No incluye: corrección de color profesional, sonido directo, guión estructurado, fotografías.
+No incluye: corrección de color profesional, sonido directo ni guión estructurado.
 
 **Para quién tiene sentido:** negocios que necesitan contenido constante para redes sociales (restaurantes, retail, servicios de belleza) con presupuesto ajustado. El volumen importa más que la calidad individual de cada pieza.
 
@@ -60,7 +60,6 @@ Incluye:
 - Iluminación profesional y sonido directo
 - Edición completa con corrección de color básica
 - Música con licencia de uso comercial
-- 5–10 fotografías de cortesía
 
 **Para quién tiene sentido:** empresas que necesitan un video institucional o de servicio para su web, LinkedIn o presentaciones comerciales. Clínicas, estudios profesionales, distribuidoras, hoteles boutique.
 
@@ -80,7 +79,6 @@ Incluye:
 - Corrección de color cinematográfica
 - Mezcla de sonido profesional
 - Subtítulos y adaptaciones para diferentes plataformas
-- +15 fotografías profesionales
 
 **Para quién tiene sentido:** empresas medianas que quieren contenido de marca de alto impacto. Proyectos donde el video es parte de una campaña de publicidad pagada, lanzamiento de producto o posicionamiento de marca.
 
@@ -150,7 +148,7 @@ Depende de para qué lo vas a usar:
 
 Si quieres entender qué tipo de video necesita tu empresa antes de cotizar, lee primero: [Video corporativo en Ecuador: qué incluye y cuándo vale la pena](/blog/video-corporativo-ecuador/).
 
-¿Ya tienes claro que necesitas producción audiovisual profesional? Conoce nuestro servicio de [manejo de redes sociales en Ecuador](/servicios/administracion-redes-sociales/), donde la producción de video y fotografía está incluida en los planes superiores, y cotiza sin compromiso.
+¿Ya tienes claro que necesitas producción audiovisual profesional? La cotizamos como proyecto independiente y la integramos con tu estrategia de contenido: conoce nuestro servicio de [manejo de redes sociales en Ecuador](/servicios/administracion-redes-sociales/) y cotiza sin compromiso.
 
 ---
 
