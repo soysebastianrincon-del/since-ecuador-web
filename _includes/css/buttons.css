@@ -42,3 +42,15 @@
   color: var(--text-black);
   box-shadow: var(--shadow-card);
 }
+
+/* Botón de contacto por WhatsApp — mismo verde que .whatsapp-float */
+.btn-wa {
+  background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+  color: #fff;
+}
+
+.btn-wa:hover {
+  background: linear-gradient(135deg, #2be374 0%, #12a58d 100%);
+  color: #fff;
+  box-shadow: 0 8px 24px rgba(37, 211, 102, 0.35);
+}

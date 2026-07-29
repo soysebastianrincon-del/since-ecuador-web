@@ -3,7 +3,7 @@
   {% if page.slider_set or page.logo_group or page.url == '/nosotros/' %}
   {% include css/slider.css %}
   {% endif %}
-  {% if page.url == '/testimonios-de-clientes/' %}
+  {% if page.url == '/testimonios-de-clientes/' or page.url == '/servicios/agente-ia-ventas/' %}
   {% include css/testimonios.css %}
   {% endif %}
   {% if page.url == '/contacto/' %}
@@ -11,6 +11,9 @@
   {% endif %}
   {% if page.url == '/recursos-gratuitos/' %}
   {% include css/recursos.css %}
+  {% endif %}
+  {% if page.url == '/servicios/agente-ia-ventas/' %}
+  {% include css/agente-ia-ventas.css %}
   {% endif %}
 </style>
 {% if page.url == '/' %}
