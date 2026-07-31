@@ -29,6 +29,9 @@
     </div>
     <div class="text_center">
       <small>©Agencia Since Marketing {{ "now" | date:"%Y"}} Todos los derechos reservados</small>
+      {% if page.url == "/" %}
+      <small>Página web desarrollada por <a href="https://juli.com.co" target="_blank">Juli.Com.Co</a></small>
+      {% endif %}
     </div>
   </section>
 </footer>
