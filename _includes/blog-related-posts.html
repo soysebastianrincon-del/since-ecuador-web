@@ -3,10 +3,11 @@
     <h2>Artículos relacionados</h2>
   </div>
   
-  {% assign related_posts = site.posts | where: "category", page.category | where_exp: "post", "post.url != page.url" | limit: 3 %}
+  {% assign related_posts_pool = site.posts | where: "category", page.category | where_exp: "post", "post.url != page.url" %}
+  {% assign related_posts = related_posts_pool | sample: 3 %}
   
   {% if related_posts.size == 0 %}
-    {% assign related_posts = site.posts | where_exp: "post", "post.url != page.url" | limit: 3 %}
+    {% assign related_posts = site.posts | where_exp: "post", "post.url != page.url" | sample: 3 %}
   {% endif %}
   
   <div class="featured-posts-grid">

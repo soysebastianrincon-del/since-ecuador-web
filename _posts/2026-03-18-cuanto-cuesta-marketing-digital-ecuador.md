@@ -79,6 +79,8 @@ Es el servicio más contratado y el que mayor dispersión de precios tiene en el
 
 → [Ver todos los planes de manejo de redes sociales con precios](/precios-redes-sociales-ecuador/)
 
+Para un desglose plan por plan con preguntas frecuentes, revisa [cuánto cuesta el manejo de redes sociales en Ecuador]({{ '/blog/cuanto-cuesta-manejo-redes-sociales-ecuador/' | relative_url }}).
+
 ---
 
 ## 2. Campañas de publicidad (Google Ads y Meta Ads) en Ecuador
@@ -118,6 +120,8 @@ La regla básica: **nadie que sea serio garantiza el #1 en Google en un mes**. E
 
 **El enfoque correcto:** SEO orientado a clusters de contenido y autoridad temática. No se trata de "meter keywords" en el texto — se trata de ser la fuente más completa y útil sobre un tema específico para un mercado específico (Ecuador, y mejor aún, una ciudad o sector).
 
+Para el desglose completo de niveles de SEO con preguntas frecuentes, revisa [cuánto cuesta el SEO en Ecuador]({{ '/blog/cuanto-cuesta-seo-ecuador/' | relative_url }}).
+
 ---
 
 ## 4. Diseño de páginas web en Ecuador
@@ -139,6 +143,8 @@ El precio de un sitio web varía según su complejidad, pero también según qui
 
 En Ecuador el **75% del tráfico web viene de celulares**. Un sitio que carga en más de 3 segundos en móvil pierde más de la mitad de sus visitantes antes de que lean una sola línea.
 
+Para el desglose completo por tipo de sitio, revisa [cuánto cuesta una página web en Ecuador]({{ '/blog/cuanto-cuesta-pagina-web-ecuador/' | relative_url }}).
+
 ---
 
 ## 5. Branding y manual de marca en Ecuador
@@ -152,6 +158,8 @@ El branding es el servicio donde más diferencia hay entre lo que venden freelan
 | Brandbook completo | $1.200 – $3.500 | Manual de marca completo, guía de uso, aplicaciones en redes, plantillas |
 
 **Por qué importa el manual de marca:** Sin un brandbook, cada diseñador que trabaje para tu empresa interpretará la marca a su manera. El resultado es inconsistencia visual que erosiona la percepción de profesionalismo. Para empresas que trabajan con varias agencias o tienen equipo interno, el manual de marca no es un lujo — es una herramienta operativa.
+
+Para el desglose completo de nuestros paquetes de brandbook, revisa [cuánto cuesta el branding en Ecuador]({{ '/blog/cuanto-cuesta-branding-ecuador/' | relative_url }}).
 
 ---
 
