@@ -62,7 +62,7 @@ Una plantilla (tipo Wix o un tema prearmado) es una opción legítima para valid
 - Comercio electrónico con pagos e inventario.
 - Diseño 100% a medida en lugar de plantilla.
 - Integraciones con sistemas externos (CRM, ERP, reservas).
-- Contenido y fotografía profesional incluidos.
+- Redacción de contenido profesional incluida.
 - Optimización de conversión basada en datos.
 
 Si tu cotización es muy baja, lo más probable es que falte algo de esta lista, no que hayas encontrado una ganga.

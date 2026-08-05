@@ -10,6 +10,11 @@ layout: compress
   <!-- End Google Tag Manager (noscript) -->
   {% include nav.html %}
   {% include header.html %}
+  {% if page.resumen %}
+  <section class="wrapper">
+    <p class="resumen"><strong>En resumen:</strong> {{ page.resumen }}</p>
+  </section>
+  {% endif %}
   <main id="main-content">{{ content }}</main>
   {% include footer.html %}
   {% if jekyll.environment == 'production' %}

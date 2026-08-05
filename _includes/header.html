@@ -101,15 +101,22 @@
   </picture>
   <div class=" two_columns wrapper">
     <div>
-      <h1>{{ page.h1 }}</h1> 
+      <h1>{{ page.h1 }}</h1>
       <p>{{ page.excerpt }}</p>
-      {% include button.html text= "Clic y empecemos" %}
+      {% assign hero_cta_text = page.hero_cta_text | default: "Clic y empecemos" %}
+      {% include button.html
+        text=hero_cta_text
+        href=page.hero_cta_href
+        class=page.hero_cta_class
+        icon=page.hero_cta_icon
+        title=page.hero_cta_title
+      %}
     </div>
     <div class="img-bottom">
       <img src="{{ 'img/since-marketing-digital-logotipo.avif' | relative_url }}" width="560" height="629" loading="eager" alt="Logotipo de la agencia de marketing digital Since" decoding="async">
     </div>
   </div>
-  
+
 </header>
 {% when "categoria" %}
 <header class="hero-services">
