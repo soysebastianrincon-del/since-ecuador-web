@@ -22,6 +22,10 @@ faq:
     respuesta: "Publicando contenido claro y estructurado que responda preguntas reales de forma directa, con datos propios, autoría verificable y buena reputación en otras fuentes. La IA tiende a citar contenido que entiende fácil, que parece confiable y que coincide con lo que dicen de ti en la web."
   - pregunta: "¿El SEO tradicional sigue sirviendo para aparecer en la IA?"
     respuesta: "Sí. Las IA se alimentan en gran parte de la web que Google ya indexa, así que un buen SEO sigue siendo la base. El GEO suma capas: respuestas directas, estructura extraíble, datos propios y señales de confianza. No reemplaza al SEO, lo extiende."
+  - pregunta: "¿Puede ChatGPT hacer SEO?"
+    respuesta: "ChatGPT ayuda a ejecutar tareas de SEO (redactar borradores, generar ideas de keywords, estructurar contenidos), pero no hace SEO solo: no mide posiciones, no analiza tu Search Console real ni construye autoridad. Úsalo como asistente dentro de una estrategia dirigida por un especialista, no como reemplazo."
+  - pregunta: "¿Cuál es la mejor IA para SEO?"
+    respuesta: "No hay una sola: ChatGPT y Gemini destacan para investigación y redacción, mientras herramientas SEO con IA integrada (Semrush, Ahrefs) aportan datos reales de búsqueda. La mejor combinación es IA para producir más rápido + datos reales de Search Console para decidir qué producir."
   - pregunta: "¿Necesito un archivo llms.txt para aparecer en la IA?"
     respuesta: "No. A día de hoy ningún motor de IA importante usa el archivo llms.txt como señal. Lo que de verdad importa es no bloquear a los rastreadores de IA y publicar contenido claro, estructurado y confiable que la IA pueda leer y citar."
 ---

@@ -15,6 +15,8 @@ related_services: [administracion-redes-sociales, posicionamiento-web-seo]
 related_categories: [estrategias-marketing]
 ---
 
+> **En resumen:** Para captar pacientes con redes sociales en Ecuador necesitas **contenido educativo que genere confianza, campañas segmentadas por especialidad y ciudad, y un canal de agendamiento directo** (WhatsApp o formulario), siempre cumpliendo las regulaciones de publicidad en salud. La confianza convierte más que la promoción.
+
 La mayoría de médicos y especialistas en Ecuador que intentan usar redes sociales para captar pacientes lo hacen de una de estas dos formas: publicando fotos de consultorios vacíos con textos genéricos, o lanzando anuncios en Meta que terminan bloqueados a los 3 días.
 
 Ninguna de las dos funciona. Pero hay una tercera forma que sí lo hace.

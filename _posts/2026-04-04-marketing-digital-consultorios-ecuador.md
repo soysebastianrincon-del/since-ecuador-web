@@ -15,6 +15,8 @@ related_services: [administracion-redes-sociales, posicionamiento-web-seo, creac
 related_categories: [estrategias-marketing]
 ---
 
+> **En resumen:** Un consultorio médico en Ecuador necesita tres pilares digitales: **SEO local (Google Business Profile + página web), reputación gestionada (reseñas) y redes sociales educativas** con agendamiento por WhatsApp. Con presupuestos desde $550/mes es viable un sistema constante de captación de pacientes.
+
 Un consultorio médico privado en Ecuador tiene una ventaja estructural sobre cualquier otro tipo de negocio: cada paciente satisfecho es una fuente potencial de cinco referidos. El boca a boca en salud es el canal de conversión más poderoso que existe.
 
 El problema es que el boca a boca solo funciona cuando el paciente satisfecho recuerda cómo recomendarte, puede enviarte a alguien directamente y el nuevo paciente puede encontrarte y verificar tu reputación antes de llamar.

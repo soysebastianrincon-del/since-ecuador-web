@@ -21,6 +21,8 @@ faq:
     respuesta: "En mercados poco competidos puedes ver señales en 60-90 días. Para keywords comerciales fuertes, el rango realista es de 4 a 8 meses con trabajo constante."
   - pregunta: "¿Se puede pagar SEO una sola vez?"
     respuesta: "Puedes pagar una auditoría o una optimización puntual, pero el posicionamiento sostenido requiere contenido, mejoras técnicas y autoridad durante varios meses."
+  - pregunta: "¿Cuánto cobra un SEO freelance al mes en Ecuador?"
+    respuesta: "Un consultor SEO freelance en Ecuador suele cobrar entre $200 y $800/mes según experiencia y alcance. Es más económico que una agencia, pero depende de una sola persona: sin equipo de contenidos, diseño ni respaldo si se enferma o renuncia."
   - pregunta: "¿Qué incluye un plan SEO serio?"
     respuesta: "Debe incluir auditoría técnica, investigación de keywords, optimización on-page, contenidos, enlazado interno, seguimiento en Search Console y reportes con posiciones y tráfico orgánico."
 ---

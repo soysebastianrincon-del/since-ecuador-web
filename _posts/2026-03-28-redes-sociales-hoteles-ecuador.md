@@ -15,6 +15,8 @@ related_services: [administracion-redes-sociales]
 related_categories: [estrategias-marketing]
 ---
 
+> **En resumen:** Las redes sociales de un hotel en Ecuador generan reservas directas cuando cada contenido lleva a un canal de conversión propio: **link de reserva, WhatsApp o motor del sitio web**. Instagram y TikTok descubren; la estrategia convierte. Sin ese puente, las fotos bonitas solo generan likes para las OTAs.
+
 El 76% de los viajeros que reservan en hoteles boutique o hosterías en Ecuador los descubrieron primero en redes sociales. Pero descubrir no es lo mismo que reservar. Entre el primer scroll y la reserva confirmada hay un camino que la mayoría de hoteles ecuatorianos no tiene diseñado.
 
 Esta guía explica cómo construir ese camino.
