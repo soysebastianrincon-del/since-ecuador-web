@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "SEO en Ecuador: la mina de oro que tu competencia todavía no descubrió"
-seo_title: "SEO en Ecuador: la ventaja que tu competencia todavía no usa"
+title: "Por qué invertir en SEO local: la mina de oro que tu competencia no descubrió"
+seo_title: "Por qué invertir en SEO local: la ventaja que tu competencia no usa"
 description: "Posicionar en Google Ecuador es 5 veces más fácil que en Colombia o España. Aprende las estrategias de SEO Local que te pondrán en el #1 en Quito, Guayaquil y Cuenca antes de que tu competencia despierte."
-h1: "SEO en Ecuador: el posicionamiento web que tu competencia todavía no aprovecha"
+h1: "Por qué invertir en SEO local: la oportunidad que tu competencia no aprovecha"
 excerpt: "Posicionar en Google Ecuador es 5 veces más fácil que en Colombia o España. El problema es que casi nadie lo sabe todavía."
 category: estrategias-marketing
 author: "Julián Franco"
@@ -25,7 +25,7 @@ related_services: [posicionamiento-web-seo, creacion-paginas-web]
 related_categories: [estrategias-marketing]
 ---
 
-El SEO (Posicionamiento en Google) en Ecuador es hoy **la oportunidad de inversión más subestimada** en marketing digital.
+El SEO (Posicionamiento en Google) en Ecuador es hoy **la oportunidad de inversión más subestimada** en marketing digital. Si buscas quién lo ejecute, aquí está nuestra <a href="{{ '/servicios/posicionamiento-web-seo/' | relative_url }}" title="Agencia SEO en Ecuador">agencia SEO en Ecuador</a>; si quieres entender por qué vale la pena, sigue leyendo.
 
 ## En este artículo
 
@@ -129,7 +129,7 @@ Cada mes que pasa sin SEO es un mes que tu competidor puede adelantarte. Una vez
   </ul>
   <h3>Servicios para posicionar tu web:</h3>
   <ul>
-    <li><a href="/servicios/posicionamiento-web-seo/">Servicio de SEO técnico y contenidos</a></li>
+    <li><a href="/servicios/posicionamiento-web-seo/">Agencia SEO en Ecuador: servicio de posicionamiento web</a></li>
     <li><a href="/servicios/creacion-paginas-web/">Diseño web optimizado para buscadores</a></li>
   </ul>
 </div>

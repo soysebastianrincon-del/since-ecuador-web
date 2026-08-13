@@ -16,6 +16,8 @@ related_services: [administracion-redes-sociales, campanas-ads-y-embudos-de-vent
 related_categories: [estrategias-marketing]
 ---
 
+> **En resumen:** El marketing digital para restaurantes en Ecuador funciona cuando combina **Google Business Profile optimizado, contenido en redes que muestra el producto real y campañas geolocalizadas** para llenar mesas entre semana. La meta es vender directo y reducir la dependencia (y comisiones) de las apps de delivery.
+
 Rappi, iFood y PedidosYa cobran entre el 25% y el 35% de cada pedido. Si tu restaurante factura $8.000 al mes en delivery, estás pagando entre $2.000 y $2.800 a una app que no conoce tu producto, no cuida tu marca y puede quitarte visibilidad mañana si otro restaurante paga más.
 
 El problema no es el delivery. El problema es cuando el delivery es tu única estrategia de marketing.

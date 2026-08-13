@@ -12,6 +12,7 @@ jpg: /img/precio-google-ads-ecuador.jpg
 alt: "Costo de Google Ads en Ecuador y retorno de inversión"
 tags: [google-ads-ecuador, precio-publicidad-google, inversion-google-ads]
 sitemap: {changefreq: monthly, priority: 0.8}
+canonical: "/precios-google-ads-ecuador/"
 related_services: [campanas-ads-y-embudos-de-venta]
 related_categories: [estrategias-marketing]
 faq:

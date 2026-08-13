@@ -1,0 +1,15 @@
+{% if page.faq and page.faq_visible %}
+<section class="wrapper flow">
+  <div class="highlighted-title text_center">
+    <h2>Preguntas frecuentes</h2>
+  </div>
+  <div class="flow">
+    {% for item in page.faq %}
+    <details>
+      <summary><strong>{{ item.pregunta }}</strong></summary>
+      <p>{{ item.respuesta }}</p>
+    </details>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}

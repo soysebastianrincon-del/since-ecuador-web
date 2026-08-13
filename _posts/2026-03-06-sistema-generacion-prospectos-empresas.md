@@ -120,6 +120,7 @@ El sistema tarda en construirse, pero una vez que funciona, es **autónomo y esc
   <ul>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Diseño de embudos de venta B2B</a></li>
     <li><a href="/servicios/marketing-b2b/">Estrategia de Marketing B2B completa</a></li>
+    <li><a href="/servicios/agente-ia-ventas/">Agente de IA que califica prospectos automáticamente</a></li>
   </ul>
 </div>
 

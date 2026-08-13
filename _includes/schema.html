@@ -61,6 +61,10 @@
           "@type": "WebPage",
           "@id": "{{ page.url | absolute_url }}"
         },
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [".resumen", ".post_content blockquote", "h1"]
+        },
         "articleSection": "{{ page.category | default: 'Marketing Digital' }}",
         "timeRequired": "PT{{ page.reading_time | default: 8 }}M"
       }{% elsif page.layout == 'servicios' %},
@@ -105,6 +109,10 @@
         "description": "{{ page.description }}",
         "isPartOf": {
           "@id": "{{ site.url }}/#website"
+        },
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [".resumen", "h1"]
         },
         "about": {
           "@type": "Service",
@@ -170,6 +178,10 @@
         "isPartOf": {
           "@id": "{{ site.url }}/#website"
         },
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [".resumen", "h1"]
+        },
         "breadcrumb": {
           "@type": "BreadcrumbList",
           "itemListElement": [
@@ -196,6 +208,10 @@
         "description": "{{ page.description }}",
         "isPartOf": {
           "@id": "{{ site.url }}/#website"
+        },
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [".resumen", "h1"]
         },
         "breadcrumb": {
           "@type": "BreadcrumbList",

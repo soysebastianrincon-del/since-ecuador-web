@@ -131,6 +131,7 @@ La diferencia entre WhatsApp usado como chat personal y WhatsApp usado como cana
   <ul>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Automatización de marketing y ventas</a></li>
     <li><a href="/servicios/marketing-b2b/">Sistema de ventas B2B completo</a></li>
+    <li><a href="/servicios/agente-ia-ventas/">Agente de IA que responde y califica por WhatsApp 24/7</a></li>
   </ul>
 </div>
 

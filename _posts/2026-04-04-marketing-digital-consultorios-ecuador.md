@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "Marketing digital para consultorios médicos en Ecuador 2026"
-description: "Estrategia de marketing digital para consultorios y clínicas privadas en Ecuador. SEO local, redes sociales, gestión de reputación y captación de pacientes con presupuesto real."
-h1: "Marketing digital para consultorios médicos en Ecuador: cómo llenar la agenda sin aumentar el presupuesto publicitario"
+title: "Marketing digital para consultorios médicos independientes en Ecuador"
+description: "Estrategia de marketing digital para el médico independiente en Ecuador que atiende sin equipo de clínica: SEO local, reputación y captación de pacientes con presupuesto ajustado."
+h1: "Marketing digital para el consultorio médico independiente en Ecuador: cómo llenar la agenda con presupuesto ajustado"
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-04-04 10:00:00 -0500
@@ -14,6 +14,8 @@ sitemap: {changefreq: monthly, priority: 0.8}
 related_services: [administracion-redes-sociales, posicionamiento-web-seo, creacion-paginas-web]
 related_categories: [estrategias-marketing]
 ---
+
+> **En resumen:** Un consultorio médico en Ecuador necesita tres pilares digitales: **SEO local (Google Business Profile + página web), reputación gestionada (reseñas) y redes sociales educativas** con agendamiento por WhatsApp. Con presupuestos desde $550/mes es viable un sistema constante de captación de pacientes.
 
 Un consultorio médico privado en Ecuador tiene una ventaja estructural sobre cualquier otro tipo de negocio: cada paciente satisfecho es una fuente potencial de cinco referidos. El boca a boca en salud es el canal de conversión más poderoso que existe.
 

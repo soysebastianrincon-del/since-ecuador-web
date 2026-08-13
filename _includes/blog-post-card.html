@@ -48,7 +48,7 @@
       </div>
       
       <a href="{{ include.post.url | relative_url }}" class="read-more-link">
-        Leer artículo →
+        Leer: {{ include.post.title | truncate: 60 }} →
       </a>
     </div>
   </div>
@@ -97,7 +97,7 @@
         <div class="cta-content">
           <h4>¿Quieres resultados como estos?</h4>
           <p>Aplica la misma metodología que usamos con nuestros clientes más exitosos.</p>
-          <a href="{{ '/testimonios-de-clientes/' | relative_url }}" class="cta-btn">
+          <a href="{{ '/casos-exito/' | relative_url }}" class="cta-btn">
             Ver más casos de éxito
           </a>
         </div>
