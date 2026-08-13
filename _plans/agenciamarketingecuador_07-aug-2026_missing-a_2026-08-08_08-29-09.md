@@ -1,0 +1,10 @@
+﻿| PR | URL | Title | Content type | Is rendered page | HTTP status code | Organic traffic | Linked images without alt attribute | Linked images codes (without alt) | No. of linked images without alt attribute |
+|---|---|---|---|---|---|---|---|---|---|
+| 70 | https://agenciamarketingecuador.com/ | Agencia de Marketing Digital en Ecuador \| Resultados desde $550/mes | text/html; charset=utf-8 | false | 200 | 0 | https://agenciamarketingecuador.com/img/astronaut-1.avif https://agenciamarketingecuador.com/img/astronaut-2.avif https://agenciamarketingecuador.com/img/astronaut-3.avif https://agenciamarketingecuador.com/img/astronaut-4.avif | 200 200 200 200 | 4 |
+| 39 | https://agenciamarketingecuador.com/testimonios-de-clientes/ | Testimonios de clientes \| Since Marketing Ecuador | text/html; charset=utf-8 | false | 200 | 0 | https://agenciamarketingecuador.com/img/since-logo.avif | 200 | 1 |
+| 39 | https://agenciamarketingecuador.com/casos-exito/ | Casos de éxito en Ecuador y Latinoamérica \| Since | text/html; charset=utf-8 | false | 200 | 0 | https://agenciamarketingecuador.com/img/since-logo.avif | 200 | 1 |
+| 19 | https://agenciamarketingecuador.com/politicas-cookies/ | Política de Cookies \| Since Marketing Ecuador | text/html; charset=utf-8 | false | 200 | 0 | https://agenciamarketingecuador.com/img/nosotros-since-marketing-digital-1920.avif | 200 | 1 |
+| 19 | https://agenciamarketingecuador.com/aviso-legal/ | Aviso Legal \| Since Agencia de Marketing Digital | text/html; charset=utf-8 | false | 200 | 0 | https://agenciamarketingecuador.com/img/nosotros-since-marketing-digital-1920.avif | 200 | 1 |
+| 19 | https://agenciamarketingecuador.com/politica-privacidad/ | Política de Privacidad \| Since Marketing Digital | text/html; charset=utf-8 | false | 200 | 0 | https://agenciamarketingecuador.com/img/nosotros-since-marketing-digital-1920.avif | 200 | 1 |
+| 19 | https://agenciamarketingecuador.com/terminos-condiciones/ | Términos y Condiciones \| Since Marketing Digital | text/html; charset=utf-8 | false | 200 | 0 | https://agenciamarketingecuador.com/img/nosotros-since-marketing-digital-1920.avif | 200 | 1 |
+
