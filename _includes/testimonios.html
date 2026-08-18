@@ -1,36 +1,41 @@
 <!-- _includes/testimonios.html -->
+<!-- Componente unico de testimonios (mismo patron que since-web, sin fotos de cliente).
+     Dos variantes segun los parametros:
+     - Con `heading`: intro (titulo/copy/CTA) a la izquierda + pila de tarjetas desfasada a la derecha.
+       Usalo en paginas de servicio que no tienen su propio encabezado para esta seccion.
+     - Sin `heading`: muro tipo masonry con las tarjetas, sin columna de intro.
+       Usalo en paginas que ya traen su propio encabezado arriba (ej. testimonios-de-clientes). -->
 <section class="testimonios wrapper">
-  <div class="tarjetas-wrapper">
-    {% for testimonial in include.testimonials %}
-      {% if testimonial.quote %}
-      <div class="tarjeta-testimonio tarjeta-testimonio--cita">
-        <div class="contenido-testimonio">
-          <div class="header-testimonio">
-            <img src="{{ 'img/since-icon.avif' | relative_url }}" alt="Since Logo" width="40" height="40" class="logo">
-            <div class="estrellas">★★★★★</div>
-          </div>
-          <p class="cita-testimonio">"{{ testimonial.quote }}"</p>
-          <div class="autor-testimonio">
-            <strong>{{ testimonial.author }}</strong>
-            {% if testimonial.role %}<span>{{ testimonial.role }}</span>{% endif %}
-            {% if testimonial.metric %}<span class="metrica-testimonio">{{ testimonial.metric }}</span>{% endif %}
-          </div>
-        </div>
+  {% if include.heading %}
+  <div class="testimonios-split two_columns two_columns_left">
+    <div class="testimonios-intro flow">
+      <span class="testimonios-flourish" aria-hidden="true">
+        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M32 4L36 28L60 32L36 36L32 60L28 36L4 32L28 28Z" fill="currentColor"/>
+          <circle cx="52" cy="12" r="3" fill="currentColor"/>
+        </svg>
+      </span>
+      <div class="highlighted-title">
+        <h2>{{ include.heading }}</h2>
       </div>
-      {% else %}
-      <div class="tarjeta-testimonio">
-        <div class="contenido-testimonio">
-          <div class="header-testimonio">
-            <img src="{{ 'img/since-icon.avif' | relative_url }}" alt="Since Logo" width="40" height="40" class="logo">
-            <div class="estrellas">★★★★★</div>
-          </div>
-          <h3>{{ testimonial.title }}</h3>
-        </div>
-        <img src="{{ testimonial.image | prepend: 'img/' | relative_url }}"
-             alt="{{ testimonial.alt }}"
-             class="imagen-testimonio">
+      {% if include.copy %}<p>{{ include.copy }}</p>{% endif %}
+      {% if include.cta_text %}
+      <div class="testimonios-cta">
+        {% include button.html text=include.cta_text href=include.cta_href %}
       </div>
       {% endif %}
+    </div>
+    <div class="pila-testimonios">
+      {% for testimonial in include.testimonials %}
+        {% include testimonio-card.html testimonial=testimonial destacado=forloop.first %}
+      {% endfor %}
+    </div>
+  </div>
+  {% else %}
+  <div class="testimonios-grid">
+    {% for testimonial in include.testimonials %}
+      {% include testimonio-card.html testimonial=testimonial destacado=forloop.first %}
     {% endfor %}
   </div>
+  {% endif %}
 </section>
