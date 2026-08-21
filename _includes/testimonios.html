@@ -1,13 +1,16 @@
 <!-- _includes/testimonios.html -->
 <!-- Componente unico de testimonios (mismo patron que since-web, sin fotos de cliente).
      Dos variantes segun los parametros:
-     - Con `heading`: intro (titulo/copy/CTA) a la izquierda + pila de tarjetas desfasada a la derecha.
+     - Con `heading`: intro (titulo/copy/CTA) + pila de tarjetas desfasada al otro lado.
+       Por defecto la pila queda a la izquierda; usa `invertido=true` para pasarla a la
+       derecha (util para alternar el orden entre varias secciones de esta variante en
+       una misma pagina y evitar que se vean todas igual).
        Usalo en paginas de servicio que no tienen su propio encabezado para esta seccion.
      - Sin `heading`: muro tipo masonry con las tarjetas, sin columna de intro.
        Usalo en paginas que ya traen su propio encabezado arriba (ej. testimonios-de-clientes). -->
 <section class="testimonios wrapper">
   {% if include.heading %}
-  <div class="testimonios-split two_columns two_columns_left">
+  <div class="testimonios-split two_columns{% unless include.invertido %} two_columns_left{% endunless %}">
     <div class="testimonios-intro flow">
       <span class="testimonios-flourish" aria-hidden="true">
         <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
