@@ -26,6 +26,9 @@ layout: default
 </div>
 
 {{ content }}
+{% if page.logo_group %}
+{% include logos-slider.html group=page.logo_group %}
+{% endif %}
 
 {% include faq-section.html %}
 

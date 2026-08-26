@@ -25,8 +25,12 @@ todos:
     logo: /img/logos-social-media/ballet-creativo.avif
   - name: Belleza Vital
     logo: /img/logos-social-media/belleza-vital.avif
+  - name: Cartagena Shore Excursions
+    logo: /img/logos-social-media/cartagena-shore-excursions.avif
   - name: Ceslac
     logo: /img/logos-social-media/ceslac.avif
+  - name: Dorian's Beauty Supplies
+    logo: /img/logos-social-media/dorians-beauty-supplies.avif
   - name: Dr. Daniel Cardona
     logo: /img/logos-social-media/dr-daniel-cardona.avif
   - name: Dra. Flor Arias
@@ -39,6 +43,10 @@ todos:
     logo: /img/logos-social-media/dra-paola.avif
   - name: Dra. Tatiana Leal
     logo: /img/logos-social-media/dra-tatiana-leal.avif
+  - name: Galba Estudio Arquitectónico
+    logo: /img/logos-social-media/galba-estudio-arquitectonico.avif
+  - name: Habemus Carne
+    logo: /img/logos-social-media/habemus-carne.avif
   - name: Holographic
     logo: /img/logos-social-media/holographic.avif
   - name: Improinde Energy
@@ -51,10 +59,18 @@ todos:
     logo: /img/logos-social-media/lorenalisados.avif
   - name: Lympha
     logo: /img/logos-social-media/lympha.avif
+  - name: Mao Dents
+    logo: /img/logos-social-media/mao-dents.avif
   - name: Mia Al
     logo: /img/logos-social-media/mia-al.avif
+  - name: OWWY
+    logo: /img/logos-social-media/owwy.avif
   - name: Por Planeta
     logo: /img/logos-social-media/por-planeta.avif
+  - name: SIA Colombia
+    logo: /img/logos-social-media/sia-colombia.avif
+  - name: Tenda
+    logo: /img/logos-social-media/tenda.avif
 
 pauta:
   - name: Almo Clinic
@@ -85,8 +101,12 @@ redes:
     logo: /img/logos-social-media/ballet-creativo.avif
   - name: Belleza Vital
     logo: /img/logos-social-media/belleza-vital.avif
+  - name: Cartagena Shore Excursions
+    logo: /img/logos-social-media/cartagena-shore-excursions.avif
   - name: Ceslac
     logo: /img/logos-social-media/ceslac.avif
+  - name: Dorian's Beauty Supplies
+    logo: /img/logos-social-media/dorians-beauty-supplies.avif
   - name: Dr. Daniel Cardona
     logo: /img/logos-social-media/dr-daniel-cardona.avif
   - name: Dra. Flor Arias
@@ -99,6 +119,10 @@ redes:
     logo: /img/logos-social-media/dra-paola.avif
   - name: Dra. Tatiana Leal
     logo: /img/logos-social-media/dra-tatiana-leal.avif
+  - name: Galba Estudio Arquitectónico
+    logo: /img/logos-social-media/galba-estudio-arquitectonico.avif
+  - name: Habemus Carne
+    logo: /img/logos-social-media/habemus-carne.avif
   - name: Holographic
     logo: /img/logos-social-media/holographic.avif
   - name: Improinde Energy
@@ -111,7 +135,15 @@ redes:
     logo: /img/logos-social-media/lorenalisados.avif
   - name: Lympha
     logo: /img/logos-social-media/lympha.avif
+  - name: Mao Dents
+    logo: /img/logos-social-media/mao-dents.avif
   - name: Mia Al
     logo: /img/logos-social-media/mia-al.avif
+  - name: OWWY
+    logo: /img/logos-social-media/owwy.avif
   - name: Por Planeta
     logo: /img/logos-social-media/por-planeta.avif
+  - name: SIA Colombia
+    logo: /img/logos-social-media/sia-colombia.avif
+  - name: Tenda
+    logo: /img/logos-social-media/tenda.avif
