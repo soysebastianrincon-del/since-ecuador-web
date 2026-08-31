@@ -1,6 +1,6 @@
 # Variables de front matter — Since Marketing Ecuador
 
-Referencia de las variables que usan `_includes/head.html`, `_includes/schema-article.html`, `_includes/schema.html` y los layouts del sitio.
+Referencia de las variables que usan `_includes/head.html`, `_includes/schema.html` y los layouts del sitio.
 
 ---
 
@@ -58,7 +58,7 @@ Categorías válidas:
 | `estrategias-marketing` | Estrategias de Marketing Digital | #ddb308 |
 | `casos-estudio` | Casos de Éxito | #2563eb |
 
-**Schema generado:** `BlogPosting` via `_includes/schema-article.html`
+**Schema generado:** `BlogPosting` automático via `_includes/schema.html` (no requiere include manual — agregarlo duplicaría el schema)
 
 ---
 
@@ -89,17 +89,15 @@ faq:
 | Variable | Uso | Obligatorio |
 | --- | --- | --- |
 | **ciudad** | Nombre de la ciudad | No |
-| **canonical** | URL canónica sin dominio | Sí — ej: `/marketing-digital-quito` |
 | **excerpt** | Frase de apoyo en el header | Recomendado |
+
+**No agregar `canonical` en landings de ciudad:** el permalink de Jekyll para estas páginas ya termina en `/`, y el fallback automático de `_includes/head.html` genera esa misma URL como canonical. Un `canonical: /marketing-digital-quito` manual (sin `/` final) apunta a una URL que 301-redirige a sí misma — bug real que se corrigió en agosto 2026 quitando el override en las 10 páginas que lo tenían. Ver `_plans/2026-08-31-auditoria-seo-tecnico.md`.
 
 ---
 
 ## 6. Schema includes disponibles
 
-| Include | Cuándo usar |
-| --- | --- |
-| `{% include schema-article.html %}` | Al final de cada post (layout: post) |
-| `{% include schema.html %}` | Incluido automáticamente en servicios y general |
+`_includes/schema.html` se carga automáticamente desde `head.html` en **todas** las páginas y genera el JSON-LD correcto según `page.layout` (`BlogPosting` para posts, `Service` para servicios, `LocalBusiness`/`MarketingAgency` para general, `FAQPage` si existe `page.faq`). No hay que agregar ningún include de schema manualmente en el contenido de una página o post.
 
 ---
 

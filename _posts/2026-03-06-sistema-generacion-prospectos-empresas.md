@@ -126,4 +126,3 @@ El sistema tarda en construirse, pero una vez que funciona, es **autónomo y esc
 
 Si quieres un punto de partida concreto, descarga gratis nuestra [guía de pautas publicitarias](/recursos-gratuitos/) para estructurar campañas que no quemen presupuesto.
 
-{% include schema-article.html %}

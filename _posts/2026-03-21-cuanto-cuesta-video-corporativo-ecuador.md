@@ -169,4 +169,3 @@ Sí, siempre que el contrato especifique derechos de uso en publicidad digital. 
 **¿Cuánto tiempo dura un video corporativo?**
 Para institucionales: 90–120 segundos. Para anuncios: 15–30 segundos. Para demos de producto: 60–180 segundos. No existe una duración correcta universal: el video dura lo que necesita para cumplir su objetivo.
 
-{% include schema-article.html %}

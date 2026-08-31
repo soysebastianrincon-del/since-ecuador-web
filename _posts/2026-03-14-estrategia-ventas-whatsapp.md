@@ -135,4 +135,3 @@ La diferencia entre WhatsApp usado como chat personal y WhatsApp usado como cana
   </ul>
 </div>
 
-{% include schema-article.html %}

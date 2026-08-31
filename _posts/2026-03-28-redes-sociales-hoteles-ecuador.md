@@ -182,4 +182,3 @@ Si tu hotel tiene perfil visual fuerte (diseño, gastronomía, historia del edif
 **¿Cada cuánto hay que publicar para que el algoritmo favorezca el perfil?**
 Instagram Reels: mínimo 3 veces por semana para crecimiento activo. Feed: 3–4 veces por semana. Stories: diario. El algoritmo premia la consistencia sobre la cantidad puntual. Publicar 8 veces una semana y desaparecer 2 semanas daña más que publicar 4 veces por semana de forma constante.
 
-{% include schema-article.html %}

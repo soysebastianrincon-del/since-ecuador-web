@@ -152,4 +152,3 @@ La brecha entre quien hace ads con método y quien los improvisa se cierra cada 
   </ul>
 </div>
 
-{% include schema-article.html %}

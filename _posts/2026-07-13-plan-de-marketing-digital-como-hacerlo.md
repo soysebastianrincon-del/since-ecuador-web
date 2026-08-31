@@ -104,4 +104,3 @@ Sí, más que una empresa grande: el margen de error es menor. Un plan simple de
   </ul>
 </div>
 
-{% include schema-article.html %}

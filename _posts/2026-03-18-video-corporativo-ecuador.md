@@ -154,4 +154,3 @@ Para contenido de redes sociales (reels, stories), una grabación en iPhone con 
 **¿Es mejor un video largo o corto?**
 Depende del objetivo. Para anuncios en redes: 15–30 segundos. Para videos institucionales en web: 90–120 segundos. Para demos de producto técnico: hasta 3 minutos. Regla general: el video debe durar exactamente lo que necesita para cumplir su objetivo, no más.
 
-{% include schema-article.html %}

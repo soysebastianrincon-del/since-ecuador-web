@@ -133,4 +133,3 @@ La ventaja del mercado industrial ecuatoriano en 2026 es que la competencia digi
   </ul>
 </div>
 
-{% include schema-article.html %}

@@ -224,4 +224,3 @@ Como referencia, una pyme en crecimiento debería reservar entre $1.000 y $2.500
   </ul>
 </div>
 
-{% include schema-article.html %}

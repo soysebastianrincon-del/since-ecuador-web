@@ -115,4 +115,3 @@ Eso requiere estrategia, no presupuesto enorme. Una distribuidora industrial con
   </ul>
 </div>
 
-{% include schema-article.html %}

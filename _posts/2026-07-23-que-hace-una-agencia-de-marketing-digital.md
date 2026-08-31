@@ -92,4 +92,3 @@ Por cómo mide y comunica: habla de leads, costo por venta y ROAS; es transparen
   </ul>
 </div>
 
-{% include schema-article.html %}

@@ -100,4 +100,3 @@ La publicidad pagada puede generar contactos en días; el SEO y el contenido tar
   </ul>
 </div>
 
-{% include schema-article.html %}

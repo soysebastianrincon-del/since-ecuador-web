@@ -7,7 +7,7 @@ category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-04-04 10:00:00 -0500
 hero: /img/marketing-digital-consultorios-ecuador.avif
-jpg: /img/marketing-digital-consultorios-ecuador.jpg
+jpg: /img/marketing-digital-consultorios-ecuador.avif
 alt: "Marketing digital para consultorios médicos privados en Ecuador"
 tags: [marketing consultorios, salud digital Ecuador, captación pacientes]
 sitemap: {changefreq: monthly, priority: 0.8}
@@ -170,4 +170,3 @@ Tres cosas concretas: consistencia de ejecución sin depender de tu tiempo, cono
 **¿Cuánto tiempo tarda en verse el impacto en nuevos pacientes?**
 Con Google My Business y sistema de reseñas bien ejecutados: 30–60 días. Con manejo de redes sociales: 60–90 días para ver el primero paciente que llega desde Instagram o TikTok. Con SEO orgánico: 3–6 meses para posicionamientos competitivos. La combinación de los tres canales desde el inicio reduce el tiempo de espera y crea un flujo de pacientes más estable.
 
-{% include schema-article.html %}

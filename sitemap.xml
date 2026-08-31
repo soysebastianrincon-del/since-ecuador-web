@@ -22,10 +22,13 @@ layout: null
   <!-- Páginas genéricas -->
   {%- for page in site.pages -%}
     {%- assign exclude_page = false -%}
+    {%- if page.sitemap == false -%}
+      {%- assign exclude_page = true -%}
+    {%- endif -%}
     {%- if page.sitemap and page.sitemap.exclude == "yes" -%}
       {%- assign exclude_page = true -%}
     {%- endif -%}
-    {%- if page.noindex or page.robots contains "noindex" -%}
+    {%- if page.noindex or page.robots contains "noindex" or page.layout == "redirections" -%}
       {%- assign exclude_page = true -%}
     {%- endif -%}
     {%- if page.url contains "/admin/" or page.url contains "/cgi-bin/" or page.url contains "/search" or page.url contains "/tags/" or page.url contains "?" or page.url contains ".json" or page.url contains ".xml" or page.url contains ".txt" or page.url contains "404" or page.layout == nil or page.url contains "/css/" or page.url contains "/js/" -%}
@@ -38,8 +41,12 @@ layout: null
     <changefreq>{% if page.sitemap and page.sitemap.changefreq %}{{ page.sitemap.changefreq }}{% else %}monthly{% endif %}</changefreq>
     <priority>{% if page.sitemap and page.sitemap.priority %}{{ page.sitemap.priority }}{% else %}0.7{% endif %}</priority>
     {%- if page.hero %}
+    {%- assign sitemap_hero = page.hero %}
+    {%- if page.layout != "default" %}
+      {%- assign sitemap_hero = page.hero | replace: '.avif', '-1920.avif' %}
+    {%- endif %}
     <image:image>
-      <image:loc>{{ site.url }}{{ page.hero }}</image:loc>
+      <image:loc>{{ site.url }}{{ sitemap_hero }}</image:loc>
       <image:title>{% if page.hero_alt %}{{ page.hero_alt | xml_escape }}{% else %}{{ page.title | xml_escape }}{% endif %}</image:title>
     </image:image>
     {%- endif %}

@@ -92,4 +92,3 @@ Sí, es de las inversiones con retorno más rápido: evita perder mensajes fuera
   </ul>
 </div>
 
-{% include schema-article.html %}

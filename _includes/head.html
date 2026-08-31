@@ -1,4 +1,8 @@
 <!doctype html>
+{%- assign hero_meta_fallback = page.hero -%}
+{%- if page.hero and page.layout != "post" and page.layout != "default" -%}
+  {%- assign hero_meta_fallback = page.hero | replace: '.avif', '-1920.avif' -%}
+{%- endif -%}
 <html lang="{{ site.lang | default: 'es-EC' }}">
   <head>
     <meta charset="utf-8" >
@@ -114,11 +118,11 @@
     {% if page.image or page.hero or page.jpg or page.featured_image %}
     <meta
       property="og:image"
-      content="{{ site.url }}{% if page.image %}{{ page.image }}{% elsif page.jpg %}{{ page.jpg }}{% elsif page.featured_image %}{{ page.featured_image }}{% else %}{{ page.hero }}{% endif %}"
+      content="{{ site.url }}{% if page.image %}{{ page.image }}{% elsif page.jpg %}{{ page.jpg }}{% elsif page.featured_image %}{{ page.featured_image }}{% else %}{{ hero_meta_fallback }}{% endif %}"
     >
     <meta
       property="og:image:secure_url"
-      content="{{ site.url }}{% if page.image %}{{ page.image }}{% elsif page.jpg %}{{ page.jpg }}{% elsif page.featured_image %}{{ page.featured_image }}{% else %}{{ page.hero }}{% endif %}"
+      content="{{ site.url }}{% if page.image %}{{ page.image }}{% elsif page.jpg %}{{ page.jpg }}{% elsif page.featured_image %}{{ page.featured_image }}{% else %}{{ hero_meta_fallback }}{% endif %}"
     >
     <meta property="og:image:width" content="1200" >
     <meta property="og:image:height" content="630" >
@@ -170,7 +174,7 @@
     {% if page.image or page.hero or page.jpg or page.featured_image %}
     <meta
       name="twitter:image"
-      content="{{ site.url }}{% if page.image %}{{ page.image }}{% elsif page.jpg %}{{ page.jpg }}{% elsif page.featured_image %}{{ page.featured_image }}{% else %}{{ page.hero }}{% endif %}"
+      content="{{ site.url }}{% if page.image %}{{ page.image }}{% elsif page.jpg %}{{ page.jpg }}{% elsif page.featured_image %}{{ page.featured_image }}{% else %}{{ hero_meta_fallback }}{% endif %}"
     >
     <meta
       name="twitter:image:alt"

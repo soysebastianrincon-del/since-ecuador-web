@@ -182,4 +182,3 @@ En 2 o 3 años eso va a cambiar. El que llegue primero a los primeros resultados
   </ul>
 </div>
 
-{% include schema-article.html %}

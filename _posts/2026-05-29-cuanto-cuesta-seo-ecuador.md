@@ -156,4 +156,3 @@ Debe incluir auditoría técnica, investigación de keywords, optimización on-p
   </ul>
 </div>
 
-{% include schema-article.html %}

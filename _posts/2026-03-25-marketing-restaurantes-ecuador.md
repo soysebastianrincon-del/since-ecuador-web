@@ -158,4 +158,3 @@ Instagram sigue siendo la más efectiva para la toma de decisión (la persona ve
 **¿Puedo hacer marketing digital para mi restaurante yo mismo?**
 Sí, si tienes tiempo consistente para hacerlo bien. El error más común es empezar con energía y bajar la frecuencia de publicación después de 3 semanas, lo que daña más que no haber empezado. Si no tienes 1–2 horas diarias dedicadas a las redes, delegar es más eficiente que hacerlo a medias.
 
-{% include schema-article.html %}

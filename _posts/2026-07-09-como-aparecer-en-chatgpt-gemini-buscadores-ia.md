@@ -98,4 +98,3 @@ No. Ningún motor de IA importante lo usa hoy como señal. Lo que importa es no 
   </ul>
 </div>
 
-{% include schema-article.html %}

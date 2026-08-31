@@ -128,4 +128,3 @@ Si quieres que revisemos tu estrategia digital y te digamos honestamente qué es
 
 Si quieres un punto de partida concreto, descarga gratis nuestra [guía de estrategia de marketing digital](/recursos-gratuitos/).
 
-{% include schema-article.html %}

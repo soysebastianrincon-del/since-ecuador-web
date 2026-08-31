@@ -128,4 +128,3 @@ Si tu empresa hace B2B con ticket mayor a $500 y no est√°s en LinkedIn Ads, est√
   </ul>
 </div>
 
-{% include schema-article.html %}

@@ -89,4 +89,3 @@ Entre 3 y 6 meses, con base técnica sana. No es inmediato como la pauta, pero e
   </ul>
 </div>
 
-{% include schema-article.html %}

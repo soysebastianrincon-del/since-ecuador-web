@@ -167,4 +167,3 @@ Google Search puede generar leads desde la primera semana si la demanda existe. 
   </ul>
 </div>
 
-{% include schema-article.html %}

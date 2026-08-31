@@ -118,4 +118,3 @@ En Since Marketing somos una agencia boutique especializada en B2B y empresas ec
   </ul>
 </div>
 
-{% include schema-article.html %}

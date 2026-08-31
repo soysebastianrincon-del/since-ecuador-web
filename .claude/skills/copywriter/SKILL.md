@@ -173,19 +173,7 @@ image: /assets/images/[keyword-slug]-featured.webp
 
 ---
 
-**Agregar al final del archivo (después del contenido):**
-
-```liquid
-{% raw %}
-{% include schema-article.html %}
-{% if page.faq %}
-  {% include schema-faq.html faqs=page.faq %}
-{% endif %}
-{% endraw %}
-```
-````
-
-````
+**Schema (JSON-LD):** no agregar ningún include manual al final del post. `_includes/schema.html` (cargado automáticamente por `head.html` en todas las páginas) ya genera `BlogPosting` para `layout: post` y `FAQPage` automáticamente si el front matter tiene `page.faq`. Agregar `schema-article.html` duplicaría el `BlogPosting` — ese include se eliminó del proyecto por esto mismo.
 
 **Longitud objetivo post:**
 - Mínimo: 1,000 palabras (thin content)

@@ -118,4 +118,3 @@ La razón es matemática: con el mismo presupuesto de $2,000, puedes tener 5-10 
   </ul>
 </div>
 
-{% include schema-article.html %}

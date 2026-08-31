@@ -128,4 +128,3 @@ Esa visibilidad construida digitalmente genera leads calificados de forma predec
   </ul>
 </div>
 
-{% include schema-article.html %}

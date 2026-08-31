@@ -87,30 +87,6 @@ layout: default
           </a>
         </li>
         {% endunless %}
-        {% unless page.category == "herramientas-profesionales" %}
-        <li>
-          <a href="{{ '/blog/categoria/herramientas-profesionales/' | relative_url }}"
-             style="display: flex; align-items: center; gap: 0.5rem; text-decoration: none;
-                    background: var(--bg-grey); padding: 0.6rem 1rem; border-radius: var(--radius-sm);
-                    font-size: 0.9rem; font-weight: 700; transition: all 0.2s ease;"
-             onmouseover="this.style.borderLeft='3px solid var(--color-primary)'; this.style.paddingLeft='1.25rem';"
-             onmouseout="this.style.borderLeft='none'; this.style.paddingLeft='1rem';">
-            🔧 Herramientas Profesionales
-          </a>
-        </li>
-        {% endunless %}
-        {% unless page.category == "optimizacion-resultados" %}
-        <li>
-          <a href="{{ '/blog/categoria/optimizacion-resultados/' | relative_url }}"
-             style="display: flex; align-items: center; gap: 0.5rem; text-decoration: none;
-                    background: var(--bg-grey); padding: 0.6rem 1rem; border-radius: var(--radius-sm);
-                    font-size: 0.9rem; font-weight: 700; transition: all 0.2s ease;"
-             onmouseover="this.style.borderLeft='3px solid var(--color-primary)'; this.style.paddingLeft='1.25rem';"
-             onmouseout="this.style.borderLeft='none'; this.style.paddingLeft='1rem';">
-            ⚡ Optimización de Resultados
-          </a>
-        </li>
-        {% endunless %}
       </ul>
     </nav>
 

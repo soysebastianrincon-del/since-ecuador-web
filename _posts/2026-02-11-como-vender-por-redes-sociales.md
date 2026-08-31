@@ -130,4 +130,3 @@ El cambio principal fue pasar de "postear bonito" a **diseñar el camino complet
   </ul>
 </div>
 
-{% include schema-article.html %}

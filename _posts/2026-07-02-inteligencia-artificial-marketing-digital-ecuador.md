@@ -96,4 +96,3 @@ El contenido con IA no se penaliza por sí mismo, pero el contenido genérico si
   </ul>
 </div>
 
-{% include schema-article.html %}

@@ -9,7 +9,7 @@ category: estrategias-marketing
 author: "Julián Franco"
 date: 2026-02-25 09:00:00 -0500
 hero: /img/seo-ecuador-posicionamiento.avif
-jpg: /img/seo-ecuador-posicionamiento.jpg
+jpg: /img/seo-ecuador-posicionamiento.avif
 alt: "Resultados de búsqueda de Google Ecuador en laptop"
 tags:
   [
@@ -134,4 +134,3 @@ Cada mes que pasa sin SEO es un mes que tu competidor puede adelantarte. Una vez
   </ul>
 </div>
 
-{% include schema-article.html %}

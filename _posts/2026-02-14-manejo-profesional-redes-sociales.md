@@ -113,4 +113,3 @@ Si estás listo para dejar de jugar a los likes y empezar a facturar, [agenda un
   </ul>
 </div>
 
-{% include schema-article.html %}

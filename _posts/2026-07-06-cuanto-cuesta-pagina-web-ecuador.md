@@ -100,4 +100,3 @@ No necesariamente. Un buen sitio nace optimizado para SEO, pero posicionar es un
   </ul>
 </div>
 
-{% include schema-article.html %}

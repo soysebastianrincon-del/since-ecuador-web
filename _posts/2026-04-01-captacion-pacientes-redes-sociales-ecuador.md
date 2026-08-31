@@ -7,7 +7,7 @@ category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-04-01 10:00:00 -0500
 hero: /img/captacion-pacientes-redes-sociales-ecuador.avif
-jpg: /img/captacion-pacientes-redes-sociales-ecuador.jpg
+jpg: /img/captacion-pacientes-redes-sociales-ecuador.avif
 alt: "Captación de pacientes con redes sociales para clínicas en Ecuador"
 tags: [marketing salud, captación pacientes, redes sociales clínicas]
 sitemap: {changefreq: monthly, priority: 0.8}
@@ -154,4 +154,3 @@ No hay un número mínimo. Clínicas con 400 seguidores reciben citas desde Inst
 **¿Es legal en Ecuador publicitar procedimientos médicos en redes sociales?**
 Depende del procedimiento. La publicidad de medicamentos con receta está prohibida. Los procedimientos invasivos (cirugía, quimioterapia, etc.) tienen restricciones. Pero la mayoría de los servicios de consulta, medicina estética, odontología cosmética, nutrición y bienestar sí pueden publicitarse con las restricciones de contenido que imponen Meta y Google. El análisis caso a caso es parte del servicio que ofrecemos.
 
-{% include schema-article.html %}

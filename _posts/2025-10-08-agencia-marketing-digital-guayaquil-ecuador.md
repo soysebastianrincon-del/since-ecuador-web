@@ -358,7 +358,7 @@ Tenemos especialistas: uno que solo hace LinkedIn Ads, otro que solo hace Google
 No estamos diciendo que agencias guayaquileñas sean malas. Estamos explicando por qué algunas empresas eligen el modelo internacional. La decisión correcta depende de tu situación específica.
 
 <figure class="wrapper">
-  <img src="{{ '/img/estrategias-marketing-digital-guayaquil-ecuador.avif' | relative_url }}"
+  <img src="{{ '/img/publicidad-digital-guayaquil-ecuador.avif' | relative_url }}"
        alt="Estrategias marketing digital agencia Guayaquil Ecuador resultados"
        width="600"
        height="400"
