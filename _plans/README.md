@@ -24,3 +24,4 @@ Los reportes crudos de herramientas externas (CSVs, exports de auditorías SEO, 
 | Fecha | Entrada | Resumen |
 | --- | --- | --- |
 | 2026-08-31 | [2026-08-31-auditoria-seo-tecnico.md](2026-08-31-auditoria-seo-tecnico.md) | Auditoría técnica SEO (38 reportes del 8-ago verificados contra repo + Google Search Console en vivo) y corrección de bugs de plantilla, schema duplicado, imágenes rotas y documentación de skills desactualizada |
+| 2026-08-31 | [2026-08-31-plan-optimizacion-onpage-ctr.md](2026-08-31-plan-optimizacion-onpage-ctr.md) | Plan de optimización on-page (sin ejecutar) para home, `/servicios/posicionamiento-web-seo/` y el post de "mejores agencias" — diagnóstico con datos de GSC a nivel de query, no solo de página |
