@@ -2,6 +2,7 @@
 layout: post
 title: "Cómo conseguir pacientes con redes sociales en Ecuador 2026"
 description: "Guía práctica para clínicas y consultorios en Ecuador que quieren captar pacientes con Instagram, Facebook y Google sin violar regulaciones de salud."
+resumen: "Para captar pacientes con redes sociales en Ecuador se necesita contenido educativo que genere confianza, campañas segmentadas por especialidad y ciudad, y un canal directo de agendamiento por WhatsApp o formulario. La estrategia debe cumplir restricciones de publicidad en salud y medir citas, no solo alcance."
 h1: "Cómo conseguir pacientes con redes sociales en Ecuador sin violar las regulaciones de salud"
 category: estrategias-marketing
 author: "Sebastián Rincón"

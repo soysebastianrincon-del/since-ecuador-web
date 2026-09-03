@@ -2,6 +2,7 @@
 layout: post
 title: "Marketing digital para restaurantes en Ecuador: guía 2026"
 description: "Estrategias de marketing digital para restaurantes en Ecuador que llenan mesas entre semana, reducen comisiones de delivery y venden sin depender de apps."
+resumen: "El marketing digital para restaurantes en Ecuador funciona cuando combina Google Business Profile optimizado, contenido en redes con producto real y campañas geolocalizadas para llenar mesas entre semana. La meta es vender directo, captar reservas propias y reducir dependencia de apps de delivery con comisiones altas."
 h1: "Marketing digital para restaurantes en Ecuador: cómo llenar mesas sin depender de apps de delivery"
 category: estrategias-marketing
 author: "Sebastián Rincón"

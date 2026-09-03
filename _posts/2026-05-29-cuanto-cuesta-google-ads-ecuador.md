@@ -1,23 +1,23 @@
 ---
 layout: post
-title: "Cuánto cuesta Google Ads en Ecuador"
-description: "Costos reales de Google Ads en Ecuador: diferencia entre pauta y gestión, inversión mínima recomendada, rangos por industria y cómo calcular ROAS."
-h1: "Cuánto cuesta Google Ads en Ecuador: pauta, gestión y retorno real"
-excerpt: "Google Ads no cuesta lo que cobra la agencia. Cuesta lo que inviertes en pauta, lo que pagas por gestión y lo que pierdes si nadie optimiza."
+title: "Cómo calcular el ROAS de Google Ads en Ecuador"
+description: "Aprende a calcular el ROAS de tus campañas de Google Ads en Ecuador: pauta, gestión, costo por lead, tasa de cierre y punto de equilibrio."
+h1: "Cómo calcular el ROAS de Google Ads en Ecuador antes de invertir más pauta"
+excerpt: "El problema no es pagar clics. El problema es no saber cuántos clics necesitas para recuperar la inversión y convertirla en ventas."
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-05-29 10:00:00 -0500
 hero: /img/precio-google-ads-ecuador.avif
 jpg: /img/precio-google-ads-ecuador.jpg
 alt: "Costo de Google Ads en Ecuador y retorno de inversión"
-tags: [google-ads-ecuador, precio-publicidad-google, inversion-google-ads]
+tags: [roas-google-ads, google-ads-ecuador, inversion-google-ads]
 sitemap: {changefreq: monthly, priority: 0.8}
 canonical: "/precios-google-ads-ecuador/"
 related_services: [campanas-ads-y-embudos-de-venta]
 related_categories: [estrategias-marketing]
 faq:
-  - pregunta: "¿Cuánto cuesta Google Ads en Ecuador?"
-    respuesta: "La gestión profesional de Google Ads en Ecuador suele partir desde $220-$400/mes. A eso se suma la pauta, que recomendamos iniciar desde $300-$500/mes para obtener datos suficientes."
+  - pregunta: "¿Cómo se calcula el ROAS de Google Ads?"
+    respuesta: "El ROAS se calcula dividiendo los ingresos generados por la pauta entre la inversión publicitaria. Si inviertes $1.000 y generas $4.000 en ventas, tu ROAS es 4x."
   - pregunta: "¿La pauta de Google Ads se paga a la agencia?"
     respuesta: "No debería. El presupuesto de pauta debe pagarse directamente a Google desde la cuenta publicitaria del cliente. La agencia cobra solo la gestión y optimización."
   - pregunta: "¿Cuál es la inversión mínima para Google Ads?"
@@ -26,13 +26,13 @@ faq:
     respuesta: "Google Search puede generar leads desde la primera semana si la demanda existe. La optimización seria toma entre 30 y 90 días porque necesita datos de clics, conversiones y costos."
 ---
 
-Google Ads en Ecuador tiene dos costos distintos: el dinero que va a Google y el dinero que pagas por gestionar la cuenta. Cuando una agencia mezcla ambos en una sola cifra, la conversación empieza mal.
+Google Ads en Ecuador no se evalúa por clics baratos. Se evalúa por retorno: cuánto dinero entra por cada dólar invertido en pauta, gestión y seguimiento comercial.
 
-La pauta compra clics. La gestión evita que esos clics se conviertan en visitas inútiles.
+La pauta compra clics. La gestión evita visitas inútiles. El ROAS dice si todo ese sistema está generando negocio real.
 
-Si quieres saber cuánto invertir, separa la cuenta.
+Si lo que necesitas es una tabla de tarifas y rangos de inversión, la página comercial correcta es [Precios de Google Ads en Ecuador](/precios-google-ads-ecuador/). Este artículo responde otra pregunta: cómo saber si esa inversión se paga sola.
 
-> **En resumen:** En Ecuador, Google Ads tiene dos costos separados: la **gestión de la agencia** ($200–$1.500/mes según complejidad) y el **presupuesto de pauta** que pagas directo a Google (desde $200–$500/mes para empezar). Una agencia seria nunca cobra margen sobre la pauta. Con una gestión profesional, el ROAS de referencia en Ecuador ronda 3x–5x.
+> **En resumen:** Para calcular el ROAS de Google Ads en Ecuador divide las ventas atribuibles a campañas entre la pauta invertida. En servicios, conviene mirar también costo por lead, tasa de cierre y ticket promedio. Una campaña puede tener ROAS 4x en ventas, pero perder dinero si el margen es bajo o si el equipo comercial responde tarde.
 
 ## Pauta vs gestión: la diferencia que evita malos contratos
 
@@ -42,31 +42,18 @@ Si quieres saber cuánto invertir, separa la cuenta.
 
 Una agencia transparente no cobra margen oculto sobre la pauta. Si inviertes $500 en Google, deberían ir $500 a Google.
 
-## Rangos de precio de Google Ads en Ecuador
+## Los costos que entran en el cálculo
 
-| Nivel | Gestión mensual | Pauta sugerida | Para quién sirve |
-|-------|-----------------|----------------|------------------|
-| Básico | $220 - $400 | $300 - $700 | Negocios locales o servicios con baja competencia |
-| Profesional | $400 - $800 | $700 - $2.000 | Pymes que necesitan leads constantes |
-| Avanzado | $800 - $1.500+ | $2.000 - $5.000+ | Ecommerce, educación, salud, B2B y sectores competidos |
+| Costo | Quién lo cobra | Cómo afecta el ROAS |
+|-------|----------------|----------------------|
+| Pauta | Google | Es la inversión publicitaria directa sobre la que se calcula el ROAS clásico |
+| Gestión | Agencia o especialista | Debe sumarse para entender rentabilidad total, especialmente en servicios |
+| Landing / web | Tu negocio o proveedor web | Si no convierte, sube el costo por lead aunque los clics sean buenos |
+| Respuesta comercial | Equipo interno | Si WhatsApp o ventas responden tarde, el ROAS cae sin que sea culpa del anuncio |
 
-El error típico es invertir $100 en pauta, esperar 40 leads y culpar al canal cuando no pasa nada. Con ese presupuesto Google apenas aprende.
+El error típico es mirar solo la pauta. Si inviertes $700 en Google y $380 en gestión, tu inversión real para el mes no es $700: es $1.080.
 
-## Cuánto invertir según tu industria
-
-Los costos por clic cambian según la intención de compra. No cuesta lo mismo vender almuerzos que captar pacientes para una clínica estética.
-
-| Industria | Pauta mínima sugerida | Comentario |
-|-----------|----------------------|------------|
-| Restaurantes y negocios locales | $300 - $600/mes | Funciona mejor combinado con Google Maps y Meta Ads |
-| Servicios profesionales | $500 - $1.200/mes | Requiere landing clara y seguimiento rápido por WhatsApp |
-| Clínicas y salud privada | $800 - $2.000/mes | CPC más alto, pero tickets de venta mayores |
-| Educación y cursos | $700 - $2.500/mes | Necesita embudo, remarketing y nurturing |
-| B2B industrial o software | $1.000 - $3.000+/mes | Menos volumen, leads más caros y más valiosos |
-
-La inversión correcta no se calcula por ganas. Se calcula por ticket promedio, margen y tasa de cierre.
-
-## Cómo calcular el ROAS esperado
+## Ejemplo simple de ROAS para servicios
 
 ROAS significa retorno sobre inversión publicitaria. Si inviertes $1.000 en pauta y generas $3.000 en ventas, tu ROAS es 3x.
 
@@ -85,6 +72,20 @@ Ejemplo:
 - Ingresos: $2.400.
 
 En ese escenario, la campaña funciona. No porque tenga muchos clics, sino porque convierte en dinero.
+
+## Punto de equilibrio: la cuenta que casi nadie hace
+
+Antes de subir presupuesto, define cuántas ventas necesitas para no perder plata.
+
+| Variable | Ejemplo |
+|----------|---------|
+| Ticket promedio | $400 |
+| Margen bruto | 45% |
+| Ganancia por cliente | $180 |
+| Inversión total mensual | $1.080 |
+| Clientes necesarios para empatar | 6 |
+
+Si la campaña genera 6 clientes, empata. Si genera 10, ya crea utilidad. Si genera 30 leads pero solo 2 ventas, el problema puede estar en la oferta, la landing o el seguimiento comercial.
 
 ## Qué debe hacer una agencia de Google Ads
 
@@ -138,12 +139,12 @@ Después de 30 días, revisa:
 
 Ese análisis vale más que cualquier promesa de "campañas inteligentes".
 
-Si quieres que tu inversión en pauta deje de ser una apuesta, revisa nuestro servicio de [campañas Google Ads y embudos de venta](/servicios/campanas-ads-y-embudos-de-venta/).
+Si quieres ver rangos concretos de pauta y gestión, revisa la página de [precios de Google Ads en Ecuador](/precios-google-ads-ecuador/). Si quieres que la inversión deje de ser una apuesta, mira nuestro servicio de [campañas Google Ads y embudos de venta](/servicios/campanas-ads-y-embudos-de-venta/).
 
 ## Preguntas frecuentes sobre Google Ads en Ecuador
 
-**¿Cuánto cuesta Google Ads en Ecuador?**
-La gestión profesional suele partir desde $220-$400/mes. A eso se suma la pauta, que recomendamos iniciar desde $300-$500/mes para obtener datos suficientes.
+**¿Cómo se calcula el ROAS de Google Ads?**
+El ROAS se calcula dividiendo los ingresos generados por la pauta entre la inversión publicitaria. Si inviertes $1.000 y generas $4.000 en ventas, tu ROAS es 4x.
 
 **¿La pauta de Google Ads se paga a la agencia?**
 No debería. El presupuesto de pauta debe pagarse directamente a Google desde la cuenta publicitaria del cliente. La agencia cobra solo la gestión y optimización.

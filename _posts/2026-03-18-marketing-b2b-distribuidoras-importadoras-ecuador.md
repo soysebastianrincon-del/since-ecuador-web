@@ -2,6 +2,7 @@
 layout: post
 title: "Marketing B2B para distribuidoras e importadoras en Ecuador"
 description: "Cómo las distribuidoras e importadoras en Ecuador consiguen clientes B2B con marketing digital. Google Ads, WhatsApp CRM y SEO para el sector comercial e industrial."
+resumen: "Las distribuidoras e importadoras en Ecuador pueden conseguir clientes B2B combinando Google Ads en búsquedas de intención comercial, WhatsApp conectado a CRM y SEO para posicionar líneas de producto. La métrica principal no son seguidores: son cotizaciones, reuniones y pedidos medibles por canal."
 h1: "Marketing B2B para distribuidoras e importadoras en Ecuador: el sistema que genera pedidos"
 excerpt: "El sector más desatendido del marketing digital en Ecuador tiene el retorno más alto. Aquí está el sistema que usan las distribuidoras que sí están creciendo."
 category: estrategias-marketing

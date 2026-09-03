@@ -3,6 +3,7 @@ layout: post
 title: "Cómo elegir una agencia de marketing digital en Guayaquil: guía completa"
 seo_title: "Cómo elegir agencia de marketing digital en Guayaquil (guía 2026)"
 description: "Cómo elegir agencia de marketing digital en Guayaquil. Precios reales, servicios incluidos y caso de éxito: Holographic Ecuador (CTR 7%, 15+ leads/día)."
+resumen: "Para elegir una agencia de marketing digital en Guayaquil conviene evaluar casos de éxito verificables en Ecuador, precios transparentes por escrito y reportes orientados a leads y ventas. Los planes serios parten desde $550/mes y deben diferenciar claramente estrategia, contenido, pauta y seguimiento comercial."
 h1: "Cómo elegir una agencia de marketing digital en Guayaquil"
 category: estrategias-marketing
 author: "Sebastián Rincón"
