@@ -3,7 +3,18 @@ layout: compress
 ---
 {% include head.html %}
 
-<body>
+{%- comment -%}
+  Asunto del mensaje de WhatsApp: el h1 de la pagina, o su titulo si no hay h1.
+  En la portada se deja vacio a proposito: alli el titulo es el SEO completo
+  ("... - Paquetes Turisticos - Walter Tours") y en un chat se lee mal.
+{%- endcomment -%}
+{%- capture _wa_asunto -%}
+  {%- unless page.url == '/' or page.url == '/index.html' -%}
+    {{ page.h1 | default: page.title }}
+  {%- endunless -%}
+{%- endcapture -%}
+{%- assign _wa_asunto = _wa_asunto | strip -%}
+<body data-wa-phone="{{ site.telefono }}" data-wa-message="Hola, quiero información sobre sus servicios de marketing digital{% if _wa_asunto != '' %} ({{ _wa_asunto | escape }}){% endif %}"{% unless page.url == '/' or page.url == '/index.html' %}{{ page.h1 | default: page.title | escape }}{% endunless %}" | strip -%}{%- if _a != "" %} ({{ _a }}){% endif -%}"{% if page.title %} data-wa-context="{{ page.title | escape }}"{% endif %}>
   <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KMQGBW4K"
   height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -66,6 +77,13 @@ layout: compress
     });
   }
 </script>
+{%- comment -%}
+  lead-whatsapp.js mide TODOS los clics hacia WhatsApp (antes solo se median
+  los [data-whatsapp-link], una minoria) y ensena el cuadro de recuperacion de
+  lead. Respeta el numero propio de cada enlace, que en estas paginas de ciudad
+  puede no ser el general.
+{%- endcomment -%}
+<script src="{{ '/js/lead-whatsapp.js' | relative_url }}" defer></script>
 </body>
 
 </html>

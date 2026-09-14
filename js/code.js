@@ -152,7 +152,10 @@ class WhatsAppModule {
       /iPhone|Android|iPad|iPod|Windows Phone|webOS|BlackBerry|Opera Mini|IEMobile|Mobile/i.test(
         navigator.userAgent,
       );
-    this.phone = "593995171362";
+    // El numero sale del <body data-wa-phone>, que el layout rellena desde
+    // _config.yml. Antes estaba escrito aqui y cambiarlo en el config no
+    // cambiaba los enlaces que monta este modulo.
+    this.phone = (document.body.dataset.waPhone || "593995171362").replace(/[^0-9]/g, "");
     this.hasClickedWhatsApp = false;
     this.exitIntentShown = false;
     this.whatsappClickTime = null;
@@ -164,8 +167,8 @@ class WhatsAppModule {
 
     this.setupWhatsAppLinks(links);
     this.setupFloatingButton();
-    this.setupExitIntent();
-    this.setupVisibilityTracking();
+    // setupExitIntent() y setupVisibilityTracking() desactivados: su cuadro
+    // competia con el de lead-whatsapp.js. Ver la nota de trackWhatsAppClick.
   }
 
   setupWhatsAppLinks(links) {
@@ -612,29 +615,17 @@ class WhatsAppModule {
     return modal;
   }
 
-  trackWhatsAppClick() {
-    // Push event to GTM dataLayer for proper tracking
-    if (window.dataLayer) {
-      window.dataLayer.push({
-        event: "whatsapp_contact",
-        event_category: "engagement",
-        event_label: "whatsapp_link_click",
-        page_path: window.location.pathname,
-        page_title: document.title,
-        timestamp: new Date().toISOString(),
-      });
-    }
-
-    // Fallback for older gtag implementation
-    if (typeof gtag !== "undefined") {
-      gtag("event", "whatsapp_contact", {
-        event_category: "engagement",
-        event_label: "whatsapp_link_click",
-        page_path: window.location.pathname,
-        value: 1,
-      });
-    }
-  }
+  /*
+   * Medicion y recuperacion: las hace js/lead-whatsapp.js.
+   *
+   * Este modulo solo conserva lo que no duplica: fijar el href de los
+   * [data-whatsapp-link] y el globo del boton flotante. Antes empujaba su
+   * propio evento 'whatsapp_contact' (que habria contado doble) y montaba dos
+   * cuadros mas —exit intent y recuperacion por visibilidad— que competian
+   * con el de lead-whatsapp.js. Y solo cubria los [data-whatsapp-link]: los
+   * demas enlaces a WhatsApp del sitio no se median.
+   */
+  trackWhatsAppClick() { /* lo hace lead-whatsapp.js */ }
 }
 
 // ================================
