@@ -8,6 +8,7 @@ category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-04-01 10:00:00 -0500
 hero: /img/captacion-pacientes-redes-sociales-ecuador.avif
+hero_responsive: true
 jpg: /img/captacion-pacientes-redes-sociales-ecuador.avif
 alt: "Captación de pacientes con redes sociales para clínicas en Ecuador"
 tags: [marketing salud, captación pacientes, redes sociales clínicas]

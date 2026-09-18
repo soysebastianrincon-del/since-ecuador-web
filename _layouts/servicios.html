@@ -2,26 +2,23 @@
 layout: default
 ---
 
-<div class="breadcrumbs wrapper" itemscope itemtype="http://schema.org/BreadcrumbList">
-  <span itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
-    <a itemprop="item" href="{{ '/' | relative_url }}">
-      <span itemprop="name">Inicio</span>
+<div class="breadcrumbs wrapper">
+  <span>
+    <a href="{{ '/' | relative_url }}">
+      <span>Inicio</span>
     </a>
-    <meta itemprop="position" content="1" />
   </span>
   {% if page.collection == 'servicios' %}
   <span>/</span>
-  <span itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
-    <a itemprop="item" href="{{ '/servicios/' | relative_url }}">
-      <span itemprop="name">Servicios</span>
+  <span>
+    <a href="{{ '/servicios/' | relative_url }}">
+      <span>Servicios</span>
     </a>
-    <meta itemprop="position" content="2" />
   </span>
   {% endif %}
   <span>/</span>
-  <span itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
-    <span itemprop="name">{{ page.title | remove: "- Since Marketing Digital" }}</span>
-    <meta itemprop="position" content="{% if page.collection == 'servicios' %}3{% else %}2{% endif %}" />
+  <span>
+    <span>{{ page.title | remove: "- Since Marketing Digital" }}</span>
   </span>
 </div>
 

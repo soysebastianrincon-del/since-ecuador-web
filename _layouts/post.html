@@ -2,10 +2,10 @@
 layout: default
 ---
 
-<article class="wrapper" itemscope itemtype="http://schema.org/BlogPosting">
+<article class="wrapper">
   {% include blog-breadcrumbs.html %}
   
-  <div itemprop="articleBody" class="post_content">
+  <div class="post_content">
     <div class="flow">
       {{ content }}
       <div class="highlight-card">
@@ -33,15 +33,15 @@ layout: default
   <footer class="two_columns">
     <div>
       <h4>Comparte:</h4>
-      <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absolute_url }}" target="_blank" class="btn btn-secondary">LinkedIn</a>
-      <a href="https://wa.me/?text={{ page.title | uri_escape }}%20{{ page.url | absolute_url }}" target="_blank" class="btn btn-secondary">WhatsApp</a>
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absolute_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+      <a href="https://wa.me/?text={{ page.title | uri_escape }}%20{{ page.url | absolute_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">WhatsApp</a>
     </div>
   </footer>
 </article>
 
 {% if page.author %}
 {% assign author = site.data.authors[page.author] %}
-<section class="wrapper author-bio" itemscope itemtype="https://schema.org/Person">
+<section class="wrapper author-bio">
   <div class="highlight-card">
     <div class="card-content flow">
       <div class="author-bio__header">
@@ -57,16 +57,16 @@ layout: default
         >
         <div>
           <p class="author-bio__label">Escrito por</p>
-          <a href="{{ author.page | relative_url }}" title="Ver página de {{ page.author }}"><strong itemprop="name">{{ page.author }}</strong></a>
-          <p itemprop="jobTitle">{{ author.job_title }}</p>
+          <a href="{{ author.page | relative_url }}" title="Ver página de {{ page.author }}"><strong>{{ page.author }}</strong></a>
+          <p>{{ author.job_title }}</p>
         </div>
       </div>
-      <p itemprop="description">{{ author.description }}</p>
+      <p>{{ author.description }}</p>
       {% if author.linkedin %}
-      <a href="{{ author.linkedin }}" rel="nofollow noreferrer noopener" target="_blank" class="btn btn-secondary" itemprop="sameAs" title="Perfil de {{ page.author }} en LinkedIn">Ver perfil en LinkedIn</a>
+      <a href="{{ author.linkedin }}" rel="nofollow noreferrer noopener" target="_blank" class="btn btn-secondary" title="Perfil de {{ page.author }} en LinkedIn">Ver perfil en LinkedIn</a>
       {% endif %}
       {% if author.website %}
-      <a href="{{ author.website }}" rel="noopener noreferrer" target="_blank" class="btn btn-primary" itemprop="url" title="Mira la web del SEO Julián Franco">Mira la web del SEO Julián Franco</a>
+      <a href="{{ author.website }}" rel="noopener noreferrer" target="_blank" class="btn btn-primary" title="Mira la web del SEO Julián Franco">Mira la web del SEO Julián Franco</a>
       {% endif %}
     </div>
   </div>

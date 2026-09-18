@@ -10,6 +10,7 @@ author: "Sebastián Rincón"
 date: 2026-02-22 09:00:00 -0500
 last_modified_at: 2026-05-28 09:00:00 -0500
 hero: /img/influencers-ecuador-guia.avif
+hero_responsive: true
 jpg: /img/influencers-ecuador-guia.jpg
 alt: "Influencer ecuatoriano creando contenido para marca"
 tags:

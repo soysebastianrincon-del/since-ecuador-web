@@ -16,11 +16,10 @@ Referencia de los componentes HTML del proyecto y dónde encontrar ejemplos real
 | Botón secundario | `_includes/button-secondary.html` | CTA secundario |
 | Botón WhatsApp | `_includes/button-whatsapp.html` | CTA WhatsApp flotante |
 | CTA gradiente | `_includes/cta-gradient.html` | Bloque CTA con fondo degradado |
-| Card de post | `_includes/blog-post-card.html` | Tarjeta de artículo en listados |
 | Posts relacionados | `_includes/blog-related-posts.html` | Sidebar de posts relacionados |
 | Schema | `_includes/schema.html` | JSON-LD Organization + WebSite + tipo según layout (BlogPosting, Service, LocalBusiness, FAQPage) — se incluye solo, no requiere include manual |
 | Head | `_includes/head.html` | Meta tags, OG, canonical, GTM |
-| Scripts | `_includes/scripts.html` | JS diferido al final del body |
+| Scripts | `js/code.js` (via `<script defer>` en `_layouts/default.html`) | JS del sitio, cargado en todas las páginas (módulos se activan según lo que haya en el DOM) |
 
 ## CSS modular `_includes/css/`
 

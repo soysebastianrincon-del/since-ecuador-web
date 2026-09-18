@@ -8,6 +8,7 @@ category: estrategias-marketing
 author: "Julián Franco"
 date: 2026-05-29 09:00:00 -0500
 hero: /img/seo-ecuador-posicionamiento-precio.avif
+hero_responsive: true
 jpg: /img/seo-ecuador-posicionamiento-precio.jpg
 alt: "Precios de SEO en Ecuador para empresas"
 tags: [precio-seo-ecuador, posicionamiento-web-ecuador, tarifas-seo]

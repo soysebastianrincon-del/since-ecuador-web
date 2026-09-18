@@ -8,6 +8,7 @@ category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-05-29 10:00:00 -0500
 hero: /img/precio-google-ads-ecuador.avif
+hero_responsive: true
 jpg: /img/precio-google-ads-ecuador.jpg
 alt: "Costo de Google Ads en Ecuador y retorno de inversión"
 tags: [roas-google-ads, google-ads-ecuador, inversion-google-ads]

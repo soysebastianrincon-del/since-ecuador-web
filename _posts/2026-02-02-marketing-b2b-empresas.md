@@ -9,6 +9,7 @@ category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-02-02 09:00:00 -0500
 hero: /img/marketing-b2b-ecuador.avif
+hero_responsive: true
 jpg: /img/marketing-b2b-ecuador.jpg
 alt: "Reunión de negocios B2B en oficinas de Quito"
 tags: [marketing-b2b, empresas-ecuador, linkedin-b2b, ventas-corporativas]

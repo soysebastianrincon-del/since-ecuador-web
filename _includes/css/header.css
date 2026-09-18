@@ -1,33 +1,8 @@
 /* Header hero styles remain the same... */
-.hero {
-  position: relative;
-  padding-block-start: 80px;
-  overflow: hidden;
-  min-height: 85dvh;
-}
-
-.hero-background {
-  position: absolute;
-  inset-block-end: 0;
-  inset-inline-start: 0;
-  width: 100%;
-  object-fit: cover;
-  object-position: center bottom;
-  z-index: -1;
-}
-
-.hero-services {
-  position: relative;
-  min-height: 90vh;
-  overflow: visible;
-}
-
-.img-bottom {
-  position: relative;
-  inset-block-start: 320px;
-  z-index: 2;
-  animation: astronaut-gentle-float 5s ease-in-out infinite;
-}
+/* Estructura (position/tamaño) de .hero, .hero-background, .hero-services,
+   .hero-content, .header_general e .img-bottom vive ahora en critical.css
+   para reservar el layout desde el primer render (Fase 1.1, 2026-09).
+   Acá solo queda lo decorativo: no afecta el tamaño de la caja. */
 
 .hero-space {
   position: relative;
@@ -49,19 +24,13 @@
   }
 }
 
-.hero-content {
-  display: grid;
-  place-items: center;
-  padding-block-start: 14vh;
-
-  h1 {
-    text-align: center;
-  }
-}
-
 .hero-text {
   display: grid;
   place-items: center;
+}
+
+.img-bottom {
+  animation: astronaut-gentle-float 5s ease-in-out infinite;
 }
 
 .vertical-text::before {
@@ -79,31 +48,15 @@
   transition: opacity 0.3s ease;
 }
 
-.header_general {
-  min-height: 95dvh;
-  display: grid;
-  align-content: center;
-
-  h1 {
-    margin: 0;
-    max-width: 800px;
-  }
-}
-
 .hero::before {
   content: '';
   position: absolute;
   inset: 0;
-  background: 
+  background:
     radial-gradient(circle at 25% 50%, rgb(1 1 1 / 0.8) 0%, rgb(1 1 1 / 0.3) 50%, transparent 80%),
     linear-gradient(135deg, rgb(1 1 1 / 0.6) 0%, rgb(1 1 1 / 0.1) 100%);
   z-index: 1;
   pointer-events: none;
-}
-
-.hero-content {
-  position: relative;
-  z-index: 2;
 }
 
 .hero-services::before {
@@ -127,7 +80,7 @@
 
 .hero h1,
 .hero-services h1 {
-  text-shadow: 
+  text-shadow:
     1px 1px 3px rgb(0 0 0 / 0.8),
     0 0 6px rgb(0 0 0 / 0.4);
 }
@@ -137,9 +90,18 @@
   text-shadow: 1px 1px 2px rgb(0 0 0 / 0.7);
 }
 
+/* Fase 4 (2026-09-17): algunos posts renderizan su excerpt como
+   <blockquote> en vez de <p> (ver _includes/header.html, caso "post").
+   Sin este reset, el navegador le aplica su margen/indentacion por
+   defecto de blockquote y el resumen se ve desalineado del resto. */
+.hero-services blockquote {
+  margin: 0;
+  border: 0;
+}
+
 .hero .btn,
 .hero-services .btn {
-  box-shadow: 
+  box-shadow:
     0 4px 12px rgb(0 0 0 / 0.3),
     0 2px 4px rgb(221 179 8 / 0.4);
   position: relative;

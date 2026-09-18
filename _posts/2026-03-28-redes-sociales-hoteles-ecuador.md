@@ -8,6 +8,7 @@ category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-03-28 10:00:00 -0500
 hero: /img/redes-sociales-hoteles-ecuador.avif
+hero_responsive: true
 jpg: /img/redes-sociales-hoteles-ecuador.jpg
 alt: "Manejo de redes sociales para hoteles y turismo en Ecuador"
 tags: [redes sociales hoteles, turismo digital Ecuador, Instagram hoteles]

@@ -1,6 +1,6 @@
-<!doctype html>
+<!DOCTYPE html>
 {%- assign hero_meta_fallback = page.hero -%}
-{%- if page.hero and page.layout != "post" and page.layout != "default" -%}
+{%- if page.hero and page.layout != "default" and (page.layout != "post" or page.hero_responsive) -%}
   {%- assign hero_meta_fallback = page.hero | replace: '.avif', '-1920.avif' -%}
 {%- endif -%}
 <html lang="{{ site.lang | default: 'es-EC' }}">
@@ -8,7 +8,7 @@
     <meta charset="utf-8" >
     <meta
       name="viewport"
-      content="width=device-width, initial-scale=1.0, minimal-ui"
+      content="width=device-width, initial-scale=1.0"
     >
     {% if page.robots %}
     <meta name="robots" content="{{ page.robots }}" >
@@ -31,7 +31,7 @@
     >
     <link
       rel="canonical"
-      href="{% if page.canonical %}{{ page.canonical }}{% else %}{{ page.url | replace:'index.html','' | absolute_url }}{% endif %}"
+      href="{% if page.canonical %}{{ page.canonical | absolute_url }}{% else %}{{ page.url | replace:'index.html','' | absolute_url }}{% endif %}"
     >
 
     <!-- DNS Prefetch y Preconexiones -->
@@ -182,9 +182,13 @@
     >
     {% endif %}
 
-    <!-- Prefetch páginas importantes -->
+    <!-- Prefetch páginas importantes: no prefetchear la página en la que ya se está -->
+    {%- if page.url != '/servicios/' %}
     <link rel="prefetch" href="{{ '/servicios/' | relative_url }}" >
+    {%- endif %}
+    {%- if page.url != '/contacto/' %}
     <link rel="prefetch" href="{{ '/contacto/' | relative_url }}" >
+    {%- endif %}
 
     {% include styles.html %}
 

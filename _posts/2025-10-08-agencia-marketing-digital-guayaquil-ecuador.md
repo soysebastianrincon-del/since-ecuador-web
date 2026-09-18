@@ -9,6 +9,7 @@ category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2025-10-08 09:00:00 -0500
 hero: /img/agencia-marketing-digital-guayaquil-ecuador.avif
+hero_responsive: true
 jpg: /img/agencia-marketing-digital-guayaquil-ecuador.jpg
 alt: "Guía para elegir agencia de marketing digital en Guayaquil Ecuador"
 tags: 

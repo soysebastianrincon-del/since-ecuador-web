@@ -9,6 +9,7 @@ category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-03-10 09:00:00 -0500
 hero: /img/guia-marketing-industrial-2026.avif
+hero_responsive: true
 jpg: /img/guia-marketing-industrial-2026.jpg
 alt: "Ingeniero industrial usando tablet en planta de producción"
 tags:
