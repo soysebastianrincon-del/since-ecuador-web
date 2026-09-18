@@ -62,7 +62,7 @@ Somos una <a href="{{ '/' | relative_url }}" title="Agencia de marketing digital
 
 <figure class="wrapper">
   <img src="{{ '/img/como-elegir-mejor-agencia-marketing-digital-ecuador.avif' | relative_url }}"
-       alt="Criterios para elegir la mejor agencia de marketing digital en Ecuador"
+       alt="Criterios para elegir la mejor agencia de marketing digital en Ecuador" title="Criterios para elegir la mejor agencia de marketing digital en Ecuador"
        width="600"
        height="400"
        loading="lazy">

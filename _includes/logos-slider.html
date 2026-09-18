@@ -5,12 +5,12 @@
     <div class="slide-container" style="--items-count: {{ total_items | times: 2 }};">
       {% for logo in logos %}
         <figure>
-          <img src="{{ logo.logo | relative_url }}" alt="{{ logo.name }}" loading="lazy" decoding="async" width="120" height="120">
+          <img src="{{ logo.logo | relative_url }}" alt="{{ logo.name }}" title="{{ logo.name }}" loading="lazy" decoding="async" width="120" height="120">
         </figure>
       {% endfor %}
       {% for logo in logos %}
         <figure>
-          <img src="{{ logo.logo | relative_url }}" alt="{{ logo.name }}" loading="lazy" decoding="async" width="120" height="120">
+          <img src="{{ logo.logo | relative_url }}" alt="{{ logo.name }}" title="{{ logo.name }}" loading="lazy" decoding="async" width="120" height="120">
         </figure>
       {% endfor %}
     </div>

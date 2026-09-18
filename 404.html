@@ -23,12 +23,12 @@ description: "Lo sentimos, la página que buscas no existe. Explora nuestros ser
     </ul>
   </div>
   <div>
-    <img src="{{ 'img/since-icon.avif' | relative_url }}" width="300" height="300" alt="Since Marketing Digital" class="team-img" loading="lazy">
+    <img src="{{ 'img/since-icon.avif' | relative_url }}" width="300" height="300" alt="Since Marketing Digital" title="Since Marketing Digital" class="team-img" loading="lazy">
   </div>
 </section>
 
 <section class="wrapper text_center">
-  <img src="{{ 'img/since-logo.avif' | relative_url }}" alt="Logotipo de Since Agencia de Marketing Digital" width="320" height="100">
+  <img src="{{ 'img/since-logo.avif' | relative_url }}" alt="Logotipo de Since Agencia de Marketing Digital" title="Logotipo de Since Agencia de Marketing Digital" width="320" height="100">
   <p>¿Necesitas ayuda para encontrar lo que buscas?</p>
   <p>Estamos aquí para ayudarte.</p>
   <p>Nuestro equipo está listo para responder a todas tus preguntas</p>
@@ -44,7 +44,7 @@ description: "Lo sentimos, la página que buscas no existe. Explora nuestros ser
       {% for contact in contacts %}
       {% assign info = contact | split: "|" %}
       <div class="contact-overlay">
-        <img src="{{ info[1] | prepend: 'img/' | relative_url }}" width="128" height="128" alt="{{ info[3] }}"
+        <img src="{{ info[1] | prepend: 'img/' | relative_url }}" width="128" height="128" alt="{{ info[3] }}" title="{{ info[3] }}"
           class="contact-circle">
         <a href="{{ info[0] }}" class="contact-link">{{ info[2] }}</a>
       </div>

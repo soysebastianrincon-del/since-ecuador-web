@@ -34,7 +34,7 @@
     sizes="100vw">
   <img
     src="{{ include.src | replace: '.avif', '-1920.avif' | relative_url }}"
-    alt="{{ include.alt }}"
+    alt="{{ include.alt }}" title="{{ include.alt }}"
     width="1920"
     height="1080"
     loading="eager"

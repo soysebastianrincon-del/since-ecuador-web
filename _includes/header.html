@@ -35,7 +35,7 @@
       %}
     </div>
     <div class="img-bottom">
-      <img src="{{ 'img/since-marketing-digital-logotipo.avif' | relative_url }}" width="560" height="629" loading="eager" alt="Logotipo de la agencia de marketing digital Since" decoding="async">
+      <img src="{{ 'img/since-marketing-digital-logotipo.avif' | relative_url }}" width="560" height="629" loading="eager" alt="Logotipo de la agencia de marketing digital Since" title="Logotipo de la agencia de marketing digital Since" decoding="async">
     </div>
   </div>
 
@@ -79,7 +79,7 @@
   {% include hero-picture.html src=page.hero alt=page.alt %}
   {% else %}
   <picture>
-    <img src="{{ page.hero | relative_url }}" alt="{{page.alt}}" width="1920" height="1080" loading="eager" fetchpriority="high" decoding="async" class="hero-background">
+    <img src="{{ page.hero | relative_url }}" alt="{{page.alt}}" title="{{page.alt}}" width="1920" height="1080" loading="eager" fetchpriority="high" decoding="async" class="hero-background">
   </picture>
   {% endif %}
 </header>

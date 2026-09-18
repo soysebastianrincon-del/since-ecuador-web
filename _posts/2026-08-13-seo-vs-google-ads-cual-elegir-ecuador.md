@@ -37,7 +37,7 @@ faq:
 
 <figure class="wrapper">
   <img src="{{ '/img/seo-vs-google-ads-ecuador-comparativa.avif' | relative_url }}"
-       alt="Comparativa entre SEO y Google Ads para empresas en Ecuador"
+       alt="Comparativa entre SEO y Google Ads para empresas en Ecuador" title="Comparativa entre SEO y Google Ads para empresas en Ecuador"
        width="600"
        height="400"
        loading="lazy">
