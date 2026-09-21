@@ -694,7 +694,7 @@ Componentes reutilizables en _includes/:
 ├── head.html, nav.html, header.html, footer.html  ← Estructura
 ├── formulario.html                                  ← Formulario de contacto
 ├── button.html, button-secondary.html               ← Botones CTA
-├── blog-post-card.html, blog-related-posts.html     ← Cards de blog
+├── blog-related-posts.html                          ← Posts relacionados en sidebar
 ├── slider.html, testimonios.html                    ← UI components
 ├── schema.html                                      ← Structured data
 └── cookie-banner.html                               ← GDPR consent

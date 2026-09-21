@@ -8,6 +8,7 @@ category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-04-04 10:00:00 -0500
 hero: /img/marketing-digital-consultorios-ecuador.avif
+hero_responsive: true
 jpg: /img/marketing-digital-consultorios-ecuador.avif
 alt: "Marketing digital para consultorios médicos privados en Ecuador"
 tags: [marketing consultorios, salud digital Ecuador, captación pacientes]

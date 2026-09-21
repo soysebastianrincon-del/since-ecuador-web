@@ -2,7 +2,7 @@
 layout: general
 title: "Blog de marketing digital | Estrategias y guías para Ecuador"
 description: "Descubre estrategias avanzadas de marketing digital, casos de éxito reales y herramientas profesionales. Contenido exclusivo para empresarios que buscan resultados."
-hero: img/blog-since.avif
+hero: /img/blog-since.avif
 h1: Estrategias de marketing digital que generan resultados
 excerpt: Contenido profesional para empresarios que toman en serio su crecimiento digital
 ---
@@ -87,7 +87,7 @@ excerpt: Contenido profesional para empresarios que toman en serio su crecimient
         <a href="{{ post.url | relative_url }}">
           <img
             src="{{ post.hero | relative_url }}"
-            alt="{{ post.alt | default: post.title }}"
+            alt="{{ post.alt | default: post.title }}" title="{{ post.alt | default: post.title }}"
             loading="lazy"
             width="400"
             height="240"
@@ -116,7 +116,7 @@ excerpt: Contenido profesional para empresarios que toman en serio su crecimient
         <div class="blog-card-footer">
           <img
             src="{{ '/img/sebastian-rincon-since.avif' | relative_url }}"
-            alt="Sebastián Rincón"
+            alt="Sebastián Rincón" title="Sebastián Rincón"
             width="32"
             height="32"
             class="blog-card-avatar"

@@ -1,94 +1,20 @@
 <!-- Archivo: _includes/cookie-banner.html -->
 <div id="cookie-banner" class="cookie-banner">
   <div class="cookie-content">
-      <p>Este sitio web utiliza cookies propias y de terceros para mejorar la experiencia de usuario y obtener estadísticas de navegación. 
-          <a href="{{'/politica-privacidad/'|relative_url}}">Más información</a>
+      <p>Este sitio web utiliza cookies propias y de terceros para mejorar la experiencia de usuario y obtener estadísticas de navegación.
+          <a href="{{'/politica-privacidad/'|relative_url}}">Leer la política de privacidad</a>
       </p>
       <div class="cookie-buttons">
-          <button onclick="acceptCookies()" class="button-accept">Aceptar todas</button>
-          <button onclick="rejectCookies()" class="button-reject">Solo esenciales</button>
+          <button type="button" onclick="acceptCookies()" class="button-accept">Aceptar todas</button>
+          <button type="button" onclick="rejectCookies()" class="button-reject">Solo esenciales</button>
       </div>
   </div>
 </div>
 
-<style>
-.cookie-banner {
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  background: rgba(33, 33, 33, 0.95);
-  color: white;
-  padding: 1rem;
-  z-index: 1000;
-  display: none;
-}
-
-.cookie-content {
-  max-width: 1200px;
-  margin: 0 auto;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 1rem;
-  flex-wrap: wrap;
-}
-
-.cookie-content p {
-  margin: 0;
-  flex: 1;
-  min-width: 280px;
-}
-
-.cookie-content a {
-  color: var(--accion);
-  text-decoration: underline;
-}
-
-.cookie-buttons {
-  display: flex;
-  gap: 0.5rem;
-}
-
-button {
-  padding: 0.5rem 1rem;
-  border: none;
-  border-radius: 4px;
-  cursor: pointer;
-  font-weight: 500;
-  transition: background-color 0.2s;
-}
-
-.button-accept {
-  background: var(--accion);
-  color: white;
-}
-
-.button-accept:hover {
-  background: var(--secundario);
-}
-
-.button-reject {
-  background: transparent;
-  color: white;
-  border: 1px solid white;
-}
-
-.button-reject:hover {
-  background: rgba(255, 255, 255, 0.1);
-}
-
-@media (max-width: 600px) {
-  .cookie-content {
-      text-align: center;
-  }
-  
-  .cookie-buttons {
-      width: 100%;
-      justify-content: center;
-  }
-}
-</style>
+<!-- Fase 4 (2026-09-17): el CSS de este banner se movio a _includes/css/universal.css. -->
+<!-- Un <style> aqui quedaba anidado dentro de <body> (invalido segun la especificacion HTML: -->
+<!-- <style> solo se permite en <head>, salvo con el atributo scoped, que se elimino de HTML5). -->
+<!-- Hallazgo real de html-validate (alternativa local al validador W3C, sin acceso a internet). -->
 
 <script>
   var CONSENT_KEY = 'cookie-consent';

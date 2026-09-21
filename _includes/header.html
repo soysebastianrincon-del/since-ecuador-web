@@ -1,7 +1,7 @@
 {% assign layout = page.layout %}
 {% case layout %}
 {% when "default" %}
-<header class="hero"> 
+<header class="hero">
     <div class="hero-content wrapper">
       {% if page.h1 %}
       <h1>{{ page.h1 }}</h1>
@@ -15,90 +15,12 @@
     </div>
   <div class="vertical-text"></div>
 
-  <picture>
-    <!-- Móviles pequeños (hasta 599px) -->
-    <source 
-      media="(max-width: 599px)"
-      type="image/avif"
-      srcset="{{ '/img/hero-since-agencia-marketing-digital.avif' | replace: '.avif', '-440.avif' | relative_url }}"
-      sizes="100vw">
-    
-    <!-- Tabletas (600px - 991px) -->
-    <source 
-      media="(min-width: 600px) and (max-width: 991px)"
-      type="image/avif"
-      srcset="{{ '/img/hero-since-agencia-marketing-digital.avif' | replace: '.avif', '-768.avif' | relative_url }}"
-      sizes="100vw">
-    
-    <!-- Laptops (992px - 1439px) -->
-    <source 
-      media="(min-width: 992px) and (max-width: 1439px)"
-      type="image/avif"
-      srcset="{{ '/img/hero-since-agencia-marketing-digital.avif' | replace: '.avif', '-1024.avif' | relative_url }}"
-      sizes="100vw">
-    
-    <!-- Escritorio HD (1440px - 1919px) -->
-    <source 
-      media="(min-width: 1440px) and (max-width: 1919px)"
-      type="image/avif"
-      srcset="{{ '/img/hero-since-agencia-marketing-digital.avif' | replace: '.avif', '-1440.avif' | relative_url }}"
-      sizes="100vw">
-    
-    <!-- Escritorio Full HD (1920px+) e imagen por defecto -->
-    <img 
-      src="{{ '/img/hero-since-agencia-marketing-digital.avif' | replace: '.avif', '-1920.avif' | relative_url }}"
-      alt="Estrella en el espacio vacío representando a Since agencia de marketing digital como la única que brilla en el universo digital"
-      width="1920"
-      height="1080"
-      loading="eager"
-      fetchpriority="high"
-      decoding="async"
-      class="hero-background">
-  </picture>
+  {% include hero-picture.html src="/img/hero-since-agencia-marketing-digital.avif" alt="Estrella en el espacio vacío representando a Since agencia de marketing digital como la única que brilla en el universo digital" %}
 </header>
 
 {% when "servicios" %}
 <header class="hero-services">
-  <picture>
-    <!-- Móviles pequeños (hasta 599px) -->
-    <source 
-      media="(max-width: 599px)"
-      type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-440.avif' | relative_url }}"
-      sizes="100vw">
-    
-    <!-- Tabletas (600px - 991px) -->
-    <source 
-      media="(min-width: 600px) and (max-width: 991px)"
-      type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-768.avif' | relative_url }}"
-      sizes="100vw">
-    
-    <!-- Laptops (992px - 1439px) -->
-    <source 
-      media="(min-width: 992px) and (max-width: 1439px)"
-      type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-1024.avif' | relative_url }}"
-      sizes="100vw">
-    
-    <!-- Escritorio HD (1440px - 1919px) -->
-    <source 
-      media="(min-width: 1440px) and (max-width: 1919px)"
-      type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-1440.avif' | relative_url }}"
-      sizes="100vw">
-    
-    <!-- Escritorio Full HD (1920px+) e imagen por defecto -->
-    <img 
-      src="{{ page.hero | replace: '.avif', '-1920.avif' | relative_url }}"
-      alt="{{page.alt}}"
-      width="1920"
-      height="1080"
-      loading="eager"
-      fetchpriority="high"
-      decoding="async"
-      class="hero-background">
-  </picture>
+  {% include hero-picture.html src=page.hero alt=page.alt %}
   <div class=" two_columns wrapper">
     <div>
       <h1>{{ page.h1 }}</h1>
@@ -113,55 +35,15 @@
       %}
     </div>
     <div class="img-bottom">
-      <img src="{{ 'img/since-marketing-digital-logotipo.avif' | relative_url }}" width="560" height="629" loading="eager" alt="Logotipo de la agencia de marketing digital Since" decoding="async">
+      <img src="{{ 'img/since-marketing-digital-logotipo.avif' | relative_url }}" width="560" height="629" loading="eager" alt="Logotipo de la agencia de marketing digital Since" title="Logotipo de la agencia de marketing digital Since" decoding="async">
     </div>
   </div>
 
 </header>
 {% when "categoria" %}
 <header class="hero-services">
-
-  <picture>
-    <!-- Móviles pequeños (hasta 599px) -->
-    <source
-      media="(max-width: 599px)"
-      type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-440.avif' | relative_url }}"
-      sizes="100vw">
-
-    <!-- Tabletas (600px - 991px) -->
-    <source
-      media="(min-width: 600px) and (max-width: 991px)"
-      type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-768.avif' | relative_url }}"
-      sizes="100vw">
-
-    <!-- Laptops (992px - 1439px) -->
-    <source
-      media="(min-width: 992px) and (max-width: 1439px)"
-      type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-1024.avif' | relative_url }}"
-      sizes="100vw">
-
-    <!-- Escritorio HD (1440px - 1919px) -->
-    <source
-      media="(min-width: 1440px) and (max-width: 1919px)"
-      type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-1440.avif' | relative_url }}"
-      sizes="100vw">
-
-    <!-- Escritorio Full HD (1920px+) e imagen por defecto -->
-    <img
-      src="{{ page.hero | replace: '.avif', '-1920.avif' | relative_url }}"
-      alt="{{ page.alt | default: page.h1 }}"
-      width="1920"
-      height="1080"
-      loading="eager"
-      fetchpriority="high"
-      decoding="async"
-      class="hero-background">
-  </picture>
-
+  {% assign hero_alt = page.alt | default: page.h1 %}
+  {% include hero-picture.html src=page.hero alt=hero_alt %}
 </header>
 
 {% when "post" %}
@@ -169,7 +51,22 @@
 
   <div class="wrapper header">
     <h1 class="text-primary text_center">{{ page.h1 }}</h1>
+    {%- comment -%}
+      Fase 4 (2026-09-17): page.excerpt es el resumen automatico de Jekyll
+      (el primer bloque del contenido del post). En la mayoria de posts es
+      texto plano y necesita el <p> de abajo. Pero varios posts empiezan con
+      un blockquote "> **En resumen:** ..." y en esos casos page.excerpt ya
+      trae su propio <blockquote><p>...</p></blockquote> completo: envolverlo
+      otra vez en <p> generaba <p><blockquote>...</blockquote></p>, invalido
+      (un <p> no puede contener un <blockquote>). Hallazgo real de
+      html-validate (alternativa local al validador W3C, sin acceso a
+      internet). No cambia el texto visible, solo la estructura HTML.
+    {%- endcomment -%}
+    {%- if page.excerpt contains '<blockquote' -%}
+    {{ page.excerpt }}
+    {%- else -%}
     <p>{{ page.excerpt }}</p>
+    {%- endif -%}
     <small class="post-date">
       {{ page.date | date: "%d/%m/%Y" }} - Categoría: {{ page.categories | first }}
     </small>
@@ -178,9 +75,13 @@
     {% endif %}
   </div>
 
+  {% if page.hero_responsive %}
+  {% include hero-picture.html src=page.hero alt=page.alt %}
+  {% else %}
   <picture>
-    <img src="{{ page.hero | relative_url }}" alt="{{page.alt}}" width="1920" height="1080" loading="eager" class="hero-background">
+    <img src="{{ page.hero | relative_url }}" alt="{{page.alt}}" title="{{page.alt}}" width="1920" height="1080" loading="eager" fetchpriority="high" decoding="async" class="hero-background">
   </picture>
+  {% endif %}
 </header>
 
 {% when "general" %}
@@ -193,37 +94,8 @@
     {% include button.html text="Hablar con un estratega" %}
   </div>
 
-  <picture>
-    <source
-      media="(max-width: 599px)"
-      type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-440.avif' | relative_url }}"
-      sizes="100vw">
-    <source
-      media="(min-width: 600px) and (max-width: 991px)"
-      type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-768.avif' | relative_url }}"
-      sizes="100vw">
-    <source
-      media="(min-width: 992px) and (max-width: 1439px)"
-      type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-1024.avif' | relative_url }}"
-      sizes="100vw">
-    <source
-      media="(min-width: 1440px) and (max-width: 1919px)"
-      type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-1440.avif' | relative_url }}"
-      sizes="100vw">
-    <img
-      src="{{ page.hero | replace: '.avif', '-1920.avif' | relative_url }}"
-      alt="{{ page.alt | default: page.h1 }}"
-      width="1920"
-      height="1080"
-      loading="eager"
-      fetchpriority="high"
-      decoding="async"
-      class="hero-background">
-  </picture>
+  {% assign hero_alt = page.alt | default: page.h1 %}
+  {% include hero-picture.html src=page.hero alt=hero_alt %}
 </header>
 
 {% else %}
@@ -247,47 +119,8 @@
     {% endif %}
   </div>
   {% endif %}
-  
-  <picture>
-    <!-- Móviles pequeños (hasta 599px) -->
-    <source 
-      media="(max-width: 599px)"
-      type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-440.avif' | relative_url }}"
-      sizes="100vw">
-    
-    <!-- Tabletas (600px - 991px) -->
-    <source 
-      media="(min-width: 600px) and (max-width: 991px)"
-      type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-768.avif' | relative_url }}"
-      sizes="100vw">
-    
-    <!-- Laptops (992px - 1439px) -->
-    <source 
-      media="(min-width: 992px) and (max-width: 1439px)"
-      type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-1024.avif' | relative_url }}"
-      sizes="100vw">
-    
-    <!-- Escritorio HD (1440px - 1919px) -->
-    <source 
-      media="(min-width: 1440px) and (max-width: 1919px)"
-      type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-1440.avif' | relative_url }}"
-      sizes="100vw">
-    
-    <!-- Escritorio Full HD (1920px+) e imagen por defecto -->
-    <img 
-      src="{{ page.hero | replace: '.avif', '-1920.avif' | relative_url }}"
-      alt="{{page.alt}}"
-      width="1920"
-      height="1080"
-      loading="eager"
-      fetchpriority="high"
-      decoding="async"
-      class="hero-background">
-  </picture>
-  
+
+  {% include hero-picture.html src=page.hero alt=page.alt %}
+
 </header>
 {% endcase %}

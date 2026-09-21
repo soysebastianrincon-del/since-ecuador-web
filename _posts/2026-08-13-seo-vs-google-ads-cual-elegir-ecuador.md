@@ -8,6 +8,7 @@ category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-08-13 09:00:00 -0500
 hero: /img/seo-vs-google-ads-ecuador-comparativa.avif
+hero_responsive: true
 jpg: /img/seo-vs-google-ads-ecuador-comparativa.jpg
 alt: "SEO vs Google Ads en Ecuador comparativa 2026"
 resumen: "Google Ads da resultados en días pero deja de generar tráfico cuando dejas de pagar; el SEO tarda 3-6 meses en despegar pero construye tráfico que se mantiene con el tiempo. Lo ideal en Ecuador es combinar ambos: Ads para ventas inmediatas mientras el SEO madura."
@@ -36,7 +37,7 @@ faq:
 
 <figure class="wrapper">
   <img src="{{ '/img/seo-vs-google-ads-ecuador-comparativa.avif' | relative_url }}"
-       alt="Comparativa entre SEO y Google Ads para empresas en Ecuador"
+       alt="Comparativa entre SEO y Google Ads para empresas en Ecuador" title="Comparativa entre SEO y Google Ads para empresas en Ecuador"
        width="600"
        height="400"
        loading="lazy">

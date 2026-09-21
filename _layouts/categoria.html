@@ -114,7 +114,7 @@ layout: default
         <a href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">
           <img
             src="{{ post.hero | relative_url }}"
-            alt="{{ post.alt | default: post.title }}"
+            alt="{{ post.alt | default: post.title }}" title="{{ post.alt | default: post.title }}"
             loading="lazy"
             width="400"
             height="225"
@@ -140,7 +140,7 @@ layout: default
         <div class="blog-card-footer">
           <img
             src="{{ '/img/sebastian-rincon-since.avif' | relative_url }}"
-            alt="{{ post.author | default: 'Sebastián Rincón' }}"
+            alt="{{ post.author | default: 'Sebastián Rincón' }}" title="{{ post.author | default: 'Sebastián Rincón' }}"
             width="32"
             height="32"
             class="blog-card-avatar"

@@ -3,10 +3,21 @@ layout: compress
 ---
 {% include head.html %}
 
-<body>
+{%- comment -%}
+  Asunto del mensaje de WhatsApp: el h1 de la pagina, o su titulo si no hay h1.
+  En la portada se deja vacio a proposito: alli el titulo es el SEO completo
+  y en un chat se lee mal.
+{%- endcomment -%}
+{%- capture _wa_asunto -%}
+  {%- unless page.url == '/' or page.url == '/index.html' -%}
+    {{ page.h1 | default: page.title }}
+  {%- endunless -%}
+{%- endcapture -%}
+{%- assign _wa_asunto = _wa_asunto | strip -%}
+<body data-wa-phone="{{ site.telefono }}" data-wa-message="Hola, quiero información sobre sus servicios de marketing digital{% if _wa_asunto != '' %} ({{ _wa_asunto | escape }}){% endif %}"{% if page.title %} data-wa-context="{{ page.title | escape }}"{% endif %}>
   <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KMQGBW4K"
-  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
   {% include nav.html %}
   {% include header.html %}
@@ -17,16 +28,24 @@ layout: compress
   {% endif %}
   <main id="main-content">{{ content }}</main>
   {% include footer.html %}
-  {% if jekyll.environment == 'production' %}
-  {% include scripts.html %}
-  {% endif %}
+  {%- comment -%}
+    _includes/scripts.html se elimino del repo en la Fase 4 (2026-09-17,
+    codigo muerto confirmado y borrado con autorizacion de Sofi). Ya no se
+    incluye aqui porque js/code.js (AnimationsModule, BlogSliderModule,
+    FloatingMessageModule) hace exactamente lo mismo, mejor guardado (con
+    carga condicional segun el DOM) y sin duplicar trabajo. Con los dos
+    incluidos a la vez habia dos IntersectionObserver separados sobre los
+    mismos .animate-element y dos bucles de requestAnimationFrame compitiendo
+    por el mismo slider .tarjeta-blog (Fase 3, 2026-09-17).
+  {%- endcomment -%}
   {% include cookie-banner.html %}
 
   
   <!-- whatsapp button -->
   <div class="whatsapp-floating-container">
-  <a href="#" 
+  <a href="https://wa.me/{{ site.telefono | remove: '+' }}?text={{ 'Hola, quiero información sobre sus servicios de marketing digital' | url_encode }}"
      data-whatsapp-link
+     rel="nofollow noopener noreferrer"
      class="whatsapp-float"
      aria-label="Contactar por WhatsApp"
      title="Escribir por WhatsApp">
@@ -37,7 +56,7 @@ layout: compress
 </div>
 
   <!-- scrool top -->
-  <button id="scroll-to-top" class="scroll-to-top" aria-label="Back to top" title="Back to top">
+  <button id="scroll-to-top" class="scroll-to-top" type="button" aria-label="Volver arriba" title="Volver arriba">
     <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/>
     </svg>
   </button>
@@ -45,27 +64,28 @@ layout: compress
   <!-- Functions Scripts -->
   
   <script src="{{ '/js/code.js' | relative_url }}" defer></script>
+  {% if page.url == '/' or page.url == '/index.html' %}
   <script src="{{ '/js/astronauts.js' | relative_url }}" defer></script>
-
-  {% if page.url == "/nosotros/" %}
-  <script src="https://cdn.lordicon.com/lordicon.js" defer></script>
   {% endif %}
-  <script>
-  const parallaxCta = document.getElementById('parallaxCta');
-  
-  if (parallaxCta) {
-    window.addEventListener('scroll', () => {
-      const scrolled = window.pageYOffset;
-      const ctaTop = parallaxCta.offsetTop;
-      const ctaRect = parallaxCta.getBoundingClientRect();
-      
-      if (ctaRect.top < window.innerHeight && ctaRect.bottom > 0) {
-        const offset = (scrolled - ctaTop) * -0.5;
-        parallaxCta.style.setProperty('--parallax-y', `${offset}px`);
-      }
-    });
-  }
-</script>
+
+  {%- comment -%}
+    lordicon.js (CDN externo) se quito de aqui: cargaba en /nosotros/ pero no
+    hay ningun <lord-icon> en esa pagina ni en el resto del sitio (busqueda
+    completa del repo, Fase 3, 2026-09-17) — se descargaba y parseaba sin
+    tener nada que animar. aviso-legal.md si menciona LordIcon.com en la
+    seccion de propiedad intelectual (atribucion de "iconos animados"): puede
+    que hubiera iconos en una version anterior de la pagina. Queda para que
+    Sofi/Julian decidan si esa mencion legal se actualiza o si los iconos se
+    reintroducen — no se toca el contenido legal ni se inventan iconos.
+  {%- endcomment -%}
+  <script src="{{ '/js/parallax.js' | relative_url }}" defer></script>
+{%- comment -%}
+  lead-whatsapp.js mide TODOS los clics hacia WhatsApp (antes solo se median
+  los [data-whatsapp-link], una minoria) y ensena el cuadro de recuperacion de
+  lead. Respeta el numero propio de cada enlace, que en estas paginas de ciudad
+  puede no ser el general.
+{%- endcomment -%}
+<script src="{{ '/js/lead-whatsapp.js' | relative_url }}" defer></script>
 </body>
 
 </html>

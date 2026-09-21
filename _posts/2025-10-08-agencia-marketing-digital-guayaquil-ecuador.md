@@ -9,6 +9,7 @@ category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2025-10-08 09:00:00 -0500
 hero: /img/agencia-marketing-digital-guayaquil-ecuador.avif
+hero_responsive: true
 jpg: /img/agencia-marketing-digital-guayaquil-ecuador.jpg
 alt: "Guía para elegir agencia de marketing digital en Guayaquil Ecuador"
 tags: 
@@ -35,7 +36,7 @@ Trabajamos con Holographic Ecuador cuando necesitaban entrar al mercado guayaqui
 
 <figure class="wrapper">
   <img src="{{ '/img/agencia-marketing-digital-guayaquil-ecuador-panorama.avif' | relative_url }}"
-       alt="Panorama marketing digital agencia Guayaquil Ecuador 2025"
+       alt="Panorama marketing digital agencia Guayaquil Ecuador 2025" title="Panorama marketing digital agencia Guayaquil Ecuador 2025"
        width="600"
        height="400"
        loading="lazy">
@@ -82,7 +83,7 @@ En Since ofrecemos estos 6 servicios porque representan el <a href="{{ '/servici
 
 <figure class="wrapper">
   <img src="{{ '/img/servicios-agencia-marketing-digital-guayaquil-ecuador.avif' | relative_url }}"
-       alt="Servicios agencia marketing digital Guayaquil Ecuador profesionales"
+       alt="Servicios agencia marketing digital Guayaquil Ecuador profesionales" title="Servicios agencia marketing digital Guayaquil Ecuador profesionales"
        width="600"
        height="400"
        loading="lazy">
@@ -197,7 +198,7 @@ Los precios profesionales reflejan horas reales de trabajo estratégico. Una cam
 
 <figure class="wrapper">
   <img src="{{ '/img/precios-agencia-marketing-digital-guayaquil-ecuador.avif' | relative_url }}"
-       alt="Precios agencia marketing digital Guayaquil Ecuador realistas 2025"
+       alt="Precios agencia marketing digital Guayaquil Ecuador realistas 2025" title="Precios agencia marketing digital Guayaquil Ecuador realistas 2025"
        width="600"
        height="400"
        loading="lazy">
@@ -210,7 +211,7 @@ Cuando Holographic nos contactó, vendían equipos industriales de $50,000-$200,
 
 <figure class="wrapper">
   <img src="{{ '/img/caso-holographic-ecuador-resultados.avif' | relative_url }}" 
-       alt="Resultados caso de éxito Holographic Ecuador B2B industrial" 
+       alt="Resultados caso de éxito Holographic Ecuador B2B industrial" title="Resultados caso de éxito Holographic Ecuador B2B industrial" 
        width="600" 
        height="400" 
        loading="lazy">
@@ -285,7 +286,7 @@ Agencias profesionales ajustan estrategia basándose en data mensual. Si despué
 
 <figure class="wrapper">
   <img src="{{ '/img/evaluar-agencia-marketing-digital-guayaquil-ecuador.avif' | relative_url }}"
-       alt="Cómo evaluar agencia marketing digital confiable Guayaquil Ecuador"
+       alt="Cómo evaluar agencia marketing digital confiable Guayaquil Ecuador" title="Cómo evaluar agencia marketing digital confiable Guayaquil Ecuador"
        width="600"
        height="400"
        loading="lazy">
@@ -360,7 +361,7 @@ No estamos diciendo que agencias guayaquileñas sean malas. Estamos explicando p
 
 <figure class="wrapper">
   <img src="{{ '/img/publicidad-digital-guayaquil-ecuador.avif' | relative_url }}"
-       alt="Estrategias marketing digital agencia Guayaquil Ecuador resultados"
+       alt="Estrategias marketing digital agencia Guayaquil Ecuador resultados" title="Estrategias marketing digital agencia Guayaquil Ecuador resultados"
        width="600"
        height="400"
        loading="lazy">

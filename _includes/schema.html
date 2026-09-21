@@ -35,7 +35,7 @@
         "publisher": {
           "@id": "{{ site.url }}/#organization"
         }
-      }{% if page.layout == 'post' %},
+      }{% if page.layout == 'post' %}{% assign schema_author = site.data.authors[page.author] %}{% capture schema_author_sameas %}{% if schema_author.linkedin %}"{{ schema_author.linkedin }}"{% endif %}{% if schema_author.linkedin and schema_author.website %},{% endif %}{% if schema_author.website %}"{{ schema_author.website }}"{% endif %}{% endcapture %},
       {
         "@type": "BlogPosting",
         "headline": "{{ page.title }}",
@@ -46,7 +46,11 @@
         "dateModified": "{% if page.last_modified_at %}{{ page.last_modified_at | date_to_xmlschema }}{% else %}{{ page.date | date_to_xmlschema }}{% endif %}",
         "author": {
           "@type": "Person",
-          "name": "{{ page.author | default: site.author }}"
+          "name": "{{ page.author | default: site.author }}"{% if schema_author %},
+          "jobTitle": "{{ schema_author.job_title }}",
+          "description": "{{ schema_author.description }}",
+          "url": "{{ schema_author.page | absolute_url }}"{% if schema_author_sameas != "" %},
+          "sameAs": [{{ schema_author_sameas }}]{% endif %}{% endif %}
         },
         "publisher": {
           "@id": "{{ site.url }}/#organization"

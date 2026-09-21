@@ -15,7 +15,7 @@
     <article class="post-card">
       {% if post.hero %}
       <div class="post-image">
-        <img src="{{ post.hero | relative_url }}" alt="{{ post.title }}" loading="lazy">
+        <img src="{{ post.hero | relative_url }}" alt="{{ post.title }}" title="{{ post.title }}" loading="lazy">
       </div>
       {% endif %}
       <div class="post-content">

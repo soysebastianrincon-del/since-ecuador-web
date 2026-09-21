@@ -28,7 +28,7 @@ Contratar manejo de redes sociales sin saber los rangos reales del mercado es la
 
 <figure class="wrapper">
   <img src="{{ '/img/cuanto-cuesta-manejo-redes-sociales-ecuador-precio.avif' | relative_url }}"
-       alt="Precios de manejo de redes sociales en Ecuador 2026"
+       alt="Precios de manejo de redes sociales en Ecuador 2026" title="Precios de manejo de redes sociales en Ecuador 2026"
        width="600"
        height="400"
        loading="lazy">

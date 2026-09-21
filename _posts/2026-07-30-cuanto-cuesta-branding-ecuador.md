@@ -30,7 +30,7 @@ El branding no es solo un logo bonito. Es el sistema visual y verbal que hace qu
 
 <figure class="wrapper">
   <img src="{{ '/img/cuanto-cuesta-branding-ecuador-precio.avif' | relative_url }}"
-       alt="Precios de branding en Ecuador 2026 por paquete"
+       alt="Precios de branding en Ecuador 2026 por paquete" title="Precios de branding en Ecuador 2026 por paquete"
        width="600"
        height="400"
        loading="lazy">

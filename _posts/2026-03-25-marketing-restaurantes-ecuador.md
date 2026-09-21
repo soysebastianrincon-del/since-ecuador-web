@@ -9,6 +9,7 @@ author: "Sebastián Rincón"
 date: 2026-03-24 10:00:00 -0500
 last_modified_at: 2026-05-28 09:00:00 -0500
 hero: /img/marketing-digital-restaurantes-ecuador.avif
+hero_responsive: true
 jpg: /img/marketing-digital-restaurantes-ecuador.jpg
 alt: "Marketing digital para restaurantes y gastronomía en Ecuador"
 tags: [marketing restaurantes, gastronomía Ecuador, redes sociales restaurantes]

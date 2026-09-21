@@ -148,76 +148,32 @@ class SinceApp {
 class WhatsAppModule {
   constructor(app) {
     this.app = app;
-    this.isMobile =
-      /iPhone|Android|iPad|iPod|Windows Phone|webOS|BlackBerry|Opera Mini|IEMobile|Mobile/i.test(
-        navigator.userAgent,
-      );
-    this.phone = "593995171362";
-    this.hasClickedWhatsApp = false;
-    this.exitIntentShown = false;
-    this.whatsappClickTime = null;
+    this.tooltip = null;
   }
 
+  /*
+   * Medir el clic, componer el mensaje real de la pagina y abrir WhatsApp lo
+   * hace js/lead-whatsapp.js (enganchado por destino del enlace, no por esta
+   * clase — ver el comentario en _layouts/default.html). Antes este modulo
+   * tambien fijaba el href de los [data-whatsapp-link] con un mensaje
+   * generico propio y abria WhatsApp por su cuenta al hacer clic (su propio
+   * event listener con preventDefault + window.open). Eso pisaba en silencio
+   * el mensaje real de la pagina: lead-whatsapp.js prioriza el ?text= que ya
+   * trae el href sobre el mensaje del <body>, asi que el texto generico de
+   * este modulo ganaba siempre sobre el mensaje real que compone el layout
+   * (ver _wa_asunto en default.html). Se quito esa parte, junto con el modal
+   * de exit-intent/recuperacion por visibilidad que nunca llegaba a
+   * dispararse (sus dos unicas llamadas ya estaban comentadas): este modulo
+   * ahora solo monta el tooltip del boton flotante, que no compite con nada
+   * de lead-whatsapp.js.
+   */
   async init() {
-    const links = document.querySelectorAll("[data-whatsapp-link]");
-    if (links.length === 0) return;
-
-    this.setupWhatsAppLinks(links);
     this.setupFloatingButton();
-    this.setupExitIntent();
-    this.setupVisibilityTracking();
-  }
 
-  setupWhatsAppLinks(links) {
-    const currentUrl = window.location.href;
-    const message =
-      "¡Hola! Necesito más información sobre los servicios que vi en tu página web 🌐";
-
-    // Generar URL directa según el dispositivo - sin modal inmediato
-    const url = this.generateWhatsAppUrl(message);
-
+    const links = document.querySelectorAll("[data-whatsapp-link]");
     links.forEach((link) => {
-      link.setAttribute("href", url);
-      link.setAttribute("target", "_blank");
-      link.setAttribute("rel", "noopener");
-
-      link.addEventListener("click", (e) => {
-        this.hasClickedWhatsApp = true;
-        this.trackWhatsAppClick();
-
-        // Ocultar tooltip si existe
-        this.hideTooltip();
-
-        // Para desktop, intentar detectar preferencia del usuario antes de abrir
-        if (!this.isMobile) {
-          e.preventDefault();
-          this.openWhatsAppWithFallback(message);
-        }
-      });
+      link.addEventListener("click", () => this.hideTooltip());
     });
-  }
-
-  generateWhatsAppUrl(message) {
-    // Móvil: siempre usa wa.me que abre la app si está instalada
-    if (this.isMobile) {
-      return `https://wa.me/${this.phone}?text=${message}`;
-    }
-
-    // Desktop: usar enfoque inteligente que deja al usuario elegir
-    return `https://wa.me/${this.phone}?text=${message}`;
-  }
-
-  openWhatsAppWithFallback(message) {
-    // Enfoque: abrir directamente wa.me (funciona para desktop también)
-    // wa.me detectará automáticamente si el usuario quiere WhatsApp Web o la app
-    const waMeUrl = `https://wa.me/${this.phone}?text=${encodeURIComponent(message)}`;
-    window.open(waMeUrl, "_blank");
-
-    // Marcar tiempo para posible recuperación de lead
-    this.whatsappClickTime = Date.now();
-
-    // NO abrir modal automáticamente - solo si el usuario regresa
-    // La lógica de recuperación está en setupExitIntent y setupVisibilityTracking
   }
 
   setupFloatingButton() {
@@ -297,344 +253,6 @@ class WhatsAppModule {
       this.app.addTimer(() => this.tooltip.remove(), 300);
     }
   }
-
-  setupExitIntent() {
-    let exitIntentTimer = null;
-
-    document.addEventListener("mouseleave", (e) => {
-      // Solo mostrar si YA hizo clic en WhatsApp y está intentando abandonar sin completar
-      if (e.clientY <= 0 && this.hasClickedWhatsApp && !this.exitIntentShown) {
-        // Verificar si pasó tiempo suficiente desde el clic en WhatsApp (mínimo 5 segundos)
-        const timeSinceClick = this.whatsappClickTime ? Date.now() - this.whatsappClickTime : Infinity;
-
-        if (timeSinceClick > 5000) {
-          if (exitIntentTimer) {
-            clearTimeout(exitIntentTimer);
-          }
-
-          exitIntentTimer = this.app.addTimer(() => {
-            this.showExitIntentPopup();
-          }, 500);
-        }
-      }
-    });
-
-    document.addEventListener("mouseenter", () => {
-      if (exitIntentTimer) {
-        clearTimeout(exitIntentTimer);
-        exitIntentTimer = null;
-      }
-    });
-  }
-
-  setupVisibilityTracking() {
-    let pageStartTime = Date.now();
-    let wasHidden = false;
-
-    document.addEventListener("visibilitychange", () => {
-      if (document.hidden) {
-        wasHidden = true;
-      } else if (wasHidden) {
-        // El usuario regresa a la página después de estar en otra pestaña
-
-        // Solo mostrar si YA hizo clic en WhatsApp, estuvo fuera suficiente tiempo,
-        // y vuelve a la pestaña
-        const timeSinceClick = this.whatsappClickTime ? Date.now() - this.whatsappClickTime : 0;
-
-        if (
-          timeSinceClick > 10000 && // Mínimo 10 segundos desde el clic
-          this.hasClickedWhatsApp &&
-          !this.exitIntentShown
-        ) {
-          this.app.addTimer(() => {
-            if (!document.hidden) {
-              this.showRecoveryPopup();
-            }
-          }, 2000);
-        }
-
-        wasHidden = false;
-      }
-    });
-  }
-
-  showExitIntentPopup() {
-    if (this.exitIntentShown) return;
-
-    this.exitIntentShown = true;
-
-    const modal = this.createWhatsAppModal({
-      title: "¿Se te complicó abrir WhatsApp? 🤔",
-      subtitle: "Parece que tuviste problemas para contactarnos",
-      message: "Intentémoslo de nuevo o copia nuestro número",
-      buttonText: "Intentar de nuevo",
-      type: "exit-intent",
-      showCopyOption: true,
-    });
-
-    document.body.appendChild(modal);
-
-    // Auto-close después de 15 segundos
-    this.app.addTimer(() => {
-      if (modal.parentNode) {
-        modal.remove();
-      }
-    }, 15000);
-  }
-
-  showRecoveryPopup() {
-    if (this.exitIntentShown) return;
-
-    this.exitIntentShown = true;
-
-    const modal = this.createWhatsAppModal({
-      title: "¿Te funcionó el enlace de WhatsApp? 📱",
-      subtitle: "Vemos que intentaste contactarnos hace un momento",
-      message: "Si no se abrió WhatsApp, aquí tienes otras opciones",
-      buttonText: "Abrir WhatsApp",
-      type: "recovery",
-      showCopyOption: true,
-    });
-
-    document.body.appendChild(modal);
-
-    // Auto-close después de 20 segundos
-    this.app.addTimer(() => {
-      if (modal.parentNode) {
-        modal.remove();
-      }
-    }, 20000);
-  }
-
-  createWhatsAppModal({
-    title,
-    subtitle,
-    message,
-    buttonText,
-    type,
-    showCopyOption = false,
-  }) {
-    const currentUrl = window.location.href;
-    const whatsappMessage = `¡Hola! ${subtitle} Necesito más información sobre los servicios que vi en: ${currentUrl}`;
-
-    const url = this.isMobile
-      ? `https://wa.me/${this.phone}?text=${encodeURIComponent(whatsappMessage)}`
-      : `https://web.whatsapp.com/send?phone=${this.phone}&text=${encodeURIComponent(whatsappMessage)}`;
-
-    const copyButtonHtml = showCopyOption
-      ? `
-      <button onclick="navigator.clipboard.writeText('${this.phone}'); this.textContent='¡Copiado!'; setTimeout(() => this.textContent='Copiar número', 2000)" 
-              class="whatsapp-copy-button">
-        Copiar número: ${this.phone}
-      </button>
-    `
-      : "";
-
-    const modal = document.createElement("div");
-    modal.className = "whatsapp-modal";
-    modal.innerHTML = `
-      <div class="whatsapp-modal-content">
-        <button class="whatsapp-modal-close" onclick="this.closest('.whatsapp-modal').remove()">×</button>
-        
-        <div class="whatsapp-modal-header">
-          <h3>${title}</h3>
-          <p>${subtitle}</p>
-        </div>
-        
-        <div class="whatsapp-modal-body">
-          <p>${message}</p>
-          
-          <a href="${url}" 
-             target="_blank" 
-             rel="noopener"
-             class="whatsapp-modal-button"
-             onclick="this.closest('.whatsapp-modal').remove()">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.482"/>
-            </svg>
-            ${buttonText}
-          </a>
-          
-          ${copyButtonHtml}
-        </div>
-        
-        <div class="whatsapp-modal-footer">
-          <small>Te respondemos en minutos</small>
-        </div>
-      </div>
-      
-      <style>
-        .whatsapp-modal {
-          position: fixed;
-          top: 0;
-          left: 0;
-          right: 0;
-          bottom: 0;
-          background: rgba(0, 0, 0, 0.6);
-          z-index: 10000;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          padding: 20px;
-          animation: fadeIn 0.3s ease-out;
-        }
-        
-        .whatsapp-modal-content {
-          background: white;
-          border-radius: 16px;
-          padding: 24px;
-          max-width: 400px;
-          width: 100%;
-          position: relative;
-          text-align: center;
-          box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
-          animation: slideUp 0.3s ease-out;
-        }
-        
-        .whatsapp-modal-close {
-          position: absolute;
-          top: 12px;
-          right: 16px;
-          background: none;
-          border: none;
-          font-size: 24px;
-          cursor: pointer;
-          color: #666;
-          line-height: 1;
-          padding: 4px;
-          border-radius: 50%;
-          width: 32px;
-          height: 32px;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-        }
-        
-        .whatsapp-modal-close:hover {
-          background: #f5f5f5;
-        }
-        
-        .whatsapp-modal-header h3 {
-          margin: 0 0 8px;
-          color: #333;
-          font-size: 22px;
-        }
-        
-        .whatsapp-modal-header p {
-          margin: 0 0 16px;
-          color: #666;
-          font-size: 15px;
-        }
-        
-        .whatsapp-modal-body p {
-          margin: 0 0 20px;
-          color: #555;
-          line-height: 1.4;
-        }
-        
-        .whatsapp-modal-button {
-          display: inline-flex;
-          align-items: center;
-          gap: 8px;
-          background: #25D366;
-          color: white;
-          padding: 14px 24px;
-          border-radius: 12px;
-          text-decoration: none;
-          font-weight: 600;
-          font-size: 16px;
-          transition: all 0.3s ease;
-          border: 2px solid #25D366;
-          min-width: 200px;
-          justify-content: center;
-          margin-bottom: 12px;
-        }
-        
-        .whatsapp-modal-button:hover {
-          background: #128C7E;
-          border-color: #128C7E;
-          transform: translateY(-2px);
-        }
-        
-        .whatsapp-copy-button {
-          display: block;
-          background: #f5f5f5;
-          color: #333;
-          padding: 10px 20px;
-          border-radius: 8px;
-          border: none;
-          cursor: pointer;
-          font-size: 14px;
-          transition: all 0.3s ease;
-          width: 100%;
-          margin-top: 8px;
-        }
-        
-        .whatsapp-copy-button:hover {
-          background: #e0e0e0;
-        }
-        
-        .whatsapp-modal-footer {
-          margin-top: 16px;
-          color: #888;
-          font-size: 14px;
-        }
-        
-        @keyframes fadeIn {
-          from { opacity: 0; }
-          to { opacity: 1; }
-        }
-        
-        @keyframes slideUp {
-          from { transform: translateY(20px); opacity: 0; }
-          to { transform: translateY(0); opacity: 1; }
-        }
-        
-        @media (max-width: 480px) {
-          .whatsapp-modal {
-            padding: 16px;
-          }
-          
-          .whatsapp-modal-content {
-            padding: 20px;
-          }
-        }
-      </style>
-    `;
-
-    // Cerrar al hacer clic fuera
-    modal.addEventListener("click", (e) => {
-      if (e.target === modal) {
-        modal.remove();
-      }
-    });
-
-    return modal;
-  }
-
-  trackWhatsAppClick() {
-    // Push event to GTM dataLayer for proper tracking
-    if (window.dataLayer) {
-      window.dataLayer.push({
-        event: "whatsapp_contact",
-        event_category: "engagement",
-        event_label: "whatsapp_link_click",
-        page_path: window.location.pathname,
-        page_title: document.title,
-        timestamp: new Date().toISOString(),
-      });
-    }
-
-    // Fallback for older gtag implementation
-    if (typeof gtag !== "undefined") {
-      gtag("event", "whatsapp_contact", {
-        event_category: "engagement",
-        event_label: "whatsapp_link_click",
-        page_path: window.location.pathname,
-        value: 1,
-      });
-    }
-  }
 }
 
 // ================================
@@ -700,8 +318,16 @@ class AnimationsModule {
     this.elements = document.querySelectorAll(".animate-element");
     if (this.elements.length === 0) return;
 
+    // prefers-reduced-motion: los elementos quedan visibles sin animar (el
+    // CSS de universal.css ya los fuerza a opacity:1/transform:none), asi que
+    // ni siquiera hace falta montar el observer.
+    const prefersReducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+    if (prefersReducedMotion) return;
+
     const observer = new IntersectionObserver(
-      (entries) => this.handleIntersection(entries),
+      (entries) => this.handleIntersection(entries, observer),
       {
         threshold: 0.2,
         rootMargin: "50px",
@@ -716,7 +342,7 @@ class AnimationsModule {
     });
   }
 
-  handleIntersection(entries) {
+  handleIntersection(entries, observer) {
     entries.forEach((entry) => {
       const element = entry.target;
       if (entry.isIntersecting) {
@@ -724,9 +350,9 @@ class AnimationsModule {
         requestAnimationFrame(() => {
           element.classList.add("is-visible");
         });
-      } else {
-        element.classList.remove("is-visible");
-        element.classList.add("is-hidden");
+        // Se revela una sola vez: no hace falta seguir observando ni volver a
+        // ocultarlo si el usuario sube y baja la pagina.
+        observer.unobserve(element);
       }
     });
   }
@@ -737,6 +363,9 @@ class BlogSliderModule {
     this.app = app;
     this.sliders = [];
     this.animationIds = new Map();
+    this.prefersReducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
   }
 
   async init() {
@@ -750,12 +379,16 @@ class BlogSliderModule {
     const items = slider.querySelectorAll(".digital-item");
     if (items.length <= 1) return;
 
-    let scrollAmount = 0;
+    let scrollAmount = slider.scrollLeft;
     const scrollSpeed = 1.5;
     let isScrolling = true;
+    // El slider tambien se pausa fuera de pantalla (ver IntersectionObserver
+    // mas abajo): antes seguia corriendo requestAnimationFrame indefinidamente
+    // aunque no fuera visible.
+    let isVisible = true;
 
     const animateScroll = () => {
-      if (!isScrolling) return;
+      if (!isScrolling || !isVisible) return;
 
       scrollAmount += scrollSpeed;
       slider.scrollLeft = scrollAmount;
@@ -770,6 +403,8 @@ class BlogSliderModule {
     };
 
     const startAnimation = () => {
+      if (this.prefersReducedMotion) return;
+
       const currentId = this.animationIds.get(slider);
       if (currentId) cancelAnimationFrame(currentId);
 
@@ -791,6 +426,25 @@ class BlogSliderModule {
       startAnimation();
     };
 
+    if (!this.prefersReducedMotion) {
+      const visibilityObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            isVisible = entry.isIntersecting;
+            if (isVisible) {
+              startAnimation();
+            } else {
+              stopAnimation();
+              isScrolling = true; // listo para retomar cuando vuelva a entrar
+            }
+          });
+        },
+        { threshold: 0 },
+      );
+      this.app.addObserver(visibilityObserver);
+      visibilityObserver.observe(slider);
+    }
+
     this.setupDragFunctionality(slider, stopAnimation, resumeAnimation);
 
     this.app.addEventListeners(slider, {
@@ -800,7 +454,11 @@ class BlogSliderModule {
       touchend: resumeAnimation,
     });
 
-    startAnimation();
+    // Con reduced motion no arranca el auto-scroll, pero el slider se sigue
+    // pudiendo recorrer a mano (drag, scroll nativo con teclado/trackpad).
+    if (!this.prefersReducedMotion) {
+      startAnimation();
+    }
   }
 
   setupDragFunctionality(slider, stopAnimation, resumeAnimation) {

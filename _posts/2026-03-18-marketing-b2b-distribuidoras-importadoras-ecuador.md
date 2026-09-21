@@ -9,6 +9,7 @@ category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-03-18 10:00:00 -0500
 hero: /img/marketing-b2b-para-distribuidoras-impotadoras-ecuador.avif
+hero_responsive: true
 jpg: /img/marketing-b2b-para-distribuidoras-impotadoras-ecuador.jpg
 alt: "Bodega de distribuidora en Ecuador con sistema de marketing digital B2B"
 tags: [marketing-b2b, distribuidoras-ecuador, importadoras-ecuador, ventas-b2b-ecuador]
