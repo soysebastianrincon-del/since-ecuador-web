@@ -73,6 +73,8 @@ todos:
     logo: /img/logos-social-media/tenda.avif
 
 pauta:
+  - name: Dra. Jazmín Landazábal
+    logo: /img/logos-social-media/dra-jazmin-landazabal.avif
   - name: Almo Clinic
     logo: /img/logos-pauta/almo-clinic.avif
   - name: Camargo y Fonseca
@@ -111,8 +113,6 @@ redes:
     logo: /img/logos-social-media/dr-daniel-cardona.avif
   - name: Dra. Flor Arias
     logo: /img/logos-social-media/dra-flor-arias.avif
-  - name: Dra. Jazmín Landazábal
-    logo: /img/logos-social-media/dra-jazmin-landazabal.avif
   - name: Dra. Lauren Castañeda
     logo: /img/logos-social-media/dra-lauren-castaneda.avif
   - name: Dra. Paola
