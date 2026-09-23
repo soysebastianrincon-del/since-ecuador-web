@@ -60,7 +60,7 @@ Una agencia como Since cobra desde $180/mes pero ofrece equipo (estratega, dise�
 
 ## Factores que afectan el costo en Ecuador (Quito/Guayaquil vs. ciudades intermedias)
 
-El costo de gestión es el mismo en cualquier ciudad de Ecuador porque el trabajo se hace de forma remota. Lo que cambia es el **presupuesto de pauta recomendado**: en Quito y Guayaquil, donde hay más competencia digital, recomendamos presupuestos de pauta más altos para lograr resultados visibles que en ciudades como Cuenca, Ambato o Loja, donde la competencia es menor y el costo por resultado suele ser más bajo.
+El costo de gestión es el mismo en cualquier ciudad de Ecuador porque el trabajo se hace de forma remota. Lo que cambia es el **presupuesto de pauta recomendado**: en Quito y Guayaquil, donde hay más competencia digital, recomendamos presupuestos de pauta más altos para lograr resultados visibles que en ciudades como Cuenca, Ambato o [Loja](/marketing-digital-loja/), donde la competencia es menor y el costo por resultado suele ser más bajo.
 
 ## Preguntas frecuentes sobre el precio del manejo de redes sociales en Ecuador
 

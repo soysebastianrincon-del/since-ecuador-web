@@ -8,6 +8,7 @@ excerpt: "Sin ferias, sin vendedores puerta a puerta, sin llamadas en frío. Sol
 category: casos-estudio
 author: "Sebastián Rincón"
 date: 2026-03-02 09:00:00 -0500
+last_modified_at: 2026-09-23
 hero: /img/caso-exito-distribucion-industrial-b2b.avif
 jpg: /img/caso-exito-distribucion-industrial-b2b.jpg
 alt: "Bodega de materiales eléctricos con equipo gestionando pedidos B2B"
@@ -23,6 +24,13 @@ redirect_from:
   - /blog/caso-exito-distribucion-industrial/
 related_services: [campanas-ads-y-embudos-de-venta, marketing-b2b]
 related_categories: [estrategias-marketing]
+faq:
+  - pregunta: "¿Cómo pasó esta distribuidora industrial de $4,000 a $12,000 mensuales en ventas?"
+    respuesta: "Con un sistema de adquisición de clientes en 3 fases: primero redefinió su propuesta de valor con investigación real de clientes, luego usó Google Ads de alta intención más retargeting en Meta para captar demanda activa, y finalmente implementó un CRM integrado con WhatsApp Business para responder leads en 15 minutos en vez de 2-4 horas."
+  - pregunta: "¿Por qué WhatsApp es clave para cerrar ventas B2B en Ecuador?"
+    respuesta: "Porque el email tiene menos del 20% de apertura mientras WhatsApp tiene 90% en los primeros 15 minutos. Reducir el tiempo de respuesta con un CRM integrado a WhatsApp aumentó el cierre de leads en un 35% en este caso."
+  - pregunta: "¿Qué keywords de alta intención funcionan para captar clientes B2B industriales?"
+    respuesta: "Búsquedas específicas de bajo volumen pero alta intención de compra, como \"proveedor cables #12 precio guayaquil\" o \"distribuidores Schneider Ecuador\": quién busca eso necesita comprar ahora, no está comparando opciones."
 ---
 
 Pasar de facturar $4,000 USD mensuales a $12,000 USD en menos de un año **no es cuestión de suerte**. En el sector industrial, donde los márgenes son apretados y la competencia es dura, el crecimiento requiere un sistema probado, no tácticas improvisadas.

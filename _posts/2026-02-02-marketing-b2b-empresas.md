@@ -8,6 +8,7 @@ excerpt: "Venderle a empresas ecuatorianas tiene reglas completamente distintas 
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-02-02 09:00:00 -0500
+last_modified_at: 2026-09-23
 hero: /img/marketing-b2b-ecuador.avif
 hero_responsive: true
 jpg: /img/marketing-b2b-ecuador.jpg
@@ -18,6 +19,13 @@ redirect_from:
   - /blog/marketing-b2b-estrategias-leads-cualificados/
 related_services: [campanas-ads-y-embudos-de-venta, posicionamiento-web-seo]
 related_categories: [estrategias-marketing]
+faq:
+  - pregunta: "¿Por qué fracasan la mayoría de las campañas de marketing B2B en Ecuador?"
+    respuesta: "El error no es el presupuesto, es el enfoque: usan campañas masivas en vez de segmentación quirúrgica en LinkedIn, un solo CTA de \"cotiza aquí\" en vez de contenido educativo, y miden likes en vez de leads calificados y cierres."
+  - pregunta: "¿Cuáles son las estrategias de marketing B2B que sí funcionan en Ecuador?"
+    respuesta: "LinkedIn para llegar a gerentes de compras y directores comerciales con casos concretos, Google Ads para capturar la intención de compra urgente en búsquedas específicas, y email marketing de autoridad con contenido técnico enviado a una base de datos propia."
+  - pregunta: "¿Cuál es el objetivo del marketing B2B si no es la venta directa?"
+    respuesta: "Conseguir la reunión, no cerrar la venta en el primer contacto. En B2B las decisiones son colectivas (financiero, compras y dueño deben convencerse) y el cierre casi siempre ocurre después, por WhatsApp o en una reunión."
 ---
 
 El mercado B2B en Ecuador es un "pañuelo". En sectores como la construcción, farmacéutica o industrial, **todos los gerentes se conocen entre sí**.

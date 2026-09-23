@@ -8,6 +8,7 @@ excerpt: "Tu producto industrial es técnicamente superior. El problema es que e
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-03-10 09:00:00 -0500
+last_modified_at: 2026-09-23
 hero: /img/guia-marketing-industrial-2026.avif
 hero_responsive: true
 jpg: /img/guia-marketing-industrial-2026.jpg
@@ -17,6 +18,13 @@ tags:
 sitemap: { changefreq: monthly, priority: 0.8 }
 related_services: [marketing-b2b, posicionamiento-web-seo]
 related_categories: [estrategias-marketing]
+faq:
+  - pregunta: "¿Por qué el marketing digital sí funciona para empresas industriales en Ecuador?"
+    respuesta: "Porque los mismos gerentes de planta y jefes de compras usan WhatsApp y buscan en Google cuando necesitan un repuesto urgente. La diferencia con el marketing de consumo no es el canal, es el lenguaje: en industrial se vende reducción de riesgo operativo, eficiencia de producción y certeza de disponibilidad, no estilo de vida."
+  - pregunta: "¿Cómo se hace SEO técnico para un catálogo de productos industriales?"
+    respuesta: "Con una página individual por cada producto o familia de productos, con ficha técnica completa, foto real y botón de cotizar por WhatsApp, en vez de un PDF pesado que Google no puede indexar. Así cada ficha técnica aparece cuando alguien busca una referencia exacta."
+  - pregunta: "¿Para qué sirve LinkedIn Sales Navigator en ventas industriales B2B?"
+    respuesta: "Para identificar exactamente qué empresas tienen el cargo de Jefe de Mantenimiento, Gerente de Producción o Director de Compras en Ecuador, conectar con ellos compartiendo contenido técnico relevante, y detectar cuándo un prospecto cambia de empresa, una señal de venta."
 ---
 
 Vender tornillos industriales, maquinaria pesada o servicios de mantenimiento de calderas en Ecuador no es "sexy". No puedes usar influencers bailando en TikTok, no puedes hacer viral un repuesto de compresor.

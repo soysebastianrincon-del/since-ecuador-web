@@ -24,6 +24,13 @@ sitemap: { changefreq: monthly, priority: 0.8 }
 related_services:
   [administracion-redes-sociales, campanas-ads-y-embudos-de-venta]
 related_categories: [estrategias-marketing]
+faq:
+  - pregunta: "¿Cuánto cobra un influencer en Ecuador?"
+    respuesta: "Depende del tipo: un nano-influencer (1k-10k seguidores) cobra desde canje hasta $30-80 por publicación, un micro-influencer (10k-100k) entre $100-400, un macro (100k-1M) desde $500 hasta $2,500+, y una celebridad (+1M) desde $3,000 hasta $10,000+."
+  - pregunta: "¿Qué tipo de influencer conviene más para una pyme en Ecuador?"
+    respuesta: "El micro-influencer (10k-100k seguidores) suele ser la mejor inversión costo-beneficio: su tasa de engagement puede ser 5-10 veces mayor que la de una macro-celebridad, y su audiencia confía en su criterio, lo que se traduce en ventas directas."
+  - pregunta: "¿Cómo se mide si una campaña de influencers funcionó de verdad?"
+    respuesta: "No con likes ni comentarios, sino con clics rastreados con UTMs o links acortados por influencer, un código de descuento exclusivo por cada uno para atribuir ventas directamente, y el crecimiento de seguidores con el buyer persona correcto después de la publicación."
 ---
 
 El marketing de influencers en Ecuador ha madurado, y con eso también ha madurado la audiencia ecuatoriana.

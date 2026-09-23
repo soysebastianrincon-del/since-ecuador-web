@@ -16,6 +16,15 @@ tags: [marketing restaurantes, gastronomía Ecuador, redes sociales restaurantes
 sitemap: {changefreq: monthly, priority: 0.8}
 related_services: [administracion-redes-sociales, campanas-ads-y-embudos-de-venta]
 related_categories: [estrategias-marketing]
+faq:
+  - pregunta: "¿Cuánto cuesta contratar marketing digital para un restaurante en Ecuador?"
+    respuesta: "El manejo profesional de redes sociales para restaurantes parte desde $550/mes con el plan Mercurio, que incluye estrategia, diseño, publicaciones y gestión de comunidad. Las campañas de publicidad pagada van aparte, con un costo de gestión desde $300/mes más el presupuesto de pauta (desde $150/mes)."
+  - pregunta: "¿Vale la pena invertir en marketing digital si ya tengo buena ocupación los fines de semana?"
+    respuesta: "Sí, precisamente porque el desafío es la ocupación entre semana. El fin de semana se llena con la demanda natural; el marketing digital bien ejecutado nivela la curva atrayendo al cliente de negocios, al turista y al que busca experiencias en días de baja demanda."
+  - pregunta: "¿Qué red social funciona mejor para restaurantes en Ecuador?"
+    respuesta: "Instagram sigue siendo la más efectiva para la decisión de compra, TikTok está creciendo fuerte en ciudades con demografía joven, y Google My Business es el más importante para capturar intención de compra activa. La combinación de las tres con consistencia supera cualquier apuesta por una sola plataforma."
+  - pregunta: "¿Puedo hacer marketing digital para mi restaurante yo mismo?"
+    respuesta: "Sí, si tienes tiempo consistente para hacerlo bien. El error más común es empezar con energía y bajar la frecuencia de publicación después de 3 semanas, lo que daña más que no haber empezado. Si no hay 1-2 horas diarias dedicadas a las redes, delegar es más eficiente que hacerlo a medias."
 ---
 
 > **En resumen:** El marketing digital para restaurantes en Ecuador funciona cuando combina **Google Business Profile optimizado, contenido en redes que muestra el producto real y campañas geolocalizadas** para llenar mesas entre semana. La meta es vender directo y reducir la dependencia (y comisiones) de las apps de delivery.
@@ -34,7 +43,7 @@ Tres problemas aparecen de forma consistente en restaurantes ecuatorianos que bu
 Las plataformas de delivery no son un canal de marketing, son un canal de distribución costoso. Úsalas como escaparate, pero el objetivo es que el cliente te encuentre a ti directamente la próxima vez.
 
 **2. Instagram activo con 0 reservas.**
-Muchos restaurantes en [Quito](/marketing-digital-quito/), [Guayaquil](/marketing-digital-guayaquil/), Cuenca y Manta tienen un Instagram bien manejado visualmente pero sin estrategia de conversión. Buenas fotos no son suficientes. Necesitas un camino claro del post a la mesa o al pedido directo por WhatsApp.
+Muchos restaurantes en [Quito](/marketing-digital-quito/), [Guayaquil](/marketing-digital-guayaquil/), Cuenca y [Manta](/marketing-digital-manta/) tienen un Instagram bien manejado visualmente pero sin estrategia de conversión. Buenas fotos no son suficientes. Necesitas un camino claro del post a la mesa o al pedido directo por WhatsApp.
 
 **3. Lleno el fin de semana, vacío de lunes a jueves.**
 La demanda natural del restaurante tiene un pico el fin de semana. El marketing digital bien ejecutado puede nivelar esa curva atrayendo al segmento de negocios, al turista entre semana y al cliente que busca experiencias, no solo comida.

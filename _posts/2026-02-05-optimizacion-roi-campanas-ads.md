@@ -8,6 +8,7 @@ excerpt: "¿Pagas anuncios y el dinero desaparece sin resultados claros? El prob
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-02-05 09:00:00 -0500
+last_modified_at: 2026-09-23
 hero: /img/optimizacion-roi-ads.avif
 jpg: /img/optimizacion-roi-ads.jpg
 alt: "Gráfica de crecimiento de ROI en campañas digitales en Ecuador"
@@ -16,6 +17,13 @@ tags:
 sitemap: { changefreq: monthly, priority: 0.8 }
 related_services: [campanas-ads-y-embudos-de-venta, posicionamiento-web-seo]
 related_categories: [estrategias-marketing]
+faq:
+  - pregunta: "¿Por qué fallan la mayoría de las campañas de Google Ads y Meta Ads en Ecuador?"
+    respuesta: "El 70% falla por errores de investigación, no de presupuesto: keywords irrelevantes, audiencias saturadas en Meta, falta de segmentación geográfica y landing pages lentas que hacen perder el 100% de la pauta invertida."
+  - pregunta: "¿Qué es el Framework ROCO?"
+    respuesta: "Un sistema de 4 fases -Research, Optimize, Convert, Outscale- adaptado al mercado ecuatoriano: primero se audita la campaña actual, luego se optimiza estructura y pujas, después se corrige la conversión en la landing, y solo se escala lo que ya funciona."
+  - pregunta: "¿Cuánto se debe subir el presupuesto al escalar una campaña que ya funciona?"
+    respuesta: "Un máximo de 20% semanal, siempre que el CPA se mantenga estable. Aumentos bruscos confunden al algoritmo de puja y elevan los costos."
 ---
 
 En un mercado dolarizado como el de Ecuador, **cada centavo de inversión publicitaria debe justificarse**. Hemos visto a decenas de empresas en [Quito](/marketing-digital-quito/) y [Guayaquil](/marketing-digital-guayaquil/) perder miles de dólares mensuales no por falta de presupuesto, sino por falta de método.

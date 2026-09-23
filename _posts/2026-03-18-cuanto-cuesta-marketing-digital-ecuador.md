@@ -102,6 +102,8 @@ Son costos completamente separados. Una agencia seria nunca cobra margen sobre e
 
 **Lo que diferencia una gestión buena de una mediocre:** La agencia que solo "prende la campaña y la deja correr" vs. la que hace pruebas A/B semanales, ajusta audiencias, optimiza el copy y el creativo, y te reporta en ROAS y CPA, no en impresiones.
 
+Para el desglose completo de gestión, pauta sugerida y preguntas frecuentes, revisa [precios de Google Ads en Ecuador]({{ '/precios-google-ads-ecuador/' | relative_url }}).
+
 ---
 
 ## 3. Posicionamiento SEO en Ecuador

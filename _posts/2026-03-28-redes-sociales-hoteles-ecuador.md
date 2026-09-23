@@ -7,6 +7,7 @@ h1: "Redes sociales para hoteles en Ecuador: cómo pasar de fotos bonitas a rese
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-03-28 10:00:00 -0500
+last_modified_at: 2026-09-23
 hero: /img/redes-sociales-hoteles-ecuador.avif
 hero_responsive: true
 jpg: /img/redes-sociales-hoteles-ecuador.jpg
@@ -15,6 +16,15 @@ tags: [redes sociales hoteles, turismo digital Ecuador, Instagram hoteles]
 sitemap: {changefreq: monthly, priority: 0.8}
 related_services: [administracion-redes-sociales]
 related_categories: [estrategias-marketing]
+faq:
+  - pregunta: "¿Cuántos seguidores necesita tener el Instagram de mi hotel para generar reservas?"
+    respuesta: "La cantidad de seguidores no determina las reservas, lo hace la calidad del contenido y el sistema de conversión. Un hotel con 600 seguidores bien segmentados y un DM respondido en menos de 30 minutos genera más reservas que uno con 8,000 seguidores y respuestas en 6 horas."
+  - pregunta: "¿Debería publicar en español o en inglés para llegar a turistas extranjeros?"
+    respuesta: "Depende del mercado objetivo. Si el 80% de los huéspedes son ecuatorianos o latinoamericanos, español primero. Si el perfil es de ecoturismo o turismo premium con viajero internacional significativo, conviene contenido bilingüe: publicaciones en español con descripción breve en inglés en Reels y Carruseles."
+  - pregunta: "¿Vale la pena abrir TikTok para un hotel boutique?"
+    respuesta: "Si el hotel tiene un perfil visual fuerte (diseño, gastronomía, historia del edificio, vista), TikTok tiene un potencial de alcance orgánico que Instagram ya no da. Contenido detrás de cámaras, la historia del edificio o el proceso del desayuno funcionan muy bien en el formato corto de TikTok."
+  - pregunta: "¿Cada cuánto hay que publicar para que el algoritmo favorezca el perfil de un hotel?"
+    respuesta: "Reels: mínimo 3 veces por semana. Feed: 3-4 veces por semana. Stories: diario. El algoritmo premia la consistencia sobre la cantidad puntual: publicar 8 veces una semana y desaparecer 2 semanas daña más que publicar 4 veces por semana de forma constante."
 ---
 
 > **En resumen:** Las redes sociales de un hotel en Ecuador generan reservas directas cuando cada contenido lleva a un canal de conversión propio: **link de reserva, WhatsApp o motor del sitio web**. Instagram y TikTok descubren; la estrategia convierte. Sin ese puente, las fotos bonitas solo generan likes para las OTAs.

@@ -7,6 +7,7 @@ excerpt: "No todas las agencias que administran tus redes te hacen crecer. La di
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-02-14 09:00:00 -0500
+last_modified_at: 2026-09-23
 hero: /img/manejo-redes-sociales-ecuador.avif
 jpg: /img/manejo-redes-sociales-ecuador.jpg
 alt: "Equipo de community managers trabajando en Quito"
@@ -21,6 +22,13 @@ sitemap: { changefreq: monthly, priority: 0.9 }
 related_services:
   [administracion-redes-sociales, campanas-ads-y-embudos-de-venta]
 related_categories: [estrategias-marketing]
+faq:
+  - pregunta: "¿Cuánto cuesta el manejo profesional de redes sociales en Ecuador?"
+    respuesta: "Hay tres niveles reales: freelancer junior desde $250-$450/mes (básico, sin estrategia), agencia todóloga desde $500-$800/mes (equipo pero sin estrategia real), y agencia estratégica desde $900-$2,000+/mes, que asume responsabilidad sobre resultados de venta, no solo sobre la ejecución."
+  - pregunta: "¿Qué debe incluir un manejo de redes sociales profesional?"
+    respuesta: "Estrategia de contenidos real (no solo parrilla), gestión de pauta publicitaria -el alcance orgánico en Facebook es menor al 1% sin presupuesto de pauta-, video vertical en Reels y TikTok, y community management en tiempo real, respondiendo DMs en minutos, no días."
+  - pregunta: "¿Por qué un Community Manager barato termina saliendo caro?"
+    respuesta: "Porque se enfoca en vanity metrics (likes, impresiones, seguidores) en vez de business metrics (leads, conversiones, ventas), tiene alta rotación y usa el mismo estilo genérico para todos sus clientes. Cada mes sin resultados, la marca pierde posicionamiento frente a su competencia."
 ---
 
 En Ecuador, todavía existe la creencia de que el "manejo de redes sociales" es solo publicar fotos bonitas tres veces por semana.
@@ -76,7 +84,7 @@ Si vas a contratar una agencia hoy, **exige esto en el contrato**:
 
 **Gestión de pauta publicitaria:** El alcance orgánico en Facebook es menor al 1%. Si no hay presupuesto mínimo de $300 en publicidad, el manejo orgánico solo es decoración.
 
-**Video vertical (Reels y TikTok):** En 2026, una imagen estática tiene 10x menos alcance que un video de 30 segundos. Si tu agencia no edita video, está atrapada en 2020.
+**Video vertical (Reels y TikTok):** En 2026, una imagen estática tiene 10x menos alcance que un video de 30 segundos. Si tu agencia no edita video, está atrapada varios años atrás.
 
 **Community management real:** De nada sirve un post viral si nadie responde el DM en 15 minutos. El seguimiento en tiempo real es parte del servicio, no un extra.
 
