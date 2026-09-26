@@ -6,6 +6,9 @@
   {% if page.testimonios.size > 0 %}
   {% include css/testimonios.css %}
   {% endif %}
+  {% if page.testimonios_video %}
+  {% include css/testimonios-video.css %}
+  {% endif %}
   {% if page.url == '/contacto/' %}
   {% include css/contacto.css %}
   {% endif %}
