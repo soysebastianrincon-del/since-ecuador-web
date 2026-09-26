@@ -7,6 +7,7 @@ h1: "Marketing digital para el consultorio médico independiente en Ecuador: có
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-04-04 10:00:00 -0500
+last_modified_at: 2026-09-23
 hero: /img/marketing-digital-consultorios-ecuador.avif
 hero_responsive: true
 jpg: /img/marketing-digital-consultorios-ecuador.avif
@@ -15,6 +16,15 @@ tags: [marketing consultorios, salud digital Ecuador, captación pacientes]
 sitemap: {changefreq: monthly, priority: 0.8}
 related_services: [administracion-redes-sociales, posicionamiento-web-seo, creacion-paginas-web]
 related_categories: [estrategias-marketing]
+faq:
+  - pregunta: "¿Puedo hacer el marketing digital de mi consultorio yo mismo o necesito contratar una agencia?"
+    respuesta: "Puedes hacerlo tú si tienes tiempo consistente para ejecutar 3-4 veces por semana sin interrupciones. El error más común es empezar con entusiasmo y bajar la frecuencia cuando la agenda se llena, y el algoritmo penaliza la inconsistencia más que el contenido imperfecto. Si no hay ese tiempo garantizado, delegar desde el inicio es más eficiente que hacerlo a medias."
+  - pregunta: "¿Vale la pena hacer SEO para un consultorio médico en Ecuador?"
+    respuesta: "Sí, especialmente para especialidades donde la búsqueda tiene alta intención, como \"dentista urgente Quito\" o \"dermatólogo Guayaquil\". El SEO local (Google My Business + web optimizada) tiene el menor costo por paciente adquirido de todos los canales digitales para salud, y el tráfico generado es permanente, no depende de pauta mensual."
+  - pregunta: "¿Qué hace una agencia de marketing para un consultorio médico que no se podría hacer solo?"
+    respuesta: "Tres cosas: consistencia de ejecución sin depender del tiempo del médico, conocimiento de las restricciones publicitarias del sector salud para evitar bloqueos de cuenta, y optimización continua basada en datos sobre qué contenido genera más consultas y qué palabras clave generan más tráfico."
+  - pregunta: "¿Cuánto tiempo tarda en verse el impacto en nuevos pacientes?"
+    respuesta: "Con Google My Business y sistema de reseñas bien ejecutados, entre 30 y 60 días. Con manejo de redes sociales, 60-90 días para ver el primer paciente que llega desde Instagram o TikTok. Con SEO orgánico, de 3 a 6 meses para posicionamientos competitivos."
 ---
 
 > **En resumen:** Un consultorio médico en Ecuador necesita tres pilares digitales: **SEO local (Google Business Profile + página web), reputación gestionada (reseñas) y redes sociales educativas** con agendamiento por WhatsApp. Con presupuestos desde $550/mes es viable un sistema constante de captación de pacientes.

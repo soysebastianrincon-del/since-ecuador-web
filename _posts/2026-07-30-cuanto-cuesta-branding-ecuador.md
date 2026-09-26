@@ -24,6 +24,8 @@ faq:
     respuesta: "Sí, cuando la marca actual genera confusión, no refleja el posicionamiento real del negocio o está visualmente desactualizada frente a la competencia. Para una pyme en crecimiento, el rebranding suele ser una inversión única que se recupera con mejor percepción de precio y confianza del cliente."
   - pregunta: "¿Qué diferencia hay entre un Brandbook Basic y uno Classic?"
     respuesta: "El Basic ($200) cubre lo esencial: logo y elementos base. El Standar ($500) añade paleta ampliada, tipografía secundaria y más aplicaciones. El Classic ($850) incluye el manual de marca completo con guías de uso para redes sociales, papelería y señalética."
+  - pregunta: "¿Cuánto cuesta un manual de marca en Ecuador?"
+    respuesta: "El manual de marca completo (Brandbook Classic) cuesta $850 USD e incluye guías de uso para redes sociales, papelería y señalética. Si solo necesitas el logo y los elementos base de identidad, el Brandbook Basic desde $200 USD también incluye una guía mínima de uso."
 ---
 
 El branding no es solo un logo bonito. Es el sistema visual y verbal que hace que tu empresa se vea profesional, se recuerde y se diferencie de la competencia en Ecuador. Y como cualquier inversión, necesitas saber cuánto cuesta antes de comprometerte.

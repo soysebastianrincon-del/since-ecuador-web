@@ -7,6 +7,7 @@ h1: "Cómo conseguir pacientes con redes sociales en Ecuador sin violar las regu
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-04-01 10:00:00 -0500
+last_modified_at: 2026-09-23
 hero: /img/captacion-pacientes-redes-sociales-ecuador.avif
 hero_responsive: true
 jpg: /img/captacion-pacientes-redes-sociales-ecuador.avif
@@ -15,6 +16,15 @@ tags: [marketing salud, captación pacientes, redes sociales clínicas]
 sitemap: {changefreq: monthly, priority: 0.8}
 related_services: [administracion-redes-sociales, posicionamiento-web-seo]
 related_categories: [estrategias-marketing]
+faq:
+  - pregunta: "¿Instagram o TikTok: cuál convierte más pacientes para una clínica en Ecuador?"
+    respuesta: "Instagram convierte mejor para servicios con ciclo de decisión más largo (odontología, medicina estética) porque el paciente visita el perfil varias veces antes de agendar. TikTok genera más alcance orgánico y puede activar demanda que el paciente no tenía activa. Para una clínica nueva, conviene empezar por Instagram y añadir TikTok a partir del tercer mes."
+  - pregunta: "¿Hay que publicar imágenes del procedimiento para que funcionen las redes de una clínica?"
+    respuesta: "No. El contenido de procedimientos solo funciona si es educativo y con el consentimiento del paciente. Lo que mejor convierte no son fotos de equipos médicos: es el especialista hablando directamente a cámara respondiendo preguntas del paciente, o un testimonio real documentado."
+  - pregunta: "¿Cuántos seguidores necesita una clínica para empezar a recibir pacientes desde Instagram?"
+    respuesta: "No hay un número mínimo. Clínicas con 400 seguidores reciben citas desde Instagram si el perfil está bien configurado, responden los DMs rápido y tienen reseñas en Google que complementan la confianza. El número de seguidores importa menos que la calidad del perfil y la velocidad de respuesta."
+  - pregunta: "¿Es legal en Ecuador publicitar procedimientos médicos en redes sociales?"
+    respuesta: "Depende del procedimiento. La publicidad de medicamentos con receta está prohibida y los procedimientos invasivos tienen restricciones, pero la mayoría de los servicios de consulta, medicina estética, odontología cosmética, nutrición y bienestar sí pueden publicitarse con las restricciones de contenido que imponen Meta y Google."
 ---
 
 > **En resumen:** Para captar pacientes con redes sociales en Ecuador necesitas **contenido educativo que genere confianza, campañas segmentadas por especialidad y ciudad, y un canal de agendamiento directo** (WhatsApp o formulario), siempre cumpliendo las regulaciones de publicidad en salud. La confianza convierte más que la promoción.

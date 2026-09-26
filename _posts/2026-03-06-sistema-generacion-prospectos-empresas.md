@@ -8,6 +8,7 @@ excerpt: "Las llamadas en frío tienen una tasa de éxito del 2%. Este sistema d
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-03-06 09:00:00 -0500
+last_modified_at: 2026-09-23
 hero: /img/sistema-generacion-prospectos-b2b.avif
 jpg: /img/sistema-generacion-prospectos-b2b.jpg
 alt: "Diagrama de flujo de generación de leads B2B"
@@ -15,6 +16,13 @@ tags: [prospectos-b2b, leads-calificados, ventas-consultivas, marketing-b2b]
 sitemap: { changefreq: monthly, priority: 0.8 }
 related_services: [campanas-ads-y-embudos-de-venta, marketing-b2b]
 related_categories: [estrategias-marketing]
+faq:
+  - pregunta: "¿Por qué ya no funcionan las llamadas en frío para prospección B2B en Ecuador?"
+    respuesta: "Porque los gerentes de compras investigan online antes de hablar con cualquier vendedor y filtran las llamadas de números desconocidos como spam. Las llamadas en frío tienen 2-5% de respuesta positiva, frente al 15-30% de leads con intención real que genera un sistema inbound."
+  - pregunta: "¿Cuáles son los 3 pilares de un sistema de generación de prospectos B2B moderno?"
+    respuesta: "Contenido de autoridad que demuestra experiencia antes de pedir la venta, distribución inteligente con LinkedIn Ads segmentado por cargo y Google Search Ads para intención urgente, y una conversión de baja fricción -como una auditoría gratuita de 30 minutos- en vez de pedir un compromiso grande en el primer contacto."
+  - pregunta: "¿Qué es el marco BANT para calificar prospectos B2B?"
+    respuesta: "Budget (si tienen capacidad real de pago), Authority (si hablas con quien decide, no con el pasante), Need (si tienen un dolor real que resuelves) y Timing (si lo necesitan este trimestre o \"para el futuro\"). Un prospecto que falla en dos o más columnas es de baja prioridad."
 ---
 
 La mayoría de empresas B2B en Ecuador siguen prospectando como en 1990: comprando bases de datos frías, haciendo llamadas molestas y esperando "tener suerte" en ferias comerciales.

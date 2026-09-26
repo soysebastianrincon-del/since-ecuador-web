@@ -22,6 +22,13 @@ tags:
 sitemap: { changefreq: monthly, priority: 0.8 }
 related_services: [campanas-ads-y-embudos-de-venta, posicionamiento-web-seo]
 related_categories: [estrategias-marketing]
+faq:
+  - pregunta: "¿Cómo elegir una agencia de marketing digital en Ecuador?"
+    respuesta: "Evalúa 3 cosas antes de firmar: casos de éxito locales con métricas verificables (no de otros países), acceso inmediato a tus propias cuentas publicitarias y dominio desde el día 1, y un modelo de reporte que muestre costo por lead, conversiones y ROAS, no solo alcance e impresiones."
+  - pregunta: "¿Cuáles son las 3 mentiras más comunes de las agencias de marketing en Ecuador?"
+    respuesta: "Garantizar el #1 en Google en un mes (nadie controla el algoritmo, el SEO toma 4-6 meses mínimo), prometer seguidores reales que en realidad son bots o cuentas compradas, y decir que son expertos en todo cuando las mejores agencias se especializan en una disciplina."
+  - pregunta: "¿Por qué varían tanto los precios entre agencias en Ecuador?"
+    respuesta: "Por seniority: $300/mes suele significar que tu marca está en manos de alguien aprendiendo el oficio, $800-1,200/mes un equipo junior con supervisión mínima, y $1,500+/mes un estratega senior que ya cometió errores con el dinero de otros y sabe qué evitar."
 ---
 
 Elegir una agencia de marketing digital en Ecuador es como buscar mecánico: todos dicen que saben arreglar el problema, **pero pocos te muestran qué hicieron realmente y con qué resultados**.
@@ -112,6 +119,7 @@ Si prefieres ver primero cómo se compara este tipo de agencia contra holdings, 
   <ul>
     <li><a href="/blog/mejores-agencias-marketing-digital-ecuador/">Las mejores agencias de marketing digital en Ecuador: comparativa 2026</a></li>
     <li><a href="/blog/estrategias-marketing-digital/">4 Estrategias de marketing digital para 2026</a></li>
+    <li><a href="/blog/agencia-marketing-digital-guayaquil-ecuador/">Cómo elegir agencia de marketing digital en Guayaquil</a></li>
   </ul>
   <h3>Lo que ofrecemos:</h3>
   <ul>
