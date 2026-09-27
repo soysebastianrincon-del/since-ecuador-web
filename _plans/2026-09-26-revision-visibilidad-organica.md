@@ -60,9 +60,14 @@ Decisiones de Julian: alinear precios a las páginas de servicio; redirigir audi
 - Repetir el análisis de competencia (DA, backlinks, `backlink_opportunity`) cuando Ubersuggest responda.
 
 **En el repo, sin decidir**
-- Contrato: la home dice "contratos mes a mes… sin permanencia forzada"; el servicio de redes y Quito dicen "contrato mínimo de 3 meses". Falta el dato real.
 - El servicio de campañas recomienda pauta mínima de $250 (cuerpo) y $300 (FAQ de Google Ads).
 - Rangos de mercado sin fuente en Manta ("$550 y $1.000/mes"), clínicas y hoteles ("$900–$1.600", "$1.000–$1.800").
 - Canibalización de precios de redes: `/precios-redes-sociales-ecuador/`, `/blog/cuanto-cuesta-manejo-redes-sociales-ecuador/` y `/blog/manejo-profesional-redes-sociales/`. Fusionar requiere 301 reales; en GitHub Pages solo hay meta refresh.
 - `/feeds/about.xml` y `/feeds/home.xml` sirven HTML con meta refresh (no funciona en lectores de feeds).
 - Imágenes de los posts de video eliminados (`img/video-corporativo-ecuador*`, `img/cuanto-cuesta-video-corporativo-ecuador*`) quedan sin uso.
+
+## Segunda ronda (misma fecha)
+
+- **`whatsapp_contact` no llegaba a GA4 desde el 2026-09-13.** El commit `73a40e9` reemplazó el código de `code.js` (que empujaba `whatsapp_contact`) por `js/lead-whatsapp.js`, cuyo evento por defecto es `whatsapp_click`. La etiqueta de GTM "GA4 - Evento WhatsApp" se activa con el evento personalizado `whatsapp_contact`, así que dejó de dispararse. Arreglo: `data-wa-event="whatsapp_contact"` en el `<body>` de `_layouts/default.html`. Verificado en el build.
+- **Contrato** (dato de Julian): mes a mes, con un mínimo de 3 meses. Unificado en la home, `_servicios/administracion-redes-sociales.html` (resumen y FAQ decían "cancelar en el primer mes"), `precios-redes-sociales-ecuador.html`, `_servicios/posicionamiento-web-seo.html` y `_servicios/agente-ia-ventas.html` (decían "sin permanencia").
+- Pendiente en GA4: `whatsapp_contact` no aparece en la pestaña "Eventos clave" porque no está marcado. Marcarlo con la estrella en "Eventos recientes" o crearlo como evento clave nuevo con ese nombre.
