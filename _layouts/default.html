@@ -14,7 +14,7 @@ layout: compress
   {%- endunless -%}
 {%- endcapture -%}
 {%- assign _wa_asunto = _wa_asunto | strip -%}
-<body data-wa-phone="{{ site.telefono }}" data-wa-message="Hola, quiero información sobre sus servicios de marketing digital{% if _wa_asunto != '' %} ({{ _wa_asunto | escape }}){% endif %}"{% if page.title %} data-wa-context="{{ page.title | escape }}"{% endif %}>
+<body data-wa-phone="{{ site.telefono }}" data-wa-event="whatsapp_contact" data-wa-message="Hola, quiero información sobre sus servicios de marketing digital{% if _wa_asunto != '' %} ({{ _wa_asunto | escape }}){% endif %}"{% if page.title %} data-wa-context="{{ page.title | escape }}"{% endif %}>
   <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KMQGBW4K"
   height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>

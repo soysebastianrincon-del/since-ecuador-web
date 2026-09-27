@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "¿Cuánto Cuesta el Branding en Ecuador? Precios y Paquetes 2026"
+title: "¿Cuánto cuesta el branding en Ecuador? Precios y paquetes 2026"
 description: "Descubre cuánto cuesta un proyecto de branding en Ecuador: logo, identidad visual, manual de marca y rebranding. Precios reales desde $200 USD."
 h1: "¿Cuánto cuesta el branding en Ecuador? [Precios 2026]"
 excerpt: "Antes de pedir una cotización de branding, conoce los rangos reales del mercado ecuatoriano y qué incluye cada nivel."

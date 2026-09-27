@@ -68,7 +68,7 @@ Además, el comportamiento de compra ya es digital: una porción mayoritaria de 
 
 ## El error más común: confundir actividad con estrategia
 
-Publicar todos los días no es una estrategia. Pagar anuncios sin saber qué los hace rentables tampoco. El marketing digital funciona cuando hay un objetivo claro (más leads, más ventas, más recompra), un canal elegido a propósito y una forma de medir si está funcionando.
+Publicar todos los días no es una estrategia. Pagar anuncios sin saber qué los hace rentables tampoco. El marketing digital funciona cuando hay un objetivo claro (más leads, más ventas, más recompra), un canal elegido a propósito y una forma de medir si está funcionando. Esas tres piezas se ordenan en un [plan de marketing digital con objetivos, canales, presupuesto y métricas]({{ '/blog/plan-de-marketing-digital-como-hacerlo/' | relative_url }} "Cómo hacer un plan de marketing digital paso a paso").
 
 Si quieres ver cómo se traduce esto en números concretos, revisa nuestra guía de [cuánto cuesta el marketing digital en Ecuador](/blog/cuanto-cuesta-marketing-digital-ecuador/), y si ya tienes claro el "qué" y buscas el "cómo aplicarlo", mira las [estrategias de marketing digital que sí generan ventas en Ecuador](/blog/estrategias-marketing-digital/).
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "SEO vs. Google Ads en Ecuador: ¿Cuál Elegir para tu Negocio?"
+title: "SEO vs. Google Ads en Ecuador: ¿cuál elegir para tu negocio?"
 description: "Compara SEO y Google Ads en Ecuador: costos, tiempos de resultado y cuándo conviene cada uno. Guía práctica para elegir tu estrategia 2026."
 h1: "SEO vs. Google Ads en Ecuador: ¿cuál elegir?"
 excerpt: "Antes de invertir, entiende qué estrategia se ajusta al momento de tu negocio: resultados inmediatos o crecimiento sostenible."

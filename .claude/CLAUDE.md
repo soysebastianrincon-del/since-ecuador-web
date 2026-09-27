@@ -11,8 +11,10 @@ Since Marketing es una agencia de marketing digital especializada en estrategias
 - **Posicionamiento Web SEO** → `/servicios/posicionamiento-web-seo/`
 - **Creación de Páginas Web** (Landing, Corporativa, E-commerce) → `/servicios/creacion-paginas-web/`
 - **Branding** (Brandbook y Manual de Marca) → `/servicios/branding/`
-- **Creación Audiovisual** → `/servicios/creacion-audiovisual/`
 - **Marketing B2B** → `/servicios/marketing-b2b/`
+- **Agente de IA para ventas** → `/servicios/agente-ia-ventas/`
+
+Since ya no ofrece creación audiovisual ni producción de video. `/servicios/creacion-audiovisual/` y los posts de video corporativo redirigen a `/servicios/administracion-redes-sociales/` (`_redirects/`). No volver a ofrecerlo como servicio.
 
 **Cobertura geográfica:**
 

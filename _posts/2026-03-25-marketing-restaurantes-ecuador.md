@@ -18,7 +18,7 @@ related_services: [administracion-redes-sociales, campanas-ads-y-embudos-de-vent
 related_categories: [estrategias-marketing]
 faq:
   - pregunta: "¿Cuánto cuesta contratar marketing digital para un restaurante en Ecuador?"
-    respuesta: "El manejo profesional de redes sociales para restaurantes parte desde $550/mes con el plan Mercurio, que incluye estrategia, diseño, publicaciones y gestión de comunidad. Las campañas de publicidad pagada van aparte, con un costo de gestión desde $300/mes más el presupuesto de pauta (desde $150/mes)."
+    respuesta: "El manejo profesional de redes sociales para restaurantes parte desde $180/mes con el paquete Mercurio, que incluye 6 diseños mensuales con copies, gestión de 1 red social y 1 campaña básica en Meta. Las campañas de publicidad pagada van aparte, con un costo de gestión desde $220/mes más el presupuesto de pauta (desde $150/mes)."
   - pregunta: "¿Vale la pena invertir en marketing digital si ya tengo buena ocupación los fines de semana?"
     respuesta: "Sí, precisamente porque el desafío es la ocupación entre semana. El fin de semana se llena con la demanda natural; el marketing digital bien ejecutado nivela la curva atrayendo al cliente de negocios, al turista y al que busca experiencias en días de baja demanda."
   - pregunta: "¿Qué red social funciona mejor para restaurantes en Ecuador?"
@@ -158,7 +158,7 @@ Y si estás evaluando cuánto invertir en total, el artículo de [manejo de rede
 ## Preguntas frecuentes sobre marketing digital para restaurantes en Ecuador
 
 **¿Cuánto cuesta contratar marketing digital para un restaurante en Ecuador?**
-El manejo profesional de redes sociales para restaurantes parte desde $550/mes con nuestro plan Mercurio, que incluye estrategia, diseño, publicaciones y gestión de comunidad. Las campañas de publicidad pagada van aparte, con un costo de gestión desde $300/mes más el presupuesto de pauta (desde $150/mes). Muchos restaurantes empiezan solo con redes sociales y añaden pauta cuando el perfil tiene masa crítica.
+El manejo profesional de redes sociales para restaurantes parte desde $180/mes con nuestro paquete Mercurio, que incluye 6 diseños mensuales con copies, gestión de 1 red social y 1 campaña básica en Meta. Las campañas de publicidad pagada van aparte, con un costo de gestión desde $220/mes más el presupuesto de pauta (desde $150/mes). Muchos restaurantes empiezan solo con redes sociales y añaden pauta cuando el perfil tiene masa crítica.
 
 **¿Vale la pena invertir en marketing digital si ya tengo buena ocupación los fines de semana?**
 Sí, precisamente porque el desafío es la ocupación entre semana. El fin de semana se llena con la demanda natural. El marketing digital bien ejecutado nivela la curva: atrae al cliente de negocios, al turista y al que busca experiencias en días de baja demanda. Eso transforma un negocio rentable el fin de semana en uno rentable los 7 días.

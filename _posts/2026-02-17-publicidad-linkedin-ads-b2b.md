@@ -14,8 +14,6 @@ jpg: /img/linkedin-ads-ecuador.jpg
 alt: "Interfaz de LinkedIn Ads segmentando audiencia en Ecuador"
 tags: [linkedin-ads, publicidad-b2b, marketing-quito, negocios-ecuador]
 sitemap: { changefreq: monthly, priority: 0.8 }
-redirect_from:
-  - /blog/publicidad-linkedin-ads-b2b/
 related_services: [campanas-ads-y-embudos-de-venta, creacion-paginas-web]
 related_categories: [estrategias-marketing]
 faq:

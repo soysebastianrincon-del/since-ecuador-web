@@ -25,8 +25,10 @@ Objetivo: distribuir autoridad, mejorar UX y SEO mediante enlaces internos entre
 | `/servicios/posicionamiento-web-seo/` | Posicionamiento web SEO |
 | `/servicios/creacion-paginas-web/` | Creación de páginas web |
 | `/servicios/branding/` | Branding y manual de marca |
-| `/servicios/creacion-audiovisual/` | Creación audiovisual |
 | `/servicios/marketing-b2b/` | Marketing B2B |
+| `/servicios/agente-ia-ventas/` | Agente de IA para ventas |
+| `/precios-google-ads-ecuador/` | Precios Google Ads |
+| `/precios-redes-sociales-ecuador/` | Precios redes sociales |
 
 ### 1.2 Landings de ciudad / sector
 
@@ -62,13 +64,18 @@ Objetivo: distribuir autoridad, mejorar UX y SEO mediante enlaces internos entre
 | `/blog/sistema-generacion-prospectos-empresas/` | Lead generation | campanas-ads, marketing-b2b |
 | `/blog/guia-marketing-industrial/` | Marketing industrial | marketing-b2b |
 | `/blog/estrategia-ventas-whatsapp/` | WhatsApp ventas | administracion-redes-sociales, campanas-ads |
-| `/blog/tipos-influencers-para-tu-marca/` | Influencer marketing | administracion-redes-sociales, creacion-audiovisual |
-| `/blog/video-corporativo-ecuador/` | Video corporativo | creacion-audiovisual |
-| `/blog/cuanto-cuesta-video-corporativo-ecuador/` | Precio video | creacion-audiovisual |
+| `/blog/tipos-influencers-para-tu-marca/` | Influencer marketing | administracion-redes-sociales |
 | `/blog/marketing-restaurantes-ecuador/` | Restaurantes | administracion-redes-sociales, campanas-ads |
 | `/blog/redes-sociales-hoteles-ecuador/` | Hoteles redes | administracion-redes-sociales, `/marketing-digital-hoteles-ecuador/` |
 | `/blog/captacion-pacientes-redes-sociales-ecuador/` | Clínicas | administracion-redes-sociales, `/marketing-digital-clinicas-ecuador/` |
 | `/blog/marketing-digital-consultorios-ecuador/` | Consultorios | campanas-ads, `/marketing-digital-clinicas-ecuador/` |
+| `/blog/cuanto-cuesta-pagina-web-ecuador/` | Precio web | creacion-paginas-web |
+| `/blog/seo-vs-google-ads-cual-elegir-ecuador/` | SEO vs Ads | posicionamiento-web-seo, campanas-ads |
+| `/blog/plan-de-marketing-digital-como-hacerlo/` | Plan de marketing | administracion-redes-sociales, campanas-ads |
+| `/blog/que-hace-una-agencia-de-marketing-digital/` | Qué hace una agencia | Todas las páginas de servicio |
+| `/blog/automatizacion-marketing-whatsapp-ia-ecuador/` | WhatsApp con IA | agente-ia-ventas |
+
+> Ojo: el slug `/blog/cuanto-cuesta-google-ads-ecuador/` trata "Cómo calcular el ROAS de Google Ads". Los anchors hacia él hablan de ROAS, no de precios.
 
 ---
 
@@ -90,12 +97,11 @@ Objetivo: distribuir autoridad, mejorar UX y SEO mediante enlaces internos entre
 
 | Servicio | Enlazar hacia |
 | --- | --- |
-| `administracion-redes-sociales` | campanas-ads, creacion-audiovisual, branding |
+| `administracion-redes-sociales` | campanas-ads, branding |
 | `campanas-ads-y-embudos-de-venta` | creacion-paginas-web, posicionamiento-web-seo |
 | `posicionamiento-web-seo` | creacion-paginas-web, campanas-ads |
 | `creacion-paginas-web` | posicionamiento-web-seo, branding |
 | `marketing-b2b` | campanas-ads, posicionamiento-web-seo |
-| `creacion-audiovisual` | administracion-redes-sociales, branding |
 | `branding` | creacion-paginas-web, administracion-redes-sociales |
 
 ### 2.4 Desde landings de ciudad hacia blog
@@ -147,14 +153,6 @@ Posts de soporte:
 - `/blog/publicidad-linkedin-ads-b2b/`
 - `/blog/caso-exito-distribucion-industrial/`
 
-### Cluster: Video y audiovisual
-
-**Hub:** `/servicios/creacion-audiovisual/`
-
-Posts de soporte:
-- `/blog/video-corporativo-ecuador/`
-- `/blog/cuanto-cuesta-video-corporativo-ecuador/`
-
 ### Cluster: Sectores (clínicas y hoteles)
 
 **Hubs:** `/marketing-digital-clinicas-ecuador/` y `/marketing-digital-hoteles-ecuador/`
@@ -167,7 +165,16 @@ Posts de soporte:
 
 ---
 
-## 4. Checklist por nuevo contenido
+## 4. Auditoría 2026-09-26 (informe de enlaces de GSC)
+
+- Las 22 URLs del menú (`_includes/nav.html`) reciben 57-65 enlaces cada una porque el menú sale en todas las páginas. Esa cifra no mide prioridad. Mirar solo los enlaces en el cuerpo del texto.
+- Antes: 3 posts huérfanos (`plan-de-marketing-digital-como-hacerlo`, `que-hace-una-agencia-de-marketing-digital`, `seo-vs-google-ads-cual-elegir-ecuador`) y `guia-marketing-industrial` sin enlaces entrantes. Las 6 landings de ciudad y `/servicios/agente-ia-ventas/` no enlazaban ningún post.
+- Se añadieron 36 enlaces contextuales: 7 en servicios y precios, 14 en landings, 15 entre posts. Mínimo actual: 2 enlaces entrantes contextuales por post.
+- Regla nueva: cada landing de ciudad enlaza 2 posts dentro de sus FAQ o de su intro, y cada servicio enlaza su post de precio.
+
+---
+
+## 5. Checklist por nuevo contenido
 
 - [ ] **Nuevo post:** 3+ enlaces internos a servicios/landings en el cuerpo; `related_services` en front matter
 - [ ] **Nueva página de servicio:** Enlace a 2 servicios complementarios + 1-2 posts relacionados + landing ciudad

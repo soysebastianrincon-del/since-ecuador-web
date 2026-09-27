@@ -6,9 +6,10 @@
        copy     (opcional)    parrafo bajo el H2.
        eyebrow  (opcional)    etiqueta pequena sobre el H2. Por defecto "Testimonios en video".
        cta_text / cta_href (opcional) boton al final (button.html; sin href va a WhatsApp).
-     Rendimiento: patron "facade". Se pinta un <picture> AVIF con lazy-load encima del <video preload="none">;
-     el MP4 no se descarga hasta que el usuario pulsa play. Requiere `testimonios_video: true`
-     en el front matter para que styles.html cargue css/testimonios-video.css. -->
+     Solo HTML + CSS: <video controls preload="none" poster="...">. El navegador pinta el poster
+     (AVIF liviano) y el MP4 no se descarga hasta que el usuario pulsa play; no hay JavaScript.
+     Requiere `testimonios_video: true` en el front matter para que styles.html cargue
+     css/testimonios-video.css. -->
 <section class="testimonios-video wrapper" aria-labelledby="testimonios-video-titulo">
   <header class="testimonios-video-intro highlighted-title text_center">
     <span class="testimonios-video-eyebrow">
@@ -27,23 +28,11 @@
     {% if partes.size > 1 %}{% assign iniciales = iniciales | append: partes[1] | slice: 0, 2 %}{% endif %}
     <article class="video-testimonio{% if forloop.first %} video-testimonio--destacado{% endif %}">
       <div class="video-testimonio-media">
-        <video class="video-testimonio-player" preload="none" playsinline width="720" height="1280" title="{{ v.titulo }}">
+        <video class="video-testimonio-player" controls preload="none" playsinline width="720" height="1280" poster="{{ v.poster_480 | relative_url }}" title="{{ v.titulo }}" aria-label="Testimonio en video de {{ v.nombre }} ({{ v.duracion_texto }})">
           <source src="{{ v.video | relative_url }}" type="video/mp4">
           Tu navegador no puede reproducir este video. <a href="{{ v.video | relative_url }}" title="{{ v.titulo }}">Descárgalo aquí</a>.
         </video>
-        <picture class="video-testimonio-poster">
-          <source type="image/avif" srcset="{{ v.poster_480 | relative_url }} 480w, {{ v.poster | relative_url }} 720w" sizes="(max-width: 640px) 80vw, 260px">
-          <img src="{{ v.poster_jpg | relative_url }}" alt="{{ v.alt }}" title="{{ v.alt }}" width="720" height="1280" loading="lazy" decoding="async">
-        </picture>
-        <button type="button" class="video-testimonio-play" aria-label="Reproducir el testimonio en video de {{ v.nombre }} ({{ v.duracion_texto }})">
-          <span class="video-testimonio-play-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" focusable="false"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
-          </span>
-          <span class="video-testimonio-meta" aria-hidden="true">
-            <span class="video-testimonio-meta-label">Ver testimonio</span>
-            <span class="video-testimonio-duracion">{{ v.duracion_texto }}</span>
-          </span>
-        </button>
+        <span class="video-testimonio-duracion" aria-hidden="true">{{ v.duracion_texto }}</span>
       </div>
 
       <div class="video-testimonio-contenido">
@@ -112,31 +101,3 @@
 </script>
 {% endfor %}
 
-<script>
-  (function () {
-    if (window.__sinceVideoTestimonios) return;
-    window.__sinceVideoTestimonios = true;
-    var players = document.querySelectorAll('.video-testimonio-player');
-    function pausarOtros(actual) {
-      players.forEach(function (p) { if (p !== actual && !p.paused) p.pause(); });
-    }
-    document.querySelectorAll('.video-testimonio-play').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        var media = btn.closest('.video-testimonio-media');
-        var video = media.querySelector('video');
-        media.classList.add('is-playing');
-        video.setAttribute('controls', '');
-        pausarOtros(video);
-        var intento = video.play();
-        if (intento && intento.catch) intento.catch(function () {});
-        video.focus({ preventScroll: true });
-        if (window.dataLayer) {
-          window.dataLayer.push({ event: 'video_testimonio_play', video_title: video.getAttribute('title') });
-        }
-      });
-    });
-    players.forEach(function (p) {
-      p.addEventListener('play', function () { pausarOtros(p); });
-    });
-  })();
-</script>

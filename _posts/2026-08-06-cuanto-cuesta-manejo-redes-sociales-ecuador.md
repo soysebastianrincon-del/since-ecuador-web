@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "¿Cuánto Cuesta el Manejo de Redes Sociales en Ecuador? Precios 2026"
+title: "¿Cuánto cuesta el manejo de redes sociales en Ecuador? Precios 2026"
 description: "Precios reales de gestión de redes sociales en Ecuador: planes desde $180/mes. Qué incluye cada paquete y cómo elegir el correcto para tu empresa."
 h1: "¿Cuánto cuesta el manejo de redes sociales en Ecuador? [Precios 2026]"
 excerpt: "Antes de contratar gestión de redes sociales, conoce los rangos reales del mercado ecuatoriano y qué debería incluir cada plan."

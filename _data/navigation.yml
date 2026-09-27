@@ -16,12 +16,22 @@
       url: /servicios/posicionamiento-web-seo/
 
 - title: Zonas
-  url: /marketing-digital-guayaquil/
+  url: /ciudades/
   submenu:
-    - title: Guayaquil
-      url: /marketing-digital-guayaquil/
     - title: Quito
       url: /marketing-digital-quito/
+    - title: Guayaquil
+      url: /marketing-digital-guayaquil/
+    - title: Cuenca
+      url: /marketing-digital-cuenca/
+    - title: Ambato
+      url: /marketing-digital-ambato/
+    - title: Loja
+      url: /marketing-digital-loja/
+    - title: Manta
+      url: /marketing-digital-manta/
+    - title: Por sector
+      url: /sectores/
 
 - title: Testimonios
   url: /testimonios-de-clientes/

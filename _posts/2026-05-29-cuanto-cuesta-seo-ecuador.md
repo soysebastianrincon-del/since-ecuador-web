@@ -115,7 +115,7 @@ Haz una cuenta simple.
 
 Si vendes un servicio con ticket promedio de $1.500 y cierras 1 de cada 5 leads, cada lead calificado vale $300 en ingresos esperados. Si un plan SEO de $625/mes empieza a generar 5 leads orgánicos mensuales después de 6 meses, el canal ya se paga solo.
 
-Pero si tu ticket es $40 y necesitas cientos de ventas para recuperar la inversión, quizá te conviene empezar por campañas Ads o marketplaces antes de empujar SEO agresivo.
+Pero si tu ticket es $40 y necesitas cientos de ventas para recuperar la inversión, quizá te conviene empezar por campañas Ads o marketplaces antes de empujar SEO agresivo. Si dudas entre ambos canales, la comparativa [SEO vs. Google Ads en Ecuador]({{ '/blog/seo-vs-google-ads-cual-elegir-ecuador/' | relative_url }} "SEO vs. Google Ads en Ecuador: cuál elegir") cruza costo, tiempo de resultados y tipo de negocio.
 
 ## La forma segura de empezar
 

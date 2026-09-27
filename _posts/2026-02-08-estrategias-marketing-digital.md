@@ -113,7 +113,7 @@ Para que tus campañas de Meta y Google Ads funcionen en Ecuador en 2026:
 
 ## El denominador común de los que crecen en Ecuador
 
-La tendencia para 2026 es la **eficiencia en lugar de presencia masiva**. No necesitas estar en todas las redes sociales, necesitas estar donde tu cliente específico compra y **facilitarle la vida al máximo**.
+La tendencia para 2026 es la **eficiencia en lugar de presencia masiva**. No necesitas estar en todas las redes sociales, necesitas estar donde tu cliente específico compra y **facilitarle la vida al máximo**. Para decidir esos canales y el presupuesto de cada uno, sigue esta guía de [cómo hacer un plan de marketing digital paso a paso]({{ '/blog/plan-de-marketing-digital-como-hacerlo/' | relative_url }} "Cómo hacer un plan de marketing digital paso a paso").
 
 ¿Tu estrategia actual está adaptada a estas realidades o sigues aplicando tácticas de hace varios años?
 

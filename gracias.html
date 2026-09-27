@@ -140,8 +140,8 @@ sitemap: false
       <h3>📞 Llamada directa</h3>
       <p>Horario de atención:</p>
       <p><strong>Lunes a Viernes: 9:00 AM - 6:00 PM</strong></p>
-      <a href="tel:+593{{ site.telefono }}" class="btn btn-secondary">
-        Llamar ahora: +593 {{ site.telefono }}
+      <a href="tel:{{ site.telefono }}" class="btn btn-secondary">
+        Llamar ahora: {{ site.telefono }}
       </a>
     </div>
 
@@ -192,7 +192,7 @@ sitemap: false
   "contactType": "customer service",
   "areaServed": ["EC", "LATAM"],
   "availableLanguage": "Spanish",
-  "telephone": "+593{{ site.telefono }}",
+  "telephone": "{{ site.telefono }}",
   "email": "{{ site.email }}",
   "url": "{{ site.url }}{{ page.url }}",
   "hoursAvailable": [

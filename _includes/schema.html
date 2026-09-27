@@ -90,7 +90,7 @@
           },
           {
             "@type": "Country",
-            "name": "Perú"
+            "name": "Panamá"
           },
           {
             "@type": "Country",
@@ -147,7 +147,7 @@
         }
       }{% elsif page.layout == 'general' %},
       {
-        "@type": ["LocalBusiness", "MarketingAgency"],
+        "@type": "ProfessionalService",
         "@id": "{{ site.url }}/#localbusiness",
         "name": "{{ site.title }}",
         "url": "{{ site.url }}",
@@ -160,8 +160,6 @@
         "image": "{{ '/img/since-logo.png' | absolute_url }}",
         "address": {
           "@type": "PostalAddress",
-          "addressLocality": "{% if page.ciudad %}{{ page.ciudad }}{% else %}Quito{% endif %}",
-          "addressRegion": "{% if page.ciudad == 'Guayaquil' %}Guayas{% elsif page.ciudad == 'Cuenca' %}Azuay{% elsif page.ciudad == 'Ambato' %}Tungurahua{% elsif page.ciudad == 'Loja' %}Loja{% elsif page.ciudad == 'Manta' %}Manabí{% else %}Pichincha{% endif %}",
           "addressCountry": "EC"
         },
         "areaServed": ["Ecuador", "Colombia", "Venezuela", "Panamá"],

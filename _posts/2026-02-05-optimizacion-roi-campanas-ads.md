@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Tus anuncios en Ecuador no venden: el Framework ROCO para multiplicar tu ROI x2.5"
+title: "Tus anuncios en Ecuador no venden: el framework ROCO para multiplicar tu ROI x2.5"
 seo_title: "Framework ROCO: dobla el ROI de tus anuncios en Ecuador"
 description: "¿Estás quemando presupuesto en Google o Meta Ads sin resultados? Descubre el sistema exacto (Framework ROCO) que usamos para aumentar de 1.8x a 4.5x el retorno de un retail en Guayaquil en 6 semanas."
 h1: "Optimización de ROI en Google Ads y Meta Ads para Ecuador: Framework ROCO"
@@ -92,6 +92,8 @@ Basado en data real de nuestra agencia, estos son los **promedios saludables** p
 | ROAS Saludable     | 2.5x+           | 2.5x+             | Por debajo de 1.5x |
 
 _Los CPCs en Ecuador son más bajos que en USA, pero el volumen de búsqueda es menor. Eso exige mayor precisión en la segmentación._
+
+Para sacar tu propio número con pauta, gestión, costo por lead y punto de equilibrio, sigue [cómo calcular el ROAS de Google Ads en Ecuador]({{ '/blog/cuanto-cuesta-google-ads-ecuador/' | relative_url }} "Cómo calcular el ROAS de Google Ads en Ecuador").
 
 ## Fase 2: Optimize — donde el dinero empieza a rendir
 

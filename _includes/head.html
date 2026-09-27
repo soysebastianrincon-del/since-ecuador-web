@@ -204,18 +204,21 @@
     {% include schema.html %}
 
     <!-- ① Consent Mode v2 — DEBE IR ANTES DEL SNIPPET GTM -->
-    <!-- Define el estado inicial como "denied" para todos los usuarios.
-         Sin este bloque ANTES de GTM, los primeros hits de cada sesión
-         se procesan sin estado de consentimiento definido, lo que invalida
-         Consent Mode v2 ante Google y viola GDPR/ePrivacy. -->
+    <!-- Estado inicial "denied" para quien no ha elegido. Si el visitante ya eligió
+         en una visita anterior (localStorage cookie-consent = full | essential),
+         se aplica su elección aquí, antes de GTM. Hasta el 2026-09-26 se restauraba
+         al final del <body> (cookie-banner.html), tarde para GTM: GA4 perdió la
+         mayoría de sesiones desde el 2026-05-29. -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag() { dataLayer.push(arguments); }
+      var savedConsent = 'denied';
+      try { if (localStorage.getItem('cookie-consent') === 'full') savedConsent = 'granted'; } catch (e) {}
       gtag('consent', 'default', {
-        'ad_storage':         'denied',
-        'analytics_storage':  'denied',
-        'ad_user_data':       'denied',
-        'ad_personalization': 'denied',
+        'ad_storage':         savedConsent,
+        'analytics_storage':  savedConsent,
+        'ad_user_data':       savedConsent,
+        'ad_personalization': savedConsent,
         'wait_for_update':    500
       });
     </script>

@@ -8,8 +8,8 @@ sitemap: false
     <meta charset="utf-8">
     <meta name="robots" content="noindex, nofollow">
     <title>Redirigiendo a {{site.title}}</title>
-    <meta http-equiv="refresh" content="0; url={{page.redireccion}}">
-    <link rel="canonical" href="{{page.redireccion}}">
+    <meta http-equiv="refresh" content="0; url={{ page.redireccion | absolute_url }}">
+    <link rel="canonical" href="{{ page.redireccion | absolute_url }}">
 </head>
 <body>
     <script>window.location.href = "{{page.redireccion}}";</script>

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Precios de Marketing Digital en Ecuador 2026 | Tablas reales por servicio"
-description: "¿Cuánto cobra una agencia de marketing en Ecuador? Precios reales por servicio: redes sociales desde $550/mes, Google Ads, SEO, diseño web y branding. Actualizado mayo 2026."
+description: "¿Cuánto cobra una agencia de marketing en Ecuador? Precios reales por servicio: redes sociales desde $180/mes, Google Ads, SEO, diseño web y branding. Actualizado mayo 2026."
 h1: "Cuánto cuesta el marketing digital en Ecuador en 2026: precios por servicio"
 excerpt: "La pregunta que nadie responde directamente. Aquí están los rangos reales del mercado ecuatoriano, servicio por servicio, sin letra pequeña."
 category: estrategias-marketing
@@ -17,7 +17,7 @@ related_services: [administracion-redes-sociales, campanas-ads-y-embudos-de-vent
 related_categories: [estrategias-marketing]
 faq:
   - pregunta: "¿Cuánto cobra una agencia de marketing digital en Ecuador?"
-    respuesta: "Una agencia seria en Ecuador puede cobrar desde $550/mes por gestión de redes sociales y desde $220/mes por gestión de campañas Ads. Un sistema completo con redes, pauta, SEO y contenido puede superar los $2.500/mes."
+    respuesta: "Una agencia seria en Ecuador puede cobrar desde $180/mes por gestión de redes sociales y desde $220/mes por gestión de campañas Ads. Un sistema completo con redes, pauta, SEO y contenido puede superar los $2.500/mes."
   - pregunta: "¿Cuál es el servicio de marketing digital más barato para empezar?"
     respuesta: "El punto de entrada más común es redes sociales con pauta básica. Si ya existe demanda activa en Google, una campaña de Google Ads puede ser más rentable desde el primer mes."
   - pregunta: "¿El presupuesto de pauta está incluido en el precio de agencia?"
@@ -75,7 +75,7 @@ Es el servicio más contratado y el que mayor dispersión de precios tiene en el
 
 **Lo que no te dicen en el plan básico:** Un plan de $150–$200 generalmente lo ejecuta una sola persona para 20–30 clientes en simultáneo. El resultado es contenido genérico, sin investigación del mercado ni del sector, sin ajuste según lo que funciona y lo que no.
 
-**En Since** el plan más básico parte desde **$550/mes** (Plan Mercurio) porque incluye equipo con roles separados, estrategia documentada y una campaña publicitaria activa. El plan completo (Júpiter) es **$650/mes**.
+**En Since** el plan más básico parte desde **$180/mes** (Paquete Mercurio: 6 diseños mensuales, gestión de 1 red social y 1 campaña publicitaria básica en Meta). El plan completo (Júpiter) es **$975/mes**, con 4 redes, embudo de ventas y optimización de campañas en Meta y Google Ads. Detalle en <a href="{{ '/precios-redes-sociales-ecuador/' | relative_url }}">precios de redes sociales en Ecuador</a>.
 
 → [Ver todos los planes de manejo de redes sociales con precios](/precios-redes-sociales-ecuador/)
 
@@ -190,7 +190,7 @@ El precio mensual de una agencia no mide el retorno. Lo que mide el retorno es:
 
 Una agencia de $300/mes que no genera ningún lead tiene un costo real infinito. Una agencia de $1.500/mes que genera 20 leads calificados al mes tiene un costo por lead de $75, y si uno de cada 5 cierra a $3.000, cada peso invertido retorna $4.
 
-Esa es la matemática que importa. No el precio en el contrato.
+Esa es la matemática que importa. No el precio en el contrato. Para saber qué entregables justifican ese fee, revisa [qué hace una agencia de marketing digital y qué deberías exigirle]({{ '/blog/que-hace-una-agencia-de-marketing-digital/' | relative_url }} "Qué hace una agencia de marketing digital").
 
 ---
 
@@ -199,7 +199,7 @@ Esa es la matemática que importa. No el precio en el contrato.
 ## Preguntas frecuentes sobre precios de marketing digital en Ecuador
 
 **¿Cuánto cobra una agencia de marketing digital en Ecuador?**
-Una agencia seria puede cobrar desde $550/mes por gestión de redes sociales y desde $220/mes por gestión de campañas Ads. Un sistema completo con redes, pauta, SEO y contenido puede superar los $2.500/mes.
+Una agencia seria puede cobrar desde $180/mes por gestión de redes sociales y desde $220/mes por gestión de campañas Ads. Un sistema completo con redes, pauta, SEO y contenido puede superar los $2.500/mes.
 
 **¿Cuál es el servicio de marketing digital más barato para empezar?**
 El punto de entrada más común es redes sociales con pauta básica. Si ya existe demanda activa en Google, una campaña de Google Ads puede ser más rentable desde el primer mes.

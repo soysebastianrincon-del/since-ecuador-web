@@ -124,7 +124,7 @@ Google captura demanda: alguien ya está buscando "agencia Google Ads Ecuador" o
 
 Para servicios con búsqueda activa, Google suele ser más directo. Para productos visuales, restaurantes, moda, turismo o marca personal, Meta puede generar más volumen inicial.
 
-La mejor estrategia no es elegir una plataforma por moda. Es elegir según intención.
+La mejor estrategia no es elegir una plataforma por moda. Es elegir según intención. Si tu duda es entre pagar por clic o construir tráfico orgánico, revisa [cuándo conviene SEO y cuándo Google Ads en Ecuador]({{ '/blog/seo-vs-google-ads-cual-elegir-ecuador/' | relative_url }} "SEO vs. Google Ads en Ecuador: cuál elegir").
 
 ## La forma segura de empezar
 

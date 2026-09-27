@@ -79,7 +79,7 @@ El mejor contenido del mundo no sirve si nadie lo ve. Aquí es donde invierten l
 
 **LinkedIn Ads con segmentación por cargo:** Llega a "Gerentes de Mantenimiento en Guayas" o "Directores de Compras en Pichincha". Caro por clic, pero **cada clic es un decisor real** con poder de compra.
 
-**Google Search Ads:** Captura la intención urgente. Quien busca "cotizar montacargas Quito" o "proveedor materiales eléctricos guayaquil" **necesita proveedor hoy**. No mañana.
+**Google Search Ads:** Captura la intención urgente. Quien busca "cotizar montacargas Quito" o "proveedor materiales eléctricos guayaquil" **necesita proveedor hoy**. No mañana. Para distribuidoras, este es el primer paso del [embudo B2B que convierte búsquedas en pedidos]({{ '/blog/marketing-b2b-distribuidoras-importadoras-ecuador/' | relative_url }} "Marketing B2B para distribuidoras e importadoras en Ecuador").
 
 **Email marketing de nurturing:** No spam. Un correo de valor a tu base de datos propia cada semana o cada dos semanas. El gerente que recibe tu artículo técnico durante 6 meses, cuando necesite proveedor, **viene directo a ti**.
 

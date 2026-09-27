@@ -15,8 +15,6 @@ jpg: /img/marketing-b2b-ecuador.jpg
 alt: "Reunión de negocios B2B en oficinas de Quito"
 tags: [marketing-b2b, empresas-ecuador, linkedin-b2b, ventas-corporativas]
 sitemap: { changefreq: monthly, priority: 0.8 }
-redirect_from:
-  - /blog/marketing-b2b-estrategias-leads-cualificados/
 related_services: [campanas-ads-y-embudos-de-venta, posicionamiento-web-seo]
 related_categories: [estrategias-marketing]
 faq:
@@ -75,7 +73,7 @@ En nuestro país, el ciclo B2B tiene **tres características únicas** que muy p
 
 Mientras tu competencia sigue peleando por likes en Instagram, tus clientes ideales —Gerentes de Compras, Directores Comerciales, Gerentes Generales— están en LinkedIn leyendo contenido de su industria.
 
-En Ecuador, **LinkedIn es un océano azul**: hay muchos decisores pero casi ninguna empresa local publica contenido de calidad. Eso es tu ventaja competitiva.
+En Ecuador, **LinkedIn es un océano azul**: hay muchos decisores pero casi ninguna empresa local publica contenido de calidad. Eso es tu ventaja competitiva. Si vendes maquinaria o servicios técnicos, la [guía de marketing industrial en Ecuador]({{ '/blog/guia-marketing-industrial/' | relative_url }} "Marketing industrial en Ecuador: cómo vender maquinaria y servicios técnicos") explica cómo usar LinkedIn Sales Navigator para social selling.
 
 **La táctica que funciona:** No uses tu perfil de empresa para poner "Feliz Día de la Madre". Publica casos concretos: _"Cómo ayudamos a una fábrica en Durán a reducir sus costos operativos en un 15%"_. Los gerentes leen eso a las 7 AM con el café. Y te llaman.
 
@@ -83,7 +81,7 @@ En Ecuador, **LinkedIn es un océano azul**: hay muchos decisores pero casi ning
 
 Cuando un Gerente de Logística necesita un proveedor **ahora**, no va a TikTok. Va a Google y busca: _"proveedores de montacargas guayaquil"_ o _"software contable ecuador precios"_.
 
-**Si no estás ahí, no existes.** Las campañas de Búsqueda (Search) en B2B tienen volúmenes bajos, pero tasas de conversión altísimas porque capturan intención real de compra.
+**Si no estás ahí, no existes.** Las campañas de Búsqueda (Search) en B2B tienen volúmenes bajos, pero tasas de conversión altísimas porque capturan intención real de compra. Si tu empresa distribuye o importa, revisa el [marketing B2B para distribuidoras e importadoras]({{ '/blog/marketing-b2b-distribuidoras-importadoras-ecuador/' | relative_url }} "Marketing B2B para distribuidoras e importadoras en Ecuador"), que conecta Google Ads con WhatsApp y CRM.
 
 ### Email marketing de autoridad (no spam)
 

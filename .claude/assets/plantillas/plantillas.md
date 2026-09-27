@@ -11,7 +11,6 @@ Ver cualquier archivo en `_servicios/`:
 - `_servicios/administracion-redes-sociales.html`
 - `_servicios/creacion-paginas-web.html`
 - `_servicios/branding.html`
-- `_servicios/creacion-audiovisual.html`
 - `_servicios/marketing-b2b.html`
 
 ## Plantillas de landings de ciudad

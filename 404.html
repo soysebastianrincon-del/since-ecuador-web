@@ -39,16 +39,19 @@ description: "Lo sentimos, la página que buscas no existe. Explora nuestros ser
 <section class="bgr_cta">
   <div class="wrapper">
     <div class="contact-circles">
-      {% assign contacts = "tel:+57{{site.telefono}}|phone-icon.svg|+57 {{site.telefono}}|Teléfono Colombia, https://wa.me/57{{site.telefono}}|whatsapp-icon.svg|+57 {{site.telefono}}|WhatsApp Colombia, mailto:{{site.email}}|email-icon.svg|{{site.email}}|Email" | split: "," %}
-
-      {% for contact in contacts %}
-      {% assign info = contact | split: "|" %}
+      {% assign tel_ec = site.telefono | remove: '+' %}
       <div class="contact-overlay">
-        <img src="{{ info[1] | prepend: 'img/' | relative_url }}" width="128" height="128" alt="{{ info[3] }}" title="{{ info[3] }}"
-          class="contact-circle">
-        <a href="{{ info[0] }}" class="contact-link">{{ info[2] }}</a>
+        <img src="{{ 'img/phone-icon.svg' | relative_url }}" width="128" height="128" alt="Teléfono Ecuador" title="Teléfono Ecuador" class="contact-circle">
+        <a href="tel:{{ site.telefono }}" class="contact-link">{{ site.telefono }}</a>
       </div>
-      {% endfor %}
+      <div class="contact-overlay">
+        <img src="{{ 'img/whatsapp-icon.svg' | relative_url }}" width="128" height="128" alt="WhatsApp Ecuador" title="WhatsApp Ecuador" class="contact-circle">
+        <a href="https://wa.me/{{ tel_ec }}" class="contact-link">{{ site.telefono }}</a>
+      </div>
+      <div class="contact-overlay">
+        <img src="{{ 'img/email-icon.svg' | relative_url }}" width="128" height="128" alt="Email" title="Email" class="contact-circle">
+        <a href="mailto:{{ site.email }}" class="contact-link">{{ site.email }}</a>
+      </div>
     </div>
   </div>
 </section>

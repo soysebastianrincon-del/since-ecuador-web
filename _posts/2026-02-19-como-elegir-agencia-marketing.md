@@ -65,7 +65,7 @@ Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones 
 
 ## Los 3 tipos de agencias en Ecuador: entiende cuál necesitas
 
-No todas las agencias son malas, pero **no todas sirven para tu momento de negocio**:
+Si aún no tienes claro [qué hace una agencia de marketing digital y qué deberías exigirle]({{ '/blog/que-hace-una-agencia-de-marketing-digital/' | relative_url }} "Qué hace una agencia de marketing digital"), revísalo antes de comparar. No todas las agencias son malas, pero **no todas sirven para tu momento de negocio**:
 
 | Tipo                        | Enfoque                                        | Precio     | Ventaja                                           | Riesgo                                        |
 | --------------------------- | ---------------------------------------------- | ---------- | ------------------------------------------------- | --------------------------------------------- |
@@ -108,7 +108,7 @@ En la primera reunión, haz esta pregunta: **"¿Qué pasa si en 3 meses no veo r
 
 ## Conclusión: no busques la más barata, busca la menos riesgosa
 
-En Since Marketing somos una agencia boutique especializada en B2B y empresas ecuatorianas que quieren escalar. No tomamos a todos los clientes —**solo a aquellos donde sabemos que podemos ganar**— porque nuestra reputación depende de los resultados de ellos.
+En <a href="{{ '/' | relative_url }}" title="Since Marketing Ecuador">Since Marketing</a> somos una agencia boutique especializada en B2B y empresas ecuatorianas que quieren escalar. No tomamos a todos los clientes —**solo a aquellos donde sabemos que podemos ganar**— porque nuestra reputación depende de los resultados de ellos.
 
 Si prefieres ver primero cómo se compara este tipo de agencia contra holdings, especialistas y freelancers, la [comparativa completa de agencias de marketing digital en Ecuador](/blog/mejores-agencias-marketing-digital-ecuador/) tiene la tabla de precios por tipo.
 

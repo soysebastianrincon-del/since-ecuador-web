@@ -82,10 +82,18 @@ exclude:
   - gulpfile.js
   - "**/nul"
   - "./nul"
-  - plans
+  - _plans
   - .claude
   - .agents
   - .playwright-mcp
+  - .remember
+  - .gitignore
+  - .gitattributes
+  - audit_title_result.json
+
+# Incluir carpetas con punto que Jekyll omite por defecto
+include:
+  - .well-known
 
 # Mantener archivos
 keep_files:
