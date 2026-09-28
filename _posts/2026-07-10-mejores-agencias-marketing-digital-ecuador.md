@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Las mejores agencias de marketing digital en Ecuador: comparativa 2026"
-seo_title: "Mejores agencias de marketing digital en Ecuador 2026: comparativa"
+title: "Mejores agencias de marketing digital en Ecuador (2026)"
+seo_title: "Mejores agencias de marketing digital en Ecuador (2026)"
 description: "Comparativa 2026 de las mejores agencias de marketing digital en Ecuador: tipos de agencia, rangos de precios reales, criterios de evaluación y preguntas para no equivocarte."
 h1: "Las mejores agencias de marketing digital en Ecuador: comparativa honesta 2026"
 excerpt: "No existe 'la mejor agencia' universal: existe la mejor para tu presupuesto, tu sector y tu etapa. Aquí está la comparativa honesta para decidir."

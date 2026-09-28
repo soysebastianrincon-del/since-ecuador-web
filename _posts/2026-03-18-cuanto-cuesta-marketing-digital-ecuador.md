@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Precios de Marketing Digital en Ecuador 2026 | Tablas reales por servicio"
+title: "Precios de marketing digital en Ecuador 2026 por servicio"
 description: "¿Cuánto cobra una agencia de marketing en Ecuador? Precios reales por servicio: redes sociales desde $180/mes, Google Ads, SEO, diseño web y branding. Actualizado mayo 2026."
 h1: "Cuánto cuesta el marketing digital en Ecuador en 2026: precios por servicio"
 excerpt: "La pregunta que nadie responde directamente. Aquí están los rangos reales del mercado ecuatoriano, servicio por servicio, sin letra pequeña."

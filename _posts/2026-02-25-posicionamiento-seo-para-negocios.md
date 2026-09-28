@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Por qué invertir en SEO local: la mina de oro que tu competencia no descubrió"
-seo_title: "Por qué invertir en SEO local: la ventaja que tu competencia no usa"
+title: "SEO local en Ecuador: por qué invertir en posicionamiento"
+seo_title: "SEO local en Ecuador: por qué invertir en posicionamiento"
 description: "Posicionar en Google Ecuador es 5 veces más fácil que en Colombia o España. Aprende las estrategias de SEO Local que te pondrán en el #1 en Quito, Guayaquil y Cuenca antes de que tu competencia despierte."
 h1: "Por qué invertir en SEO local: la oportunidad que tu competencia no aprovecha"
 excerpt: "Posicionar en Google Ecuador es 5 veces más fácil que en Colombia o España. El problema es que casi nadie lo sabe todavía."

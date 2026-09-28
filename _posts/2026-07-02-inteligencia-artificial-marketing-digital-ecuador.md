@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Inteligencia artificial en el marketing digital: guía para empresas en Ecuador (2026)"
+title: "Inteligencia artificial en marketing digital: guía Ecuador"
 description: "Cómo usar la inteligencia artificial en el marketing digital de tu empresa en Ecuador: usos reales, herramientas, límites y por dónde empezar sin perder dinero."
 h1: "Inteligencia artificial en el marketing digital: usos reales para empresas ecuatorianas"
 excerpt: "La IA dejó de ser tendencia y pasó a ser estándar. Esto es lo que realmente puede (y no puede) hacer por el marketing de tu empresa en Ecuador, sin humo."

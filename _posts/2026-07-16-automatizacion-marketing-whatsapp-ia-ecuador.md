@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Automatización de marketing y ventas por WhatsApp con IA en Ecuador (2026)"
+title: "Automatización de ventas por WhatsApp con IA en Ecuador"
 description: "Cómo automatizar la atención y las ventas por WhatsApp con IA en Ecuador: chatbots que califican, responden 24/7 y se integran con tu CRM. Qué automatizar y qué no."
 h1: "Automatización de marketing y ventas por WhatsApp con IA en Ecuador"
 excerpt: "Responder a mano a cada mensaje no escala. La automatización con IA atiende 24/7, califica clientes y no deja caer ventas mientras duermes. Así se hace bien."

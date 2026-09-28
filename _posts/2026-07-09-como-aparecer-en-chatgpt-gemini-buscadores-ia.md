@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Cómo aparecer en ChatGPT, Gemini y los buscadores de IA (guía 2026)"
+title: "Cómo aparecer en ChatGPT, Gemini y buscadores de IA (2026)"
 description: "Tus clientes ya preguntan a ChatGPT y Gemini en lugar de a Google. Aprende cómo lograr que la IA recomiende y cite a tu empresa: la nueva disciplina del GEO."
 h1: "Cómo aparecer en ChatGPT, Gemini y los buscadores de IA"
 excerpt: "Cada vez más personas preguntan a una IA antes que a Google. Si tu empresa no aparece en esas respuestas, no existe. Así se trabaja para que la IA te recomiende."

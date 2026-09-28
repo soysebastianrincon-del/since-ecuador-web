@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Qué es el marketing digital: guía clara para empresas en Ecuador (2026)"
+title: "Qué es el marketing digital: guía para empresas en Ecuador"
 description: "Qué es el marketing digital, cómo funciona y qué canales lo componen, explicado con ejemplos del mercado ecuatoriano. La guía base para entender antes de invertir."
 h1: "Qué es el marketing digital y cómo funciona en Ecuador"
 excerpt: "Antes de pagar por publicidad o contratar una agencia, conviene entender qué es realmente el marketing digital y cómo encaja cada pieza. Aquí está sin tecnicismos."

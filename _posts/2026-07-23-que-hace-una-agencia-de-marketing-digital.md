@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Qué hace una agencia de marketing digital (y qué deberías esperar de ella)"
+title: "Qué hace una agencia de marketing digital y qué esperar"
 description: "Qué hace exactamente una agencia de marketing digital, qué servicios ofrece y cómo trabaja con tu empresa en Ecuador. Lo que sí debe entregar y las señales de alerta."
 h1: "Qué hace una agencia de marketing digital"
 excerpt: "¿Por qué pagarle a una agencia en vez de hacerlo tú mismo? Esto es lo que realmente hace una agencia de marketing digital, servicio por servicio, sin adornos."

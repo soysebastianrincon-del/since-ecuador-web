@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Qué es el SEO y cómo funciona: guía para principiantes (Ecuador 2026)"
+title: "Qué es el SEO y cómo funciona: guía para Ecuador (2026)"
 description: "Qué es el SEO, cómo funciona y cuáles son sus tipos, explicado desde cero y sin tecnicismos. La guía base para entender el posicionamiento en Google antes de invertir."
 h1: "Qué es el SEO y cómo funciona"
 excerpt: "SEO es la diferencia entre que te encuentren en Google o vivir pagando por cada clic. Aquí está explicado desde cero, sin jerga, para que entiendas antes de invertir."
