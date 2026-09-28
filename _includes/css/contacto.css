@@ -53,7 +53,7 @@
   text-align: center;
 }
 
-.contacto-stats .stat-item h3 {
+.contacto-stats .stat-item h3, .contacto-stats .stat-item .h3 {
   font-size: clamp(2.5rem, 5vw, 4rem);
   line-height: 1;
   font-weight: var(--fw-black);
@@ -61,7 +61,7 @@
   margin: 0;
 }
 
-.contacto-stats .stat-item p {
+.contacto-stats .stat-item p:not(.h3) {
   margin-top: 0.5rem;
   font-size: 0.9rem;
   opacity: 0.9;
@@ -187,7 +187,7 @@
   gap: 1.5rem;
 }
 
-.cta-content h3 {
+.cta-content h3, .cta-content .h3 {
   color: white;
   margin: 0;
   font-size: 1.8rem;
@@ -247,14 +247,14 @@
   min-width: 280px;
 }
 
-.testimonio-destacado-content h3 {
+.testimonio-destacado-content h3, .testimonio-destacado-content .h3 {
   color: white;
   font-size: 1.3rem;
   line-height: 1.5;
   font-weight: var(--fw-bold);
 }
 
-.testimonio-destacado-content p {
+.testimonio-destacado-content p:not(.h3) {
   margin-top: 1.5rem;
   opacity: 0.9;
   line-height: 1.6;
@@ -464,7 +464,7 @@
     height: 35px;
   }
 
-  .cta-content h3 {
+  .cta-content h3, .cta-content .h3 {
     font-size: 1.5rem;
   }
 
@@ -494,7 +494,7 @@
     padding: 1.5rem;
   }
 
-  .contacto-stats .stat-item h3 {
+  .contacto-stats .stat-item h3, .contacto-stats .stat-item .h3 {
     font-size: 2.5rem;
   }
 }

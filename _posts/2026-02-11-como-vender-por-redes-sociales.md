@@ -28,13 +28,13 @@ faq:
 
 En Ecuador, las redes sociales son "centros comerciales digitales". **El 82% de los usuarios de internet** en nuestro país ha comprado o contactado a una empresa a través de Facebook o Instagram.
 
-## En este artículo
+**En este artículo**
 
-- [Por qué no convierten tus redes](#por-qué-no-convierten-tus-redes-sociales)
-- [Táctica 1: El embudo ecuatoriano](#táctica-1-el-embudo-ecuatoriano-directo-a-whatsapp)
-- [Táctica 2: Bio sin miedo a estafa](#táctica-2-bio-que-elimina-el-miedo-a-la-estafa)
+- [Por qué no convierten tus redes](#por-qué-tus-ventas-por-redes-sociales-no-despegan)
+- [Táctica 1: El embudo ecuatoriano](#táctica-1-cómo-vender-por-redes-sociales-con-un-embudo-directo-a-whatsapp)
+- [Táctica 2: Bio sin miedo a estafa](#táctica-2-una-bio-que-elimina-el-miedo-a-la-estafa)
 - [Táctica 3: Precios claros](#táctica-3-precios-claros-vs-precio-por-inbox)
-- [Táctica 4: Prueba social criolla](#táctica-4-prueba-social-criolla-no-fotos-de-stock)
+- [Táctica 4: Prueba social criolla](#táctica-4-prueba-social-criolla-en-lugar-de-fotos-de-stock)
 
 > **En resumen:**
 >
@@ -44,7 +44,7 @@ En Ecuador, las redes sociales son "centros comerciales digitales". **El 82% de 
 
 Pero tener 10,000 seguidores no es lo mismo que tener clientes. Si tienes audiencia pero cero ventas a fin de mes, el problema no es la red social: **es tu estrategia de conversión**.
 
-## Por qué no convierten tus redes sociales
+## Por qué tus ventas por redes sociales no despegan
 
 La mayoría de negocios ecuatorianos tienen el mismo problema sistémico:
 
@@ -56,7 +56,7 @@ La mayoría de negocios ecuatorianos tienen el mismo problema sistémico:
 | Fotos de stock                  | Fotos reales del negocio y equipo      |
 | No medir                        | Trackear DMs, clics a WhatsApp, ventas |
 
-## Táctica 1: El embudo "ecuatoriano" (directo a WhatsApp)
+## Táctica 1: cómo vender por redes sociales con un embudo directo a WhatsApp
 
 Olvídate de los embudos complejos de USA con 7 pasos. En Ecuador, el camino más corto a la venta es:
 
@@ -64,7 +64,7 @@ Olvídate de los embudos complejos de USA con 7 pasos. En Ecuador, el camino má
 
 Si intentas forzar al usuario a registrarse en formularios web antes de darle el precio, **lo perdiste para siempre**. El ecuatoriano compra en conversación, no en checkout.
 
-## Táctica 2: Bio que elimina el miedo a la estafa
+## Táctica 2: una bio que elimina el miedo a la estafa
 
 El principal freno de venta online en Ecuador es el **miedo a ser estafado**. Tu biografía de Instagram debe eliminar ese miedo en 3 segundos:
 
@@ -75,14 +75,14 @@ El principal freno de venta online en Ecuador es el **miedo a ser estafado**. Tu
 
 **La mentalidad correcta:** Tu bio no es para describir tu negocio, es para convencer al visitante de que **no te va a ir mal** si te compra.
 
-## Táctica 3: Precios claros vs. "precio por inbox"
+## Táctica 3: precios claros vs. "precio por inbox"
 
 La estrategia de "Precio por Inbox" está muriendo en 2026. **Los usuarios ecuatorianos valoran la transparencia** y penalizan la opacidad.
 
 - **Si tu producto cuesta menos de $100:** Pon el precio público. Filtras curiosos y atraes compradores con intención real.
 - **Si es servicio B2B o de alto valor:** Usa "Desde $XXX - Cotiza aquí" dando un rango referencial. El misterio no genera confianza, genera abandono.
 
-## Táctica 4: Prueba social "criolla" (no fotos de stock)
+## Táctica 4: prueba social "criolla" en lugar de fotos de stock
 
 No uses fotos de modelos con dientes perfectos agradeciendo genéricamente. **Lo que convierte en Ecuador es lo real**:
 
@@ -92,7 +92,7 @@ No uses fotos de modelos con dientes perfectos agradeciendo genéricamente. **Lo
 
 **La autenticidad vende más que la perfección en el mercado ecuatoriano.**
 
-## Táctica 5: La regla de los 5 minutos (speed to lead)
+## Táctica 5: la regla de los 5 minutos (speed to lead)
 
 En un mercado tan competitivo, **el primero que responde se lleva la venta**.
 
@@ -100,7 +100,7 @@ Si un cliente pregunta "¿Precio?" en Instagram y respondes 4 horas después, ya
 
 Automatiza las respuestas básicas con Meta Business Suite o usa atajos de teclado en WhatsApp Business para responder en segundos, no en horas.
 
-## Táctica 6: Métodos de pago locales (obligatorios)
+## Táctica 6: métodos de pago locales para vender en Ecuador
 
 No asumas que todos tienen PayPal. Para vender en Ecuador **necesitas ofrecer**:
 
@@ -110,13 +110,13 @@ No asumas que todos tienen PayPal. Para vender en Ecuador **necesitas ofrecer**:
 
 **Si solo ofreces PayPal o transferencia a banco extranjero, estás perdiendo el 70% de tus compradores potenciales.**
 
-## Táctica 7: Humaniza tu marca (muestra la cara)
+## Táctica 7: humaniza tu marca y muestra la cara
 
 A los ecuatorianos nos gusta **saber a quién le compramos**. Las marcas que muestran al dueño o al equipo en Stories venden más que los logos corporativos fríos.
 
 Muestra el proceso de empaque, celebra los hitos del equipo, sé transparente sobre los tiempos de entrega. Esa autenticidad construye una tribu de clientes que recompran y recomiendan.
 
-## Resultado real: de 5 a 50+ pedidos semanales
+## Caso real: de 5 a más de 50 pedidos semanales vendiendo por redes sociales
 
 Una tienda de ropa en [Ambato](/marketing-digital-ambato/) con la que trabajamos aplicó estas 7 tácticas y pasó de 5 pedidos semanales a más de 50 en tres meses. **Sin aumentar el presupuesto publicitario**. Solo optimizando la conversión de seguidores existentes.
 

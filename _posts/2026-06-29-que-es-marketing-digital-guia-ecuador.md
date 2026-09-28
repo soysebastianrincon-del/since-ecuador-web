@@ -32,13 +32,13 @@ En los proyectos que gestionamos con pymes ecuatorianas, la confusión más com�
 
 > **En resumen:** El marketing digital es el conjunto de estrategias para atraer, convencer y vender a clientes a través de canales digitales (Google, redes sociales, WhatsApp, correo y tu página web). No se trata de "tener presencia", sino de generar clientes de forma **medible**. Sus piezas principales son redes sociales, publicidad en Ads, SEO, contenido y mensajería, y casi siempre se combinan dos o tres según el objetivo.
 
-## Qué es el marketing digital (definición sin tecnicismos)
+## ¿Qué es el marketing digital? Definición sin tecnicismos
 
 El marketing digital es la disciplina que usa medios digitales para conseguir que un desconocido se convierta en cliente, y que un cliente vuelva a comprar. La palabra clave es **medible**: a diferencia de una valla o un anuncio de radio, en digital puedes saber cuántas personas vieron tu mensaje, cuántas hicieron clic y cuántas terminaron escribiéndote o comprando.
 
 Esa medición es lo que cambia el juego para una empresa en Ecuador. Permite invertir poco, ver qué funciona y poner más dinero solo donde hay retorno.
 
-## Cómo funciona: el recorrido del cliente
+## Cómo funciona el marketing digital: el recorrido del cliente con ejemplos
 
 Todo el marketing digital se ordena alrededor de un recorrido sencillo, que en la práctica tiene tres momentos:
 
@@ -48,7 +48,7 @@ Todo el marketing digital se ordena alrededor de un recorrido sencillo, que en l
 
 Cuando una estrategia falla, casi siempre es porque atiende solo uno de los tres momentos. Mucha pauta sin una web que convierta, o una web bonita que nadie encuentra.
 
-## Los canales del marketing digital (y para qué sirve cada uno)
+## Tipos de marketing digital: canales y para qué sirve cada uno
 
 | Canal | Para qué sirve | Cuándo priorizarlo |
 |-------|----------------|--------------------|
@@ -60,13 +60,13 @@ Cuando una estrategia falla, casi siempre es porque atiende solo uno de los tres
 
 No hace falta usarlos todos. En Ecuador, la mayoría de pymes con las que trabajamos arrancan combinando **redes + algo de pauta**, y suman SEO cuando el negocio ya tiene tracción.
 
-## Por qué importa en el Ecuador de 2026
+## Ventajas del marketing digital para empresas en Ecuador
 
 Las pymes representan cerca del **99,5% del tejido empresarial ecuatoriano** y generan más del 70% del empleo privado, pero menos de un tercio tiene una presencia digital activa y estructurada (según estudios del sector 2026). Traducido: la mayoría de tu competencia todavía improvisa. Eso convierte al marketing digital, bien hecho, en una de las ventajas más baratas que una empresa puede construir hoy en el país.
 
 Además, el comportamiento de compra ya es digital: una porción mayoritaria de las compras online de los ecuatorianos menores de 35 años nace de una interacción en redes sociales. Estar bien posicionado dejó de ser opcional.
 
-## El error más común: confundir actividad con estrategia
+## Estrategias de marketing digital: el error de confundir actividad con estrategia
 
 Publicar todos los días no es una estrategia. Pagar anuncios sin saber qué los hace rentables tampoco. El marketing digital funciona cuando hay un objetivo claro (más leads, más ventas, más recompra), un canal elegido a propósito y una forma de medir si está funcionando. Esas tres piezas se ordenan en un [plan de marketing digital con objetivos, canales, presupuesto y métricas]({{ '/blog/plan-de-marketing-digital-como-hacerlo/' | relative_url }} "Cómo hacer un plan de marketing digital paso a paso").
 

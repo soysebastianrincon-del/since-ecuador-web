@@ -267,7 +267,7 @@
   border-radius: var(--radius-sm);
   padding: 2rem;
 
-  h3 { color: var(--text-black); }
+  h3, .h3 { color: var(--text-black); }
 
   &.comparativa-columna--con {
     border: 2px solid var(--color-primary);

@@ -35,12 +35,12 @@ faq:
 
 El marketing de influencers en Ecuador ha madurado, y con eso también ha madurado la audiencia ecuatoriana.
 
-## En este artículo
+**En este artículo**
 
-- [5 tipos de influencers y precios](#los-5-tipos-de-influencers-en-ecuador-y-para-qué-serve-cada-uno)
-- [El poder del micro-influencer](#dónde-está-el-oro-los-micro-influencers-de-nicho)
-- [La trampa del canje](#la-trampa-del-canje-y-cómo-evitarla)
-- [Cómo medir el éxito](#cómo-medir-si-la-campaña-funcionó-no-mires-los-likes)
+- [5 tipos de influencers y precios](#cuánto-gana-un-influencer-en-ecuador-5-tipos-y-para-qué-sirve-cada-uno)
+- [El poder del micro-influencer](#dónde-está-el-oro-micro-influencers-de-nicho-en-ecuador)
+- [La trampa del canje](#la-trampa-del-canje-con-influencers-y-cómo-evitarla)
+- [Cómo medir el éxito](#cómo-medir-una-campaña-con-influencers-no-mires-los-likes)
 
 > **En resumen:**
 >
@@ -52,7 +52,7 @@ En 2023, bastaba con enviarle canje a un ex-participante de reality para generar
 
 El error más común de las marcas ecuatorianas: **pagar por tamaño de audiencia en lugar de por relevancia de audiencia**.
 
-## Los 5 tipos de influencers en Ecuador y para qué sirve cada uno
+## Cuánto gana un influencer en Ecuador: 5 tipos y para qué sirve cada uno
 
 | Tipo                   | Seguidores | Costo Promedio       | Para Qué Sirven                                          | Para Quién                           |
 | ---------------------- | ---------- | -------------------- | -------------------------------------------------------- | ------------------------------------ |
@@ -66,7 +66,7 @@ La tabla tiene una trampa útil: el precio sube con el alcance, pero la intenci�
 
 Si vas a contratar uno solo, estás apostando. Si contratas 5 micro-influencers con audiencias distintas, estás probando mercado.
 
-## Dónde está el oro: los micro-influencers de nicho
+## Dónde está el oro: micro-influencers de nicho en Ecuador
 
 Para la gran mayoría de Pymes ecuatorianas, **los micro-influencers son la mejor inversión costo-beneficio** en marketing de influencers. Tienen una comunidad fiel interesada en un tema específico: fitness, maternidad, finanzas personales, gastronomía local, tecnología.
 
@@ -79,13 +79,13 @@ Para la gran mayoría de Pymes ecuatorianas, **los micro-influencers son la mejo
 
 **Ejemplo que funciona:** Una mamá en Guayaquil con 30,000 seguidores que da tips de loncheras saludables tiene más poder de conversión sobre madres jóvenes que cualquier famoso tv.
 
-## El nano-influencer: subestimado y poderoso
+## Nano-influencers: el recurso más subestimado
 
 Los nano-influencers —el estudiante de gastronomía de la UDLA que recomienda huecas en Quito, la deportista que publica sobre rutinas en el gym de tu barrio— tienen algo que el dinero difícilmente puede comprar: **credibilidad entre gente real**.
 
 Sus seguidores son amigos, familiares, compañeros. Cuando recomiendan algo, es genuino. Para marcas locales que buscan **contenido auténtico (User Generated Content)**, los nano-influencers son el recurso más subestimado del mercado ecuatoriano.
 
-## La trampa del canje y cómo evitarla
+## La trampa del canje con influencers y cómo evitarla
 
 Muchos dueños de negocio creen que pueden pagarle a todos con producto. **La realidad tiene matices**:
 
@@ -95,7 +95,7 @@ Muchos dueños de negocio creen que pueden pagarle a todos con producto. **La re
 
 Si quieres resultados profesionales, **trata al creador como un proveedor profesional**: firma contrato, exige métricas post-publicación y paga puntual. Los mejores creadores no trabajan con quienes los subestiman.
 
-## Cómo medir si la campaña funcionó (no mires los likes)
+## Cómo medir una campaña con influencers (no mires los likes)
 
 Las marcas amateur miden el éxito de influencers en likes y comentarios. Las marcas inteligentes miden **lo que importa al negocio**:
 
@@ -105,7 +105,7 @@ Las marcas amateur miden el éxito de influencers en likes y comentarios. Las ma
 
 **Crecimiento de seguidores calificados:** Después de la publicación, ¿te empezaron a seguir perfiles con el buyer persona correcto o cuentas irrelevantes?
 
-## La estrategia ganadora en 2026
+## Marketing de influencers en 2026: 10 micro-influencers antes que una celebridad
 
 > En 2026, vale más campañar simultáneamente con 10 micro-influencers de nicho que pagar una sola celebridad desconectada de tu producto.
 

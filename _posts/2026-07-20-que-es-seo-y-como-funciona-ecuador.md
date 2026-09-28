@@ -32,11 +32,11 @@ Esta es una guía desde cero, sin jerga. (Si ya entiendes el concepto y buscas p
 
 > **En resumen:** El SEO (Search Engine Optimization) es el conjunto de técnicas para que tu página aparezca de forma orgánica —sin pagar por clic— en los primeros resultados de Google. Funciona sobre tres frentes: lo **técnico** (que tu sitio cargue y se entienda bien), el **contenido** (que responda lo que la gente busca) y la **autoridad** (que otros sitios te referencien). Da resultados medibles entre 3 y 6 meses, y su ventaja es que el tráfico no se detiene cuando dejas de pagar.
 
-## Qué es el SEO (definición sencilla)
+## ¿Qué es el SEO? Definición sencilla
 
 SEO significa "optimización para motores de búsqueda". En cristiano: es hacer que tu sitio sea, a los ojos de Google, **el más útil y fácil de entender** sobre un tema, para que aparezca arriba cuando alguien lo busca. No es un truco para engañar a Google; es alinear tu contenido con lo que la gente realmente busca.
 
-## Cómo funciona: lo que hace Google en tres pasos
+## Cómo funciona el SEO: lo que hace Google en tres pasos
 
 1. **Rastrea:** unos robots recorren la web y leen tus páginas.
 2. **Indexa:** Google entiende de qué trata cada página y la guarda en su índice.
@@ -44,7 +44,7 @@ SEO significa "optimización para motores de búsqueda". En cristiano: es hacer 
 
 El SEO trabaja para que en cada uno de esos pasos tu sitio salga bien parado: que se pueda rastrear, que se entienda y que merezca estar arriba.
 
-## Los tipos de SEO
+## Tipos de SEO: técnico, de contenido, de autoridad y local
 
 | Tipo | Qué optimiza | Ejemplo |
 |------|--------------|---------|
@@ -55,7 +55,7 @@ El SEO trabaja para que en cada uno de esos pasos tu sitio salga bien parado: qu
 
 En Ecuador, el **SEO local** merece atención especial: muchas búsquedas incluyen la ciudad, y posicionar para "Quito", "Guayaquil" o "Cuenca" suele ser más alcanzable que pelear por términos nacionales.
 
-## Por qué el SEO importa (y por qué hay que tener paciencia)
+## Posicionamiento SEO en Ecuador: por qué importa y cuánto tarda
 
 El SEO no es inmediato. Da resultados medibles entre 3 y 6 meses, y exige una base técnica sana. Por eso desconfía de quien promete el #1 en un mes: o es superficial o usa técnicas que Google termina penalizando. La recompensa de hacerlo bien es enorme: tráfico que sigue llegando sin pagar por cada visita, mes tras mes.
 

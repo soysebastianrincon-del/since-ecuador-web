@@ -27,13 +27,13 @@ faq:
 
 La mayoría de empresas B2B en Ecuador siguen prospectando como en 1990: comprando bases de datos frías, haciendo llamadas molestas y esperando "tener suerte" en ferias comerciales.
 
-## En este artículo
+**En este artículo**
 
-- [Push vs. Pull: el cambio de paradigma](#el-cambio-de-paradigma-del-push-al-pull)
+- [Push vs. Pull: el cambio de paradigma](#prospección-b2b-en-ecuador-del-push-al-pull)
 - [Pilar 1: Contenido de autoridad](#pilar-1-contenido-de-autoridad--el-imán)
 - [Pilar 2: Distribución inteligente](#pilar-2-distribución-inteligente--el-amplificador)
 - [Pilar 3: Conversión de baja fricción](#pilar-3-conversión-de-baja-fricción--la-red)
-- [Cómo calificar prospectos (BANT)](#cómo-calificar-prospectos-para-no-perder-el-tiempo-del-comercial)
+- [Cómo calificar prospectos (BANT)](#cómo-calificar-prospectos-b2b-para-no-perder-el-tiempo-del-comercial)
 
 > **En resumen:**
 >
@@ -45,7 +45,7 @@ Ese método es **caro, lento, desmoraliza al equipo comercial** y —lo más imp
 
 Hoy te explico cómo construir un **Sistema de Generación de Demanda Moderno**: uno que hace que los clientes calificados te busquen a ti, y no al revés.
 
-## El cambio de paradigma: del "push" al "pull"
+## Prospección B2B en Ecuador: del "push" al "pull"
 
 Antes de hablar de tácticas, entiende el cambio de comportamiento de compra B2B que nadie en Ecuador está tomando en serio:
 
@@ -59,9 +59,9 @@ Antes de hablar de tácticas, entiende el cambio de comportamiento de compra B2B
 
 **Los Gerentes de Compras en Ecuador hacen su propia investigación digital** (Google, LinkedIn, referencias) antes de hablar con cualquier vendedor. **Si no apareces en esa investigación, no existes para ellos.**
 
-## Los 3 pilares del sistema de prospectos moderno
+## Los 3 pilares de un sistema de generación de prospectos B2B
 
-### Pilar 1: Contenido de autoridad — el "imán"
+### Pilar 1: contenido de autoridad — el "imán"
 
 El contenido de autoridad demuestra que eres experto **antes de pedir la venta**. No es publicidad disfrazada de artículo. Es educación genuina sobre los problemas reales de tu industria.
 
@@ -73,7 +73,7 @@ El contenido de autoridad demuestra que eres experto **antes de pedir la venta**
 
 Este tipo de contenido se **indexa en Google**, se comparte en LinkedIn y posiciona a tu empresa como referente técnico del sector. Cuando ese gerente necesite proveedor, ya te conoce.
 
-### Pilar 2: Distribución inteligente — el "amplificador"
+### Pilar 2: distribución inteligente — el "amplificador"
 
 El mejor contenido del mundo no sirve si nadie lo ve. Aquí es donde invierten las empresas que crecen:
 
@@ -83,7 +83,7 @@ El mejor contenido del mundo no sirve si nadie lo ve. Aquí es donde invierten l
 
 **Email marketing de nurturing:** No spam. Un correo de valor a tu base de datos propia cada semana o cada dos semanas. El gerente que recibe tu artículo técnico durante 6 meses, cuando necesite proveedor, **viene directo a ti**.
 
-### Pilar 3: Conversión de baja fricción — la "red"
+### Pilar 3: conversión de baja fricción — la "red"
 
 El error clásico B2B: pedir compromiso grande en la primera interacción. En ventas complejas, **nadie firma contratos de $50,000 en el primer contacto**.
 
@@ -93,7 +93,7 @@ El error clásico B2B: pedir compromiso grande en la primera interacción. En ve
 
 El objetivo de la primera conversión no es vender. Es **conseguir la reunión donde ocurre la venta**.
 
-## Cómo calificar prospectos (para no perder el tiempo del comercial)
+## Cómo calificar prospectos B2B (para no perder el tiempo del comercial)
 
 No todo lead es un buen prospecto. Implementa el **marco BANT adaptado a Ecuador** antes de asignar tiempo comercial:
 
@@ -106,7 +106,7 @@ No todo lead es un buen prospecto. Implementa el **marco BANT adaptado a Ecuador
 
 Un prospecto que falla en dos o más columnas es un lead de baja prioridad. **Tu equipo comercial vale demasiado para gastar 3 horas en quien no puede comprar hoy.**
 
-## El timeline real: ¿cuándo empiezas a ver resultados?
+## ¿Cuánto tarda un sistema de generación de prospectos en dar resultados?
 
 El sistema tarda en construirse, pero una vez que funciona, es **autónomo y escalable**:
 

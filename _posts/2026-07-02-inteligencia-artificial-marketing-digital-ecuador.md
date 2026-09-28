@@ -32,13 +32,13 @@ Este artículo separa lo que la IA realmente aporta al marketing digital de lo q
 
 > **En resumen:** La inteligencia artificial en el marketing digital sirve para **acelerar y optimizar** tareas: investigar audiencias, generar borradores de contenido, segmentar y mejorar campañas de pauta, analizar datos y automatizar respuestas. No reemplaza la estrategia ni el criterio humano: multiplica la eficiencia de quien ya sabe qué hacer. Para una pyme, lo sensato es empezar por una sola tarea repetitiva, medir el resultado y escalar.
 
-## Qué cambió: de tendencia a estándar
+## Inteligencia artificial en el marketing digital: de tendencia a estándar
 
 Durante años la IA fue un argumento de venta. En 2026 ya es infraestructura: está dentro de las plataformas de pauta de Google y Meta, dentro de las herramientas de edición de video, dentro de los CRMs. La pregunta dejó de ser "¿uso IA?" y pasó a ser "¿la estoy usando bien o solo estoy generando contenido genérico más rápido?".
 
 Esa diferencia es la que separa a las empresas que ganan eficiencia de las que llenan sus redes de contenido que no conecta con nadie.
 
-## Usos reales de la IA en marketing (que sí mueven la aguja)
+## Marketing digital con IA: usos que mueven la aguja
 
 | Uso | Qué resuelve | Quién lo aprovecha |
 |-----|--------------|--------------------|
@@ -49,7 +49,7 @@ Esa diferencia es la que separa a las empresas que ganan eficiencia de las que l
 
 El patrón es claro: la IA brilla en lo repetitivo y lo analítico. Lo estratégico y lo creativo siguen necesitando criterio humano.
 
-## Lo que la IA NO puede hacer (y conviene saber)
+## Lo que la inteligencia artificial no puede hacer por tu marketing
 
 - **No conoce tu mercado.** Una IA no sabe cómo compra un cliente en Cuenca ni por qué desconfía de cierta promesa. Ese contexto lo aporta la experiencia local.
 - **No tiene criterio de marca.** Puede escribir, pero no decide qué tono te conviene ni qué riesgos evitar.
@@ -57,7 +57,7 @@ El patrón es claro: la IA brilla en lo repetitivo y lo analítico. Lo estratég
 
 Por eso, en nuestra forma de trabajar, la IA acelera el proceso pero nunca firma la decisión. El borrador lo puede hacer una máquina; la estrategia y el criterio, no.
 
-## Cómo empezar sin perder dinero
+## Cómo empezar a usar IA en tu marketing sin perder dinero
 
 1. **Elige una sola tarea repetitiva** que hoy te quita tiempo (responder dudas frecuentes, redactar borradores, armar reportes).
 2. **Mídela antes y después:** cuánto tiempo ahorras y si el resultado mantiene calidad.

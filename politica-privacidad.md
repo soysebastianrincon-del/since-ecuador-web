@@ -14,14 +14,14 @@ excerpt: Protegemos tu información personal con los más altos estándares de s
 
 En Since Agencia de Marketing Digital (en adelante, "Since", "nosotros" o "la agencia"), respetamos tu privacidad y nos comprometemos a proteger tus datos personales. Esta Política de Privacidad describe cómo recopilamos, utilizamos y protegemos la información que nos proporcionas a través de nuestro sitio web y nuestros servicios.
 
-## 2. Responsable del Tratamiento
+## 2. Responsable del tratamiento
 
 - **Nombre de la empresa:** Since Agencia de Marketing Digital
 - **Dirección:** {{site.direccion}}
 - **Correo electrónico:** {{site.email}}
 - **Teléfono:** {{site.telefono}}
 
-## 3. Datos que Recopilamos
+## 3. Datos que recopilamos
 
 Podemos recopilar los siguientes tipos de información:
 
@@ -31,7 +31,7 @@ Podemos recopilar los siguientes tipos de información:
 - **Datos técnicos:** Dirección IP, tipo de navegador, dispositivo, tiempo de permanencia, páginas visitadas.
 - **Datos de marketing:** Preferencias para recibir comunicaciones comerciales.
 
-## 4. Finalidades del Tratamiento
+## 4. Finalidades del tratamiento
 
 Tratamos tus datos personales para los siguientes fines:
 
@@ -41,7 +41,7 @@ Tratamos tus datos personales para los siguientes fines:
 - Análisis y mejora de nuestro sitio web y servicios.
 - Cumplimiento de obligaciones legales.
 
-## 5. Base Legal
+## 5. Base legal
 
 El tratamiento de tus datos personales se fundamenta en:
 
@@ -64,11 +64,11 @@ Podemos compartir tus datos con:
 
 No vendemos, alquilamos ni compartimos tus datos personales con terceros con fines comerciales sin tu consentimiento.
 
-## 8. Transferencias Internacionales
+## 8. Transferencias internacionales
 
 Algunos de nuestros proveedores de servicios pueden estar ubicados fuera de tu país de residencia. Aseguramos que cualquier transferencia internacional de datos cumpla con las leyes de protección de datos aplicables.
 
-## 9. Tus Derechos
+## 9. Tus derechos
 
 De acuerdo con las leyes de protección de datos aplicables, tienes los siguientes derechos:
 
@@ -81,7 +81,7 @@ De acuerdo con las leyes de protección de datos aplicables, tienes los siguient
 
 Para ejercer estos derechos, puedes contactarnos a través de {{site.email}}.
 
-## 10. Cookies y Tecnologías Similares
+## 10. Cookies y tecnologías similares
 
 Utilizamos cookies y tecnologías similares para mejorar tu experiencia en nuestro sitio web. Para más información, consulta nuestra [Política de Cookies]({{'/politicas-cookies/'|relative_url}}).
 
@@ -89,7 +89,7 @@ Utilizamos cookies y tecnologías similares para mejorar tu experiencia en nuest
 
 Implementamos medidas de seguridad técnicas y organizativas apropiadas para proteger tus datos personales contra acceso no autorizado, pérdida o alteración.
 
-## 12. Cambios en esta Política
+## 12. Cambios en esta política
 
 Podemos actualizar esta Política de Privacidad periódicamente. La versión más reciente estará siempre disponible en nuestro sitio web.
 
@@ -101,6 +101,6 @@ Si tienes preguntas o inquietudes sobre esta Política de Privacidad o sobre el 
 - **Teléfono:** {{site.telefono}}
 - **Dirección postal:** {{site.direccion}}
 
-## 14. Autoridad de Control
+## 14. Autoridad de control
 
 Tienes derecho a presentar una reclamación ante la autoridad de protección de datos de tu país si consideras que el tratamiento de tus datos personales infringe la normativa aplicable.

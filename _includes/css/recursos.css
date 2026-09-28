@@ -186,7 +186,7 @@
   margin-bottom: 0.75rem;
 }
 
-.pq-card h3 {
+.pq-card h3, .pq-card .h3 {
   font-size: clamp(1rem, 1.3vw, 1.2rem);
   color: #fbfbfb;
   margin-bottom: 0.5rem;
@@ -218,7 +218,7 @@
   padding: clamp(1.25rem, 2.5vw, 1.75rem);
 }
 
-.contenido-card h3 {
+.contenido-card h3, .contenido-card .h3 {
   font-size: clamp(1rem, 1.3vw, 1.2rem);
   color: #ddb308;
   margin-bottom: 0.75rem;

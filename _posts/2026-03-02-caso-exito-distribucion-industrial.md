@@ -33,12 +33,12 @@ faq:
 
 Pasar de facturar $4,000 USD mensuales a $12,000 USD en menos de un año **no es cuestión de suerte**. En el sector industrial, donde los márgenes son apretados y la competencia es dura, el crecimiento requiere un sistema probado, no tácticas improvisadas.
 
-## En este artículo
+**En este artículo**
 
 - [El problema del "secreto mejor guardado"](#el-diagnóstico-somos-el-secreto-mejor-guardado-de-ecuador)
-- [Resultados antes vs. después](#la-situación-antes-vs-después-del-sistema)
-- [La solución: ingeniería de ventas](#la-solución-ingeniería-de-ventas-no-posts-bonitos)
-- [Lección para empresas industriales](#la-lección-para-empresas-industriales-ecuatorianas)
+- [Resultados antes vs. después](#ventas-antes-y-después-del-sistema-de-marketing-b2b)
+- [La solución: ingeniería de ventas](#la-solución-un-sistema-de-adquisición-de-clientes-b2b-industrial)
+- [Lección para empresas industriales](#qué-puede-aprender-tu-empresa-de-distribución-b2b-de-este-caso)
 
 > **En resumen:**
 >
@@ -58,7 +58,7 @@ Cuando un vendedor se enfermaba, las ventas caían. Cuando un cliente antiguo de
 
 **El problema no era el producto. Era la visibilidad y la dependencia de referencias.**
 
-## La situación antes vs. después del sistema
+## Ventas antes y después del sistema de marketing B2B
 
 | Indicador                    | Antes (Mes 0)     | Después (Mes 12) |
 | ---------------------------- | ----------------- | ---------------- |
@@ -69,11 +69,11 @@ Cuando un vendedor se enfermaba, las ventas caían. Cuando un cliente antiguo de
 | Tiempo de respuesta a leads  | 2-4 horas         | 15 minutos       |
 | Herramienta de seguimiento   | WhatsApp personal | CRM integrado    |
 
-## La solución: ingeniería de ventas, no "posts bonitos"
+## La solución: un sistema de adquisición de clientes B2B industrial
 
 No diseñamos una estrategia de contenidos para Instagram. **Diseñamos un sistema de adquisición de clientes**.
 
-### Fase 1: Diagnóstico del cliente real (Mes 1)
+### Fase 1: diagnóstico del cliente real (mes 1)
 
 Antes de gastar un dólar en ads, **hicimos investigación de mercado**. Entrevistamos a 15 de sus mejores clientes (ferreterías pequeñas y contratistas eléctricos) para entender qué los hacía elegir un proveedor.
 
@@ -85,7 +85,7 @@ Los 3 factores que más valoraban:
 
 **El pivot estratégico:** Dejamos de vender "Materiales Eléctricos" y empezamos a vender "**Abastecimiento Inmediato para Contratistas con Asesoría Técnica Incluida**". Mismo producto, propuesta de valor radicalmente diferente.
 
-### Fase 2: Campañas de alta intención (Mes 2–3)
+### Fase 2: campañas de Google Ads de alta intención (mes 2–3)
 
 En lugar de perseguir audiencias masivas, usamos **Google Ads para capturar a quien ya estaba buscando activamente**:
 
@@ -97,7 +97,7 @@ Estas keywords tienen bajo volumen pero **alta intención de compra**. Quien las
 
 Paralelamente, activamos **retargeting en Meta**: quien visitaba la web pero no contactaba, veía anuncios con testimonios de ingenieros residentes satisfechos con los tiempos de entrega.
 
-### Fase 3: La máquina de WhatsApp (Mes 4–6)
+### Fase 3: ventas B2B por WhatsApp con CRM (mes 4–6)
 
 En Ecuador, **el B2B se cierra en WhatsApp**. El email tiene menos del 20% de apertura; WhatsApp tiene 90% en los primeros 15 minutos.
 
@@ -108,7 +108,7 @@ Implementamos un CRM ligero (Kommo) integrado con WhatsApp Business API:
 
 Esta sola mejora de velocidad de respuesta **aumentó el cierre de leads en un 35%**.
 
-## Los resultados: 12 meses con sistema
+## Resultados de marketing B2B industrial: 12 meses con sistema
 
 | Métrica                                   | Resultado                        |
 | ----------------------------------------- | -------------------------------- |
@@ -118,7 +118,7 @@ Esta sola mejora de velocidad de respuesta **aumentó el cierre de leads en un 3
 | Costo de adquisición promedio             | $38 USD por cliente nuevo        |
 | ROI estimado de la inversión en marketing | 8x                               |
 
-## La lección para empresas industriales ecuatorianas
+## Qué puede aprender tu empresa de distribución B2B de este caso
 
 No necesitas ser una multinacional para hacer marketing B2B de clase mundial en Ecuador. Pero sí necesitas **dejar de ver el marketing como hacer ruido** y empezar a verlo como lo que es: **un sistema de adquisición de clientes predecible y escalable**.
 

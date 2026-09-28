@@ -16,7 +16,7 @@ Estos Términos y Condiciones (en adelante, "Términos") regulan el uso del siti
 
 Al acceder a nuestro Sitio Web o contratar nuestros servicios, aceptas estos Términos en su totalidad. Si no estás de acuerdo con alguna parte de estos Términos, te rogamos que no utilices nuestro Sitio Web ni contrates nuestros servicios.
 
-## 2. Sobre Nosotros
+## 2. Sobre nosotros
 
 Since Agencia de Marketing Digital es una agencia especializada en servicios de marketing digital con sede en Bogotá, que opera principalmente en Colombia y Ecuador.
 
@@ -26,7 +26,7 @@ Since Agencia de Marketing Digital es una agencia especializada en servicios de 
 - **Correo electrónico:** {{site.email}}
 - **Teléfono:** {{site.telefono}}
 
-## 3. Servicios Ofrecidos
+## 3. Servicios ofrecidos
 
 Since ofrece los siguientes servicios de marketing digital:
 
@@ -40,9 +40,9 @@ Since ofrece los siguientes servicios de marketing digital:
 
 La descripción detallada de cada servicio se encuentra disponible en nuestro Sitio Web.
 
-## 4. Condiciones de Uso del Sitio Web
+## 4. Condiciones de uso del sitio web
 
-### 4.1. Uso Autorizado
+### 4.1. Uso autorizado
 
 Como usuario de nuestro Sitio Web, te comprometes a:
 
@@ -51,19 +51,19 @@ Como usuario de nuestro Sitio Web, te comprometes a:
 - No utilizar el Sitio Web para transmitir virus o código malicioso.
 - No intentar acceder a áreas restringidas del Sitio Web.
 
-### 4.2. Propiedad Intelectual
+### 4.2. Propiedad intelectual
 
 Todo el contenido del Sitio Web (textos, imágenes, marcas, logotipos, combinaciones de colores, estructura, diseño, etc.) está protegido por derechos de propiedad intelectual e industrial.
 
 No está permitida la reproducción, distribución, transformación o comunicación pública de los elementos protegidos sin la autorización expresa de Since.
 
-### 4.3. Enlaces a Terceros
+### 4.3. Enlaces a terceros
 
 El Sitio Web puede contener enlaces a sitios web de terceros. Since no es responsable del contenido, políticas de privacidad o prácticas de los sitios web de terceros.
 
-## 5. Contratación de Servicios
+## 5. Contratación de servicios
 
-### 5.1. Proceso de Contratación
+### 5.1. Proceso de contratación
 
 La contratación de nuestros servicios se realizará mediante:
 
@@ -72,7 +72,7 @@ La contratación de nuestros servicios se realizará mediante:
 3. Aceptación explícita de la propuesta por parte del cliente.
 4. Firma del contrato correspondiente.
 
-### 5.2. Precio y Formas de Pago
+### 5.2. Precio y formas de pago
 
 Los precios de nuestros servicios se establecerán en la propuesta comercial enviada al cliente. Todos los precios están expresados en [moneda] e incluyen los impuestos aplicables.
 
@@ -81,17 +81,17 @@ Las formas de pago aceptadas son:
 - Tarjeta de crédito/débito
 - [Otros métodos de pago]
 
-### 5.3. Duración y Terminación
+### 5.3. Duración y terminación
 
 La duración de la prestación de servicios se establecerá en el contrato correspondiente. Ambas partes podrán terminar la relación contractual en los términos especificados en dicho contrato.
 
-## 6. Garantías y Responsabilidades
+## 6. Garantías y responsabilidades
 
-### 6.1. Garantías de los Servicios
+### 6.1. Garantías de los servicios
 
 Since se compromete a prestar sus servicios con la máxima diligencia y profesionalidad. Sin embargo, no podemos garantizar resultados específicos, ya que estos dependen de múltiples factores externos.
 
-### 6.2. Limitación de Responsabilidad
+### 6.2. Limitación de responsabilidad
 
 Since no será responsable de:
 - Interrupciones del servicio por causas ajenas a nuestro control.
@@ -107,7 +107,7 @@ Toda la información compartida entre el cliente y Since durante la prestación 
 
 El tratamiento de datos personales se regirá por nuestra [Política de Privacidad]({{'/politica-privacidad/'|relative_url}}), que forma parte integrante de estos Términos.
 
-## 9. Legislación Aplicable y Jurisdicción
+## 9. Legislación aplicable y jurisdicción
 
 Estos Términos se rigen por la legislación de [país]. Para la resolución de cualquier controversia, las partes se someten a los Juzgados y Tribunales de [ciudad], renunciando a cualquier otro fuero que pudiera corresponderles.
 

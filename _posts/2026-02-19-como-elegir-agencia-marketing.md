@@ -33,12 +33,12 @@ faq:
 
 Elegir una agencia de marketing digital en Ecuador es como buscar mecánico: todos dicen que saben arreglar el problema, **pero pocos te muestran qué hicieron realmente y con qué resultados**.
 
-## En este artículo
+**En este artículo**
 
-- [3 mentiras comunes](#las-3-mentiras-que-te-dicen-antes-de-contratarte)
-- [Tipos de agencias](#los-3-tipos-de-agencias-en-ecuador-entiende-cuál-necesitas)
-- [Checklist de contratación](#checklist-para-contratar-sin-riesgo-en-ecuador)
-- [Por qué varían los precios](#por-qué-los-precios-varían-tanto-y-qué-dice-eso)
+- [3 mentiras comunes](#3-mentiras-que-te-dicen-las-agencias-de-marketing-antes-de-contratarte)
+- [Tipos de agencias](#los-3-tipos-de-agencias-de-marketing-en-ecuador-cuál-necesitas)
+- [Checklist de contratación](#cómo-seleccionar-una-agencia-de-marketing-checklist-para-contratar-sin-riesgo)
+- [Por qué varían los precios](#por-qué-los-precios-de-las-agencias-de-marketing-varían-tanto)
 
 > **En resumen:**
 >
@@ -50,7 +50,7 @@ En [Quito](/marketing-digital-quito/) y [Guayaquil](/marketing-digital-guayaquil
 
 Aquí tienes la guía sin filtros para **no equivocarte y no perder ni tiempo ni dinero**.
 
-## Las 3 mentiras que te dicen antes de contratarte
+## 3 mentiras que te dicen las agencias de marketing antes de contratarte
 
 Si una agencia en Ecuador te dice alguna de estas tres cosas, **sal corriendo**:
 
@@ -63,7 +63,7 @@ Falso. Serán bots árabes o cuentas compradas que destruirán tu tasa de engage
 **Mentira #3: "Somos expertos en todo"**
 Nadie es experto en SEO, TikTok, Desarrollo Web, Branding, Eventos y Relaciones Públicas simultáneamente. **Las mejores agencias se especializan**. Las que "hacen todo" generalmente no hacen nada excepcionalmente bien.
 
-## Los 3 tipos de agencias en Ecuador: entiende cuál necesitas
+## Los 3 tipos de agencias de marketing en Ecuador: cuál necesitas
 
 Si aún no tienes claro [qué hace una agencia de marketing digital y qué deberías exigirle]({{ '/blog/que-hace-una-agencia-de-marketing-digital/' | relative_url }} "Qué hace una agencia de marketing digital"), revísalo antes de comparar. No todas las agencias son malas, pero **no todas sirven para tu momento de negocio**:
 
@@ -79,7 +79,7 @@ Si aún no tienes claro [qué hace una agencia de marketing digital y qué deber
 - Si recién empiezas a digitalizar → Full Service con proceso claro (no la más barata)
 - Si necesitas saber qué hacer antes de contratar a nadie → Consultor por sesiones
 
-## Checklist para contratar sin riesgo en Ecuador
+## Cómo seleccionar una agencia de marketing: checklist para contratar sin riesgo
 
 Antes de firmar y transferir el anticipo, **pide esto en tu primera reunión**:
 
@@ -88,7 +88,7 @@ Antes de firmar y transferir el anticipo, **pide esto en tu primera reunión**:
 - ✅ **Modelo de reporte previo a la contratación:** Pide ver un reporte real de un cliente existente. Si solo muestra "Alcance" e "Impresiones", es humo. Los reportes de negocio muestran "Costo por Lead", "Conversiones" y "ROAS".
 - ✅ **Quién maneja exactamente tu cuenta:** ¿El founder/estratega senior o el practicante de 20 años? La respuesta importa más que el nombre de la agencia.
 
-## Por qué los precios varían tanto (y qué dice eso)
+## ¿Por qué los precios de las agencias de marketing varían tanto?
 
 En Ecuador verás propuestas de $300 y de $3,000 por lo que "parece ser lo mismo". La diferencia está en una sola palabra: **seniority**.
 
@@ -98,7 +98,7 @@ En Ecuador verás propuestas de $300 y de $3,000 por lo que "parece ser lo mismo
 
 **El costo real de una mala agencia no es lo que les pagas mensualmente.** Es el costo de oportunidad de los 6 meses que perdiste mientras tu competencia avanzaba.
 
-## La pregunta que separa a las agencias reales
+## La pregunta que debes hacerle a una agencia antes de firmar
 
 En la primera reunión, haz esta pregunta: **"¿Qué pasa si en 3 meses no veo resultados?"**
 
@@ -106,7 +106,7 @@ En la primera reunión, haz esta pregunta: **"¿Qué pasa si en 3 meses no veo r
 - **Respuesta amateur:** "Eso no va a pasar, garantizamos resultados"
 - **Respuesta peligrosa:** "Depende de muchos factores externos" (sin proponer solución)
 
-## Conclusión: no busques la más barata, busca la menos riesgosa
+## Cómo elegir agencia de marketing digital en Ecuador según el riesgo
 
 En <a href="{{ '/' | relative_url }}" title="Since Marketing Ecuador">Since Marketing</a> somos una agencia boutique especializada en B2B y empresas ecuatorianas que quieren escalar. No tomamos a todos los clientes —**solo a aquellos donde sabemos que podemos ganar**— porque nuestra reputación depende de los resultados de ellos.
 

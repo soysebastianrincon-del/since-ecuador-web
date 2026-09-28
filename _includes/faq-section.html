@@ -1,7 +1,7 @@
 {% if page.faq and page.faq_visible %}
 <section class="wrapper flow">
   <div class="highlighted-title text_center">
-    <h2>Preguntas frecuentes</h2>
+    <h2>{{ page.faq_titulo | default: "Preguntas frecuentes" }}</h2>
   </div>
   <div class="flow">
     {% for item in page.faq %}

@@ -36,13 +36,13 @@ Esa es la disciplina que en 2026 se volvió imprescindible: lograr que la IA te 
 
 > **En resumen:** Para aparecer en ChatGPT, Gemini y otros buscadores de IA necesitas contenido **claro, estructurado y confiable** que responda preguntas reales de forma directa, con datos propios y autoría verificable, además de buena reputación en otras fuentes de la web. Esta práctica se llama GEO (Generative Engine Optimization) y no reemplaza al SEO: lo extiende. El archivo llms.txt, por ahora, no influye.
 
-## Qué es el GEO (y por qué no es lo mismo que el SEO)
+## ¿Qué es el GEO y en qué se diferencia del SEO?
 
 El SEO busca que tu página aparezca entre los enlaces de Google. El GEO busca que tu empresa sea **una de las pocas fuentes que la IA cita** cuando responde una pregunta. Si el SEO competía por estar entre 10 enlaces azules, el GEO compite por estar entre las 2 a 7 fuentes que un modelo menciona en una sola respuesta.
 
 La buena noticia para una empresa en Ecuador: este terreno está casi vacío. Muy pocas marcas locales están trabajando para esto, lo que hace que el esfuerzo rinda mucho más que pelear por keywords saturadas.
 
-## Cómo deciden las IA a quién citar
+## Cómo deciden ChatGPT y Gemini a quién citar
 
 Los motores de IA no eligen al azar. Tienden a citar contenido que cumple, sobre todo, con estas señales:
 
@@ -52,7 +52,7 @@ Los motores de IA no eligen al azar. Tienden a citar contenido que cumple, sobre
 4. **Autoría y reputación.** Contenido firmado por una persona real y verificable, y una marca de la que se habla bien en otras fuentes.
 5. **Acceso técnico.** Que tu sitio no bloquee a los rastreadores de IA y cargue bien.
 
-## Pasos concretos para que la IA recomiende tu empresa
+## Cómo aparecer en ChatGPT y Gemini: pasos para que la IA recomiende tu empresa
 
 | Acción | Por qué funciona |
 |--------|------------------|
@@ -67,7 +67,7 @@ Los motores de IA no eligen al azar. Tienden a citar contenido que cumple, sobre
 
 Circula la idea de que basta con subir un archivo `llms.txt` para que la IA te lea mejor. Hoy eso no es cierto: ningún motor de IA importante lo utiliza como señal y la enorme mayoría de esos archivos nunca se leen. Lo que sí importa es lo de siempre: contenido claro, estructurado, confiable y técnicamente accesible. No pierdas tiempo en atajos.
 
-## El SEO sigue siendo la base
+## El SEO sigue siendo la base de los buscadores de IA
 
 Conviene no caer en el otro extremo: la IA se alimenta en gran parte de la web que Google ya indexa, así que un sitio con buen SEO técnico y de contenido sigue siendo el cimiento. El GEO suma capas encima. Si quieres entender ese cimiento, lee [qué es el SEO y cómo funciona](/blog/que-es-seo-y-como-funciona-ecuador/), y para el panorama completo de IA aplicada al marketing, revisa la [guía de inteligencia artificial en marketing digital](/blog/inteligencia-artificial-marketing-digital-ecuador/).
 

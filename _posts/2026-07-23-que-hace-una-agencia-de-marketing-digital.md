@@ -30,7 +30,7 @@ Mucha gente sabe que "necesita marketing", pero no tiene claro qué hace realmen
 
 > **En resumen:** Una agencia de marketing digital **diseña y ejecuta la estrategia** para que una empresa consiga más clientes por canales digitales: gestiona redes sociales, campañas de Google y Meta Ads, SEO, diseño web, branding y contenido, y **mide los resultados**. En la práctica, convierte presupuesto en clientes de forma medible, aportando un equipo con varios roles sin el costo de contratarlos uno a uno.
 
-## Lo que hace una agencia, en concreto
+## Qué hace una agencia de marketing, en concreto
 
 No es "publicar bonito". El trabajo real se ordena en cuatro funciones:
 
@@ -39,7 +39,7 @@ No es "publicar bonito". El trabajo real se ordena en cuatro funciones:
 3. **Optimización:** ajusta según los datos (qué anuncio rinde, qué contenido convierte) para mejorar el retorno.
 4. **Medición y reporte:** te muestra qué pasó en lenguaje de negocio (leads, ventas, costo por cliente), no solo en métricas de vanidad.
 
-## Los servicios que suele ofrecer
+## ¿Qué servicios ofrece una agencia de marketing digital?
 
 | Servicio | Qué resuelve |
 |----------|--------------|
@@ -51,11 +51,11 @@ No es "publicar bonito". El trabajo real se ordena en cuatro funciones:
 
 Una buena agencia no te empuja todos a la vez: te recomienda los que tu negocio necesita ahora y en qué orden.
 
-## Por qué una agencia y no hacerlo solo
+## Por qué contratar una agencia en vez de hacerlo solo
 
 Hacer marketing digital bien exige varios perfiles a la vez: estratega, pauta, diseño, contenido. Contratar a cada uno es caro y lento. Una agencia te da acceso a ese equipo completo por una fracción del costo, y con la experiencia de haberlo hecho en muchos sectores. La contracara es que debes elegir bien, porque no todas trabajan igual.
 
-## Cómo reconocer a una buena agencia (y las señales de alerta)
+## Cómo reconocer una buena agencia y sus señales de alerta
 
 **Buenas señales:** habla de resultados de negocio (leads, costo por venta, ROAS); es transparente con precios; te dice que no a lo que no necesitas; muestra casos y cómo mide.
 

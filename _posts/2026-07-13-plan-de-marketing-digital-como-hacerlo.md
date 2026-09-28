@@ -32,18 +32,18 @@ A diferencia de un listado de tácticas, aquí el foco es el **proceso** para co
 
 > **En resumen:** Un plan de marketing digital se arma en **siete pasos**: fijar objetivos medibles, definir al cliente ideal, diagnosticar tu punto de partida, elegir los canales, asignar el presupuesto, crear el calendario de acciones y definir las métricas de control. No es una lista de publicaciones: es el documento que decide en qué inviertes y cómo sabrás si está funcionando.
 
-## Los 7 pasos de un plan de marketing digital
+## Pasos de un plan de marketing digital para una empresa
 
-### 1. Define objetivos medibles
+### Paso 1: define objetivos medibles
 "Más ventas" no es un objetivo, es un deseo. Un objetivo se ve así: *"conseguir 30 contactos calificados al mes en los próximos 3 meses"*. Debe tener número y plazo, porque sin eso no hay forma de saber si el plan funcionó.
 
-### 2. Define a tu cliente ideal
+### Paso 2: define a tu cliente ideal
 ¿A quién le vendes? No es "todo el mundo". Es un perfil concreto: dónde está, qué problema tiene, qué lo frena a comprar. En Ecuador, no le hablas igual a una pyme de Guayaquil que a un consultorio de Cuenca.
 
-### 3. Diagnostica tu punto de partida
+### Paso 3: diagnostica tu punto de partida
 Antes de planear, mira qué tienes: ¿la web convierte?, ¿las redes tienen comunidad real?, ¿ya recibes mensajes que no atiendes bien? Este diagnóstico evita pagar por construir algo que ya existe o por ignorar una fuga obvia.
 
-### 4. Elige los canales (no todos)
+### Paso 4: elige los canales (no todos)
 Aquí se decide dónde competir. La regla práctica: empezar con uno o dos canales bien ejecutados antes que cinco a medias.
 
 | Si tu objetivo es… | Empieza por… |
@@ -53,16 +53,16 @@ Aquí se decide dónde competir. La regla práctica: empezar con uno o dos canal
 | Reducir dependencia de la pauta | SEO y contenido |
 | Cerrar contactos que ya tienes | WhatsApp y email |
 
-### 5. Asigna el presupuesto
+### Paso 5: asigna el presupuesto
 Una referencia útil: el marketing digital suele representar entre el 5% y el 15% de la facturación anual. Reparte ese monto entre gestión, pauta y producción, y deja siempre un margen para probar.
 
-### 6. Crea el calendario de acciones
+### Paso 6: crea el calendario de acciones
 Aterriza el plan a un cronograma: qué se publica, qué campañas corren, qué se produce y cuándo. Sin calendario, el plan se queda en intención.
 
-### 7. Define métricas y revisión
+### Paso 7: define métricas y revisión
 Decide desde el inicio qué vas a mirar: costo por contacto, costo por venta, ROAS, no solo "me gusta". Revisa cada mes y ajusta cada trimestre.
 
-## Ejemplo express (pyme de servicios en Quito)
+## Cómo hacer un plan de marketing digital: ejemplo de una pyme en Quito
 
 - **Objetivo:** 25 contactos calificados/mes en 90 días.
 - **Cliente:** empresas pequeñas que buscan proveedor local.
@@ -72,7 +72,7 @@ Decide desde el inicio qué vas a mirar: costo por contacto, costo por venta, RO
 
 Ese plan cabe en una página y ya es infinitamente mejor que "publiquemos más".
 
-## Del plan a la ejecución
+## Del plan de marketing digital a la ejecución
 
 Tener el plan es la mitad; ejecutarlo con constancia es la otra. Si todavía estás en la base, primero entiende [qué es el marketing digital](/blog/que-es-marketing-digital-guia-ecuador/); si buscas tácticas concretas para Ecuador, mira las [4 estrategias que sí generan ventas](/blog/estrategias-marketing-digital/).
 

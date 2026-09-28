@@ -2,7 +2,6 @@
 layout: post
 title: "Redes sociales para hoteles en Ecuador: reservas directas"
 description: "Cómo manejar las redes sociales de un hotel en Ecuador para generar reservas directas. Instagram, Facebook y TikTok con estrategia real, no solo fotos bonitas."
-resumen: "Las redes sociales de un hotel en Ecuador generan reservas directas cuando cada contenido lleva a un canal propio de conversión: motor de reservas, WhatsApp o sitio web. Instagram y TikTok ayudan a descubrir el hotel, pero la estrategia debe convertir esa atención en ocupación medible."
 h1: "Redes sociales para hoteles en Ecuador: cómo pasar de fotos bonitas a reservas directas"
 category: estrategias-marketing
 author: "Sebastián Rincón"
@@ -81,7 +80,7 @@ El turismo de playa en Ecuador es mayoritariamente doméstico y muy estacional (
 
 ## Qué contenido publica un hotel que genera reservas en redes sociales
 
-### El error más común: publicar el producto, no la experiencia
+### El error más común: publicar la habitación en lugar de la experiencia
 
 Una foto de la cama bien tendida con almohadas blancas no vende una habitación. Vende la sensación de despertar con vista al Cotopaxi, llegar después de un día caminando y tener la bañera lista, o desayunar con vista al río.
 
@@ -114,7 +113,7 @@ Un calendario de contenido de temporada planifica con 4–6 semanas de anticipac
 - **2 semanas antes:** urgencia real con fecha límite ("Las habitaciones con vista al río se agotan el viernes")
 - **Durante el feriado:** contenido en tiempo real que muestra la experiencia a quienes no reservaron (para el próximo feriado)
 
-## Cómo configurar Instagram para que convierta reservas, no solo seguidores
+## Cómo configurar el Instagram de tu hotel para convertir seguidores en reservas
 
 ### Bio optimizada para conversión
 
@@ -148,7 +147,7 @@ La solución:
 - Protocolo de respuesta en menos de 1 hora durante horario de atención
 - Plantillas de respuesta para las preguntas más frecuentes (precio, disponibilidad, cómo llegar, qué incluye)
 
-## Cuánto cuesta el manejo profesional de redes sociales para hoteles en Ecuador
+## ¿Cuánto cuesta el manejo de redes sociales para hoteles en Ecuador?
 
 El manejo profesional de redes sociales para un hotel en Ecuador con una estrategia real (no solo publicar fotos) tiene estos rangos:
 
@@ -162,7 +161,7 @@ Estos son los precios de nuestros planes [Mercurio, Urano y Júpiter](/servicios
 
 Lo que no incluyen: el presupuesto de pauta para publicidad pagada (Meta Ads). Si quieres campañas de reservas directas además del manejo orgánico, el costo de gestión de campaña parte desde $300/mes adicionales.
 
-## Medición: cómo saber si tus redes generan reservas
+## Cómo medir si las redes sociales de tu hotel generan reservas directas
 
 Las métricas que importan para un hotel no son los likes ni el alcance. Son:
 

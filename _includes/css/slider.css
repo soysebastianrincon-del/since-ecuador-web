@@ -49,8 +49,10 @@
   display: flex;
   gap: 4rem;
   width: calc(var(--items-count, 20) * 320px + var(--items-count, 20) * 4rem);
-  -webkit-animation: slide 25s linear infinite;
-  animation: slide 25s linear infinite;
+  /* Duración proporcional al número de logos: velocidad constante (~48px/s
+     en desktop) sin importar cuántos clientes tenga el grupo. */
+  -webkit-animation: slide calc(var(--items-count, 20) * 4s) linear infinite;
+  animation: slide calc(var(--items-count, 20) * 4s) linear infinite;
   transform: translateZ(0);
   will-change: transform;
 }
@@ -149,6 +151,8 @@
   .slide-container {
     gap: 2rem;
     width: calc(var(--items-count, 20) * 200px + var(--items-count, 20) * 2rem);
+    -webkit-animation-duration: calc(var(--items-count, 20) * 3.5s);
+    animation-duration: calc(var(--items-count, 20) * 3.5s);
   }
   .slide-container figure {
     width: 200px;
@@ -163,5 +167,13 @@
     max-width: 170px;
     padding: 8px 14px;
     border-radius: 10px;
+  }
+}
+
+/* Al final para que gane sobre la regla móvil. */
+@media (prefers-reduced-motion: reduce) {
+  .slide-container {
+    -webkit-animation-duration: calc(var(--items-count, 20) * 12s);
+    animation-duration: calc(var(--items-count, 20) * 12s);
   }
 }

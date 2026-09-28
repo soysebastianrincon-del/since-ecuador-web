@@ -76,3 +76,26 @@ Decisiones de Julian: alinear precios a las páginas de servicio; redirigir audi
 
 - **Contrato:** Julian decidió que todos los servicios son mes a mes y sin permanencia (reemplaza lo anotado en la segunda ronda). Quitado el "contrato mínimo de 3 meses" de la home, `_servicios/administracion-redes-sociales.html` (resumen, FAQ y nota), `_servicios/campanas-ads-y-embudos-de-venta.html`, `precios-redes-sociales-ecuador.html` (intro, 3 notas de plan, nota, FAQ visible y FAQPage) y `marketing-digital-quito.html` (resumen, FAQ del front matter y FAQ visible). Donde el texto justificaba los 3 meses, queda como plazo recomendado para evaluar, sin obligación. El post de Guayaquil habla de contratos de otras agencias y no se tocó.
 
+## Cuarta ronda (2026-09-28): maquetación de la home
+
+Revisado en navegador (Chrome, 1440 px y móvil) contra `jekyll serve` local.
+
+- **Los números que nos respaldan:** las fichas llevaban `text_center` (`inline-size: min(100%, 720px)`) y se apilaban en una columna. Quitada la clase; `text-align: center` en `section#resultados .hover`. Botón sin la flecha doble ("_⇒ _⇒").
+- **Estamos en tu ciudad:** el párrafo de enlaces bajo los botones tenía `text_center` (`display: grid`): cada enlace en su línea y sin margen. Reemplazado por dos grupos, "Por ciudad" y "Por industria" (`.zonas-grid`, `.zonas-grupo`), con enlace a `/ciudades/` y `/sectores/`.
+- **¿Todavía comparando agencias?:** el párrafo suelto y el de tras la FAQ se unieron en una sección con `highlighted-title` y tres botones `btn-secondary`. Se probó un bloque con borde de color (`.nota-recursos`) y Julian lo rechazó: no usar ese patrón en ningún sitio.
+- **Precios publicados por servicio:** eran seis `.hover` con H3 dorados enormes y efecto de elevación; parecían tres columnas de texto. Ahora `ul.precios-grid` con `li.precio-card`: fondo #111313, sin borde ni movimiento, nombre, "Desde", precio grande, nota y enlace. Mismas cifras de `_servicios/`.
+- **Servicios para crecer en Ecuador y Latinoamérica:** los párrafos tenían `text-align: start` dentro de un bloque centrado. `.services-individual-intro` pasa a `text-align: center` con `max-width: 60ch` en los párrafos.
+- **Imagen del CTA final** (`garantias-since-ecuador.avif`, 600×1119 reales): recorte 5:4 centrado por CSS en `.cta-contacto img` (imagen ≈ 509 px de alto frente a 535 px del texto). Atributos `width="600" height="480"` en home, `/servicios/` y `/testimonios-de-clientes/`.
+- **Resumen (`resumen:` del front matter, pintado por `_layouts/default.html` entre el hero y el contenido):** solo tiene sentido en contenido informativo que responde una pregunta. Quitado de la home, los 7 servicios, las 6 ciudades y los 2 sectores. En los posts estaba duplicado (layout + bloque "> **En resumen:**" del cuerpo) en 7 de 9: se quitó el campo; en `cuanto-cuesta-branding-ecuador` y `cuanto-cuesta-manejo-redes-sociales-ecuador`, que no tenían bloque, el texto pasó al cuerpo como "> **En resumen:**". Se mantiene en `precios-google-ads-ecuador` y `precios-redes-sociales-ecuador`.
+- Verificación: build de producción sin errores, 0 JSON-LD con error, 0 enlaces internos rotos.
+
+Pendiente de decisión:
+- La barra gris decorativa de los H2 (`.highlighted-title h2::after`) fue eliminada por otra sesión de Claude que trabajaba en paralelo en `pages.css`; confirmar si se quiere así.
+
+## Quinta ronda (2026-09-28): hero de los posts
+
+- `_includes/header.html` (rama `post`): el hero dejó de mostrar `page.excerpt`, que es el primer bloque del cuerpo; en los 34 posts ese párrafo o "En resumen" salía dos veces. El hero queda con H1 + fecha + categoría.
+- La categoría se muestra con su nombre de `_config.yml` (`blog_categories`): "Estrategias de Marketing Digital" (33 posts) y "Casos de Éxito" (1), en lugar del slug. Formato "08/10/2025 · Estrategias de Marketing Digital", centrado (`.hero-services .post-date` en `header.css`).
+- Los demás usos de `excerpt` (meta description de respaldo, tarjetas del blog y posts relacionados) no cambian.
+- Verificación: build de producción, 0 JSON-LD con error, 0 enlaces internos rotos; post de Guayaquil revisado en navegador con un solo "En resumen".
+

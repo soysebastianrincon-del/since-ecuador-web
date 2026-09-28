@@ -2,7 +2,6 @@
 layout: post
 title: "Marketing B2B para distribuidoras e importadoras en Ecuador"
 description: "Cómo las distribuidoras e importadoras en Ecuador consiguen clientes B2B con marketing digital. Google Ads, WhatsApp CRM y SEO para el sector comercial e industrial."
-resumen: "Las distribuidoras e importadoras en Ecuador pueden conseguir clientes B2B combinando Google Ads en búsquedas de intención comercial, WhatsApp conectado a CRM y SEO para posicionar líneas de producto. La métrica principal no son seguidores: son cotizaciones, reuniones y pedidos medibles por canal."
 h1: "Marketing B2B para distribuidoras e importadoras en Ecuador: el sistema que genera pedidos"
 excerpt: "El sector más desatendido del marketing digital en Ecuador tiene el retorno más alto. Aquí está el sistema que usan las distribuidoras que sí están creciendo."
 category: estrategias-marketing
@@ -34,12 +33,12 @@ Ese sector es el de distribuidoras e importadoras.
 
 Y mientras sus dueños piensan que "el marketing digital es para las marcas de consumo", sus competidores más inteligentes están construyendo silenciosamente un sistema que genera pedidos mientras el equipo de ventas duerme.
 
-## En este artículo
+**En este artículo**
 
-- [Por qué el marketing digital encaja perfecto con la distribución](#por-qué-el-marketing-digital-encaja-perfecto-con-el-modelo-de-distribución)
+- [Por qué el marketing digital encaja perfecto con la distribución](#por-qué-el-marketing-digital-funciona-en-la-distribución-b2b)
 - [Los 3 canales que funcionan en este sector](#los-3-canales-que-funcionan-para-distribuidoras-e-importadoras-en-ecuador)
 - [El embudo completo paso a paso](#el-embudo-b2b-para-distribuidoras-paso-a-paso)
-- [Cuánto cuesta y qué retorno esperar](#inversión-y-retorno-esperado)
+- [Cuánto cuesta y qué retorno esperar](#cuánto-cuesta-el-marketing-b2b-para-una-distribuidora-y-qué-retorno-esperar)
 
 > **Lo esencial:**
 >
@@ -49,7 +48,7 @@ Y mientras sus dueños piensan que "el marketing digital es para las marcas de c
 
 ---
 
-## Por qué el marketing digital encaja perfecto con el modelo de distribución
+## Por qué el marketing digital funciona en la distribución B2B
 
 Las distribuidoras e importadoras tienen una característica que pocas industrias tienen: **sus clientes ya saben lo que necesitan**.
 
@@ -67,7 +66,7 @@ El resultado: ese tráfico de alta intención llega a un competidor que sí invi
 
 No todos los canales digitales funcionan igual en este sector. La lógica de consumo masivo (redes sociales orgánicas, influencers, viralidad) no aplica en B2B de distribución. Lo que sí funciona:
 
-### Canal 1 — Google Search Ads (el más rentable a corto plazo)
+### Canal 1: Google Ads de búsqueda, el más rentable a corto plazo
 
 Las búsquedas de proveedores en Google tienen una intención de compra que ningún otro canal puede igualar.
 
@@ -88,7 +87,7 @@ Estas keywords tienen volumen bajo pero **conversión altísima**. El que hace c
 
 El ROAS típico de campañas Google Ads bien configuradas para distribución en Ecuador oscila entre **5x y 10x** sobre la inversión en pauta.
 
-### Canal 2 — WhatsApp Business API con CRM (el más rentable para conversión)
+### Canal 2: WhatsApp Business API con CRM, el más rentable para conversión
 
 En Ecuador, el cierre comercial B2B ocurre en WhatsApp. No en el email, no en el formulario, no en la llamada de teléfono fijo. En WhatsApp.
 
@@ -103,7 +102,7 @@ La solución es integrar **WhatsApp Business API con un CRM multi-agente** (Komm
 
 Esta sola mejora — de WhatsApp personal a WhatsApp Business API con CRM — aumentó el cierre de leads entre un 30% y 40% en los casos donde la hemos implementado.
 
-### Canal 3 — SEO de contenido técnico (el más rentable a largo plazo)
+### Canal 3: SEO de contenido técnico, el más rentable a largo plazo
 
 El SEO de distribución no es escribir "artículos de blog sobre marketing". Es crear contenido técnico que responde exactamente las preguntas que hace el comprador antes de decidir un proveedor:
 
@@ -119,13 +118,13 @@ Estas páginas no solo atraen tráfico — posicionan a la empresa como referent
 
 Este es el sistema completo que une los tres canales:
 
-### Paso 1 — Captación de intención (Google Ads)
+### Paso 1: captación de intención con Google Ads
 
 El prospecto busca un producto o proveedor en Google. La campaña aparece en los primeros resultados, con un anuncio que dice exactamente lo que el comprador necesita escuchar: disponibilidad, precio referencial, asesoría técnica.
 
 **El error más común:** Llevar el clic a la página de inicio del sitio web. El clic debe ir a una landing page específica para esa búsqueda, con el producto que se anunció, el precio o rango de precio, y un botón de "Cotizar por WhatsApp" como llamado a la acción principal.
 
-### Paso 2 — Conversión (WhatsApp + respuesta inmediata)
+### Paso 2: conversión por WhatsApp con respuesta inmediata
 
 El prospecto hace clic en "Cotizar por WhatsApp". Llega a una conversación con la empresa donde recibe:
 
@@ -135,13 +134,13 @@ El prospecto hace clic en "Cotizar por WhatsApp". Llega a una conversación con 
 
 **Por qué la velocidad importa:** En distribución, el comprador suele estar cotizando con 2 o 3 proveedores simultáneamente. El primero que responde con información útil tiene ventaja. El que responde en 4 horas ya perdió.
 
-### Paso 3 — Calificación y seguimiento (CRM)
+### Paso 3: calificación y seguimiento en el CRM
 
 El asesor registra en el CRM: empresa del prospecto, producto consultado, volumen estimado, plazo de decisión. El sistema asigna una etiqueta de pipeline: "Cotización enviada", "En negociación", "Esperando aprobación de presupuesto".
 
 Si el lead no cierra en 7 días, el CRM genera una tarea de seguimiento automática. Ningún lead calificado queda sin seguimiento solo porque el vendedor se olvidó.
 
-### Paso 4 — Nutrición (contenido de autoridad)
+### Paso 4: nutrición con contenido de autoridad
 
 Los prospectos que no cierran en la primera cotización entran en un flujo de nutrición: emails mensuales con contenido técnico relevante para su sector, novedades de productos, ofertas especiales para clientes que han cotizado antes.
 
@@ -149,7 +148,7 @@ En distribución industrial, hay compradores que tardan 6 meses en tomar una dec
 
 ---
 
-## Inversión y retorno esperado
+## Cuánto cuesta el marketing B2B para una distribuidora y qué retorno esperar
 
 Para una distribuidora o importadora mediana en Ecuador (facturación $50.000–$200.000/mes), una inversión de marketing digital bien ejecutada típicamente se ve así:
 
@@ -170,7 +169,7 @@ Con 6 meses de sistema activo, una distribuidora debería tener entre 15 y 30 cl
 
 ---
 
-## El momento para hacerlo es ahora
+## Estrategias de marketing B2B para distribuidoras: por qué conviene llegar primero
 
 La competencia digital en el sector de distribución e importación en Ecuador sigue siendo muy baja. La mayoría de tus competidores todavía no ha digitalizado su captación.
 

@@ -64,7 +64,7 @@ La desactivación de algunas cookies puede afectar a la funcionalidad del sitio 
 - Tu experiencia de navegación puede verse afectada.
 - No recibirás publicidad personalizada según tus intereses.
 
-## 6. Actualizaciones y cambios en la Política de Cookies
+## 6. Actualizaciones y cambios en la política de cookies
 
 Since Agencia de Marketing Digital puede modificar esta Política de Cookies en función de nuevas exigencias legislativas, reglamentarias, o con la finalidad de adaptar dicha política a las instrucciones dictadas por las autoridades de protección de datos.
 

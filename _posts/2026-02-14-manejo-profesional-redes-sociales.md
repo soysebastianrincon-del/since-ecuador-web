@@ -33,11 +33,11 @@ faq:
 
 En Ecuador, todavía existe la creencia de que el "manejo de redes sociales" es solo publicar fotos bonitas tres veces por semana.
 
-## En este artículo
+**En este artículo**
 
-- [El problema del "sobrinity manager"](#el-diagnóstico-por-qué-el-sobrinity-manager-destruye-tu-marca)
+- [El problema del "sobrinity manager"](#por-qué-el-sobrinity-manager-destruye-tu-marca)
 - [Precios reales 2026](#precios-reales-de-manejo-de-redes-sociales-en-ecuador-2026)
-- [Qué debe incluir un manejo profesional](#qué-debe-incluir-el-manejo-profesional-en-ecuador)
+- [Qué debe incluir un manejo profesional](#qué-debe-incluir-un-servicio-profesional-de-redes-sociales-en-ecuador)
 - [Caso real: ROI de 8x](#caso-real-restaurante-en-cumbayá)
 
 > **En resumen:**
@@ -50,7 +50,7 @@ Si eres dueño de negocio en [Quito](/marketing-digital-quito/), [Guayaquil](/ma
 
 Esta es la guía honesta sobre cómo debe funcionar el manejo de redes sociales en 2026 si quieres que sea **rentable, no solo bonito**.
 
-## El diagnóstico: por qué el "sobrinity manager" destruye tu marca
+## Por qué el "sobrinity manager" destruye tu marca
 
 El mercado ecuatoriano está saturado de freelancers que cobran tarifas irrisorias y usan Canva con plantillas genéricas. La consecuencia no es solo ineficiencia —**es daño activo a tu marca**.
 
@@ -70,13 +70,13 @@ Hablemos claro de dinero. Estos son los tres niveles reales del mercado local:
 | **Agencia "Todóloga"**  | $500 - $800    | Equipo (diseñador + CM), parrilla, reporte básico                                  | Negocios que necesitan presencia, no estrategia   |
 | **Agencia Estratégica** | $900 - $2,000+ | Estrategia de embudo + Ads + Video + Copywriter + Responsabilidad sobre resultados | Empresas que facturan $10k+/mes y quieren escalar |
 
-### La diferencia real entre niveles
+### Freelancer, agencia todóloga o agencia estratégica: qué cambia
 
 El mayor riesgo del freelancer no es el precio, es la **alta rotación** y la falta de visión de negocio. Usan el mismo estilo para todos los clientes: tu marca terminará pareciéndose a la tienda de al lado.
 
 La agencia estratégica cobra más porque **asume responsabilidad sobre los resultados**, no solo sobre la ejecución. Esa diferencia vale exactamente lo que cuesta.
 
-## Qué debe incluir el manejo profesional en Ecuador
+## Qué debe incluir un servicio profesional de redes sociales en Ecuador
 
 Si vas a contratar una agencia hoy, **exige esto en el contrato**:
 
@@ -100,7 +100,7 @@ Un cliente llegó pagando $300/mes a un freelancer. Tenía fotos hermosas de sus
 
 **Resultado a 2 meses:** Los martes igualaron la facturación de los viernes. La inversión subió a $1,000/mes. El retorno: $8,000 mensuales adicionales. **ROI de 8x.**
 
-## La conclusión que duele
+## Cuánto te cuesta un mal manejo de redes sociales
 
 Lo barato sale caro. Un mal manejo de redes sociales no solo quema tu presupuesto —**quema tu marca y el tiempo que podrías haber invertido en lo que sí funciona**.
 

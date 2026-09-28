@@ -32,11 +32,11 @@ Ojo: esto no va de poner un robot frío a espantar clientes. Va de automatizar l
 
 > **En resumen:** Automatizar el marketing por WhatsApp con IA significa que chatbots y flujos respondan 24/7 las preguntas frecuentes, califiquen a los interesados, envíen información y agenden, sin depender de que una persona esté pendiente. El modelo que mejor rinde en Ecuador es **híbrido**: la IA filtra y prepara, el humano cierra. Se automatiza lo repetitivo, nunca la empatía ni las negociaciones delicadas.
 
-## Por qué importa el comercio conversacional en Ecuador
+## Por qué automatizar ventas por WhatsApp en Ecuador
 
 El comportamiento de compra cambió: hoy la gente quiere resolver su duda y avanzar la compra dentro de la misma conversación donde vio el anuncio, sin saltar a una web complicada. Una parte mayoritaria de las compras online de los menores de 35 años en Ecuador nace de una interacción en redes o mensajería. Si tu negocio tarda horas en responder, el cliente ya le escribió a otro.
 
-## Qué puedes automatizar (y qué no)
+## Qué puedes automatizar en WhatsApp con IA (y qué no)
 
 | Automatiza | Deja a una persona |
 |------------|--------------------|
@@ -48,7 +48,7 @@ El comportamiento de compra cambió: hoy la gente quiere resolver su duda y avan
 
 La regla: automatiza lo repetitivo y predecible; reserva a las personas para lo que necesita empatía o criterio.
 
-## Cómo se ve un flujo bien hecho
+## Cómo se ve un flujo de ventas por WhatsApp bien automatizado
 
 1. **Entrada:** el cliente escribe desde un anuncio, el perfil o la web.
 2. **Respuesta inmediata:** la IA saluda, responde la duda frecuente y hace 2–3 preguntas para calificar.
@@ -58,7 +58,7 @@ La regla: automatiza lo repetitivo y predecible; reserva a las personas para lo 
 
 El resultado no es "menos humano": es que tu equipo dedica su tiempo a las conversaciones que valen, no a copiar y pegar el mismo precio cincuenta veces al día.
 
-## El error de automatizar todo
+## El error de automatizar toda la conversación
 
 Un bot que responde todo como un robot, que no entiende y que nunca pasa a un humano, hace más daño que no tener nada. La automatización bien hecha es discreta: el cliente siente que lo atienden rápido, no que habla con una pared. Por eso empezamos siempre por un flujo simple, lo medimos y lo afinamos antes de ampliarlo.
 

@@ -35,7 +35,7 @@ Si lo que necesitas es una tabla de tarifas y rangos de inversión, la página c
 
 > **En resumen:** Para calcular el ROAS de Google Ads en Ecuador divide las ventas atribuibles a campañas entre la pauta invertida. En servicios, conviene mirar también costo por lead, tasa de cierre y ticket promedio. Una campaña puede tener ROAS 4x en ventas, pero perder dinero si el margen es bajo o si el equipo comercial responde tarde.
 
-## Pauta vs gestión: la diferencia que evita malos contratos
+## Cuánto cuesta Google Ads: pauta vs. gestión
 
 **Presupuesto de pauta:** es el dinero que Google cobra por mostrar tus anuncios. Sale de tu tarjeta, desde tu cuenta publicitaria, y depende de clics, competencia y calidad del anuncio.
 
@@ -43,7 +43,7 @@ Si lo que necesitas es una tabla de tarifas y rangos de inversión, la página c
 
 Una agencia transparente no cobra margen oculto sobre la pauta. Si inviertes $500 en Google, deberían ir $500 a Google.
 
-## Los costos que entran en el cálculo
+## Los costos que entran en el cálculo del ROAS
 
 | Costo | Quién lo cobra | Cómo afecta el ROAS |
 |-------|----------------|----------------------|
@@ -54,7 +54,7 @@ Una agencia transparente no cobra margen oculto sobre la pauta. Si inviertes $50
 
 El error típico es mirar solo la pauta. Si inviertes $700 en Google y $380 en gestión, tu inversión real para el mes no es $700: es $1.080.
 
-## Ejemplo simple de ROAS para servicios
+## Cómo calcular el ROAS de Google Ads: ejemplo para servicios
 
 ROAS significa retorno sobre inversión publicitaria. Si inviertes $1.000 en pauta y generas $3.000 en ventas, tu ROAS es 3x.
 
@@ -74,7 +74,7 @@ Ejemplo:
 
 En ese escenario, la campaña funciona. No porque tenga muchos clics, sino porque convierte en dinero.
 
-## Punto de equilibrio: la cuenta que casi nadie hace
+## Punto de equilibrio: cuántas ventas necesitas para no perder plata
 
 Antes de subir presupuesto, define cuántas ventas necesitas para no perder plata.
 
@@ -88,7 +88,7 @@ Antes de subir presupuesto, define cuántas ventas necesitas para no perder plat
 
 Si la campaña genera 6 clientes, empata. Si genera 10, ya crea utilidad. Si genera 30 leads pero solo 2 ventas, el problema puede estar en la oferta, la landing o el seguimiento comercial.
 
-## Qué debe hacer una agencia de Google Ads
+## Qué debe hacer una agencia de Google Ads para mejorar tu ROAS
 
 Gestionar Google Ads no es abrir una campaña, meter 20 keywords y esperar.
 
@@ -104,7 +104,7 @@ Un servicio serio incluye:
 
 Si el reporte solo habla de impresiones y clics, falta la mitad de la película.
 
-## Cuándo Google Ads no conviene
+## ¿Cuándo no conviene invertir en Google Ads?
 
 Google Ads no es magia. Hay escenarios donde conviene esperar o arreglar otra cosa primero.
 
@@ -118,7 +118,7 @@ No conviene si:
 
 En esos casos, Google Ads no fracasa solo. Fracasa el sistema completo.
 
-## Google Ads vs Meta Ads
+## Google Ads vs. Meta Ads: cuál elegir según la intención de compra
 
 Google captura demanda: alguien ya está buscando "agencia Google Ads Ecuador" o "clínica dental Quito". Meta crea demanda: interrumpe a alguien que podría interesarse.
 
@@ -126,7 +126,7 @@ Para servicios con búsqueda activa, Google suele ser más directo. Para product
 
 La mejor estrategia no es elegir una plataforma por moda. Es elegir según intención. Si tu duda es entre pagar por clic o construir tráfico orgánico, revisa [cuándo conviene SEO y cuándo Google Ads en Ecuador]({{ '/blog/seo-vs-google-ads-cual-elegir-ecuador/' | relative_url }} "SEO vs. Google Ads en Ecuador: cuál elegir").
 
-## La forma segura de empezar
+## Cómo empezar con Google Ads en Ecuador sin quemar presupuesto
 
 Empieza con una campaña de búsqueda bien acotada, una landing clara y medición de conversiones desde el día uno. No abras diez campañas al mismo tiempo si el presupuesto no alcanza para aprender.
 

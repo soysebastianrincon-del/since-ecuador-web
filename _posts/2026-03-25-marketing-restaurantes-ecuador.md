@@ -2,7 +2,6 @@
 layout: post
 title: "Marketing digital para restaurantes en Ecuador: guía 2026"
 description: "Estrategias de marketing digital para restaurantes en Ecuador que llenan mesas entre semana, reducen comisiones de delivery y venden sin depender de apps."
-resumen: "El marketing digital para restaurantes en Ecuador funciona cuando combina Google Business Profile optimizado, contenido en redes con producto real y campañas geolocalizadas para llenar mesas entre semana. La meta es vender directo, captar reservas propias y reducir dependencia de apps de delivery con comisiones altas."
 h1: "Marketing digital para restaurantes en Ecuador: cómo llenar mesas sin depender de apps de delivery"
 category: estrategias-marketing
 author: "Sebastián Rincón"
@@ -35,7 +34,7 @@ El problema no es el delivery. El problema es cuando el delivery es tu única es
 
 Esta guía te muestra qué hace el marketing digital para restaurantes en Ecuador que sí convierte: llenar mesas entre semana, generar pedidos directos y construir una audiencia que te pertenece.
 
-## El diagnóstico real del restaurantero ecuatoriano en 2026
+## Por qué el marketing digital de tu restaurante en Ecuador no llena mesas
 
 Tres problemas aparecen de forma consistente en restaurantes ecuatorianos que buscan crecer digitalmente:
 
@@ -83,7 +82,7 @@ Lo que funciona en Meta Ads para restaurantes ecuatorianos:
 - **Retargeting a visitas del perfil de Instagram:** quien visitó tu perfil y no reservó puede ser impactado con una oferta o recordatorio
 - **Campañas de eventos:** cenas especiales, lanzamiento de menú, noches de jazz. El evento da urgencia que la publicidad genérica no tiene.
 
-### WhatsApp Business: el canal de conversión directa
+### WhatsApp Business: reservas y pedidos directos sin comisión
 
 En Ecuador, WhatsApp es el canal de cierre de ventas más efectivo para restaurantes. Una vez que el cliente llega al perfil de Instagram o a la web, el camino directo es una DM o un mensaje de WhatsApp.
 
@@ -110,7 +109,7 @@ Una pauta de contenido realista para un restaurante que publica 4 veces por sema
 | Historia detrás del local o el chef | 1x mes | Conexión emocional con la marca |
 | Especial del día o evento | Cuando aplique | Conversión directa a reserva |
 
-## Cómo reducir la dependencia de apps de delivery
+## Cómo reducir la dependencia de apps de delivery en tu restaurante
 
 Las apps de delivery tienen su lugar: te dan visibilidad a clientes nuevos que no te conocen. El problema es cuando ese cliente hace su segundo pedido también por la app en lugar de hacerlo directamente contigo.
 
@@ -122,7 +121,7 @@ La estrategia para capturar ese segundo pedido:
 
 3. **Crea una lista de WhatsApp Business para clientes frecuentes:** quien ya pidió una vez y quedó satisfecho es el cliente más fácil de retener. Una notificación semanal del menú del fin de semana o el especial del miércoles tiene tasas de apertura superiores al 60%.
 
-## Cuánto debería invertir un restaurante en marketing digital
+## ¿Cuánto debería invertir un restaurante en marketing digital?
 
 Un restaurante pequeño en Ecuador puede empezar con $550/mes en gestión de redes sociales y $150-$300/mes en pauta. Eso no convierte al negocio en una máquina de reservas, pero sí permite medir qué platos, horarios y promociones mueven gente.
 
@@ -136,7 +135,7 @@ Para un restaurante mediano en Quito, Guayaquil o Cuenca, el rango sano está en
 
 La pregunta no es si puedes pagar marketing. La pregunta es cuánto te cuesta seguir pagando comisiones de delivery mientras no construyes un canal propio.
 
-## Resultados reales: qué se puede esperar en 90 días
+## Qué resultados esperar del marketing para restaurantes en 90 días
 
 Con una estrategia digital bien ejecutada para un restaurante de tamaño medio en Ecuador (ticket promedio $15–$30, capacidad de 40–60 personas), estos son rangos reales:
 

@@ -46,14 +46,14 @@ Este artículo rompe esa dinámica. Aquí están los precios reales del marketin
 
 La tabla te da el mapa. El presupuesto correcto depende de una pregunta menos cómoda: ¿qué canal puede generar ingresos antes de que se acabe tu paciencia?
 
-## En este artículo
+**En este artículo**
 
-- [Manejo de redes sociales](#1-manejo-de-redes-sociales-en-ecuador)
-- [Campañas de publicidad (Google Ads y Meta Ads)](#2-campañas-de-publicidad-google-ads-y-meta-ads-en-ecuador)
-- [Posicionamiento SEO](#3-posicionamiento-seo-en-ecuador)
-- [Diseño de páginas web](#4-diseño-de-páginas-web-en-ecuador)
-- [Branding y manual de marca](#5-branding-y-manual-de-marca-en-ecuador)
-- [¿Cuánto debería invertir en total?](#cuánto-debería-invertir-en-total-según-el-tamaño-de-tu-empresa)
+- [Manejo de redes sociales](#1-precio-del-manejo-de-redes-sociales-en-ecuador)
+- [Campañas de publicidad (Google Ads y Meta Ads)](#2-precio-de-la-publicidad-digital-en-ecuador-google-ads-y-meta-ads)
+- [Posicionamiento SEO](#3-precio-del-posicionamiento-seo-en-ecuador)
+- [Diseño de páginas web](#4-precio-del-diseño-de-páginas-web-en-ecuador)
+- [Branding y manual de marca](#5-precio-del-branding-y-manual-de-marca-en-ecuador)
+- [¿Cuánto debería invertir en total?](#cuánto-debería-invertir-en-marketing-digital-según-el-tamaño-de-tu-empresa)
 
 > **Lo esencial:**
 >
@@ -63,7 +63,7 @@ La tabla te da el mapa. El presupuesto correcto depende de una pregunta menos c�
 
 ---
 
-## 1. Manejo de redes sociales en Ecuador
+## 1. Precio del manejo de redes sociales en Ecuador
 
 Es el servicio más contratado y el que mayor dispersión de precios tiene en el mercado.
 
@@ -83,7 +83,7 @@ Para un desglose plan por plan con preguntas frecuentes, revisa [cuánto cuesta 
 
 ---
 
-## 2. Campañas de publicidad (Google Ads y Meta Ads) en Ecuador
+## 2. Precio de la publicidad digital en Ecuador: Google Ads y Meta Ads
 
 Aquí hay que distinguir dos costos que muchas agencias mezclan intencionalmente para confundir:
 
@@ -106,7 +106,7 @@ Para el desglose completo de gestión, pauta sugerida y preguntas frecuentes, re
 
 ---
 
-## 3. Posicionamiento SEO en Ecuador
+## 3. Precio del posicionamiento SEO en Ecuador
 
 El SEO es el servicio con peor reputación en Ecuador porque es donde más promesas imposibles se hacen.
 
@@ -126,7 +126,7 @@ Para el desglose completo de niveles de SEO con preguntas frecuentes, revisa [cu
 
 ---
 
-## 4. Diseño de páginas web en Ecuador
+## 4. Precio del diseño de páginas web en Ecuador
 
 El precio de un sitio web varía según su complejidad, pero también según quién lo hace.
 
@@ -149,7 +149,7 @@ Para el desglose completo por tipo de sitio, revisa [cuánto cuesta una página 
 
 ---
 
-## 5. Branding y manual de marca en Ecuador
+## 5. Precio del branding y manual de marca en Ecuador
 
 El branding es el servicio donde más diferencia hay entre lo que venden freelancers y lo que entrega una agencia con experiencia.
 
@@ -165,7 +165,7 @@ Para el desglose completo de nuestros paquetes de brandbook, revisa [cuánto cue
 
 ---
 
-## ¿Cuánto debería invertir en total según el tamaño de tu empresa?
+## ¿Cuánto debería invertir en marketing digital según el tamaño de tu empresa?
 
 Esta es la pregunta real detrás de todas las anteriores.
 
@@ -180,7 +180,7 @@ Esta es la pregunta real detrás de todas las anteriores.
 
 ---
 
-## Lo que no te dice el precio
+## Lo que el precio de una agencia de marketing no te dice
 
 El precio mensual de una agencia no mide el retorno. Lo que mide el retorno es:
 

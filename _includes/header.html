@@ -52,23 +52,13 @@
   <div class="wrapper header">
     <h1 class="text-primary text_center">{{ page.h1 }}</h1>
     {%- comment -%}
-      Fase 4 (2026-09-17): page.excerpt es el resumen automatico de Jekyll
-      (el primer bloque del contenido del post). En la mayoria de posts es
-      texto plano y necesita el <p> de abajo. Pero varios posts empiezan con
-      un blockquote "> **En resumen:** ..." y en esos casos page.excerpt ya
-      trae su propio <blockquote><p>...</p></blockquote> completo: envolverlo
-      otra vez en <p> generaba <p><blockquote>...</blockquote></p>, invalido
-      (un <p> no puede contener un <blockquote>). Hallazgo real de
-      html-validate (alternativa local al validador W3C, sin acceso a
-      internet). No cambia el texto visible, solo la estructura HTML.
+      2026-09-28: el hero ya no muestra page.excerpt. El excerpt de Jekyll es
+      el primer bloque del cuerpo del post (el "En resumen" o el primer
+      párrafo), así que salía dos veces: en el hero y al inicio del artículo.
     {%- endcomment -%}
-    {%- if page.excerpt contains '<blockquote' -%}
-    {{ page.excerpt }}
-    {%- else -%}
-    <p>{{ page.excerpt }}</p>
-    {%- endif -%}
+    {%- assign post_cat = page.categories | first -%}
     <small class="post-date">
-      {{ page.date | date: "%d/%m/%Y" }} - Categoría: {{ page.categories | first }}
+      {{ page.date | date: "%d/%m/%Y" }} · {{ site.blog_categories[post_cat].name | default: post_cat }}
     </small>
     {% if page.button %}
     {% include button.html text="Clic y empecemos" %}

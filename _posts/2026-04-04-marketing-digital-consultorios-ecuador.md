@@ -2,7 +2,6 @@
 layout: post
 title: "Marketing digital para consultorios médicos independientes en Ecuador"
 description: "Estrategia de marketing digital para el médico independiente en Ecuador que atiende sin equipo de clínica: SEO local, reputación y captación de pacientes con presupuesto ajustado."
-resumen: "Un consultorio médico independiente en Ecuador necesita SEO local, Google Business Profile, reseñas gestionadas y redes sociales educativas con agendamiento por WhatsApp. A diferencia de una clínica, la marca principal es el especialista; por eso la estrategia debe cuidar autoridad, confianza y consistencia."
 h1: "Marketing digital para el consultorio médico independiente en Ecuador: cómo llenar la agenda con presupuesto ajustado"
 category: estrategias-marketing
 author: "Sebastián Rincón"
@@ -35,7 +34,7 @@ El problema es que el boca a boca solo funciona cuando el paciente satisfecho re
 
 El marketing digital para consultorios en Ecuador no reemplaza el boca a boca. Lo amplifica.
 
-## El diagnóstico del consultorio médico ecuatoriano en 2026
+## Por qué la agenda de tu consultorio médico en Ecuador tiene huecos
 
 Cuatro situaciones aparecen de forma consistente en consultorios privados en Ecuador que buscan crecer sin aumentar costos operativos:
 
@@ -47,7 +46,7 @@ Cuatro situaciones aparecen de forma consistente en consultorios privados en Ecu
 
 **Dependencia de un solo canal de pacientes.** Todos los pacientes nuevos vienen de un convenio con una clínica, de un seguro médico o de una sola fuente de referidos. Si ese canal se corta, la agenda se cae. La diversificación de fuentes de pacientes es un objetivo estratégico, no solo de marketing.
 
-## La diferencia entre marketing de consultorio y marketing de clínica grande
+## Marketing para consultorio médico vs. clínica grande: qué cambia
 
 Un consultorio médico privado tiene recursos y dinámica distintos a una clínica con múltiples especialidades. La estrategia debe reflejar eso:
 
@@ -56,7 +55,7 @@ Un consultorio médico privado tiene recursos y dinámica distintos a una clíni
 - **Ciclo de decisión variable por especialidad:** un paciente de urgencias no toma la misma decisión que uno de ortodoncia electiva
 - **Volumen vs. ticket:** un nutricionista necesita muchos pacientes a un precio accesible; un cirujano plástico necesita pocos pacientes de alto ticket. La estrategia es diferente
 
-## La estrategia base para un consultorio médico privado en Ecuador
+## Marketing digital para consultorio médico en 5 pasos
 
 ### Paso 1: Google My Business perfecto antes que cualquier otra cosa
 
@@ -103,7 +102,7 @@ Una web para un consultorio médico privado no necesita ser compleja. Necesita r
 
 Una página de 5 secciones bien construida con velocidad de carga adecuada, las palabras clave de búsqueda local en los textos y un botón de WhatsApp visible en mobile convierte mejor que un sitio web de 20 páginas mal estructurado.
 
-### Paso 4: Instagram como canal de autoridad, no de publicidad
+### Paso 4: Instagram como canal de autoridad médica
 
 El error más frecuente de médicos en Instagram Ecuador: intentar publicitar servicios directamente. El algoritmo los penaliza, los pacientes no confían y muchos posts violentan sin querer las restricciones de Meta.
 
@@ -130,7 +129,7 @@ Configuración mínima necesaria:
 - Catálogo de servicios con descripción básica y precio orientativo donde aplique
 - Respuesta rápida a las 5 consultas más frecuentes
 
-## Cuánto invertir en marketing digital para un consultorio médico en Ecuador
+## ¿Cuánto invertir en marketing digital para un consultorio médico en Ecuador?
 
 La inversión depende del objetivo y del tipo de especialidad. Un rango orientativo por nivel:
 

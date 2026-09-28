@@ -29,14 +29,14 @@ faq:
 
 Vender tornillos industriales, maquinaria pesada o servicios de mantenimiento de calderas en Ecuador no es "sexy". No puedes usar influencers bailando en TikTok, no puedes hacer viral un repuesto de compresor.
 
-## En este artículo
+**En este artículo**
 
-- [Mito: "Muy técnico para marketing"](#el-mito-que-destruye-las-ventas-industriales)
+- [Mito: "Muy técnico para marketing"](#el-mito-que-frena-el-marketing-industrial)
 - [Oportunidad del sector industrial](#por-qué-el-marketing-industrial-en-ecuador-es-una-oportunidad-de-oro)
 - [Estrategia 1: SEO técnico](#estrategia-1-seo-técnico--tu-catálogo-como-herramienta-de-ventas-247)
 - [Estrategia 2: Video "rudo"](#estrategia-2-video-rudo--la-prueba-que-ningún-brochure-puede-igualar)
-- [Estrategia 3: LinkedIn Sales Navigator](#estrategia-3-linkedin-sales-navigator--social-selling)
-- [Marketing híbrido (ferias)](#el-marketing-híbrido-amplifica-tus-ferias-industriales)
+- [Estrategia 3: LinkedIn Sales Navigator](#estrategia-3-social-selling-b2b-con-linkedin-sales-navigator)
+- [Marketing híbrido (ferias)](#marketing-híbrido-cómo-amplificar-tus-ferias-industriales)
 
 > **En resumen:**
 >
@@ -49,7 +49,7 @@ Pero el **Marketing Industrial B2B en Ecuador es, en mi experiencia, uno de los 
 
 Esta guía está diseñada para gerentes comerciales de empresas industriales en Ecuador que saben que su producto es bueno, pero sufren para comunicarlo, escalarlo y digitalizarlo.
 
-## El mito que destruye las ventas industriales
+## El mito que frena el marketing industrial
 
 Muchos ingenieros y gerentes industriales creen que el marketing digital no sirve para ellos porque "sus clientes no están en internet" o "sus decisiones se toman en visitas presenciales".
 
@@ -94,7 +94,7 @@ Graba videos simples con celular (no necesitas producción profesional):
 
 **Plataformas que debes usar:** YouTube (el segundo buscador más usado en Ecuador, indexado por Google) y LinkedIn (donde están los decisores técnicos). Un video genuino de una prueba real **vale más que un catálogo premium** para un Gerente de Producción que necesita certeza antes de comprar.
 
-## Estrategia 3: LinkedIn Sales Navigator — social selling
+## Estrategia 3: social selling B2B con LinkedIn Sales Navigator
 
 Tus vendedores no deberían estar conduciendo por zonas industriales buscando letreros de fábricas. Ese modelo es **caro, lento y escalable a 0**.
 
@@ -106,7 +106,7 @@ LinkedIn Sales Navigator permite a tu equipo comercial:
 
 El resultado: **más reuniones de calidad por semana, menos kilómetros de vendedor**.
 
-## El marketing híbrido: amplifica tus ferias industriales
+## Marketing híbrido: cómo amplificar tus ferias industriales
 
 Las ferias como ExpoIndustrial siguen siendo importantes en el sector industrial ecuatoriano. Pero son costosas y ocurren 1-2 veces por año. **El marketing digital multiplica su impacto:**
 
@@ -115,7 +115,7 @@ Las ferias como ExpoIndustrial siguen siendo importantes en el sector industrial
 - **Después de la feria:** Seguimiento automático por WhatsApp y email a los leads capturados. El 80% de los contactos de feria se "pierden" por falta de follow-up rápido — eso es donde ganas
 -
 
-## El resultado que te espera
+## Qué gana una empresa industrial en Ecuador con marketing digital
 
 El sector industrial en Ecuador tiene una ventaja competitiva digital **enorme** que todavía no está siendo aprovechada. Mientras tu competencia sigue dependiendo de vendedores de calle, ferias anuales y catálogos físicos, **tú puedes ser la empresa industrial que "aparece" cuando el gerente busca en Google, en LinkedIn y en YouTube**.
 

@@ -2,7 +2,6 @@
 layout: post
 title: "Cómo conseguir pacientes con redes sociales en Ecuador 2026"
 description: "Guía práctica para clínicas y consultorios en Ecuador que quieren captar pacientes con Instagram, Facebook y Google sin violar regulaciones de salud."
-resumen: "Para captar pacientes con redes sociales en Ecuador se necesita contenido educativo que genere confianza, campañas segmentadas por especialidad y ciudad, y un canal directo de agendamiento por WhatsApp o formulario. La estrategia debe cumplir restricciones de publicidad en salud y medir citas, no solo alcance."
 h1: "Cómo conseguir pacientes con redes sociales en Ecuador sin violar las regulaciones de salud"
 category: estrategias-marketing
 author: "Sebastián Rincón"
@@ -43,7 +42,7 @@ El 72% de los ecuatorianos busca servicios de salud privada en Google antes de l
 
 Si no apareces en esa búsqueda, o apareces con un perfil desactualizado, con pocas reseñas o sin información clara de cómo agendar, el boca a boca no convierte. El digital y el presencial están integrados, no son canales separados.
 
-## Qué restricciones existen para hacer marketing en salud en Ecuador
+## ¿Qué restricciones tiene el marketing en salud en Ecuador?
 
 Antes de hablar de estrategia, hay que entender el marco real:
 
@@ -66,7 +65,7 @@ Antes de hablar de estrategia, hay que entender el marco real:
 
 La clave práctica: los servicios electivos o estéticos tienen más espacio publicitario que los servicios médicos de necesidad. El contenido educativo orgánico no tiene ninguna restricción.
 
-## Los 4 canales que más pacientes generan para clínicas en Ecuador
+## Cómo conseguir pacientes en Ecuador: los 4 canales que más agendan
 
 ### 1. Google My Business: el canal más subestimado y el que más convierte
 
@@ -125,7 +124,7 @@ Construir reseñas en Google no es pedir favores. Es un proceso:
 
 3. **Nunca pagar por reseñas falsas:** Google las detecta, las elimina y puede sancionar el perfil.
 
-## Cómo configurar el funnel de captación para una clínica en Ecuador
+## Cómo armar el embudo de captación de pacientes de tu clínica
 
 El funnel de captación de pacientes por redes sociales tiene 4 pasos:
 
