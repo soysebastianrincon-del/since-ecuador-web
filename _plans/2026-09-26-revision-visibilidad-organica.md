@@ -71,3 +71,8 @@ Decisiones de Julian: alinear precios a las páginas de servicio; redirigir audi
 - **`whatsapp_contact` no llegaba a GA4 desde el 2026-09-13.** El commit `73a40e9` reemplazó el código de `code.js` (que empujaba `whatsapp_contact`) por `js/lead-whatsapp.js`, cuyo evento por defecto es `whatsapp_click`. La etiqueta de GTM "GA4 - Evento WhatsApp" se activa con el evento personalizado `whatsapp_contact`, así que dejó de dispararse. Arreglo: `data-wa-event="whatsapp_contact"` en el `<body>` de `_layouts/default.html`. Verificado en el build.
 - **Contrato** (dato de Julian): redes sociales y campañas Ads, mes a mes con un mínimo de 3 meses; SEO y agente de IA, sin permanencia. Corregidos la home (decía "sin permanencia forzada" para todo), `_servicios/administracion-redes-sociales.html` (resumen y FAQ decían "cancelar en el primer mes") y `precios-redes-sociales-ecuador.html`.
 - Pendiente en GA4: `whatsapp_contact` no aparece en la pestaña "Eventos clave" porque no está marcado. Marcarlo con la estrella en "Eventos recientes" o crearlo como evento clave nuevo con ese nombre.
+
+## Tercera ronda (2026-09-28)
+
+- **Contrato:** Julian decidió que todos los servicios son mes a mes y sin permanencia (reemplaza lo anotado en la segunda ronda). Quitado el "contrato mínimo de 3 meses" de la home, `_servicios/administracion-redes-sociales.html` (resumen, FAQ y nota), `_servicios/campanas-ads-y-embudos-de-venta.html`, `precios-redes-sociales-ecuador.html` (intro, 3 notas de plan, nota, FAQ visible y FAQPage) y `marketing-digital-quito.html` (resumen, FAQ del front matter y FAQ visible). Donde el texto justificaba los 3 meses, queda como plazo recomendado para evaluar, sin obligación. El post de Guayaquil habla de contratos de otras agencias y no se tocó.
+
