@@ -21,7 +21,7 @@ layout: default
 {% endcase %}
 
 <!-- Breadcrumbs -->
-<div class="wrapper wrapper_no_padding" style="padding-top: 2em; padding-bottom: 0;">
+<div class="wrapper wrapper_no_padding cat-migas">
   <nav class="breadcrumbs" aria-label="Ruta de navegación">
     <ol>
       <li><a href="{{ '/' | relative_url }}">Inicio</a></li>
@@ -32,25 +32,17 @@ layout: default
 </div>
 
 <!-- Encabezado de categoría -->
-<section class="wrapper" style="padding-top: 3em; padding-bottom: 2em;">
-  <div class="two_columns" style="align-items: flex-start; gap: 2rem;">
+<section class="wrapper cat-encabezado">
+  <div class="two_columns">
 
     <div class="flow">
-      <div style="display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
-        <span style="font-size: 2.5rem;" aria-hidden="true">{{ cat_icon }}</span>
-        <span style="
-          background: var(--color-primary);
-          color: var(--text-black);
-          font-size: 0.75rem;
-          font-weight: 900;
-          text-transform: uppercase;
-          letter-spacing: 1px;
-          padding: 0.3rem 0.8rem;
-          border-radius: 6px;">
+      <div class="cat-insignias">
+        <span class="cat-icono" aria-hidden="true">{{ cat_icon }}</span>
+        <span class="cat-contador">
           {{ post_count }} artículo{% if post_count != 1 %}s{% endif %}
         </span>
       </div>
-      <h1 class="text-primary" style="width: min(100%, 700px); margin-inline: 0;">
+      <h1 class="text-primary">
         {{ page.h1 | default: page.category | replace: '-', ' ' | capitalize }}
       </h1>
       <p>{{ page.excerpt }}</p>
@@ -59,30 +51,20 @@ layout: default
 
     <!-- Navegar a otras categorías -->
     <nav aria-label="Otras categorías">
-      <p style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; color: var(--text-grey); margin-bottom: 1rem;">
+      <p class="cat-otras-titulo">
         Explorar otras categorías
       </p>
-      <ul style="display: grid; gap: 0.5rem; list-style: none; padding: 0; margin: 0;">
+      <ul class="cat-otras-lista">
         {% unless page.category == "estrategias-marketing" %}
         <li>
-          <a href="{{ '/blog/categoria/estrategias-marketing/' | relative_url }}"
-             style="display: flex; align-items: center; gap: 0.5rem; text-decoration: none;
-                    background: var(--bg-grey); padding: 0.6rem 1rem; border-radius: var(--radius-sm);
-                    font-size: 0.9rem; font-weight: 700; transition: all 0.2s ease;"
-             onmouseover="this.style.borderLeft='3px solid var(--color-primary)'; this.style.paddingLeft='1.25rem';"
-             onmouseout="this.style.borderLeft='none'; this.style.paddingLeft='1rem';">
+          <a href="{{ '/blog/categoria/estrategias-marketing/' | relative_url }}">
             📈 Estrategias de Marketing
           </a>
         </li>
         {% endunless %}
         {% unless page.category == "casos-estudio" %}
         <li>
-          <a href="{{ '/blog/categoria/casos-estudio/' | relative_url }}"
-             style="display: flex; align-items: center; gap: 0.5rem; text-decoration: none;
-                    background: var(--bg-grey); padding: 0.6rem 1rem; border-radius: var(--radius-sm);
-                    font-size: 0.9rem; font-weight: 700; transition: all 0.2s ease;"
-             onmouseover="this.style.borderLeft='3px solid var(--color-primary)'; this.style.paddingLeft='1.25rem';"
-             onmouseout="this.style.borderLeft='none'; this.style.paddingLeft='1rem';">
+          <a href="{{ '/blog/categoria/casos-estudio/' | relative_url }}">
             🎯 Casos de Éxito
           </a>
         </li>
@@ -94,11 +76,11 @@ layout: default
 </section>
 
 <!-- Grid de posts -->
-<section class="wrapper" style="padding-top: 1em;">
+<section class="wrapper cat-posts">
 
   {% if post_count == 0 %}
-  <div class="text_center" style="padding: 6rem 0;">
-    <span style="font-size: 4rem;">🔍</span>
+  <div class="text_center cat-vacio">
+    <span class="cat-vacio-icono" aria-hidden="true">🔍</span>
     <h2>Aún no hay artículos en esta categoría</h2>
     <p>Estamos trabajando en contenido de calidad para ti. Mientras tanto, explora otras categorías.</p>
     <a href="{{ '/blog/' | relative_url }}" class="btn">Ver todos los artículos</a>
@@ -158,7 +140,7 @@ layout: default
 </section>
 
 <!-- CTA final -->
-<section class="wrapper" style="padding-top: 0;">
+<section class="wrapper cat-cta">
   <div class="blog-newsletter-cta">
     <div class="newsletter-content">
       <h2>¿Listo para implementar estas estrategias?</h2>

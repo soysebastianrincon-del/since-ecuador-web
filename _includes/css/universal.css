@@ -394,6 +394,26 @@ table {
   }
 }
 
+/* Oculto mientras se ve el hero (clase que pone WhatsAppModule.hideWhileHero) */
+.whatsapp-floating-container,
+.whatsapp-tooltip {
+  transition: opacity 0.3s ease, visibility 0.3s ease, translate 0.3s ease;
+}
+
+.hero-visible :is(.whatsapp-floating-container, .whatsapp-tooltip) {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  translate: 0 1rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-floating-container,
+  .whatsapp-tooltip {
+    transition: none;
+  }
+}
+
 /* Tooltip de WhatsApp */
 .whatsapp-tooltip {
   position: fixed;

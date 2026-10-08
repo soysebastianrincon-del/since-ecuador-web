@@ -2620,3 +2620,105 @@ details p {
 .u-mb-4 { margin-bottom: 4rem; }
 .u-mx-auto { margin-inline: auto; }
 .u-my-4 { margin-block: 4rem; }
+.u-mb-1 { margin-bottom: 1rem; }
+.u-mb-15 { margin-bottom: 1.5rem; }
+.u-p-4-0 { padding: 4rem 0; }
+.u-mw-700 { max-width: 700px; margin: 0 auto; }
+
+/* Nota pequeña y atenuada bajo un CTA */
+.nota-suave {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
+
+/* Precio destacado dentro de las tarjetas de planes */
+.highlight--precio { font-size: clamp(1.5rem, 2vw, 1.8rem); }
+
+/* Número grande de las listas numeradas de sectores (01, 02, 03) */
+.numero-grande {
+  font-size: 3rem;
+  font-weight: 900;
+  line-height: 1;
+}
+
+/* Layout de categoría del blog (_layouts/categoria.html), antes con style= (2026-10-08) */
+.wrapper.cat-migas { padding-top: 2em; padding-bottom: 0; }
+.wrapper.cat-encabezado { padding-top: 3em; padding-bottom: 2em; }
+.wrapper.cat-posts { padding-top: 1em; }
+.wrapper.cat-cta { padding-top: 0; }
+
+.cat-encabezado {
+  > .two_columns {
+    align-items: flex-start;
+    gap: 2rem;
+  }
+
+  h1 {
+    width: min(100%, 700px);
+    margin-inline: 0;
+
+    /* "Herramientas" no cabe a 320 px con el tamaño mínimo del h1 */
+    @media (max-width: 360px) {
+      font-size: 2.75rem;
+    }
+  }
+}
+
+.cat-insignias {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.cat-icono { font-size: 2.5rem; }
+
+.cat-contador {
+  background: var(--color-primary);
+  color: var(--text-black);
+  font-size: 0.75rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 0.3rem 0.8rem;
+  border-radius: 6px;
+}
+
+.cat-otras-titulo {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-grey);
+  margin-bottom: 1rem;
+}
+
+.cat-otras-lista {
+  display: grid;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  a {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+    background: var(--bg-grey);
+    padding: 0.6rem 1rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.9rem;
+    font-weight: 700;
+    transition: all 0.2s ease;
+
+    &:hover,
+    &:focus-visible {
+      border-left: 3px solid var(--color-primary);
+      padding-left: 1.25rem;
+    }
+  }
+}
+
+.cat-vacio { padding: 6rem 0; }
+.cat-vacio-icono { font-size: 4rem; }

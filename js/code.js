@@ -169,6 +169,7 @@ class WhatsAppModule {
    */
   async init() {
     this.setupFloatingButton();
+    this.hideWhileHero();
 
     const links = document.querySelectorAll("[data-whatsapp-link]");
     links.forEach((link) => {
@@ -245,6 +246,22 @@ class WhatsAppModule {
     this.app.addEventListeners(window, {
       scroll: showTooltipOnScroll,
     });
+  }
+
+  /*
+   * El boton flotante y su globo no se muestran mientras el hero esta en
+   * pantalla: alli ya esta el CTA principal y en movil el globo tapaba el
+   * texto del hero (2026-10-08). Aparecen al salir del hero. Si el JS no
+   * corre, el boton queda visible como antes.
+   */
+  hideWhileHero() {
+    const hero = document.querySelector("header.hero, header.hero-services");
+    if (!hero || !("IntersectionObserver" in window)) return;
+
+    const observer = new IntersectionObserver(([entry]) => {
+      document.body.classList.toggle("hero-visible", entry.isIntersecting);
+    });
+    observer.observe(hero);
   }
 
   hideTooltip() {

@@ -123,6 +123,38 @@ Verificación: estilos computados de los 128 elementos (126 de ciudades y 2 de l
 
 **QA:** sin desborde a 320 y 390 en la home, las 6 ciudades, hoteles, clínicas, `/como-trabajamos/`, contacto y nosotros. JSON-LD válido.
 
+## Tercera vuelta: correcciones restantes
+
+**`style=` en redes sociales, campañas, hoteles y clínicas:** 27 atributos reemplazados por clases en `pages.css`:
+- `u-mb-1`, `u-mb-15`, `u-p-4-0` y `u-mw-700`;
+- `.nota-suave`, `.highlight--precio` y `.numero-grande`.
+
+Estilos computados de los 29 elementos antes y después, a 390 y 1280 px: 0 diferencias.
+
+**ROAS sin fuente en `/servicios/campanas-ads-y-embudos-de-venta/`:**
+- el title y la description ya no dicen "ROAS 2.5x";
+- la FAQ explica que el objetivo se fija con los números del cliente y cita el caso Haskell Venezuela (5x);
+- se quitaron los rangos "ROAS esperado" de los tres planes y la frase "El 60% de empresas… 2.5x promedio";
+- la "Garantía: ROAS mínimo de 2.5x en 3 meses" pasa a "Compromiso: revisión estratégica sin costo si a los 30 días no hay tendencia positiva", que es lo que ya decía la FAQ de esa página.
+
+Ninguna de esas cifras existía en el sitio de Colombia.
+
+**Botón flotante de WhatsApp:**
+- `WhatsAppModule.hideWhileHero()` en `js/code.js` observa el hero con IntersectionObserver y pone `hero-visible` en `<body>`;
+- `universal.css` oculta el botón y el globo con esa clase, con transición y respeto a `prefers-reduced-motion`;
+- probado en una página de ciudad, en redes y en la home: oculto arriba, visible tras el hero y oculto otra vez al volver.
+
+**QA:** sin desborde a 320 y 390 en las 4 páginas. JSON-LD válido. El auditor no reporta las clases nuevas como sin uso.
+
+## Cuarta vuelta: layout de categorías del blog
+
+**`_layouts/categoria.html`:** los 15 `style=` y los `onmouseover`/`onmouseout` que simulaban el hover se reemplazaron por clases `cat-*` al final de `pages.css`. El hover ahora es `:hover` y `:focus-visible` en CSS.
+
+**Verificación:**
+- estilos computados de los 54 elementos de las 4 categorías antes y después, a 390 y 1280 px: 0 diferencias;
+- hover forzado con CDP: borde izquierdo de 3 px dorado y padding de 1.25rem, igual que el JS anterior;
+- `.cat-encabezado h1` baja a 2.75rem por debajo de 360 px, porque "Herramientas" desbordaba 8 px a 320. Sin desborde a 320 y 390.
+
 ## Decisiones tomadas sin confirmación del cliente
 
 - Que el cliente graba con el celular siguiendo la parrilla. Se deduce de que Since no hace producción audiovisual y de que los planes incluyen "parrilla de contenido". El sitio no promete edición de video.
@@ -136,7 +168,4 @@ Verificación: estilos computados de los 128 elementos (126 de ciudades y 2 de l
   - visitas a `/como-trabajamos/`;
   - objeciones en las conversaciones;
   - cierres en Ecuador (línea base: 0).
-- Mejoras propuestas sin ejecutar:
-  - quedan `style=` en el servicio de redes sociales (precios y sección final), en hoteles y en clínicas;
-  - `/servicios/campanas-ads-y-embudos-de-venta/` dice "ROAS promedio 2.5x" sin fuente publicada;
-  - el globo flotante de WhatsApp tapa el hero en móvil.
+- Queda el `--items-count` de los carruseles de logos (`logos-slider.html`, `slider.html`), que Liquid calcula según la cantidad de logos. Se deja así a propósito.
