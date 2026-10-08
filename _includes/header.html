@@ -32,6 +32,7 @@
         class=page.hero_cta_class
         icon=page.hero_cta_icon
         title=page.hero_cta_title
+        location="hero"
       %}
     </div>
     <div class="img-bottom">
@@ -81,7 +82,7 @@
     {% if page.excerpt %}
     <p>{{ page.excerpt }}</p>
     {% endif %}
-    {% include button.html text="Hablar con un estratega" %}
+    {% include button.html text="Hablar con un estratega" location="hero" %}
   </div>
 
   {% assign hero_alt = page.alt | default: page.h1 %}
