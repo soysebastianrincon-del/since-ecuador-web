@@ -1,0 +1,29 @@
+{%- comment -%}
+  Bloque "equipo en Bogotá, clientes en Ecuador" (2026-10-08).
+  Responde de frente las dos objeciones que frenan el cierre en Ecuador:
+  que el equipo está en Colombia y que nadie va a grabar al negocio.
+  Parámetros:
+    ciudad   Ciudad del lector. Por defecto, "todo Ecuador".
+{%- endcomment -%}
+{%- assign ciudad = include.ciudad | default: "todo Ecuador" -%}
+<section class="wrapper flow" id="equipo-remoto">
+  <div class="highlighted-title text_center">
+    <h2>Nuestro equipo está en Bogotá y trabaja con empresas de {{ ciudad }}</h2>
+    <p>Lo decimos de entrada: Since es una agencia colombiana. Desde 2018 hemos trabajado con más de 70 empresas sin mudarnos a su ciudad, y así trabajamos con Ecuador.</p>
+  </div>
+  <div class="three_columns">
+    <div class="hover flow">
+      <h3 class="h4">El mismo horario que Ecuador</h3>
+      <p>Bogotá, Quito y Guayaquil comparten huso horario. Atendemos de lunes a viernes, de 9:00 a 18:00, por videollamada y por WhatsApp a un número ecuatoriano.</p>
+    </div>
+    <div class="hover flow">
+      <h3 class="h4">Un equipo completo detrás de tu cuenta</h3>
+      <p>Un community manager presencial es una persona. A distancia, en tu cuenta trabajan social media, diseño, pauta y dirección, coordinados en un mismo chat.</p>
+    </div>
+    <div class="hover flow">
+      <h3 class="h4">Tu equipo graba, nosotros hacemos el resto</h3>
+      <p>Las fotos y los videos de tu negocio los graba tu equipo con el celular, siguiendo la parrilla de contenido del mes. Nosotros diseñamos las piezas, escribimos los textos, publicamos y medimos.</p>
+    </div>
+  </div>
+  <p class="text_center"><a href="{{ '/como-trabajamos/' | relative_url }}">Así trabajamos a distancia, paso a paso →</a></p>
+</section>
