@@ -46,8 +46,8 @@
     updateConsentState('essential');
   }
 
-  // La elección guardada ya se aplica en el consent default de head.html (antes de GTM).
-  // Aquí solo se decide si mostrar el banner; no se reenvía cookie_consent_choice en cada página.
+  /* La elección guardada ya se aplica en el consent default de head.html (antes de GTM).
+     Aquí solo se decide si mostrar el banner; no se reenvía cookie_consent_choice en cada página. */
   (function initConsent() {
     var saved = null;
     try { saved = localStorage.getItem(CONSENT_KEY); } catch (e) {}
