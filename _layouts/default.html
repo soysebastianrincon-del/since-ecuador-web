@@ -45,6 +45,7 @@ layout: compress
   <div class="whatsapp-floating-container">
   <a href="https://wa.me/{{ site.telefono | remove: '+' }}?text={{ 'Hola, quiero información sobre sus servicios de marketing digital' | url_encode }}"
      data-whatsapp-link
+     data-location="flotante"
      rel="nofollow noopener noreferrer"
      class="whatsapp-float"
      aria-label="Contactar por WhatsApp"
@@ -80,12 +81,13 @@ layout: compress
   {%- endcomment -%}
   <script src="{{ '/js/parallax.js' | relative_url }}" defer></script>
 {%- comment -%}
-  lead-whatsapp.js mide TODOS los clics hacia WhatsApp (antes solo se median
-  los [data-whatsapp-link], una minoria) y ensena el cuadro de recuperacion de
-  lead. Respeta el numero propio de cada enlace, que en estas paginas de ciudad
-  puede no ser el general.
+  canales.js 3.1 (sustituye a lead-whatsapp.js 2.1) mide TODOS los clics hacia
+  WhatsApp, abre WhatsApp (movil: wa.me; computador: pregunta app o Web una
+  vez y lo recuerda) y ensena el cuadro de recuperacion de lead. Respeta el
+  numero propio de cada enlace, que en estas paginas de ciudad puede no ser
+  el general. Evento: data-wa-event="whatsapp_contact" del <body>.
 {%- endcomment -%}
-<script src="{{ '/js/lead-whatsapp.js' | relative_url }}" defer></script>
+<script src="{{ '/js/canales.js' | relative_url }}" defer></script>
 </body>
 
 </html>
