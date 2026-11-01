@@ -1,0 +1,6 @@
+{%- comment -%}
+  Enlace a la herramienta de Google para marcar el sitio como fuente preferida.
+  Va al final de cada post (_layouts/post.html). Params: include.marca, include.lang.
+{%- endcomment -%}
+{%- assign fp_host = site.url | remove: 'https://' | remove: 'http://' | remove: '/' -%}
+<p><a class="read-more" href="https://www.google.com/preferences/source?q={{ fp_host }}" target="_blank" rel="noopener">{%- if include.lang == "en" -%}Add {{ include.marca }} as a preferred source on Google{%- else -%}Añade a {{ include.marca }} como fuente preferida en Google{%- endif %} <span aria-hidden="true">→</span></a></p>
