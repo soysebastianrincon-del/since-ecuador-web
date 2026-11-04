@@ -320,6 +320,9 @@ sitemap: false
       recurso: tituloActual,
       fecha: new Date().toISOString()
     };
+    // Lead para GA4 (GTM: activador generate_lead). Sin datos personales.
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: 'generate_lead', form_id: 'recursoForm', lead_source: 'recurso', recurso: tituloActual });
     fetch(SCRIPT_URL, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
