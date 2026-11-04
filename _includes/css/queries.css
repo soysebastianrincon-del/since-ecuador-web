@@ -266,3 +266,45 @@
     }
   }
 }
+
+/* Hero de servicios y posts en movil: compacto. Las reglas base
+   (min-height 90vh y offset 320px del logo) son del diseno de escritorio. */
+@media (max-width: 768px) {
+  .hero-services {
+    min-height: auto;
+    padding-block-start: 100px;
+  }
+
+  .hero-services .wrapper {
+    padding-block-start: 1rem;
+  }
+
+  .img-bottom {
+    inset-block-start: 0;
+  }
+
+  .img-bottom img {
+    display: block;
+    width: min(200px, 60%);
+    height: auto;
+    aspect-ratio: 560 / 629;
+    object-fit: contain;
+    margin-inline: auto;
+  }
+}
+
+/* Barra fija compacta en moviles pequenos: logo 112px + padding 8px */
+@media (max-width: 480px) {
+  .main-menu {
+    padding-block: 0.5rem;
+  }
+
+  .logo img {
+    width: 112px;
+    height: auto;
+  }
+
+  .hero-services {
+    padding-block-start: 64px;
+  }
+}
