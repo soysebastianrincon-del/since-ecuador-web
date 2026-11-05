@@ -721,7 +721,7 @@ table {
 }
 
 .cookie-content a {
-  color: var(--accion);
+  color: var(--color-primary);
   text-decoration: underline;
 }
 
@@ -740,12 +740,12 @@ table {
 }
 
 .button-accept {
-  background: var(--accion);
-  color: white;
+  background: var(--color-primary);
+  color: var(--text-black);
 }
 
 .button-accept:hover {
-  background: var(--secundario);
+  filter: brightness(1.1);
 }
 
 .button-reject {
