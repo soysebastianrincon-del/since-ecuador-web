@@ -343,6 +343,11 @@ section#resultados .hover:hover {
   .scroll-animations {
     overflow-x: clip;
   }
+
+  /* 404: el email a 24 px no cabe a 320-390 px y desbordaba la página. */
+  .contact-link {
+    overflow-wrap: anywhere;
+  }
 }
 
 .right {
