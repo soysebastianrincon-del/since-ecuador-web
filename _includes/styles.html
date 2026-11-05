@@ -1,5 +1,7 @@
 <style>
   {% include css/critical.css %}
+  {%- comment -%} Botones del hero: en linea para no cambiar de tamano al llegar el CSS asincrono (igual que since-web). No volver a incluirlos en css/styles-*.css {%- endcomment -%}
+  {% include css/buttons.css %}
   {% if page.slider_set or page.logo_group or page.url == '/nosotros/' %}
   {% include css/slider.css %}
   {% endif %}

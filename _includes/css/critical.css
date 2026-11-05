@@ -48,6 +48,7 @@ h3, .h3,
 h4, .h4,
 h5 {
   text-transform: none;
+  overflow-wrap: anywhere;
   font-weight: 700;
   letter-spacing: -0.02em;
   line-height: 1.12;
@@ -102,6 +103,7 @@ h2 {
 }
 
 .logo img {
+  display: block;
   width: 148px;
   aspect-ratio: 148/48;
   object-fit: contain;
@@ -420,4 +422,58 @@ img {
   position: relative;
   inset-block-start: 320px;
   z-index: 2;
+}
+
+/* Parrafos y listas: mismos valores que universal.css. Sin esto, el <p> del hero cambia de 16 a 18 px cuando llega el CSS asincrono (CLS). */
+p,
+li {
+  font-size: clamp(1.125rem, 1.085rem + 0.2vw, 1.25rem);
+  max-width: 70ch;
+  margin-bottom: 1rem;
+  color: var(--text-grey-dark);
+  list-style: none;
+  letter-spacing: 0.05em;
+}
+
+/* Movido desde queries.css (2026-11-05): estas reglas cambiaban el alto de la barra y del hero al llegar el CSS asincrono (CLS 0,33 en movil). Deben estar en el CSS critico. */
+/* Hero de servicios y posts en movil: compacto. Las reglas base
+   (min-height 90vh y offset 320px del logo) son del diseno de escritorio. */
+@media (max-width: 768px) {
+  .hero-services {
+    min-height: auto;
+    padding-block-start: 100px;
+  }
+
+  .hero-services .wrapper {
+    padding-block-start: 1rem;
+  }
+
+  .img-bottom {
+    inset-block-start: 0;
+  }
+
+  .img-bottom img {
+    display: block;
+    width: min(200px, 60%);
+    height: auto;
+    aspect-ratio: 560 / 629;
+    object-fit: contain;
+    margin-inline: auto;
+  }
+}
+
+/* Barra fija compacta en moviles pequenos: logo 112px + padding 8px */
+@media (max-width: 480px) {
+  .main-menu {
+    padding-block: 0.5rem;
+  }
+
+  .logo img {
+    width: 112px;
+    height: auto;
+  }
+
+  .hero-services {
+    padding-block-start: 64px;
+  }
 }

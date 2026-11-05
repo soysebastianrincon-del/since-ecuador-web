@@ -153,19 +153,19 @@ class WhatsAppModule {
 
   /*
    * Medir el clic, componer el mensaje real de la pagina y abrir WhatsApp lo
-   * hace js/lead-whatsapp.js (enganchado por destino del enlace, no por esta
+   * hace js/canales.js 3.1 (enganchado por destino del enlace, no por esta
    * clase — ver el comentario en _layouts/default.html). Antes este modulo
    * tambien fijaba el href de los [data-whatsapp-link] con un mensaje
    * generico propio y abria WhatsApp por su cuenta al hacer clic (su propio
    * event listener con preventDefault + window.open). Eso pisaba en silencio
-   * el mensaje real de la pagina: lead-whatsapp.js prioriza el ?text= que ya
+   * el mensaje real de la pagina: canales.js prioriza el ?text= que ya
    * trae el href sobre el mensaje del <body>, asi que el texto generico de
    * este modulo ganaba siempre sobre el mensaje real que compone el layout
    * (ver _wa_asunto en default.html). Se quito esa parte, junto con el modal
    * de exit-intent/recuperacion por visibilidad que nunca llegaba a
    * dispararse (sus dos unicas llamadas ya estaban comentadas): este modulo
    * ahora solo monta el tooltip del boton flotante, que no compite con nada
-   * de lead-whatsapp.js.
+   * de canales.js.
    */
   async init() {
     this.setupFloatingButton();

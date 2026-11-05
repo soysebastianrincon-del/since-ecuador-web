@@ -8,6 +8,7 @@ layout: default
   <div class="post_content">
     <div class="flow">
       {{ content }}
+      {% include fuente-preferida.html marca="Since Marketing Ecuador" lang=page.lang %}
       <div class="highlight-card">
 
         <div class="card-content flow">
@@ -34,7 +35,7 @@ layout: default
     <div>
       <p class="h4">Comparte:</p>
       <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absolute_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
-      <a href="https://wa.me/?text={{ page.title | uri_escape }}%20{{ page.url | absolute_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">WhatsApp</a>
+      <a href="https://wa.me/?text={{ page.title | uri_escape }}%20{{ page.url | absolute_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-wa-ignore>WhatsApp</a>
     </div>
   </footer>
 </article>

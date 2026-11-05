@@ -212,14 +212,33 @@
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag() { dataLayer.push(arguments); }
-      var savedConsent = 'denied';
-      try { if (localStorage.getItem('cookie-consent') === 'full') savedConsent = 'granted'; } catch (e) {}
+      /* 2026-11-04: analítica activa por defecto (el aviso informa del uso de estadísticas) salvo que
+         el visitante haya elegido "Solo esenciales"; publicidad solo con "Aceptar todas". En el EEE,
+         Reino Unido y Suiza todo arranca denegado hasta aceptar (RGPD). Con todo denegado por
+         defecto GA4 veía cerca de un tercio de las visitas que reporta Search Console. */
+      var eleccion = '';
+      try { eleccion = localStorage.getItem('cookie-consent') || ''; } catch (e) {}
+      var adsConsent = eleccion === 'full' ? 'granted' : 'denied';
+      var analyticsConsent = eleccion === 'essential' ? 'denied' : 'granted';
       gtag('consent', 'default', {
-        'ad_storage':         savedConsent,
-        'analytics_storage':  savedConsent,
-        'ad_user_data':       savedConsent,
-        'ad_personalization': savedConsent,
+        'ad_storage':         'denied',
+        'analytics_storage':  'denied',
+        'ad_user_data':       'denied',
+        'ad_personalization': 'denied',
+        'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT',
+                   'NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],
         'wait_for_update':    500
+      });
+      gtag('consent', 'default', {
+        'ad_storage':         adsConsent,
+        'analytics_storage':  analyticsConsent,
+        'ad_user_data':       adsConsent,
+        'ad_personalization': adsConsent,
+        'wait_for_update':    500
+      });
+      if (eleccion) gtag('consent', 'update', {
+        'ad_storage': adsConsent, 'analytics_storage': eleccion === 'full' ? 'granted' : 'denied',
+        'ad_user_data': adsConsent, 'ad_personalization': adsConsent
       });
     </script>
 
