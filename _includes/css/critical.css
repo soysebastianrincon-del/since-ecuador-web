@@ -21,9 +21,15 @@
 *,
 *::after,
 *::before {
+  box-sizing: border-box;
+}
+
+/* Reset fuera del buscador (sus reglas van en capa y perderían). */
+:where(*:not(.buscador, .buscador *, .buscador-pagina, .buscador-pagina *)),
+*::after,
+*::before {
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
 }
 
 html {
@@ -425,8 +431,8 @@ img {
 }
 
 /* Parrafos y listas: mismos valores que universal.css. Sin esto, el <p> del hero cambia de 16 a 18 px cuando llega el CSS asincrono (CLS). */
-p,
-li {
+p:where(:not(.buscador *, .buscador-pagina *)),
+li:where(:not(.buscador *, .buscador-pagina *)) {
   font-size: clamp(1.125rem, 1.085rem + 0.2vw, 1.25rem);
   max-width: 70ch;
   margin-bottom: 1rem;

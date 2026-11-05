@@ -1,0 +1,34 @@
+{%- comment -%}
+  Atributos del <body> (_layouts/default.html) que meten la página en el índice de Pagefind y
+  le ponen tipo. Va en el <body> y no en el <main> porque el H1 vive en header.html, fuera del
+  <main>; la navegación, el pie, el banner de cookies, el WhatsApp flotante, el diálogo del
+  buscador y los bloques repetidos llevan data-pagefind-ignore.
+  En cuanto una página lleva data-pagefind-body, Pagefind ignora las que no lo llevan: una
+  página sale del índice solo con no recibirlo. Fuera: noindex (robots o noindex), la 404 y
+  sitemap: false (gracias, /buscar/, y testimonios y recursos, que canonicalizan a
+  agenciasincemarketing.com). Las redirecciones usan su propio layout y nunca lo reciben.
+  El tipo alimenta los filtros y los pesos de js/buscador.js (_data/buscador.yml → tipos, pesos).
+{%- endcomment -%}
+{%- assign bi_fuera = false -%}
+{%- if page.noindex or page.sitemap == false or page.url == "/404.html" -%}
+  {%- assign bi_fuera = true -%}
+{%- endif -%}
+{%- if page.robots and page.robots contains "noindex" -%}
+  {%- assign bi_fuera = true -%}
+{%- endif -%}
+{%- unless bi_fuera -%}
+  {%- if page.collection == "servicios" or page.url == "/marketing-digital-clinicas-ecuador/" or page.url == "/marketing-digital-hoteles-ecuador/" -%}
+    {%- assign bi_tipo = "Servicio" -%}
+  {%- elsif page.url == "/precios-redes-sociales-ecuador/" or page.url == "/precios-google-ads-ecuador/" -%}
+    {%- assign bi_tipo = "Precios" -%}
+  {%- elsif page.ciudad or page.url == "/ciudades/" -%}
+    {%- assign bi_tipo = "Ciudad" -%}
+  {%- elsif page.category == "casos-estudio" or page.url == "/casos-exito/" -%}
+    {%- assign bi_tipo = "Caso de éxito" -%}
+  {%- elsif page.layout == "post" -%}
+    {%- assign bi_tipo = "Artículo" -%}
+  {%- else -%}
+    {%- assign bi_tipo = "Página" -%}
+  {%- endif -%}
+  {{- ' data-pagefind-body data-pagefind-filter="tipo:' | append: bi_tipo | append: '"' -}}
+{%- endunless -%}

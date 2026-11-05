@@ -8,3 +8,4 @@ layout: compress
 {% include css/testimonios.css %}
 {% include css/queries.css %}
 {% include css/footer.css %}
+{% include css/buscador.css %}

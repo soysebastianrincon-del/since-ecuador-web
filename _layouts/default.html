@@ -14,13 +14,13 @@ layout: compress
   {%- endunless -%}
 {%- endcapture -%}
 {%- assign _wa_asunto = _wa_asunto | strip -%}
-<body data-wa-phone="{{ site.telefono }}" data-wa-event="whatsapp_contact" data-wa-message="Hola, quiero información sobre sus servicios de marketing digital{% if _wa_asunto != '' %} ({{ _wa_asunto | escape }}){% endif %}"{% if page.title %} data-wa-context="{{ page.title | escape }}"{% endif %}>
+<body data-wa-phone="{{ site.telefono }}" data-wa-event="whatsapp_contact" data-wa-message="Hola, quiero información sobre sus servicios de marketing digital{% if _wa_asunto != '' %} ({{ _wa_asunto | escape }}){% endif %}"{% if page.title %} data-wa-context="{{ page.title | escape }}"{% endif %}{% include buscador-indice.html %}>
   <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KMQGBW4K"
   height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
   {% include nav.html %}
-  {% include header.html %}
+  {% unless page.sin_hero %}{% include header.html %}{% endunless %}
   {% if page.resumen %}
   <section class="wrapper">
     <p class="resumen"><strong>En resumen:</strong> {{ page.resumen }}</p>
@@ -39,10 +39,11 @@ layout: compress
     por el mismo slider .tarjeta-blog (Fase 3, 2026-09-17).
   {%- endcomment -%}
   {% include cookie-banner.html %}
+  {% include buscador-dialogo.html %}
 
   
   <!-- whatsapp button -->
-  <div class="whatsapp-floating-container">
+  <div class="whatsapp-floating-container" data-pagefind-ignore>
   <a href="https://wa.me/{{ site.telefono | remove: '+' }}?text={{ 'Hola, quiero información sobre sus servicios de marketing digital' | url_encode }}"
      data-whatsapp-link
      data-location="flotante"

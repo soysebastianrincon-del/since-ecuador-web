@@ -1,0 +1,118 @@
+# Buscador del sitio (js/buscador.js, _includes/buscador-*.html, buscar.html).
+# Los textos de las tarjetas salen del title/H1 y la description de cada página destino:
+# nada inventado. Las búsquedas populares salen de Search Console (90 días a 2026-11-02),
+# sin marca ni consultas ajenas al negocio.
+#
+# promos: tarjeta fija arriba de los resultados. `match` es una lista de palabras o frases
+# completas (minúsculas, las tildes dan igual); gana la primera promo con una coincidencia,
+# así que las frases de precio van antes que el servicio y el precio genérico va al final.
+# `conversion: true` marca la tarjeta que ya es la conversión: entonces no se repite el CTA.
+# pesos: multiplicador del puntaje de Pagefind por tipo (los tipos los pone buscador-indice.html).
+# wa: mensaje de WhatsApp del CTA del panel; {q} es lo que buscó el visitante.
+
+es:
+  url_pagina: /buscar/
+  populares:
+    - manejo de redes sociales precios
+    - gestión de redes sociales en Ecuador
+    - Google Ads precio
+    - cuánto cuesta el SEO
+    - cuánto cuesta un logo
+    - consultora B2B
+  atajos:
+    - texto: Precios de manejo de redes sociales en Ecuador
+      url: /precios-redes-sociales-ecuador/
+    - texto: Precios de Google Ads en Ecuador
+      url: /precios-google-ads-ecuador/
+    - texto: Servicios de marketing digital en Ecuador
+      url: /servicios/
+  respaldo:
+    - texto: Manejo de redes sociales en Ecuador
+      url: /servicios/administracion-redes-sociales/
+    - texto: Posicionamiento web SEO en Ecuador
+      url: /servicios/posicionamiento-web-seo/
+    - texto: Casos de éxito en Venezuela, Ecuador y Colombia
+      url: /casos-exito/
+  tipos: [Servicio, Precios, Ciudad, Caso de éxito, Artículo, Página]
+  pesos:
+    Servicio: 1.6
+    Precios: 1.5
+    Ciudad: 1.2
+    Caso de éxito: 1.2
+  promos:
+    - match: [contacto, contactar, contactarlos, whatsapp, telefono, numero, celular, llamar, llamada, reunion, cita, asesoria, cotizar, cotizacion]
+      titulo: "Contacta a Since Marketing desde Ecuador"
+      texto: "Escríbenos por WhatsApp a nuestro número de Ecuador. Equipo en Bogotá con el mismo horario que Quito y Guayaquil. Mes a mes, sin permanencia."
+      url: /contacto/
+      conversion: true
+    - match: [redes sociales precio, redes sociales precios, precio redes sociales, precios redes sociales, precio de redes, precios de redes, precio de manejo, precios de manejo, planes de redes, planes de manejo, paquetes de redes, cuanto cuesta el manejo, community manager precio, cuanto cobra un community manager]
+      titulo: "Precios de redes sociales en Ecuador 2026: desde $180/mes"
+      texto: "Qué incluye cada plan de manejo de redes sociales, qué no incluye y cómo elegir la opción correcta para tu empresa."
+      url: /precios-redes-sociales-ecuador/
+    - match: [google ads precio, google ads precios, precio google ads, precios google ads, precio de google ads, precios de google ads, costo google ads, cuanto cuesta google ads, cuanto cuesta la publicidad en google, cuanto cobran por google ads]
+      titulo: "Precios de Google Ads en Ecuador 2026: desde $220/mes"
+      texto: "Planes de gestión, pauta sugerida, qué incluye cada nivel y cómo elegir sin quemar presupuesto."
+      url: /precios-google-ads-ecuador/
+    - match: [ia, inteligencia artificial, agente, agentes, chatbot, bot, automatizar, automatizacion, crm]
+      titulo: "Agente de IA que vende por ti las 24 horas en Ecuador"
+      texto: "Un agente comercial de IA que atiende 24/7 por WhatsApp y califica leads. Incluye CRM Go High Level."
+      url: /servicios/agente-ia-ventas/
+    - match: [b2b, consultora b2b, linkedin, leads, prospectos, industrial, distribuidora, distribuidoras, importadora, importadoras]
+      titulo: "Marketing B2B en Ecuador para empresas que venden a otras empresas"
+      texto: "Generación de leads cualificados con LinkedIn Ads, SEO B2B y embudos de venta en Quito y Guayaquil."
+      url: /servicios/marketing-b2b/
+    - match: [redes sociales, redes, community manager, instagram, facebook, tiktok, social media, contenido]
+      titulo: "Manejo de redes sociales en Ecuador: planes desde $180/mes"
+      texto: "Estrategia, diseño y pauta para empresas en Ecuador. Sin contratos anuales. Resultados medibles desde el primer mes."
+      url: /servicios/administracion-redes-sociales/
+    - match: [google ads, meta ads, ads, publicidad, pauta, anuncios, campana, campanas, embudo, embudos, sem, ppc]
+      titulo: "Google Ads y Meta Ads en Ecuador: gestión desde $220/mes"
+      texto: "Google Ads, Meta Ads y LinkedIn Ads mes a mes. Sin juniors: tu cuenta la supervisa el CEO directamente."
+      url: /servicios/campanas-ads-y-embudos-de-venta/
+    - match: [seo, posicionamiento, posicionar, google, buscadores]
+      titulo: "Agencia SEO en Ecuador: planes desde $375/mes"
+      texto: "SEO desde $45.5 USD/hora o $375 USD/mes. No prometemos el #1 en Google: construimos autoridad temática. Resultados en 90 días."
+      url: /servicios/posicionamiento-web-seo/
+    - match: [pagina web, paginas web, sitio web, sitios web, diseno web, desarrollo web, tienda online, tienda virtual, shopify, ecommerce, landing, catalogo]
+      titulo: "Diseño de páginas web en Ecuador desde $750 USD"
+      texto: "Tres paquetes: corporativa, catálogo sin pago en línea y tienda Shopify. Pago único, sin mensualidades."
+      url: /servicios/creacion-paginas-web/
+    - match: [logo, logos, logotipo, branding, brandbook, manual de marca, marca, identidad visual, identidad corporativa]
+      titulo: "Brandbook y manual de marca en Ecuador desde $200"
+      texto: "Brandbooks y manuales de marca que definen la identidad visual de tu empresa. Paquetes desde $200 USD."
+      url: /servicios/branding/
+    - match: [clinica, clinicas, medico, medicos, consultorio, consultorios, pacientes, salud, odontologo, dental]
+      titulo: "Marketing digital para clínicas en Ecuador"
+      texto: "Captación de pacientes por redes sociales, SEO local y campañas que cumplen las regulaciones de salud."
+      url: /marketing-digital-clinicas-ecuador/
+    - match: [hotel, hoteles, hosteria, hosterias, turismo, booking, reservas]
+      titulo: "Marketing para hoteles en Ecuador: reservas directas"
+      texto: "Estrategias para hoteles, hosterías y turismo que reducen la dependencia de Booking y llenan habitaciones con reservas directas."
+      url: /marketing-digital-hoteles-ecuador/
+    - match: [precio, precios, costo, costos, cuesta, cuanto, cobra, cobran, cobrar, tarifa, tarifas, plan, planes, paquete, paquetes, presupuesto]
+      titulo: "Precios de marketing digital en Ecuador 2026 por servicio"
+      texto: "Cuánto cobra una agencia de marketing en Ecuador: redes sociales desde $180/mes, Google Ads, SEO, diseño web y branding."
+      url: /blog/cuanto-cuesta-marketing-digital-ecuador/
+  wa: "Hola, busqué «{q}» en la web de Since Marketing Ecuador y quiero información para mi empresa."
+  t:
+    etiqueta: Buscar en el sitio
+    boton: Buscar
+    placeholder: Busca servicios, precios y guías
+    cerrar: Cerrar
+    populares: Búsquedas populares
+    atajos: Ir directo a
+    filtrar: Filtrar resultados por tipo
+    todos: Todos
+    resultado: resultado
+    resultados: resultados
+    para: para
+    ver_mas: Ver todos los resultados
+    ver_todos: "Ver los {n} resultados"
+    sin_resultados: No hay resultados para
+    prueba: "Prueba con una palabra más corta o más general, o con una de estas:"
+    vacio_cta: "¿No lo encuentras? Pregúntanos por WhatsApp a nuestro número de Ecuador."
+    cta: "<strong>¿Prefieres preguntarlo directo?</strong> Escríbenos por WhatsApp a nuestro número de Ecuador. Mes a mes, sin permanencia."
+    cta_boton: Escribir por WhatsApp
+    cta_wa: Hola, quiero información sobre sus servicios de marketing digital
+    no_disponible: El buscador no está disponible en este momento.
+    tipo_defecto: Página

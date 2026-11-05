@@ -25,8 +25,8 @@ p.h4 {
   max-width: none;
 }
 
-p,
-li {
+p:where(:not(.buscador *, .buscador-pagina *)),
+li:where(:not(.buscador *, .buscador-pagina *)) {
   font-size: clamp(1.125rem, 1.085rem + 0.2vw, 1.25rem);
   max-width: 70ch;
   margin-bottom: 1rem;
@@ -35,7 +35,7 @@ li {
   letter-spacing: 0.05em;
 }
 
-a {
+a:where(:not(.buscador *, .buscador-pagina *)) {
   font-size: clamp(1.5rem, 1.1vw, 1.8rem);
   color: var(--color-primary);
   text-decoration: underline;
@@ -84,7 +84,7 @@ h5 {
 }
 
 /* Listas optimizadas */
-ol li {
+ol li:where(:not(.buscador *, .buscador-pagina *)) {
   -webkit-margin-start: 3em;
           margin-inline-start: 3em;
   list-style: none;

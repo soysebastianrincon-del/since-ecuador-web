@@ -1,0 +1,27 @@
+---
+layout: default
+title: "Buscar en Since Marketing Ecuador"
+description: "Busca en la web de Since Marketing Ecuador servicios de marketing digital, precios de redes sociales y Google Ads, ciudades y guías desde una sola caja."
+permalink: /buscar/
+sitemap: false
+noindex: true
+sin_hero: true
+---
+{%- comment -%}
+  Buscador a página completa (/buscar/?q=). Mismo panel que el diálogo de la cabecera;
+  noindex (head.html) y fuera del índice de Pagefind (buscador-indice.html salta los noindex).
+  sin_hero: el caso "default" de header.html pinta el hero de la portada; con esta clave
+  _layouts/default.html no incluye header.html y la página lleva su propio h1.
+{%- endcomment -%}
+<section class="buscador-pagina" data-buscador-pagina>
+  <h1>Buscar en Since Marketing Ecuador</h1>
+  <form class="buscador-form" action="{{ '/buscar/' | relative_url }}" method="get" role="search">
+    <label for="buscador-pagina-q" class="visually-hidden">Buscar en Since Marketing Ecuador</label>
+    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+    <input id="buscador-pagina-q" name="q" type="search" placeholder="Busca servicios, precios y guías" autocomplete="off" spellcheck="false" enterkeyhint="search" data-buscador-input>
+  </form>
+  <noscript>
+    <p class="buscador-pagina__sin-js">El buscador necesita JavaScript. Revisa los <a href="{{ '/servicios/' | relative_url }}">servicios de marketing digital en Ecuador</a>, los <a href="{{ '/precios-redes-sociales-ecuador/' | relative_url }}">precios de manejo de redes sociales</a> o el <a href="{{ '/blog/' | relative_url }}">blog de marketing digital</a>.</p>
+  </noscript>
+  {% include buscador-panel.html id="pagina" %}
+</section>

@@ -1,4 +1,4 @@
-<nav class="nav" aria-label="Navegación principal">
+<nav class="nav" aria-label="Navegación principal" data-pagefind-ignore>
   <div class="main-menu">
     <a href="{{ site.baseurl }}/" class="logo">
       <img src="{{ 'img/since-logo.avif' | relative_url }}" width="148" height="48" alt="Since Logo" title="Since Logo">
@@ -74,11 +74,13 @@
           <li><a href="{{ '/precios-redes-sociales-ecuador/' | relative_url }}" title="Precios de manejo de redes sociales en Ecuador">Precios de redes sociales</a></li>
           <li><a href="{{ '/precios-google-ads-ecuador/' | relative_url }}" title="Precios de Google Ads en Ecuador">Precios de Google Ads</a></li>
           <li><a href="{{ '/recursos-gratuitos/' | relative_url }}" title="Recursos gratuitos de marketing digital">Recursos gratuitos</a></li>
+          <li>{% include buscador-boton.html con_texto=true %}</li>
         </ul>
       </li>
       
       <li><a href="{{ '/contacto/' | relative_url }}" title="Página de contacto de Since">Contacto</a></li>
       <li><a href="{{ '/nosotros/' | relative_url }}" title="Página de nosotros de Since">Nosotros</a></li>
+      <li>{% include buscador-boton.html con_texto=true %}</li>
     </ul>
   </div>
 </nav>

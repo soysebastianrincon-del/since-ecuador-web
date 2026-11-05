@@ -9,7 +9,7 @@ layout: default
     <div class="flow">
       {{ content }}
       {% include fuente-preferida.html marca="Since Marketing Ecuador" lang=page.lang %}
-      <div class="highlight-card">
+      <div class="highlight-card" data-pagefind-ignore>
 
         <div class="card-content flow">
           <p class="h3">¿Te está funcionando este contenido?</p>
@@ -19,7 +19,7 @@ layout: default
         </div>
       </div>
     </div>
-    <aside class="post_aside">
+    <aside class="post_aside" data-pagefind-ignore>
       <p class="h3">¿Listo para implementar estas estrategias?</p>
       <p>No necesitas más teoría. Necesitas ejecución profesional.</p>
       <p class="h4">Consultoría</p>
@@ -31,7 +31,7 @@ layout: default
     </aside>
   </div>
   
-  <footer class="two_columns">
+  <footer class="two_columns" data-pagefind-ignore>
     <div>
       <p class="h4">Comparte:</p>
       <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absolute_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
@@ -42,7 +42,7 @@ layout: default
 
 {% if page.author %}
 {% assign author = site.data.authors[page.author] %}
-<section class="wrapper author-bio">
+<section class="wrapper author-bio" data-pagefind-ignore>
   <div class="highlight-card">
     <div class="card-content flow">
       <div class="author-bio__header">

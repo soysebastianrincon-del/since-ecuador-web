@@ -1,0 +1,9 @@
+{%- comment -%}
+  Conversión del buscador: el botón de WhatsApp del sitio (button.html, número de _config.yml).
+  Es el único botón sólido del panel. Parámetro: location (buscador-resultados |
+  buscador-sin-resultados). js/buscador.js cambia el mensaje por la plantilla wa de
+  _data/buscador.yml con el término buscado (href y data-wa-text, que lee js/canales.js).
+{%- endcomment -%}
+{%- assign lang = page.lang | default: 'es' -%}
+{%- assign bc = site.data.buscador[lang] -%}
+{% include button.html text=bc.t.cta_boton icon="whatsapp" location=include.location wa_text=bc.t.cta_wa title=bc.t.cta_boton %}

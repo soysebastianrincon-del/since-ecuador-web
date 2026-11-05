@@ -1,0 +1,30 @@
+/* Lupa del buscador en el menú (nav.html), en línea con el CSS crítico. Desde 1280 px, solo la
+   lupa en la barra; de 768 a 1279 px el menú ya no cabe junto al logo (medido antes del
+   buscador) y va en el desplegable Recursos; en móvil, con texto en el menú. */
+@layer componentes {
+  .buscador-boton {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5em;
+    svg { flex: none; }
+  }
+
+  @media (width >= 768px) {
+    .navegacion > li > .buscador-boton span {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+  }
+
+  @media (768px <= width < 1280px) {
+    .navegacion > li:has(> .buscador-boton) { display: none; }
+  }
+
+  @media (width < 768px), (width >= 1280px) {
+    .dropdown-menu li:has(> .buscador-boton) { display: none; }
+  }
+}

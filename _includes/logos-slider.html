@@ -1,6 +1,6 @@
 {% assign logos = site.data.logos[include.group] %}
 {% assign total_items = logos | size %}
-<section class="slider">
+<section class="slider" data-pagefind-ignore>
   <div class="gallery-slider">
     <div class="slide-container" style="--items-count: {{ total_items | times: 2 }};">
       {% for logo in logos %}

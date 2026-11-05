@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<div class="breadcrumbs wrapper">
+<div class="breadcrumbs wrapper" data-pagefind-ignore>
   <span>
     <a href="{{ '/' | relative_url }}">
       <span>Inicio</span>
@@ -33,7 +33,7 @@ layout: default
 
 {% assign related_services = site.servicios | where_exp: "item", "item.url != page.url" | sample: 3 %}
 {% if related_services.size > 0 %}
-<section class="related-services wrapper">
+<section class="related-services wrapper" data-pagefind-ignore>
   <div class="highlighted-title text_center">
     <h2>Otros servicios de marketing digital en Ecuador</h2>
   </div>

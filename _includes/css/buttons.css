@@ -17,6 +17,10 @@
   max-width: -webkit-max-content;
   max-width: -moz-max-content;
   max-width: max-content;
+}
+
+/* Margen fuera del buscador (sus reglas van en capa y perderían). */
+.btn:where(:not(.buscador *, .buscador-pagina *)) {
   margin: 2em 0;
 }
 

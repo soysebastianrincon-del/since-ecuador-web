@@ -5,7 +5,7 @@
        home_anchor  (obligatorio) texto del enlace a la home. Variarlo por página
                     (marca, parcial, genérico) para no repetir el anchor exacto. -->
 {% assign ciudades_lista = site.pages | where_exp: "p", "p.ciudad" | sort: "ciudad" %}
-<section class="wrapper flow">
+<section class="wrapper flow" data-pagefind-ignore>
   <div class="highlighted-title text_center">
     <h2>{{ include.titulo | default: "También trabajamos en otras ciudades de Ecuador" }}</h2>
     <p>Mismo equipo y mismos precios en todo el país. Conoce más sobre <a href="{{ '/' | relative_url }}" title="Since Marketing Ecuador">{{ include.home_anchor }}</a> o revisa <a href="{{ '/ciudades/' | relative_url }}" title="Ciudades donde trabaja Since en Ecuador">todas las ciudades donde trabajamos</a>.</p>
