@@ -3,7 +3,6 @@ layout: compress
 ---
 {% include css/universal.css %}
 {% include css/header.css %}
-{% include css/buttons.css %}
 {% include css/pages.css %}
 {% include css/slider.css %}
 {% include css/testimonios.css %}
