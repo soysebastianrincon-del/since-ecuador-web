@@ -337,6 +337,14 @@ section#resultados .hover:hover {
   }
 }
 
+@layer componentes {
+  /* La imagen .slide-from-right espera fuera de su sitio (translateX 50px) hasta que se ve y
+     desbordaba la página 26-34 px en móvil. clip recorta sin crear contenedor de scroll. */
+  .scroll-animations {
+    overflow-x: clip;
+  }
+}
+
 .right {
   display: grid;
 }

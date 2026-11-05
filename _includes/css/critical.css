@@ -248,8 +248,9 @@ h2 {
   }
 }
 
-/* Responsive */
-@media (width < 768px) {
+/* Responsive. Hamburguesa hasta 1279 px: el menú de escritorio con la lupa necesita ~1240 px
+   junto al logo; por debajo el logo se encogía y la página desbordaba. */
+@media (width < 1280px) {
   .menu-icon {
     display: flex;
   }
