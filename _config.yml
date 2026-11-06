@@ -83,6 +83,7 @@ exclude:
   - "**/nul"
   - "./nul"
   - _plans
+  - scripts
   - .claude
   - .agents
   - .playwright-mcp

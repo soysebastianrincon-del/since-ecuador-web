@@ -83,7 +83,7 @@ Las keywords que hay que atacar en distribución son de dos tipos:
 - "importadora de herramientas industriales Ecuador"
 - "proveedor de lubricantes industriales Guayaquil"
 
-Estas keywords tienen volumen bajo pero **conversión altísima**. El que hace clic en "proveedor de lubricantes industriales Guayaquil" no está mirando vidrieras — está cotizando.
+Estas keywords tienen volumen bajo pero **conversión altísima**. El que hace clic en "proveedor de lubricantes industriales Guayaquil" no está mirando vidrieras — está cotizando. Si eres importadora o distribuidora, revisa cómo trabajamos como [agencia de marketing digital en Guayaquil]({{ '/marketing-digital-guayaquil/' | relative_url }}).
 
 El ROAS típico de campañas Google Ads bien configuradas para distribución en Ecuador oscila entre **5x y 10x** sobre la inversión en pauta.
 

@@ -223,6 +223,8 @@ Como referencia, una pyme en crecimiento debería reservar entre $1.000 y $2.500
   <ul>
     <li><a href="/blog/como-elegir-agencia-marketing/">Cómo elegir una agencia de marketing en Ecuador sin equivocarte</a></li>
     <li><a href="/blog/optimizacion-roi-campanas-ads/">Cómo optimizar el ROI de tus campañas de Ads</a></li>
+    <li><a href="/marketing-digital-guayaquil/">Agencia de marketing digital en Guayaquil</a></li>
+    <li><a href="/marketing-digital-quito/">Agencia de marketing digital en Quito</a></li>
   </ul>
 </div>
 

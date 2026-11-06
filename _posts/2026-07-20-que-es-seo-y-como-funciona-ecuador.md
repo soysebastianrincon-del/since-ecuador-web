@@ -53,7 +53,7 @@ El SEO trabaja para que en cada uno de esos pasos tu sitio salga bien parado: qu
 | SEO de autoridad (off-page) | Enlaces y reputación | Que otros sitios te referencien |
 | SEO local | Búsquedas por ciudad | Aparecer en "agencia en Quito" |
 
-En Ecuador, el **SEO local** merece atención especial: muchas búsquedas incluyen la ciudad, y posicionar para "Quito", "Guayaquil" o "Cuenca" suele ser más alcanzable que pelear por términos nacionales.
+En Ecuador, el **SEO local** merece atención especial: muchas búsquedas incluyen la ciudad, y posicionar para "Quito", "Guayaquil" o "Cuenca" suele ser más alcanzable que pelear por términos nacionales. Si quieres apoyo en tu ciudad, conoce nuestro [marketing digital en Guayaquil]({{ '/marketing-digital-guayaquil/' | relative_url }}) y nuestro [marketing digital en Quito]({{ '/marketing-digital-quito/' | relative_url }}).
 
 ## Posicionamiento SEO en Ecuador: por qué importa y cuánto tarda
 
