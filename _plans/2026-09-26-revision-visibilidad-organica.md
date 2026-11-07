@@ -61,7 +61,7 @@ Decisiones de Julian: alinear precios a las páginas de servicio; redirigir audi
 
 **En el repo, sin decidir**
 - El servicio de campañas recomienda pauta mínima de $250 (cuerpo) y $300 (FAQ de Google Ads).
-- Rangos de mercado sin fuente en Manta ("$550 y $1.000/mes"), clínicas y hoteles ("$900–$1.600", "$1.000–$1.800").
+- ~~Rangos de mercado sin fuente en Manta ("$550 y $1.000/mes"), clínicas y hoteles ("$900–$1.600", "$1.000–$1.800").~~ Resuelto el 2026-11-07: cambiados por los precios propios publicados ($180 redes, $220 gestión de pauta, $250 de pauta mínima) y "se cotiza según…".
 - Canibalización de precios de redes: `/precios-redes-sociales-ecuador/`, `/blog/cuanto-cuesta-manejo-redes-sociales-ecuador/` y `/blog/manejo-profesional-redes-sociales/`. Fusionar requiere 301 reales; en GitHub Pages solo hay meta refresh.
 - `/feeds/about.xml` y `/feeds/home.xml` sirven HTML con meta refresh (no funciona en lectores de feeds).
 - Imágenes de los posts de video eliminados (`img/video-corporativo-ecuador*`, `img/cuanto-cuesta-video-corporativo-ecuador*`) quedan sin uso.
