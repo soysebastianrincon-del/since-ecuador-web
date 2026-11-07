@@ -28,7 +28,7 @@ faq:
 
 Mucha gente sabe que "necesita marketing", pero no tiene claro qué hace realmente una agencia, ni por qué pagarle en lugar de manejarlo por cuenta propia. Es una duda legítima. Este artículo explica, sin adornos, qué hace una agencia de marketing digital y qué deberías poder exigirle.
 
-> **En resumen:** Una agencia de marketing digital **diseña y ejecuta la estrategia** para que una empresa consiga más clientes por canales digitales: gestiona redes sociales, campañas de Google y Meta Ads, SEO, diseño web, branding y contenido, y **mide los resultados**. En la práctica, convierte presupuesto en clientes de forma medible, aportando un equipo con varios roles sin el costo de contratarlos uno a uno.
+> **En resumen:** Una agencia de marketing digital **diseña y ejecuta la estrategia** para que una empresa consiga más clientes por canales digitales: gestiona redes sociales, campañas de Google y Meta Ads, SEO, diseño web, [branding]({{ '/servicios/branding/' | relative_url }} "Branding y manual de marca en Ecuador") y contenido, y **mide los resultados**. En la práctica, convierte presupuesto en clientes de forma medible, aportando un equipo con varios roles sin el costo de contratarlos uno a uno.
 
 ## Qué hace una agencia de marketing, en concreto
 

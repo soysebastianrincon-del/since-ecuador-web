@@ -34,7 +34,7 @@ La promesa peligrosa es esta: "te posicionamos en Google rápido". Rápido suele
 
 Si estás evaluando contratar posicionamiento web, esta es la cuenta real.
 
-> **En resumen:** En Since, el SEO en Ecuador empieza desde **$45.5/hora** para consultoría puntual o desde **$375/mes** para el plan mensual en español. El plan bilingüe español-inglés parte desde **$625/mes**, el SEO médico cuesta **$750/mes** y la estrategia growth 360 llega a **$1.625/mes**. Si Since construyó tu web, el SEO cuesta **$250/mes** durante los primeros 6 meses.
+> **En resumen:** En Since, el SEO en Ecuador empieza desde **$45.5/hora** para consultoría puntual o desde **$375/mes** para el plan mensual en español. El plan bilingüe español-inglés parte desde **$625/mes**, el [SEO médico]({{ '/marketing-digital-clinicas-ecuador/' | relative_url }} "Marketing digital para clínicas en Ecuador") cuesta **$750/mes** y la estrategia growth 360 llega a **$1.625/mes**. Si Since construyó tu web, el SEO cuesta **$250/mes** durante los primeros 6 meses.
 
 ## ¿Cuánto cuesta el SEO en Ecuador? Rangos de precios 2026
 

@@ -210,6 +210,11 @@ table {
   flex-direction: row-reverse;
 }
 
+/* Botón al pie del texto de una tarjeta de servicio (antes style="margin-top: 1em" en servicios.html) */
+.service-content > .btn {
+  margin-block-start: 1em;
+}
+
 .three_columns {
   display: flex;
   flex-wrap: wrap;

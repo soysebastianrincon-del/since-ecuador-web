@@ -31,7 +31,16 @@ layout: default
 
 {% include barra-bottom.html text="¿Listo para que este servicio trabaje para tu negocio? Cuéntanos qué necesitas y te damos una ruta concreta." cta="Hablar con un estratega" %}
 
-{% assign related_services = site.servicios | where_exp: "item", "item.url != page.url" | sample: 3 %}
+{% comment %} Los 3 servicios que siguen a este, dando la vuelta: estable entre builds y cada servicio recibe enlaces de los demás (antes `sample: 3` cambiaba en cada deploy). {% endcomment %}
+{% assign todos_servicios = site.servicios %}
+{% assign total_servicios = todos_servicios.size %}
+{% assign mi_servicio = 0 %}
+{% for item in todos_servicios %}{% if item.url == page.url %}{% assign mi_servicio = forloop.index0 %}{% endif %}{% endfor %}
+{% assign related_services = "" | split: "" %}
+{% for k in (1..3) %}
+  {% assign i = mi_servicio | plus: k | modulo: total_servicios %}
+  {% if todos_servicios[i].url != page.url %}{% assign related_services = related_services | push: todos_servicios[i] %}{% endif %}
+{% endfor %}
 {% if related_services.size > 0 %}
 <section class="related-services wrapper" data-pagefind-ignore>
   <div class="highlighted-title text_center">

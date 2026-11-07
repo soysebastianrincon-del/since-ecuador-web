@@ -46,7 +46,7 @@ En Ecuador, todavía existe la creencia de que el "manejo de redes sociales" es 
 > - Una agencia estratégica cobra más porque asume responsabilidad sobre ventas, no likes.
 > - Si no hay pauta publicitaria, el alcance orgánico es < 1% (tu dinero se pierde).
 
-Si eres dueño de negocio en [Quito](/marketing-digital-quito/), [Guayaquil](/marketing-digital-guayaquil/) o Cuenca, probablemente has contratado a un Community Manager barato ($200-$300/mes) que promete el cielo y la tierra, pero a los tres meses **solo te ha traído likes de su mamá y cero ventas**.
+Si eres dueño de negocio en [Quito](/marketing-digital-quito/), [Guayaquil](/marketing-digital-guayaquil/) o [Cuenca]({{ '/marketing-digital-cuenca/' | relative_url }} "Marketing digital en Cuenca"), probablemente has contratado a un Community Manager barato ($200-$300/mes) que promete el cielo y la tierra, pero a los tres meses **solo te ha traído likes de su mamá y cero ventas**.
 
 Esta es la guía honesta sobre cómo debe funcionar el manejo de redes sociales en 2026 si quieres que sea **rentable, no solo bonito**.
 

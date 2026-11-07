@@ -75,3 +75,25 @@ layout: default
 {% endif %}
 
 {% include blog-related-posts.html %}
+
+{% comment %} Servicios de `related_services`: todos los artículos lo declaran y hasta 2026-11-07 no se pintaba. {% endcomment %}
+{% if page.related_services and page.related_services.size > 0 %}
+<section class="related-services wrapper" data-pagefind-ignore>
+  <div class="highlighted-title text_center">
+    <h2>Servicios de marketing digital en Ecuador relacionados con este artículo</h2>
+  </div>
+  <div class="three_columns">
+    {% for slug in page.related_services %}
+      {% assign svc_url = "/servicios/" | append: slug | append: "/" %}
+      {% assign svc = site.servicios | where: "url", svc_url | first %}
+      {% if svc %}
+      <div class="hover">
+        <h3>{{ svc.h1 }}</h3>
+        <p>{{ svc.excerpt }}</p>
+        <a href="{{ svc.url | relative_url }}" class="service-link" title="{{ svc.title }}">Conocer {{ svc.h1 }}</a>
+      </div>
+      {% endif %}
+    {% endfor %}
+  </div>
+</section>
+{% endif %}

@@ -84,7 +84,7 @@ No todas las agencias necesitan hacer todo, pero hay servicios core que cualquie
 
 **Email marketing automatizado:** Secuencias de nurturing, segmentación por comportamiento, diseño responsive. Muchas agencias ecuatorianas ignoran email porque piensan que "nadie lo lee". Error. El email sigue siendo el canal con mejor ROI (42:1 promedio) cuando se hace bien.
 
-**Branding y diseño gráfico:** Identidad visual profesional, manual de marca, aplicaciones para digital y print. Inversión única: $1,200-3,500 para paquete completo.
+**[Branding y diseño gráfico]({{ '/servicios/branding/' | relative_url }} "Branding y manual de marca en Ecuador"):** Identidad visual profesional, manual de marca, aplicaciones para digital y print. Inversión única: $1,200-3,500 para paquete completo.
 
 En Since ofrecemos estos 6 servicios porque representan el <a href="{{ '/servicios/administracion-redes-sociales/' | relative_url }}" title="Administración profesional de redes sociales">stack mínimo viable</a> para generar resultados medibles en marketing digital.
 

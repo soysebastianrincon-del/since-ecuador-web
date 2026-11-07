@@ -13,7 +13,7 @@ jpg: /img/vender-redes-sociales-ecuador.jpg
 alt: "Automatización de marketing por WhatsApp con IA en Ecuador"
 tags: [automatizacion-marketing, whatsapp-business, comercio-conversacional]
 sitemap: { changefreq: monthly, priority: 0.8 }
-related_services: [campanas-ads-y-embudos-de-venta, administracion-redes-sociales]
+related_services: [agente-ia-ventas, campanas-ads-y-embudos-de-venta, administracion-redes-sociales]
 related_categories: [estrategias-marketing]
 faq:
   - pregunta: "¿Qué es la automatización de marketing por WhatsApp?"
@@ -30,7 +30,7 @@ En Ecuador, WhatsApp no es "un canal más": para muchos negocios es **el** canal
 
 Ojo: esto no va de poner un robot frío a espantar clientes. Va de automatizar lo repetitivo para que tu equipo se concentre en lo que de verdad cierra ventas. Este artículo es sobre **automatizar**; si lo que buscas son técnicas de venta manual por WhatsApp, tenemos otro dedicado a eso.
 
-> **En resumen:** Automatizar el marketing por WhatsApp con IA significa que chatbots y flujos respondan 24/7 las preguntas frecuentes, califiquen a los interesados, envíen información y agenden, sin depender de que una persona esté pendiente. El modelo que mejor rinde en Ecuador es **híbrido**: la IA filtra y prepara, el humano cierra. Se automatiza lo repetitivo, nunca la empatía ni las negociaciones delicadas.
+> **En resumen:** Automatizar el marketing por WhatsApp con IA significa que [chatbots y flujos]({{ '/servicios/agente-ia-ventas/' | relative_url }} "Agente de IA para ventas en Ecuador") respondan 24/7 las preguntas frecuentes, califiquen a los interesados, envíen información y agenden, sin depender de que una persona esté pendiente. El modelo que mejor rinde en Ecuador es **híbrido**: la IA filtra y prepara, el humano cierra. Se automatiza lo repetitivo, nunca la empatía ni las negociaciones delicadas.
 
 ## Por qué automatizar ventas por WhatsApp en Ecuador
 

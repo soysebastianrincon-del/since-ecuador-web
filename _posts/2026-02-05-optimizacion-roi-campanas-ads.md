@@ -129,7 +129,7 @@ El tráfico es vanidad, las ventas son sanidad. De nada sirve llevar 10,000 visi
 
 **Regla absoluta:** Nunca escales un sistema que no convierte. Primero valida, después amplifica.
 
-**Expansión geográfica inteligente:** Una vez que dominas Quito, expande a ciudades con comportamiento de compra similar (Cuenca, Ambato, Ibarra) ajustando el mensaje cultural de cada ciudad.
+**Expansión geográfica inteligente:** Una vez que dominas Quito, expande a ciudades con comportamiento de compra similar ([Cuenca]({{ '/marketing-digital-cuenca/' | relative_url }} "Marketing digital en Cuenca"), [Ambato]({{ '/marketing-digital-ambato/' | relative_url }} "Marketing digital en Ambato"), Ibarra) ajustando el mensaje cultural de cada ciudad.
 
 **Escalado vertical seguro:** Incrementa el presupuesto un **20% semanal máximo**, siempre que el CPA se mantenga estable. Aumentos bruscos confunden al algoritmo y elevan costos.
 
