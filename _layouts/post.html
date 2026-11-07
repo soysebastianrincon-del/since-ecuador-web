@@ -90,7 +90,7 @@ layout: default
       <div class="hover">
         <h3>{{ svc.h1 }}</h3>
         <p>{{ svc.excerpt }}</p>
-        <a href="{{ svc.url | relative_url }}" class="service-link" title="{{ svc.title }}">Conocer {{ svc.h1 }}</a>
+        <a href="{{ svc.url | relative_url }}" class="service-link" title="Conocer más sobre {{ svc.h1 }}">Conocer {{ svc.h1 | slice: 0 | downcase }}{{ svc.h1 | slice: 1, 300 }}</a>
       </div>
       {% endif %}
     {% endfor %}

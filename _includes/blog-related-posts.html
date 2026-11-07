@@ -37,7 +37,13 @@
     <article class="post-card">
       {% if post.hero %}
       <div class="post-image">
-        <img src="{{ post.hero | replace: '.avif', '-768.avif' | relative_url }}" srcset="{{ post.hero | replace: '.avif', '-440.avif' | relative_url }} 440w, {{ post.hero | replace: '.avif', '-768.avif' | relative_url }} 768w" sizes="(max-width: 767px) 100vw, 400px" alt="{{ post.title }}" title="{{ post.title }}" width="768" height="432" loading="lazy" decoding="async">
+        {% assign v768 = post.hero | replace: '.avif', '-768.avif' %}{% assign v440 = post.hero | replace: '.avif', '-440.avif' %}
+        {% assign hay768 = site.static_files | where: "path", v768 | first %}{% assign hay440 = site.static_files | where: "path", v440 | first %}
+        {% if hay768 and hay440 %}
+        <img src="{{ v768 | relative_url }}" srcset="{{ v440 | relative_url }} 440w, {{ v768 | relative_url }} 768w" sizes="(max-width: 767px) 100vw, 400px" alt="{{ post.title }}" title="{{ post.title }}" width="768" height="432" loading="lazy" decoding="async">
+        {% else %}
+        <img src="{{ post.hero | relative_url }}" alt="{{ post.title }}" title="{{ post.title }}" loading="lazy" decoding="async">
+        {% endif %}
       </div>
       {% endif %}
       <div class="post-content">
