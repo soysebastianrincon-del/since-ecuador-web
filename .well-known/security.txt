@@ -1,7 +1,11 @@
+---
+layout: null
+permalink: /.well-known/security.txt
+---
 # Security Policy for Since Marketing Ecuador
 
 # Documentation for this file format: https://securitytxt.org/
-Contact: mailto:contacto@agenciamarketingecuador.com
+Contact: mailto:{{ site.email }}
 Preferred-Languages: es, en
 Canonical: https://agenciamarketingecuador.com/.well-known/security.txt
 Policy: https://agenciamarketingecuador.com/politica-privacidad/

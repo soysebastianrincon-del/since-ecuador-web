@@ -25,7 +25,7 @@ Since ya no ofrece creación audiovisual ni producción de video. `/servicios/cr
 
 **Contacto:**
 
-- Email: `contacto@agenciasinceecuador.com`
+- Email: `contacto@agenciasincemarketing.com`
 - Teléfono EC: +593995171362
 - Teléfono CO: 3160520942
 - Teléfono VE: +584141489073

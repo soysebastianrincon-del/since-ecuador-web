@@ -35,7 +35,7 @@ layout: default
     <div>
       <p class="h4">Comparte:</p>
       <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absolute_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
-      <a href="https://wa.me/?text={{ page.title | uri_escape }}%20{{ page.url | absolute_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-wa-ignore>WhatsApp</a>
+      {% capture enlace_msg %}{{ page.title | uri_escape }}%20{{ page.url | absolute_url }}{% endcapture %}{% include enlace-contacto.html tipo="compartir" msg=enlace_msg target="_blank" rel="noopener noreferrer" class="btn btn-secondary" attrs="data-wa-ignore" texto="WhatsApp" %}
     </div>
   </footer>
 </article>

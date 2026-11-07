@@ -1,3 +1,14 @@
+{%- comment -%}
+  Sección activa: el enlace a la página exacta lleva aria-current="page" y el botón del desplegable
+  que la contiene, aria-current="true". Servicios por prefijo /servicios/; Ciudades e Industrias por
+  sus hijos más su hub (/ciudades/, /sectores/); los posts y categorías (/blog/…) marcan «Blog de
+  marketing» y Recursos. El inicio no está en el menú (es el logo).
+{%- endcomment -%}
+{%- assign _u = page.url -%}
+{%- assign _seg = _u | remove_first: "/" | split: "/" | first -%}
+{%- assign _ciudades = "/ciudades/,/marketing-digital-quito/,/marketing-digital-guayaquil/,/marketing-digital-cuenca/,/marketing-digital-manta/,/marketing-digital-ambato/,/marketing-digital-loja/" | split: "," -%}
+{%- assign _industrias = "/sectores/,/marketing-digital-hoteles-ecuador/,/marketing-digital-clinicas-ecuador/" | split: "," -%}
+{%- assign _recursos = "/testimonios-de-clientes/,/casos-exito/,/precios-redes-sociales-ecuador/,/precios-google-ads-ecuador/,/recursos-gratuitos/" | split: "," -%}
 <nav class="nav" aria-label="Navegación principal" data-pagefind-ignore>
   <div class="main-menu">
     <a href="{{ site.baseurl }}/" class="logo">
@@ -13,72 +24,72 @@
     
     <ul class="navegacion">
       <li class="dropdown">
-        <button type="button" class="dropdown-toggle" aria-expanded="false" aria-controls="servicios-dropdown-menu" aria-haspopup="true">
+        <button type="button" class="dropdown-toggle" aria-expanded="false" aria-controls="servicios-dropdown-menu" aria-haspopup="true"{% if _seg == "servicios" %} aria-current="true"{% endif %}>
           Servicios
           <svg class="arrow" viewBox="0 0 12 8" aria-hidden="true">
             <path d="M6 8L0 2l1.5-1.5L6 5 10.5.5 12 2z"/>
           </svg>
         </button>
         <ul class="dropdown-menu" id="servicios-dropdown-menu" aria-label="Menú de servicios">
-          <li><a href="{{ '/servicios/administracion-redes-sociales/' | relative_url }}" title="Administración de redes sociales">Administración de redes sociales</a></li>
-          <li><a href="{{ '/servicios/creacion-paginas-web/' | relative_url }}" title="Diseño páginas web">Diseño páginas web</a></li>
-          <li><a href="{{ '/servicios/posicionamiento-web-seo/' | relative_url }}" title="Posicionamiento SEO">Posicionamiento SEO</a></li>
-          <li><a href="{{ '/servicios/campanas-ads-y-embudos-de-venta/' | relative_url }}" title="Publicidad digital">Publicidad digital</a></li>
-          <li><a href="{{ '/servicios/branding/' | relative_url }}" title="Diseño y branding">Diseño y branding</a></li>
-          <li><a href="{{ '/servicios/agente-ia-ventas/' | relative_url }}" title="Agente de IA para ventas">Agente de IA para ventas</a></li>
-          <li><a href="{{ '/servicios/marketing-b2b/' | relative_url }}" title="Marketing B2B">Marketing B2B</a></li>
+          <li><a href="{{ '/servicios/administracion-redes-sociales/' | relative_url }}"{% if _u == "/servicios/administracion-redes-sociales/" %} aria-current="page"{% endif %} title="Administración de redes sociales">Administración de redes sociales</a></li>
+          <li><a href="{{ '/servicios/creacion-paginas-web/' | relative_url }}"{% if _u == "/servicios/creacion-paginas-web/" %} aria-current="page"{% endif %} title="Diseño páginas web">Diseño páginas web</a></li>
+          <li><a href="{{ '/servicios/posicionamiento-web-seo/' | relative_url }}"{% if _u == "/servicios/posicionamiento-web-seo/" %} aria-current="page"{% endif %} title="Posicionamiento SEO">Posicionamiento SEO</a></li>
+          <li><a href="{{ '/servicios/campanas-ads-y-embudos-de-venta/' | relative_url }}"{% if _u == "/servicios/campanas-ads-y-embudos-de-venta/" %} aria-current="page"{% endif %} title="Publicidad digital">Publicidad digital</a></li>
+          <li><a href="{{ '/servicios/branding/' | relative_url }}"{% if _u == "/servicios/branding/" %} aria-current="page"{% endif %} title="Diseño y branding">Diseño y branding</a></li>
+          <li><a href="{{ '/servicios/agente-ia-ventas/' | relative_url }}"{% if _u == "/servicios/agente-ia-ventas/" %} aria-current="page"{% endif %} title="Agente de IA para ventas">Agente de IA para ventas</a></li>
+          <li><a href="{{ '/servicios/marketing-b2b/' | relative_url }}"{% if _u == "/servicios/marketing-b2b/" %} aria-current="page"{% endif %} title="Marketing B2B">Marketing B2B</a></li>
         </ul>
       </li>
       
       <li class="dropdown">
-        <button type="button" class="dropdown-toggle" aria-expanded="false" aria-controls="ciudades-dropdown-menu" aria-haspopup="true">
+        <button type="button" class="dropdown-toggle" aria-expanded="false" aria-controls="ciudades-dropdown-menu" aria-haspopup="true"{% if _ciudades contains _u %} aria-current="true"{% endif %}>
           Ciudades
           <svg class="arrow" viewBox="0 0 12 8" aria-hidden="true">
             <path d="M6 8L0 2l1.5-1.5L6 5 10.5.5 12 2z"/>
           </svg>
         </button>
         <ul class="dropdown-menu" id="ciudades-dropdown-menu" aria-label="Menú de ciudades">
-          <li><a href="{{ '/marketing-digital-quito/' | relative_url }}" title="Marketing digital en Quito">Marketing digital en Quito</a></li>
-          <li><a href="{{ '/marketing-digital-guayaquil/' | relative_url }}" title="Marketing digital en Guayaquil">Marketing digital en Guayaquil</a></li>
-          <li><a href="{{ '/marketing-digital-cuenca/' | relative_url }}" title="Marketing digital en Cuenca">Marketing digital en Cuenca</a></li>
-          <li><a href="{{ '/marketing-digital-manta/' | relative_url }}" title="Marketing digital en Manta">Marketing digital en Manta</a></li>
-          <li><a href="{{ '/marketing-digital-ambato/' | relative_url }}" title="Marketing digital en Ambato">Marketing digital en Ambato</a></li>
-          <li><a href="{{ '/marketing-digital-loja/' | relative_url }}" title="Marketing digital en Loja">Marketing digital en Loja</a></li>
+          <li><a href="{{ '/marketing-digital-quito/' | relative_url }}"{% if _u == "/marketing-digital-quito/" %} aria-current="page"{% endif %} title="Marketing digital en Quito">Marketing digital en Quito</a></li>
+          <li><a href="{{ '/marketing-digital-guayaquil/' | relative_url }}"{% if _u == "/marketing-digital-guayaquil/" %} aria-current="page"{% endif %} title="Marketing digital en Guayaquil">Marketing digital en Guayaquil</a></li>
+          <li><a href="{{ '/marketing-digital-cuenca/' | relative_url }}"{% if _u == "/marketing-digital-cuenca/" %} aria-current="page"{% endif %} title="Marketing digital en Cuenca">Marketing digital en Cuenca</a></li>
+          <li><a href="{{ '/marketing-digital-manta/' | relative_url }}"{% if _u == "/marketing-digital-manta/" %} aria-current="page"{% endif %} title="Marketing digital en Manta">Marketing digital en Manta</a></li>
+          <li><a href="{{ '/marketing-digital-ambato/' | relative_url }}"{% if _u == "/marketing-digital-ambato/" %} aria-current="page"{% endif %} title="Marketing digital en Ambato">Marketing digital en Ambato</a></li>
+          <li><a href="{{ '/marketing-digital-loja/' | relative_url }}"{% if _u == "/marketing-digital-loja/" %} aria-current="page"{% endif %} title="Marketing digital en Loja">Marketing digital en Loja</a></li>
         </ul>
       </li>
 
       <li class="dropdown">
-        <button type="button" class="dropdown-toggle" aria-expanded="false" aria-controls="industrias-dropdown-menu" aria-haspopup="true">
+        <button type="button" class="dropdown-toggle" aria-expanded="false" aria-controls="industrias-dropdown-menu" aria-haspopup="true"{% if _industrias contains _u %} aria-current="true"{% endif %}>
           Industrias
           <svg class="arrow" viewBox="0 0 12 8" aria-hidden="true">
             <path d="M6 8L0 2l1.5-1.5L6 5 10.5.5 12 2z"/>
           </svg>
         </button>
         <ul class="dropdown-menu" id="industrias-dropdown-menu" aria-label="Menú de industrias">
-          <li><a href="{{ '/marketing-digital-hoteles-ecuador/' | relative_url }}" title="Marketing digital para hoteles en Ecuador">Hoteles y turismo</a></li>
-          <li><a href="{{ '/marketing-digital-clinicas-ecuador/' | relative_url }}" title="Marketing digital para clínicas en Ecuador">Clínicas y salud</a></li>
+          <li><a href="{{ '/marketing-digital-hoteles-ecuador/' | relative_url }}"{% if _u == "/marketing-digital-hoteles-ecuador/" %} aria-current="page"{% endif %} title="Marketing digital para hoteles en Ecuador">Hoteles y turismo</a></li>
+          <li><a href="{{ '/marketing-digital-clinicas-ecuador/' | relative_url }}"{% if _u == "/marketing-digital-clinicas-ecuador/" %} aria-current="page"{% endif %} title="Marketing digital para clínicas en Ecuador">Clínicas y salud</a></li>
         </ul>
       </li>
 
       <li class="dropdown">
-        <button type="button" class="dropdown-toggle" aria-expanded="false" aria-controls="recursos-dropdown-menu" aria-haspopup="true">
+        <button type="button" class="dropdown-toggle" aria-expanded="false" aria-controls="recursos-dropdown-menu" aria-haspopup="true"{% if _recursos contains _u or _seg == "blog" %} aria-current="true"{% endif %}>
           Recursos
           <svg class="arrow" viewBox="0 0 12 8" aria-hidden="true">
             <path d="M6 8L0 2l1.5-1.5L6 5 10.5.5 12 2z"/>
           </svg>
         </button>
         <ul class="dropdown-menu" id="recursos-dropdown-menu" aria-label="Menú de recursos">
-          <li><a href="{{ '/testimonios-de-clientes/' | relative_url }}" title="Testimonios de clientes de Since">Testimonios de clientes</a></li>
-          <li><a href="{{ '/casos-exito/' | relative_url }}" title="Casos de éxito de Since">Casos de éxito</a></li>
-          <li><a href="{{ '/blog/' | relative_url }}" title="Blog de marketing digital">Blog de marketing</a></li>
-          <li><a href="{{ '/precios-redes-sociales-ecuador/' | relative_url }}" title="Precios de manejo de redes sociales en Ecuador">Precios de redes sociales</a></li>
-          <li><a href="{{ '/precios-google-ads-ecuador/' | relative_url }}" title="Precios de Google Ads en Ecuador">Precios de Google Ads</a></li>
-          <li><a href="{{ '/recursos-gratuitos/' | relative_url }}" title="Recursos gratuitos de marketing digital">Recursos gratuitos</a></li>
+          <li><a href="{{ '/testimonios-de-clientes/' | relative_url }}"{% if _u == "/testimonios-de-clientes/" %} aria-current="page"{% endif %} title="Testimonios de clientes de Since">Testimonios de clientes</a></li>
+          <li><a href="{{ '/casos-exito/' | relative_url }}"{% if _u == "/casos-exito/" %} aria-current="page"{% endif %} title="Casos de éxito de Since">Casos de éxito</a></li>
+          <li><a href="{{ '/blog/' | relative_url }}"{% if _u == "/blog/" %} aria-current="page"{% elsif _seg == "blog" %} aria-current="true"{% endif %} title="Blog de marketing digital">Blog de marketing</a></li>
+          <li><a href="{{ '/precios-redes-sociales-ecuador/' | relative_url }}"{% if _u == "/precios-redes-sociales-ecuador/" %} aria-current="page"{% endif %} title="Precios de manejo de redes sociales en Ecuador">Precios de redes sociales</a></li>
+          <li><a href="{{ '/precios-google-ads-ecuador/' | relative_url }}"{% if _u == "/precios-google-ads-ecuador/" %} aria-current="page"{% endif %} title="Precios de Google Ads en Ecuador">Precios de Google Ads</a></li>
+          <li><a href="{{ '/recursos-gratuitos/' | relative_url }}"{% if _u == "/recursos-gratuitos/" %} aria-current="page"{% endif %} title="Recursos gratuitos de marketing digital">Recursos gratuitos</a></li>
         </ul>
       </li>
       
-      <li><a href="{{ '/contacto/' | relative_url }}" title="Página de contacto de Since">Contacto</a></li>
-      <li><a href="{{ '/nosotros/' | relative_url }}" title="Página de nosotros de Since">Nosotros</a></li>
+      <li><a href="{{ '/contacto/' | relative_url }}"{% if _u == "/contacto/" %} aria-current="page"{% endif %} title="Página de contacto de Since">Contacto</a></li>
+      <li><a href="{{ '/nosotros/' | relative_url }}"{% if _u == "/nosotros/" %} aria-current="page"{% endif %} title="Página de nosotros de Since">Nosotros</a></li>
       <li>{% include buscador-boton.html con_texto=true %}</li>
     </ul>
   </div>

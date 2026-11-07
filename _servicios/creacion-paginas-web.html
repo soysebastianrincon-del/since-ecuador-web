@@ -33,8 +33,8 @@ faq:
   <div class="paquetes-container">
     <div class="paquete-card">
       <div class="paquete-content flow">
-        <p style="color:var(--color-primary);font-weight:700;text-transform:uppercase;font-size:0.85rem;margin-bottom:0;">Presencia corporativa</p>
-        <h3 style="color:var(--text-black);margin-bottom:0.5rem;">Web profesional corporativa</h3>
+        <p class="etiqueta-plan">Presencia corporativa</p>
+        <h3 class="titulo-tarjeta">Web profesional corporativa</h3>
         <ul class="lista-servicios">
           <li><span class="dot primary"></span> Diseño único alineado a tu marca</li>
           <li><span class="dot primary"></span> SEO técnico y de contenidos en cada página</li>
@@ -50,14 +50,14 @@ faq:
           <h5>$750 USD</h5>
         </div>
         <p class="legal-text">Pago único · Sin mensualidades · Tamaño a definir en la estrategia inicial</p>
-        <p><a href="https://wa.me/593995171362?text=Hola%2C+quiero+cotizar+mi+Web+Corporativa" class="cta-btn primary">Cotizar mi proyecto →</a></p>
+        <p>{% include enlace-contacto.html msg="Hola%2C+quiero+cotizar+mi+Web+Corporativa" class="cta-btn primary" texto="Cotizar mi proyecto →" %}</p>
       </div>
     </div>
 
     <div class="paquete-card">
       <div class="paquete-content flow">
-        <p style="color:var(--color-primary);font-weight:700;text-transform:uppercase;font-size:0.85rem;margin-bottom:0;">Catálogo digital</p>
-        <h3 style="color:var(--text-black);margin-bottom:0.5rem;">Página catálogo</h3>
+        <p class="etiqueta-plan">Catálogo digital</p>
+        <h3 class="titulo-tarjeta">Página catálogo</h3>
         <ul class="lista-servicios">
           <li><span class="dot primary"></span> Muestra productos o servicios sin pasarela de pago</li>
           <li><span class="dot primary"></span> Diseño único alineado a tu marca</li>
@@ -73,14 +73,14 @@ faq:
           <h5>$1.000 USD</h5>
         </div>
         <p class="legal-text">Pago único · Sin pasarela de pago · En adelante según alcance</p>
-        <p><a href="https://wa.me/593995171362?text=Hola%2C+quiero+cotizar+mi+pagina+catalogo" class="cta-btn primary">Cotizar mi catálogo →</a></p>
+        <p>{% include enlace-contacto.html msg="Hola%2C+quiero+cotizar+mi+pagina+catalogo" class="cta-btn primary" texto="Cotizar mi catálogo →" %}</p>
       </div>
     </div>
 
     <div class="paquete-card">
       <div class="paquete-content flow">
-        <p style="color:var(--color-primary);font-weight:700;text-transform:uppercase;font-size:0.85rem;margin-bottom:0;">E-commerce</p>
-        <h3 style="color:var(--text-black);margin-bottom:0.5rem;">Tienda en línea con Shopify</h3>
+        <p class="etiqueta-plan">E-commerce</p>
+        <h3 class="titulo-tarjeta">Tienda en línea con Shopify</h3>
         <ul class="lista-servicios">
           <li><span class="dot primary"></span> Tienda configurada y lista para vender</li>
           <li><span class="dot primary"></span> Pasarela de pago integrada</li>
@@ -96,7 +96,7 @@ faq:
           <h5>$1.250 USD</h5>
         </div>
         <p class="legal-text">Pago único de implementación · Hasta 200 productos</p>
-        <p><a href="https://wa.me/593995171362?text=Hola%2C+quiero+cotizar+mi+tienda+en+linea" class="cta-btn primary">Cotizar mi tienda →</a></p>
+        <p>{% include enlace-contacto.html msg="Hola%2C+quiero+cotizar+mi+tienda+en+linea" class="cta-btn primary" texto="Cotizar mi tienda →" %}</p>
       </div>
     </div>
   </div>
@@ -119,7 +119,7 @@ faq:
       <p><strong>Tecnología sin ataduras, rendimiento sin excusas</strong></p>
       <p>No vendemos sitios lentos con WordPress. Construimos plataformas rápidas, seguras y totalmente bajo tu control. Sin mensualidades eternas, sin plugins obsoletos, sin sorpresas técnicas. Solo código limpio que funciona y convierte.</p>
       <br>
-      <a href="https://wa.me/593995171362?text=Hola%2C+quiero+información+sobre+desarrollo+web" class="btn btn-primary" rel="nofollow noopener noreferrer" target="_blank">Solicitar información</a>
+      {% include enlace-contacto.html msg="Hola%2C+quiero+información+sobre+desarrollo+web" class="btn btn-primary" rel="nofollow noopener noreferrer" target="_blank" texto="Solicitar información" %}
     </div>
   </div>
 </section>
@@ -181,16 +181,16 @@ title= "¿Tu página web actual parece una reliquia del pasado o simplemente no 
   </div>
 </section>
 
-<section class="wrapper" style="padding: 4rem 0;">
+<section class="wrapper u-p-4-0">
   <div class="highlighted-title text_center">
     <h2>¿Tu web actual tarda en cargar o no genera contactos?</h2>
     <p>Tu competencia ya tiene webs que convierten. ¿Y tú?</p>
   </div>
-  <div class="text-center" style="max-width: 700px; margin: 0 auto;">
-    <p class="h3" style="margin-bottom: 1rem;">Una web lenta es perder clientes en segundos</p>
-    <p style="margin-bottom: 1.5rem;">Los usuarios esperan menos de 3 segundos para cargar una página. Cada segundo adicional, pierdes el 40% de tráfico. Nuestras plataformas alcanzan +90% en PageSpeed.</p>
+  <div class="text-center u-mw-700">
+    <p class="h3 u-mb-1">Una web lenta es perder clientes en segundos</p>
+    <p class="u-mb-15">Los usuarios esperan menos de 3 segundos para cargar una página. Cada segundo adicional, pierdes el 40% de tráfico. Nuestras plataformas alcanzan +90% en PageSpeed.</p>
     {% include button-whatsapp.html text= "Consultar desarrollo web" %}
-    <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.7;">Respuesta en minutos. Sin compromiso.</p>
+    <p class="nota-suave">Respuesta en minutos. Sin compromiso.</p>
   </div>
 </section>
 

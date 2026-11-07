@@ -15,10 +15,10 @@ ciudad: Ambato
       <p>El contraste: cuando se busca "empresa de marketing digital en Ambato" o "publicidad para empresas en Ambato", los resultados son escasos y sin especialización por sector. Las empresas tungurahuenses siguen haciendo marketing por relaciones personales en la feria, que funciona, pero deja sin capturar a todo el mercado digital que busca sus productos sin pasar por el puesto. Antes de contratar a alguien, conviene saber <a href="{{ '/blog/que-hace-una-agencia-de-marketing-digital/' | relative_url }}" title="Qué hace una agencia de marketing digital">qué hace una agencia de marketing digital</a> y qué debe entregarte.</p>
 
       <div class="text_center u-mt-2">
-        <a href="https://wa.me/{{ site.telefono | remove: "+" }}?text=Hola%2C%20tengo%20una%20empresa%20en%20Ambato%20y%20quiero%20información%20de%20marketing%20digital" class="btn btn-primary" target="_blank" rel="noopener">
+        {% capture enlace_texto %}
           <span class="text">Agenda una consulta para tu empresa en Ambato</span>
           <span class="decoration">→</span>
-        </a>
+        {% endcapture %}{% include enlace-contacto.html msg="Hola%2C%20tengo%20una%20empresa%20en%20Ambato%20y%20quiero%20información%20de%20marketing%20digital" class="btn btn-primary" target="_blank" rel="noopener" texto=enlace_texto %}
       </div>
     </div>
 
@@ -182,10 +182,10 @@ ciudad: Ambato
     <p>Agenda una consulta. Analizamos tu sector, el potencial digital específico para tu industria y qué canales tienen mayor probabilidad de retorno para el perfil de tu empresa.</p>
   </div>
   <div class="text_center">
-    <a href="https://wa.me/{{ site.telefono | remove: "+" }}?text=Hola%2C%20tengo%20una%20empresa%20en%20Ambato%20y%20quiero%20información%20de%20marketing%20digital" class="btn btn-primary u-mt-2" target="_blank" rel="noopener">
+    {% capture enlace_texto %}
       <span class="text">Escribir por WhatsApp</span>
       <span class="decoration">→</span>
-    </a>
+    {% endcapture %}{% include enlace-contacto.html msg="Hola%2C%20tengo%20una%20empresa%20en%20Ambato%20y%20quiero%20información%20de%20marketing%20digital" class="btn btn-primary u-mt-2" target="_blank" rel="noopener" texto=enlace_texto %}
   </div>
 </section>
 

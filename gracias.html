@@ -14,7 +14,7 @@ sitemap: false
     <p>Nuestro equipo se pondrá en contacto contigo en las próximas <strong>24 horas</strong></p>
   </div>
 
-  <div class="flow" style="margin-block: 4rem;">
+  <div class="flow u-my-4">
     <div class="services_data text_center">
       <span>✓</span>
       <p>Mensaje recibido</p>
@@ -31,7 +31,7 @@ sitemap: false
     <div class="three_columns">
       <div class="numbered-section">
         <div class="content">
-          <h3 style="color: var(--text-grey-dark)">Revisamos tu solicitud</h3>
+          <h3 class="text-grey-dark">Revisamos tu solicitud</h3>
           <p>Analizamos tu mensaje y preparamos una propuesta personalizada para tu negocio en Ecuador.</p>
         </div>
         <div class="background-number" aria-hidden="true">1</div>
@@ -39,7 +39,7 @@ sitemap: false
 
       <div class="numbered-section">
         <div class="content">
-          <h3 style="color: var(--text-grey-dark)">Te contactamos</h3>
+          <h3 class="text-grey-dark">Te contactamos</h3>
           <p>Nuestro equipo se comunicará contigo en menos de 24 horas para agendar una cita.</p>
         </div>
         <div class="background-number" aria-hidden="true">2</div>
@@ -47,7 +47,7 @@ sitemap: false
 
       <div class="numbered-section">
         <div class="content">
-          <h3 style="color: var(--text-grey-dark)">Empezamos a trabajar</h3>
+          <h3 class="text-grey-dark">Empezamos a trabajar</h3>
           <p>Una vez definida la estrategia, comenzamos a trabajar en el crecimiento de tu empresa.</p>
         </div>
         <div class="background-number" aria-hidden="true">3</div>
@@ -62,7 +62,7 @@ sitemap: false
       <h2>Mientras esperas, descubre nuestros servicios</h2>
       <p>Conoce cómo podemos ayudar a hacer crecer tu negocio en Ecuador con estrategias de marketing digital efectivas y transparentes.</p>
       
-      <div class="services_list" style="gap: 2rem;">
+      <div class="services_list u-gap-2">
         <div class="service-content">
           <h3>📱 Administración de redes sociales</h3>
           <p>Contenido estratégico que convierte seguidores en clientes reales.</p>
@@ -82,7 +82,7 @@ sitemap: false
         </div>
       </div>
 
-      <div class="text_center" style="margin-top: 3rem;">
+      <div class="text_center u-mt-3">
         <a href="{{ '/servicios/' | relative_url }}" class="btn btn-primary">
           <span class="text">Ver servicios de marketing digital</span>
           <span class="decoration">→</span>
@@ -107,23 +107,23 @@ sitemap: false
     <p>Mantente al día con consejos de marketing digital y casos de éxito</p>
   </div>
 
-  <div class="contact_info">
+  <div class="contact_info contact_info--claro">
     <li>
       <a href="{{ site.social.instagram }}" target="_blank" rel="noopener noreferrer" title="Síguenos en Instagram" class="flow">
         <img src="{{ '/img/instagram-since.svg' | relative_url }}" width="200" height="200" alt="Instagram de Since Marketing Digital" title="Instagram de Since Marketing Digital" loading="lazy">
-        <span style="color: white;">@sincemarketing</span>
+        <span>@sincemarketing</span>
       </a>
     </li>
     <li>
       <a href="{{ site.social.facebook }}" target="_blank" rel="noopener noreferrer" title="Síguenos en Facebook" class="flow">
         <img src="{{ '/img/facebook-since.svg' | relative_url }}" width="200" height="200" alt="Facebook de Since Marketing Digital" title="Facebook de Since Marketing Digital" loading="lazy">
-        <span style="color: white;">Since Marketing</span>
+        <span>Since Marketing</span>
       </a>
     </li>
     <li>
       <a href="{{ site.social.linkedin }}" target="_blank" rel="noopener noreferrer" title="Síguenos en LinkedIn" class="flow">
         <img src="{{ '/img/linkeding-de-since.svg' | relative_url }}" width="200" height="200" alt="LinkedIn de Since Marketing Digital" title="LinkedIn de Since Marketing Digital" loading="lazy">
-        <span style="color: white;">Since Marketing Digital</span>
+        <span>Since Marketing Digital</span>
       </a>
     </li>
   </div>
@@ -135,22 +135,22 @@ sitemap: false
     <p>También puedes contactarnos por estos medios</p>
   </div>
 
-  <div class="two_columns" style="gap: 4rem;">
+  <div class="two_columns u-gap-4">
     <div class="contact-info-card text_center">
       <h3>📞 Llamada directa</h3>
       <p>Horario de atención:</p>
       <p><strong>Lunes a Viernes: 9:00 AM - 6:00 PM</strong></p>
-      <a href="tel:{{ site.telefono }}" class="btn btn-secondary">
+      {% capture enlace_texto %}
         Llamar ahora: {{ site.telefono }}
-      </a>
+      {% endcapture %}{% include enlace-contacto.html tipo="tel" class="btn btn-secondary" texto=enlace_texto %}
     </div>
 
     <div class="contact-info-card text_center">
       <h3>📧 Email directo</h3>
       <p>Para consultas específicas o propuestas detalladas</p>
-      <a href="mailto:{{ site.email }}" class="btn btn-secondary">
+      {% capture enlace_texto %}
         Escribir a: {{ site.email }}
-      </a>
+      {% endcapture %}{% include enlace-contacto.html tipo="mailto" class="btn btn-secondary" texto=enlace_texto %}
     </div>
   </div>
 </section>
@@ -165,7 +165,7 @@ sitemap: false
     <p>Descubre cómo hemos ayudado a empresas como la tuya a crecer con estrategias de marketing digital efectivas y transparentes.</p>
   </div>
   <div class="text_center">
-    <a href="{{ '/testimonios-de-clientes/' | relative_url }}" class="btn btn-primary" style="margin-top: 2rem;">
+    <a href="{{ '/testimonios-de-clientes/' | relative_url }}" class="btn btn-primary u-mt-2">
       <span class="text">Ver testimonios de clientes en Ecuador</span>
       <span class="decoration">→</span>
     </a>

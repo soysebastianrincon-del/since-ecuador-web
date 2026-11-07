@@ -17,10 +17,10 @@ excerpt: "Hoteles y hosterías en Ecuador que generan reservas directas, reducen
       <p>Trabajamos con hoteles boutique, hosterías en la Sierra y la Costa, lodges en Galápagos y destinos de ecoturismo. Entendemos que el viajero que busca un hotel en Cuenca tiene motivaciones distintas al que busca alojamiento en Manta.</p>
 
       <div class="text_center u-mt-2">
-        <a href="https://wa.me/{{ site.telefono | remove: "+" }}?text=Hola%2C%20tengo%20un%20hotel%20en%20Ecuador%20y%20quiero%20información%20de%20marketing%20digital" class="btn btn-primary" target="_blank" rel="noopener">
+        {% capture enlace_texto %}
           <span class="text">Agenda una consulta para tu hotel</span>
           <span class="decoration">→</span>
-        </a>
+        {% endcapture %}{% include enlace-contacto.html msg="Hola%2C%20tengo%20un%20hotel%20en%20Ecuador%20y%20quiero%20información%20de%20marketing%20digital" class="btn btn-primary" target="_blank" rel="noopener" texto=enlace_texto %}
       </div>
     </div>
 
@@ -142,10 +142,10 @@ excerpt: "Hoteles y hosterías en Ecuador que generan reservas directas, reducen
     <p>Agenda una consulta y te mostramos exactamente qué canales tienen mayor potencial de reservas directas para tu tipo de propiedad y destino.</p>
   </div>
   <div class="text_center">
-    <a href="https://wa.me/{{ site.telefono | remove: "+" }}?text=Hola%2C%20tengo%20un%20negocio%20de%20turismo%20o%20gastronomía%20en%20Ecuador%20y%20quiero%20información%20de%20marketing%20digital" class="btn btn-primary u-mt-2" target="_blank" rel="noopener">
+    {% capture enlace_texto %}
       <span class="text">Escribir por WhatsApp</span>
       <span class="decoration">→</span>
-    </a>
+    {% endcapture %}{% include enlace-contacto.html msg="Hola%2C%20tengo%20un%20negocio%20de%20turismo%20o%20gastronomía%20en%20Ecuador%20y%20quiero%20información%20de%20marketing%20digital" class="btn btn-primary u-mt-2" target="_blank" rel="noopener" texto=enlace_texto %}
   </div>
 </section>
 

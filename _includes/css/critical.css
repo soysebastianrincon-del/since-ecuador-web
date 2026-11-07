@@ -332,6 +332,23 @@ h2 {
   outline-offset: 2px;
 }
 
+/* Sección activa (aria-current en nav.html): amarillo de marca con subrayado de 2 px sobre la barra
+   negra. En el desplegable blanco de escritorio el amarillo no llega a 3:1, así que ahí el texto y
+   la barra lateral van en negro; en el móvil el desplegable es oscuro y vuelve el amarillo. */
+.navegacion > li > :is(a, .dropdown-toggle)[aria-current] {
+  color: var(--color-primary);
+  text-decoration: underline 2px;
+  text-underline-offset: 0.35em;
+}
+.dropdown-menu a[aria-current] {
+  color: var(--color-dark);
+  box-shadow: inset 2px 0 0 currentColor;
+  padding-inline-start: 0.75rem;
+}
+@media (width < 1280px) {
+  .dropdown-menu li a[aria-current] { color: var(--color-primary); }
+}
+
 img {
   border-style: none;
   max-width: 100%;

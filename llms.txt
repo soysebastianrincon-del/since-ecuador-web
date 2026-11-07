@@ -1,3 +1,5 @@
+---
+---
 # Since Marketing Ecuador - Agencia de Marketing Digital
 
 Since Marketing Ecuador es una agencia de marketing digital para empresas ecuatorianas que necesitan generar leads, ventas y posicionamiento con estrategias medibles. El equipo trabaja desde su oficina en Bogotá, Colombia (Carrera 59 # 152-52, piso 4), y atiende a empresas de Ecuador a distancia por videollamada y WhatsApp, en el mismo huso horario. Trabaja servicios de redes sociales, Google Ads, SEO, branding, páginas web y embudos comerciales para pymes, clínicas, hoteles, restaurantes, distribuidoras, importadoras y negocios B2B.
@@ -38,8 +40,8 @@ Since Marketing Ecuador es una agencia de marketing digital para empresas ecuato
 
 ## Datos de Contacto
 
-- **Email:** contacto@agenciasinceecuador.com
-- **Teléfono / WhatsApp:** +593995171362
+- **Email:** {{ site.email }}
+- **Teléfono / WhatsApp:** {{ site.telefono }}
 - **Oficina:** Bogotá, Colombia
 - **Mercado principal:** Ecuador
 - **Idioma:** Español

@@ -48,9 +48,7 @@ last_modified_at: 2026-10-08
   </div>
 
   <div class="contacto-cta-grid">
-    <a href="https://wa.me/{{ site.telefono | replace: '+', '' }}?text=Hola%2C%20vengo%20de%20su%20p%C3%A1gina%20de%20contacto%20y%20quiero%20hablar%20de%20mi%20negocio"
-       data-location="contacto-whatsapp"
-       class="contacto-cta-card contacto-cta-card--whatsapp">
+    {% capture enlace_texto %}
       <div class="cta-content">
         <div class="cta-icon">
           <svg viewBox="0 0 24 24" fill="white" width="45" height="45" aria-hidden="true">
@@ -62,10 +60,9 @@ last_modified_at: 2026-10-08
         <div class="cta-badge">✓ Número de Ecuador</div>
         <span class="btn btn-primary cta-btn">Escribir por WhatsApp</span>
       </div>
-    </a>
+    {% endcapture %}{% include enlace-contacto.html msg="Hola%2C%20vengo%20de%20su%20p%C3%A1gina%20de%20contacto%20y%20quiero%20hablar%20de%20mi%20negocio" location="contacto-whatsapp" class="contacto-cta-card contacto-cta-card--whatsapp" texto=enlace_texto %}
 
-    <a href="tel:{{ site.telefono }}"
-       class="contacto-cta-card contacto-cta-card--phone">
+    {% capture enlace_texto %}
       <div class="cta-content">
         <div class="cta-icon cta-icon--phone">
           <svg viewBox="0 0 24 24" fill="var(--color-primary)" width="35" height="35" aria-hidden="true">
@@ -77,11 +74,11 @@ last_modified_at: 2026-10-08
         <div class="cta-badge cta-badge--phone">Llamada a número de Ecuador</div>
         <span class="btn btn-secondary cta-btn cta-btn--phone">Iniciar llamada</span>
       </div>
-    </a>
+    {% endcapture %}{% include enlace-contacto.html tipo="tel" class="contacto-cta-card contacto-cta-card--phone" texto=enlace_texto %}
   </div>
 
   <div class="info-note">
-    <p>¿Prefieres el correo? Escríbenos a <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+    <p>¿Prefieres el correo? Escríbenos a {% capture enlace_texto %}{{ site.email }}{% endcapture %}{% include enlace-contacto.html tipo="mailto" texto=enlace_texto %}.</p>
   </div>
 </section>
 
@@ -138,11 +135,9 @@ last_modified_at: 2026-10-08
     <h2>¿Hablamos de tu negocio esta semana?</h2>
     <p>Escríbenos, cuéntanos qué vendes y en qué ciudad estás, y agendamos una videollamada para revisar tu caso.</p>
 
-    <a href="https://wa.me/{{ site.telefono | replace: '+', '' }}?text=Hola%2C%20quiero%20agendar%20una%20videollamada%20para%20hablar%20de%20mi%20negocio"
-       data-location="contacto-cierre"
-       class="btn btn-primary escasez-cta">
+    {% capture enlace_texto %}
       Agendar videollamada
-    </a>
+    {% endcapture %}{% include enlace-contacto.html msg="Hola%2C%20quiero%20agendar%20una%20videollamada%20para%20hablar%20de%20mi%20negocio" location="contacto-cierre" class="btn btn-primary escasez-cta" texto=enlace_texto %}
 
     <div class="escasez-trust">
       <span>✓ Mes a mes, sin permanencia</span>

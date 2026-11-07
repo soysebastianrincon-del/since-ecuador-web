@@ -41,18 +41,17 @@ sin_hero: true
 <section class="bgr_cta">
   <div class="wrapper">
     <div class="contact-circles">
-      {% assign tel_ec = site.telefono | remove: '+' %}
       <div class="contact-overlay">
         <img src="{{ 'img/phone-icon.svg' | relative_url }}" width="128" height="128" alt="Teléfono Ecuador" title="Teléfono Ecuador" class="contact-circle">
-        <a href="tel:{{ site.telefono }}" class="contact-link">{{ site.telefono }}</a>
+        {% capture enlace_texto %}{{ site.telefono }}{% endcapture %}{% include enlace-contacto.html tipo="tel" class="contact-link" texto=enlace_texto %}
       </div>
       <div class="contact-overlay">
         <img src="{{ 'img/whatsapp-icon.svg' | relative_url }}" width="128" height="128" alt="WhatsApp Ecuador" title="WhatsApp Ecuador" class="contact-circle">
-        <a href="https://wa.me/{{ tel_ec }}" class="contact-link">{{ site.telefono }}</a>
+        {% capture enlace_texto %}{{ site.telefono }}{% endcapture %}{% include enlace-contacto.html class="contact-link" texto=enlace_texto %}
       </div>
       <div class="contact-overlay">
         <img src="{{ 'img/email-icon.svg' | relative_url }}" width="128" height="128" alt="Email" title="Email" class="contact-circle">
-        <a href="mailto:{{ site.email }}" class="contact-link">{{ site.email }}</a>
+        {% capture enlace_texto %}{{ site.email }}{% endcapture %}{% include enlace-contacto.html tipo="mailto" class="contact-link" texto=enlace_texto %}
       </div>
     </div>
   </div>

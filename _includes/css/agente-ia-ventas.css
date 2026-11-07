@@ -299,3 +299,31 @@
     opacity: 0.85;
   }
 }
+
+/* Antes con style= (2026-11-06) */
+.emoji-grande {
+  font-size: 2.5rem;
+  margin-bottom: 0;
+
+  &.emoji-grande--sep { margin-bottom: 0.25em; }
+}
+
+.lead-centrado {
+  text-align: center;
+  max-width: 65ch;
+  margin-inline: auto;
+
+  &.lead-centrado--62 { max-width: 62ch; }
+  &.lead-centrado--70 { max-width: 70ch; }
+}
+
+.highlighted-title.highlighted-title--ancho { max-width: 100%; }
+
+.confianza-titular {
+  color: var(--text-black);
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+/* El correo del bloque de contacto no tiene dónde partirse y desbordaba 53 px a 390 y 122 px a 320 */
+address a { overflow-wrap: anywhere; }

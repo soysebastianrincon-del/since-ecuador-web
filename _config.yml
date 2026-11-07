@@ -4,8 +4,9 @@ baseurl: ""
 title: Since Marketing Ecuador
 description: Since Marketing - Agencia de Marketing Digital especializada en estrategias de crecimiento para empresas en Ecuador.
 lang: "es"
-email: contacto@agenciasinceecuador.com
+email: contacto@agenciasincemarketing.com
 telefono: "+593995171362"
+telefono_visible: "+593 99 517 1362"  # mismo número que telefono, con espacios para mostrarlo en texto
 
 # Social media
 social:

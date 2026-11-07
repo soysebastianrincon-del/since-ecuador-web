@@ -2622,7 +2622,8 @@ details p {
   }
 }
 
-.contact_info--claro .experience-item .h3 {
+.contact_info--claro .experience-item .h3,
+.contact_info.contact_info--claro li span {
   color: white;
 }
 
@@ -2637,6 +2638,28 @@ details p {
 .u-mb-15 { margin-bottom: 1.5rem; }
 .u-p-4-0 { padding: 4rem 0; }
 .u-mw-700 { max-width: 700px; margin: 0 auto; }
+.u-mt-3 { margin-top: 3rem; }
+.u-mb-0 { margin-bottom: 0; }
+.u-gap-2 { gap: 2rem; }
+.u-gap-4 { gap: 4rem; }
+.u-fs-normal { font-style: normal; }
+.text-grey-dark { color: var(--text-grey-dark); }
+
+/* Antetítulo y título de las tarjetas de planes (servicios web y SEO), antes con style= (2026-11-06) */
+.paquete-content .etiqueta-plan {
+  color: var(--color-primary);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  margin-bottom: 0;
+
+  &.etiqueta-plan--oscura { color: var(--text-black); }
+}
+
+.titulo-tarjeta {
+  color: var(--text-black);
+  margin-bottom: 0.5rem;
+}
 
 /* Nota pequeña y atenuada bajo un CTA */
 .nota-suave {

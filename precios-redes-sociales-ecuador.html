@@ -17,7 +17,7 @@ sitemap:
       <h2>El precio del manejo de redes sociales que nadie te dice hasta la segunda reunión</h2>
       <p>La mayoría de agencias en Ecuador no publica sus precios. Te hacen llenar un formulario, agendan una llamada, te mandan una propuesta de 15 páginas y al final te dan un número que "depende de muchas variables".</p>
       <p>Aquí no. Estos son los precios reales del manejo de redes sociales de Since para empresas en Ecuador, con lo que incluye cada plan y lo que <strong>no</strong> incluye.</p>
-      <div class="text_center" style="margin-top: 2rem;">
+      <div class="text_center u-mt-2">
         <a href="{{ '/servicios/administracion-redes-sociales/' | relative_url }}" class="btn btn-primary">
           <span class="text">Ver planes completos</span>
           <span class="decoration">→</span>
@@ -55,19 +55,19 @@ sitemap:
 
     <div class="three_columns">
       <div class="hover flow">
-        <span class="text-primary" style="font-size: 3rem; font-weight: 900; line-height: 1;">01</span>
+        <span class="text-primary numero-grande">01</span>
         <h3>Rango bajo: $150 – $350/mes</h3>
         <p>Generalmente un freelancer o una agencia muy pequeña con 1 persona haciendo todo. Pocas publicaciones, sin estrategia documentada, sin reporte de resultados. El riesgo no es el precio: es el costo de oportunidad de los meses perdidos.</p>
       </div>
 
       <div class="hover flow">
-        <span class="text-primary" style="font-size: 3rem; font-weight: 900; line-height: 1;">02</span>
+        <span class="text-primary numero-grande">02</span>
         <h3>Rango medio: $400 – $800/mes</h3>
         <p>Aquí empieza a haber equipo (diseñador, redactor, gestor de cuentas). Se trabaja con estrategia definida y métricas básicas. Es el rango donde opera la mayoría de agencias medianas en Quito y Guayaquil.</p>
       </div>
 
       <div class="hover flow">
-        <span class="text-primary" style="font-size: 3rem; font-weight: 900; line-height: 1;">03</span>
+        <span class="text-primary numero-grande">03</span>
         <h3>Rango alto: $900 – $2,000+/mes</h3>
         <p>Incluye estrategia avanzada, funnels de conversión, campañas multicanal y reporting de negocio. Para empresas que ya entienden el marketing digital como inversión, no como gasto.</p>
       </div>
@@ -101,10 +101,10 @@ sitemap:
         </div>
       </div>
       <div class="paquete-footer">
-        <a href="https://wa.me/{{ site.telefono | remove: "+" }}?text=Hola%2C%20quiero%20información%20del%20Plan%20Mercurio%20de%20redes%20sociales" class="btn btn-primary" rel="nofollow noopener noreferrer" target="_blank">
+        {% capture enlace_texto %}
           <span class="text">Consultar por WhatsApp</span>
           <span class="decoration">→</span>
-        </a>
+        {% endcapture %}{% include enlace-contacto.html msg="Hola%2C%20quiero%20información%20del%20Plan%20Mercurio%20de%20redes%20sociales" class="btn btn-primary" rel="nofollow noopener noreferrer" target="_blank" texto=enlace_texto %}
         <p class="legal-text">*Sin permanencia. No incluye inversión en plataformas.</p>
       </div>
     </div>
@@ -129,10 +129,10 @@ sitemap:
         </div>
       </div>
       <div class="paquete-footer">
-        <a href="https://wa.me/{{ site.telefono | remove: "+" }}?text=Hola%2C%20quiero%20información%20del%20Plan%20Júpiter%20de%20redes%20sociales" class="btn btn-primary" rel="nofollow noopener noreferrer" target="_blank">
+        {% capture enlace_texto %}
           <span class="text">Consultar por WhatsApp</span>
           <span class="decoration">→</span>
-        </a>
+        {% endcapture %}{% include enlace-contacto.html msg="Hola%2C%20quiero%20información%20del%20Plan%20Júpiter%20de%20redes%20sociales" class="btn btn-primary" rel="nofollow noopener noreferrer" target="_blank" texto=enlace_texto %}
         <p class="legal-text">*Sin permanencia. No incluye inversión en plataformas.</p>
       </div>
     </div>
@@ -158,10 +158,10 @@ sitemap:
         </div>
       </div>
       <div class="paquete-footer">
-        <a href="https://wa.me/{{ site.telefono | remove: "+" }}?text=Hola%2C%20quiero%20información%20del%20Plan%20Urano%20de%20redes%20sociales" class="btn btn-primary" rel="nofollow noopener noreferrer" target="_blank">
+        {% capture enlace_texto %}
           <span class="text">Consultar por WhatsApp</span>
           <span class="decoration">→</span>
-        </a>
+        {% endcapture %}{% include enlace-contacto.html msg="Hola%2C%20quiero%20información%20del%20Plan%20Urano%20de%20redes%20sociales" class="btn btn-primary" rel="nofollow noopener noreferrer" target="_blank" texto=enlace_texto %}
         <p class="legal-text">*Sin permanencia. No incluye inversión en plataformas.</p>
       </div>
     </div>
@@ -274,10 +274,10 @@ title= "¿No sabes cuál plan se ajusta a tu empresa? Cuéntanos en 2 líneas qu
     <p>Escríbenos por WhatsApp, cuéntanos qué hace tu empresa y te respondemos con una recomendación concreta en menos de 24 horas.</p>
   </div>
   <div class="text_center">
-    <a href="https://wa.me/{{ site.telefono | remove: "+" }}?text=Hola%2C%20quiero%20información%20sobre%20los%20precios%20de%20manejo%20de%20redes%20sociales%20en%20Ecuador" class="btn btn-primary" style="margin-top: 2rem;" target="_blank" rel="noopener">
+    {% capture enlace_texto %}
       <span class="text">Consultar precios por WhatsApp</span>
       <span class="decoration">→</span>
-    </a>
+    {% endcapture %}{% include enlace-contacto.html msg="Hola%2C%20quiero%20información%20sobre%20los%20precios%20de%20manejo%20de%20redes%20sociales%20en%20Ecuador" class="btn btn-primary u-mt-2" target="_blank" rel="noopener" texto=enlace_texto %}
   </div>
 </section>
 
