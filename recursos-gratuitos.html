@@ -348,7 +348,7 @@ sitemap: false
     };
     fetch(SCRIPT_URL, {
       method: 'POST',
-      // Solicitud simple: Apps Script no atiende el preflight de application/json.
+      /* Solicitud simple: evita el preflight de application/json. */
       headers: { 'Content-Type': 'text/plain;charset=utf-8' },
       body: JSON.stringify(payload),
       signal: controller.signal
@@ -356,7 +356,7 @@ sitemap: false
       if (!response.ok) throw new Error('No se confirmó la solicitud');
       return response.json();
     }).then(function (result) {
-      // Solo una confirmación explícita acredita el guardado. HTTP 200 por sí solo no basta.
+      /* Solo una confirmación explícita acredita el guardado; HTTP 200 no basta. */
       if (!result || result.success !== true) throw new Error('No se confirmó el guardado');
       if (envioId !== requestId) return;
       window.dataLayer = window.dataLayer || [];
