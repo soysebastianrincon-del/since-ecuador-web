@@ -109,12 +109,12 @@ Eso requiere estrategia, no presupuesto enorme. Una distribuidora industrial con
 ¿Quieres diseñar una estrategia para llegar a esos tomadores de decisiones en Ecuador? En Since Marketing somos especialistas en B2B.
 
 <div class="related-links">
-  <h3>Lecturas recomendadas sobre B2B:</h3>
+  <h3>Más guías de marketing B2B:</h3>
   <ul>
     <li><a href="/blog/publicidad-linkedin-ads-b2b/">Publicidad en LinkedIn Ads para empresas B2B</a></li>
     <li><a href="/blog/sistema-generacion-prospectos-empresas/">Sistema de generación de prospectos automatizado</a></li>
   </ul>
-  <h3>Servicios para empresas:</h3>
+  <h3>Servicios de marketing para empresas B2B:</h3>
   <ul>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Estrategia de publicidad y funnels B2B</a></li>
     <li><a href="/servicios/posicionamiento-web-seo/">Posicionamiento SEO para industrias</a></li>

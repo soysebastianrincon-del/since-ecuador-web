@@ -84,13 +84,13 @@ Por una tarea concreta y repetitiva (respuestas por WhatsApp, borradores, report
 El contenido con IA no se penaliza por sí mismo, pero el contenido genérico sin experiencia real sí pierde posiciones. Google premia la experiencia de primera mano y la autoría verificable.
 
 <div class="related-links">
-  <h3>Profundiza:</h3>
+  <h3>Más guías de inteligencia artificial en marketing:</h3>
   <ul>
     <li><a href="/blog/como-aparecer-en-chatgpt-gemini-buscadores-ia/">Cómo aparecer en ChatGPT, Gemini y buscadores de IA</a></li>
     <li><a href="/blog/automatizacion-marketing-whatsapp-ia-ecuador/">Automatización de marketing y ventas por WhatsApp con IA</a></li>
     <li><a href="/blog/que-es-marketing-digital-guia-ecuador/">Qué es el marketing digital: guía base</a></li>
   </ul>
-  <h3>Servicios relacionados:</h3>
+  <h3>Servicios de marketing con IA:</h3>
   <ul>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Campañas Ads y embudos de venta</a></li>
   </ul>

@@ -22,7 +22,7 @@ Afirma con convicción. No pide permiso para opinar. Pero no humilla al lector n
 
 **3. Empático con datos, no con palabras vacías**
 "Entiendo tu frustración" solo funciona si va seguido de algo concreto que resuelva esa frustración. La empatía no es decorativa.
-- "Entiendo tu frustración. Llevas meses publicando y Google te ignora. Aquí está el problema real: [dato/diagnóstico]."
+- "Entiendo tu frustración. Llevas meses publicando y Google te ignora. Aquí está el problema real: PENDIENTE/diagnóstico."
 - NO: "Entendemos que cada empresa es única y merece una estrategia personalizada."
 
 ---

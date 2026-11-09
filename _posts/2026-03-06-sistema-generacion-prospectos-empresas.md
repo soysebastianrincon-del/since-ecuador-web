@@ -119,12 +119,12 @@ El sistema tarda en construirse, pero una vez que funciona, es **autónomo y esc
 ¿Listo para dejar de llamar en frío y empezar a recibir leads calificados? [Hablemos de cómo construir tu sistema](/contacto/).
 
 <div class="related-links">
-  <h3>Lecturas para gerentes B2B:</h3>
+  <h3>Más guías de prospección B2B:</h3>
   <ul>
     <li><a href="/blog/marketing-b2b-empresas/">Por qué falla la venta tradicional B2B</a></li>
     <li><a href="/blog/publicidad-linkedin-ads-b2b/">LinkedIn Ads: el canal secreto B2B</a></li>
   </ul>
-  <h3>Implementa el sistema:</h3>
+  <h3>Servicios de generación de leads B2B:</h3>
   <ul>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Diseño de embudos de venta B2B</a></li>
     <li><a href="/servicios/marketing-b2b/">Estrategia de Marketing B2B completa</a></li>

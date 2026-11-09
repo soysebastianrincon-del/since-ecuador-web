@@ -127,12 +127,12 @@ La ventaja del mercado industrial ecuatoriano en 2026 es que la competencia digi
 ¿Tu empresa B2B necesita este tipo de sistema? [Hablemos de ingeniería de ventas para tu sector](/contacto/).
 
 <div class="related-links">
-  <h3>Profundiza en ventas B2B:</h3>
+  <h3>Más guías de ventas B2B:</h3>
   <ul>
     <li><a href="/blog/marketing-b2b-empresas/">Estrategias clave para marketing B2B</a></li>
     <li><a href="/blog/sistema-generacion-prospectos-empresas/">Cómo automatizar la prospección</a></li>
   </ul>
-  <h3>Soluciones industriales:</h3>
+  <h3>Servicios de marketing industrial:</h3>
   <ul>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Generación de leads calificados</a></li>
     <li><a href="/servicios/marketing-b2b/">Estrategia de Marketing B2B industrial</a></li>

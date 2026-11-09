@@ -128,12 +128,12 @@ Cada mes que pasa sin SEO es un mes que tu competidor puede adelantarte. Una vez
 ¿Quieres saber por qué no apareces en Google para las búsquedas que más te interesan? [Contáctanos para una revisión SEO gratuita](/contacto/). Te decimos exactamente qué está fallando y qué cambios generarían resultados más rápidos.
 
 <div class="related-links">
-  <h3>Aprende más sobre posicionamiento:</h3>
+  <h3>Más guías de SEO local:</h3>
   <ul>
     <li><a href="/blog/estrategias-marketing-digital/">Estrategias generales de marketing digital</a></li>
     <li><a href="/blog/optimizacion-roi-campanas-ads/">Cómo complementar SEO con Google Ads</a></li>
   </ul>
-  <h3>Servicios para posicionar tu web:</h3>
+  <h3>Servicios de posicionamiento SEO:</h3>
   <ul>
     <li><a href="/servicios/posicionamiento-web-seo/">Agencia SEO en Ecuador: servicio de posicionamiento web</a></li>
     <li><a href="/servicios/creacion-paginas-web/">Diseño web optimizado para buscadores</a></li>

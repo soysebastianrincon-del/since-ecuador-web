@@ -58,7 +58,7 @@ La regla: automatiza lo repetitivo y predecible; reserva a las personas para lo 
 
 El resultado no es "menos humano": es que tu equipo dedica su tiempo a las conversaciones que valen, no a copiar y pegar el mismo precio cincuenta veces al día.
 
-## El error de automatizar toda la conversación
+## El error de automatizar toda la conversación de WhatsApp
 
 Un bot que responde todo como un robot, que no entiende y que nunca pasa a un humano, hace más daño que no tener nada. La automatización bien hecha es discreta: el cliente siente que lo atienden rápido, no que habla con una pared. Por eso empezamos siempre por un flujo simple, lo medimos y lo afinamos antes de ampliarlo.
 
@@ -79,13 +79,13 @@ Automatiza lo repetitivo (preguntas frecuentes, calificación, recordatorios). N
 Sí, es de las inversiones con retorno más rápido: evita perder mensajes fuera de horario y libera tiempo del equipo. Se empieza simple y se escala.
 
 <div class="related-links">
-  <h3>Profundiza:</h3>
+  <h3>Más guías de automatización con IA:</h3>
   <ul>
     <li><a href="/blog/inteligencia-artificial-marketing-digital-ecuador/">Inteligencia artificial en el marketing digital</a></li>
     <li><a href="/blog/estrategia-ventas-whatsapp/">Cómo vender por WhatsApp Business B2B en Ecuador</a></li>
     <li><a href="/blog/como-vender-por-redes-sociales/">Cómo vender por redes sociales en Ecuador</a></li>
   </ul>
-  <h3>Servicios relacionados:</h3>
+  <h3>Servicios de agentes de IA para WhatsApp:</h3>
   <ul>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Campañas Ads y embudos de venta</a></li>
     <li><a href="/servicios/administracion-redes-sociales/">Administración de redes sociales</a></li>

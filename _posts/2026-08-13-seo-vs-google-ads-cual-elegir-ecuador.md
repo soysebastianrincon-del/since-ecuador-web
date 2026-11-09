@@ -83,7 +83,7 @@ El SEO. Una vez que una página posiciona, sigue recibiendo tráfico sin costo a
 
 Si necesitas ventas en las próximas semanas, empieza con Google Ads con presupuesto acotado. Si tienes 3+ meses de margen y quieres reducir tu dependencia de la pauta, invierte primero en SEO. Combinar ambas suele ser la opción más rentable.
 
-## ¿Listo para elegir entre SEO y Google Ads?
+## Cómo decidir entre SEO y Google Ads para tu empresa en Ecuador
 
 Si ya tienes claro que necesitas SEO, revisa nuestro <a href="{{ '/servicios/posicionamiento-web-seo/' | relative_url }}">servicio de posicionamiento web SEO</a>. Si necesitas resultados inmediatos, conoce nuestras <a href="{{ '/servicios/campanas-ads-y-embudos-de-venta/' | relative_url }}">campañas de ads y embudos de venta</a>. Y si todavía dudas cuánto presupuestar, compara los rangos reales en nuestras guías de [precio de SEO en Ecuador]({{ '/blog/cuanto-cuesta-seo-ecuador/' | relative_url }}) y [precio de Google Ads en Ecuador]({{ '/precios-google-ads-ecuador/' | relative_url }}).
 

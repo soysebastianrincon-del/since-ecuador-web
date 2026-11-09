@@ -37,7 +37,7 @@ Contratar manejo de redes sociales sin saber qué determina el costo es la forma
   <figcaption>Factores que determinan el costo de la gestión de redes sociales en Ecuador en 2026.</figcaption>
 </figure>
 
-## Los cuatro factores que determinan el costo
+## Cuatro factores que suben o bajan el precio de la gestión de redes
 
 Dos propuestas que dicen "manejo de redes sociales" pueden diferir en el doble de valor y no incluir lo mismo. Lo que cambia el costo es esto:
 
@@ -48,7 +48,7 @@ Dos propuestas que dicen "manejo de redes sociales" pueden diferir en el doble d
 
 Si lo que buscas es ver cuánto cuesta cada plan, está en nuestra página de <a href="{{ '/precios-redes-sociales-ecuador/' | relative_url }}">precios de manejo de redes sociales en Ecuador</a>. Aquí te explicamos por qué los valores cambian de una propuesta a otra.
 
-## Qué pedir que te especifiquen por escrito antes de contratar
+## Qué exigir por escrito en una cotización de redes sociales
 
 Antes de firmar, pide que te detallen por escrito cuántas publicaciones mensuales incluye el plan, si el diseño es genérico o personalizado a tu marca, si hay community management, quién gestiona la pauta y qué reportes vas a recibir. Esa es la diferencia real entre un plan barato que no da resultados y uno que sí.
 
@@ -76,7 +76,7 @@ No. La gestión cubre estrategia, diseño y publicación. El presupuesto de paut
 
 La gestión cuesta lo mismo en todo Ecuador. Lo que puede variar es el presupuesto de pauta recomendado según el nivel de competencia digital de cada ciudad.
 
-## Cuando ya tengas claro el presupuesto
+## Cotiza tu plan de redes sociales en Ecuador
 
 Con los factores claros, el siguiente paso es ver los valores. Revisa los <a href="{{ '/precios-redes-sociales-ecuador/' | relative_url }}">planes y precios de manejo de redes sociales en Ecuador</a> o, si quieres conocer qué incluye el servicio completo, nuestro <a href="{{ '/servicios/administracion-redes-sociales/' | relative_url }}">servicio de manejo de redes sociales en Ecuador</a>.
 

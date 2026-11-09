@@ -124,12 +124,12 @@ Esa visibilidad construida digitalmente genera leads calificados de forma predec
 ¿Necesitas digitalizar tus ventas industriales y construir un sistema de generación de leads para tu sector? [En Since Marketing hablamos tu idioma técnico](/contacto/).
 
 <div class="related-links">
-  <h3>Estrategias industriales:</h3>
+  <h3>Más guías de marketing industrial:</h3>
   <ul>
     <li><a href="/blog/sistema-generacion-prospectos-empresas/">Sistema de prospección B2B automatizado</a></li>
     <li><a href="/blog/caso-exito-distribucion-industrial/">Caso de éxito: Distribuidora Industrial</a></li>
   </ul>
-  <h3>Servicios B2B:</h3>
+  <h3>Servicios de marketing B2B:</h3>
   <ul>
     <li><a href="/servicios/marketing-b2b/">Estrategias de Marketing Industrial</a></li>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">LinkedIn Ads y Google Ads para B2B industrial</a></li>

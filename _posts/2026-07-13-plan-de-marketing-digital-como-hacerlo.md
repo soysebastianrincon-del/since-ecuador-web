@@ -91,13 +91,13 @@ Revisa métricas cada mes y ajusta el plan cada trimestre. Un plan que no se rev
 Sí, más que una empresa grande: el margen de error es menor. Un plan simple de una página evita gastar en canales equivocados.
 
 <div class="related-links">
-  <h3>Antes y después del plan:</h3>
+  <h3>Más guías de estrategia digital:</h3>
   <ul>
     <li><a href="/blog/que-es-marketing-digital-guia-ecuador/">Qué es el marketing digital: guía base</a></li>
     <li><a href="/blog/estrategias-marketing-digital/">4 estrategias de marketing digital para Ecuador</a></li>
     <li><a href="/blog/cuanto-cuesta-marketing-digital-ecuador/">Cuánto cuesta el marketing digital en Ecuador</a></li>
   </ul>
-  <h3>Servicios relacionados:</h3>
+  <h3>Servicios para ejecutar tu plan de marketing:</h3>
   <ul>
     <li><a href="/servicios/administracion-redes-sociales/">Administración de redes sociales</a></li>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Campañas Ads y embudos de venta</a></li>

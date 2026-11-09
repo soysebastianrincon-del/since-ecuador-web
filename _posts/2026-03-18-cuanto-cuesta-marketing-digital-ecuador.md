@@ -211,7 +211,7 @@ No debería estar mezclado. El fee de agencia paga la gestión y el presupuesto 
 Como referencia, una pyme en crecimiento debería reservar entre $1.000 y $2.500/mes para combinar redes sociales, pauta y una base de SEO. Menos que eso obliga a priorizar un solo canal.
 
 <div class="related-links">
-  <h3>Profundiza en cada servicio:</h3>
+  <h3>Precios por servicio de marketing digital:</h3>
   <ul>
     <li><a href="/precios-redes-sociales-ecuador/">Precios y planes de manejo de redes sociales en Ecuador</a></li>
     <li><a href="/precios-google-ads-ecuador/">Precios de Google Ads en Ecuador</a></li>
@@ -219,7 +219,7 @@ Como referencia, una pyme en crecimiento debería reservar entre $1.000 y $2.500
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Campañas Google Ads y Meta Ads</a></li>
     <li><a href="/servicios/posicionamiento-web-seo/">Posicionamiento SEO en Ecuador</a></li>
   </ul>
-  <h3>También te puede interesar:</h3>
+  <h3>Más guías de precios de marketing:</h3>
   <ul>
     <li><a href="/blog/como-elegir-agencia-marketing/">Cómo elegir una agencia de marketing en Ecuador sin equivocarte</a></li>
     <li><a href="/blog/optimizacion-roi-campanas-ads/">Cómo optimizar el ROI de tus campañas de Ads</a></li>

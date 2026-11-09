@@ -78,13 +78,13 @@ Depende del volumen y la etapa. La agencia da acceso inmediato a un equipo con v
 Por cómo mide y comunica: habla de leads, costo por venta y ROAS; es transparente; y dice que no a lo que no necesitas. Prometer el #1 garantizado es una señal de alerta.
 
 <div class="related-links">
-  <h3>Sigue informándote:</h3>
+  <h3>Más guías sobre agencias de marketing:</h3>
   <ul>
     <li><a href="/blog/como-elegir-agencia-marketing/">Cómo elegir una agencia de marketing en Ecuador</a></li>
     <li><a href="/blog/que-es-marketing-digital-guia-ecuador/">Qué es el marketing digital: guía base</a></li>
     <li><a href="/blog/cuanto-cuesta-marketing-digital-ecuador/">Cuánto cuesta el marketing digital en Ecuador</a></li>
   </ul>
-  <h3>Nuestros servicios:</h3>
+  <h3>Servicios de marketing digital en Ecuador:</h3>
   <ul>
     <li><a href="/servicios/administracion-redes-sociales/">Administración de redes sociales</a></li>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Campañas Ads y embudos de venta</a></li>

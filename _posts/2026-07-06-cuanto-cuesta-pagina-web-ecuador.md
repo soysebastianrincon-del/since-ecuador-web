@@ -88,12 +88,12 @@ La plantilla sirve para validar rápido; el desarrollo a medida con código limp
 No necesariamente. Un buen sitio nace optimizado para SEO, pero posicionar es un trabajo continuo aparte. Conviene aclararlo en la cotización.
 
 <div class="related-links">
-  <h3>Profundiza en costos:</h3>
+  <h3>Más guías de precios de páginas web:</h3>
   <ul>
     <li><a href="/blog/cuanto-cuesta-marketing-digital-ecuador/">Cuánto cuesta el marketing digital en Ecuador</a></li>
     <li><a href="/blog/cuanto-cuesta-seo-ecuador/">Cuánto cuesta el SEO en Ecuador</a></li>
   </ul>
-  <h3>Servicios relacionados:</h3>
+  <h3>Servicios de diseño web en Ecuador:</h3>
   <ul>
     <li><a href="/servicios/creacion-paginas-web/">Creación de páginas web</a></li>
     <li><a href="/servicios/posicionamiento-web-seo/">Posicionamiento SEO</a></li>

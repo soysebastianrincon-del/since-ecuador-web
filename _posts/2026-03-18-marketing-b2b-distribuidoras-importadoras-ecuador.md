@@ -178,13 +178,13 @@ En 2 o 3 años eso va a cambiar. El que llegue primero a los primeros resultados
 ¿Tu distribuidora o importadora necesita un sistema como este? [Cuéntanos qué distribuyes y en qué mercado operas](/contacto/) — te decimos en 24 horas si podemos ayudarte a construirlo.
 
 <div class="related-links">
-  <h3>Casos y estrategia B2B:</h3>
+  <h3>Casos de marketing B2B para distribuidoras:</h3>
   <ul>
     <li><a href="/blog/caso-exito-distribucion-industrial/">Caso real: distribuidora ecuatoriana que triplicó ventas con marketing B2B</a></li>
     <li><a href="/blog/estrategia-ventas-whatsapp/">Cómo cerrar ventas B2B por WhatsApp Business</a></li>
     <li><a href="/blog/sistema-generacion-prospectos-empresas/">Sistema de prospección B2B sin llamadas en frío</a></li>
   </ul>
-  <h3>Servicio relacionado:</h3>
+  <h3>Servicio de marketing B2B:</h3>
   <ul>
     <li><a href="/servicios/marketing-b2b/">Marketing B2B en Ecuador — planes y precios</a></li>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Campañas Google Ads para distribuidoras</a></li>

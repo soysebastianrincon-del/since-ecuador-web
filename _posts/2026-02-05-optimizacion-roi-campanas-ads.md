@@ -150,12 +150,12 @@ La brecha entre quien hace ads con método y quien los improvisa se cierra cada 
 ¿Quieres que auditemos tus campañas actuales y te digamos exactamente dónde estás perdiendo dinero? [Agenda tu sesión estratégica](/contacto/).
 
 <div class="related-links">
-  <h3>Sigue aprendiendo sobre optimización:</h3>
+  <h3>Más guías sobre optimización de campañas:</h3>
   <ul>
     <li><a href="/blog/marketing-b2b-empresas/">Marketing B2B: por qué fallan tus campañas</a></li>
     <li><a href="/blog/caso-exito-distribucion-industrial/">Caso de éxito: Distribuidora industrial B2B</a></li>
   </ul>
-  <h3>Soluciones de publicidad:</h3>
+  <h3>Servicios de publicidad en Google Ads y Meta Ads:</h3>
   <ul>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Auditoría y gestión de campañas Google/Meta Ads</a></li>
     <li><a href="/servicios/creacion-paginas-web/">Landing pages que convierten el tráfico en ventas</a></li>

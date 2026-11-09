@@ -125,13 +125,13 @@ El cambio principal fue pasar de "postear bonito" a **diseñar el camino complet
 ¿Sientes que tus redes sociales son un gasto y no una inversión? Déjanos auditar tu cuenta. [Agenda una revisión de 15 minutos](/contacto/) y te decimos exactamente qué está fallando.
 
 <div class="related-links">
-  <h3>Mejora tu presencia en redes:</h3>
+  <h3>Más guías sobre ventas en redes sociales:</h3>
   <ul>
     <li><a href="/blog/manejo-profesional-redes-sociales/">Manejo profesional de redes: qué exigir a tu agencia</a></li>
     <li><a href="/blog/estrategia-ventas-whatsapp/">Estrategia de ventas por WhatsApp (el siguiente paso)</a></li>
     <li><a href="/precios-redes-sociales-ecuador/">Cuánto cuesta el manejo de redes sociales en Ecuador</a></li>
   </ul>
-  <h3>Servicios relacionados:</h3>
+  <h3>Servicios de manejo de redes sociales:</h3>
   <ul>
     <li><a href="/servicios/administracion-redes-sociales/">Gestión estratégica de Social Media</a></li>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Publicidad digital que amplifica tus ventas</a></li>

@@ -115,13 +115,13 @@ Si prefieres ver primero cómo se compara este tipo de agencia contra holdings, 
 ¿Quieres saber si hacemos match con tu empresa y tu proyecto? [Hablemos 15 minutos](/contacto/).
 
 <div class="related-links">
-  <h3>Aprende más sobre nuestros servicios:</h3>
+  <h3>Más guías para elegir agencia de marketing:</h3>
   <ul>
     <li><a href="/blog/mejores-agencias-marketing-digital-ecuador/">Las mejores agencias de marketing digital en Ecuador: comparativa 2026</a></li>
     <li><a href="/blog/estrategias-marketing-digital/">4 Estrategias de marketing digital para 2026</a></li>
     <li><a href="/blog/agencia-marketing-digital-guayaquil-ecuador/">Cómo elegir agencia de marketing digital en Guayaquil</a></li>
   </ul>
-  <h3>Lo que ofrecemos:</h3>
+  <h3>Servicios de nuestra agencia de marketing digital:</h3>
   <ul>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Gestión de campañas de alto rendimiento</a></li>
     <li><a href="/servicios/posicionamiento-web-seo/">Posicionamiento SEO estratégico</a></li>

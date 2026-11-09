@@ -114,12 +114,12 @@ La razón es matemática: con el mismo presupuesto de $2,000, puedes tener 5-10 
 ¿Necesitas una campaña de influencers que genere ventas medibles? En Since Marketing gestionamos la selección, el contrato, el brief y la medición para que no corras ningún riesgo. [Contáctanos](/contacto/).
 
 <div class="related-links">
-  <h3>Estrategias complementarias:</h3>
+  <h3>Más guías de marketing de influencers:</h3>
   <ul>
     <li><a href="/blog/como-vender-por-redes-sociales/">Cómo cerrar las ventas que traen los influencers</a></li>
     <li><a href="/blog/manejo-profesional-redes-sociales/">Gestión profesional de tus canales propios</a></li>
   </ul>
-  <h3>Servicios relacionados:</h3>
+  <h3>Servicios de redes sociales para marcas:</h3>
   <ul>
     <li><a href="/servicios/administracion-redes-sociales/">Gestión de redes sociales</a></li>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Potencia el alcance con Paid Media</a></li>

@@ -86,12 +86,12 @@ Sí. Las IA se alimentan de la web que Google indexa, así que el SEO sigue sien
 No. Ningún motor de IA importante lo usa hoy como señal. Lo que importa es no bloquear a los rastreadores de IA y publicar contenido claro y confiable.
 
 <div class="related-links">
-  <h3>Sigue la pista de la IA:</h3>
+  <h3>Más guías de SEO para buscadores de IA:</h3>
   <ul>
     <li><a href="/blog/inteligencia-artificial-marketing-digital-ecuador/">Inteligencia artificial en el marketing digital</a></li>
     <li><a href="/blog/que-es-seo-y-como-funciona-ecuador/">Qué es el SEO y cómo funciona</a></li>
   </ul>
-  <h3>Servicios relacionados:</h3>
+  <h3>Servicios de posicionamiento en buscadores:</h3>
   <ul>
     <li><a href="/servicios/posicionamiento-web-seo/">Posicionamiento SEO</a></li>
     <li><a href="/servicios/creacion-paginas-web/">Creación de páginas web</a></li>

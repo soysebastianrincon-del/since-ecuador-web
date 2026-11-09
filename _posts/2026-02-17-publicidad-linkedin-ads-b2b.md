@@ -122,12 +122,12 @@ Si tu empresa hace B2B con ticket mayor a $500 y no estás en LinkedIn Ads, est�
 ¿Quieres lanzar tu primera campaña piloto con $300-500? Nosotros la configuramos desde cero. [Contáctanos y empezamos esta semana](/contacto/).
 
 <div class="related-links">
-  <h3>Domina el B2B:</h3>
+  <h3>Más guías de publicidad B2B:</h3>
   <ul>
     <li><a href="/blog/marketing-b2b-empresas/">Estrategias generales de Marketing B2B</a></li>
     <li><a href="/blog/sistema-generacion-prospectos-empresas/">Cómo generar prospectos calificados</a></li>
   </ul>
-  <h3>Servicios B2B:</h3>
+  <h3>Servicios de LinkedIn Ads y marketing B2B:</h3>
   <ul>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Publicidad B2B especializada</a></li>
     <li><a href="/servicios/marketing-b2b/">Estrategia de Marketing B2B integral</a></li>

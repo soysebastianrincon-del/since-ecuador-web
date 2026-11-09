@@ -130,12 +130,12 @@ La diferencia entre WhatsApp usado como chat personal y WhatsApp usado como cana
 ¿Quieres implementar un sistema de ventas por WhatsApp escalable con CRM integrado y protocolo profesional? [Podemos diseñarlo contigo](/contacto/).
 
 <div class="related-links">
-  <h3>Complementa tu estrategia:</h3>
+  <h3>Más guías de ventas por WhatsApp:</h3>
   <ul>
     <li><a href="/blog/como-vender-por-redes-sociales/">Tácticas de cierre en redes sociales</a></li>
     <li><a href="/blog/sistema-generacion-prospectos-empresas/">Generación de leads B2B</a></li>
   </ul>
-  <h3>Servicios avanzados:</h3>
+  <h3>Servicios de automatización de ventas:</h3>
   <ul>
     <li><a href="/servicios/campanas-ads-y-embudos-de-venta/">Automatización de marketing y ventas</a></li>
     <li><a href="/servicios/marketing-b2b/">Sistema de ventas B2B completo</a></li>
