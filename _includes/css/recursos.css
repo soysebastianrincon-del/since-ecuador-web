@@ -457,6 +457,18 @@
   animation: none;
 }
 
+.form-status {
+  color: #f4b9b9;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin-top: 1rem;
+}
+
+.form-status a {
+  color: #f4d66a;
+  text-decoration: underline;
+}
+
 .form-legal {
   text-align: center;
   font-size: 0.78rem;
