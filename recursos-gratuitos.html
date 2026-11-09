@@ -214,6 +214,10 @@ sitemap: false
         <button type="submit" class="btn btn-primary form-submit" id="btnSubmit">
           <span id="btnTexto">Acceder a la guía</span>
         </button>
+        <p id="recursoError" class="form-status" role="alert" hidden>
+          No pudimos registrar tu solicitud. Puedes intentarlo de nuevo o
+          <a id="recursoDescargaAlternativa" target="_blank" rel="noopener">descargar la guía aquí</a>.
+        </p>
         <p class="form-legal">Sin spam. Puedes darte de baja cuando quieras.</p>
       </form>
     </div>
@@ -255,9 +259,22 @@ sitemap: false
   var modalTitulo = document.getElementById('modalTitulo');
   var pdfActual = '';
   var tituloActual = '';
+  var requestId = 0;
+  var requestController = null;
+  var errorEnvio = document.getElementById('recursoError');
+
+  function cancelarEnvio() {
+    requestId++;
+    if (requestController) requestController.abort();
+    requestController = null;
+    btnSubmit.disabled = false;
+    btnTexto.textContent = 'Acceder a la guía';
+    errorEnvio.hidden = true;
+  }
 
   document.querySelectorAll('.recurso-btn').forEach(function (btn) {
     btn.addEventListener('click', function () {
+      cancelarEnvio();
       pdfActual = btn.dataset.pdf;
       tituloActual = btn.dataset.titulo;
       modalTitulo.textContent = tituloActual;
@@ -272,6 +289,7 @@ sitemap: false
   });
 
   function cerrarModal() {
+    cancelarEnvio();
     overlay.classList.remove('is-open');
     document.body.style.overflow = '';
   }
@@ -309,9 +327,17 @@ sitemap: false
 
   form.addEventListener('submit', function (e) {
     e.preventDefault();
+    if (btnSubmit.disabled) return;
     var nombre = document.getElementById('inputNombre').value;
     var email = document.getElementById('inputEmail').value;
     if (!validar(nombre, email)) { return; }
+    errorEnvio.hidden = true;
+    var envioId = ++requestId;
+    var recursoEnviado = tituloActual;
+    var pdfEnviado = PDF_URLS[pdfActual];
+    var controller = new AbortController();
+    requestController = controller;
+    var timeout = setTimeout(function () { controller.abort(); }, 15000);
     btnTexto.textContent = 'Enviando…';
     btnSubmit.disabled = true;
     var payload = {
@@ -320,18 +346,30 @@ sitemap: false
       recurso: tituloActual,
       fecha: new Date().toISOString()
     };
-    // Lead para GA4 (GTM: activador generate_lead). Sin datos personales.
-    window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push({ event: 'generate_lead', form_id: 'recursoForm', lead_source: 'recurso', recurso: tituloActual });
     fetch(SCRIPT_URL, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(payload)
-    }).then(function () {
-      mostrarDescarga(nombre, PDF_URLS[pdfActual]);
+      // Solicitud simple: Apps Script no atiende el preflight de application/json.
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify(payload),
+      signal: controller.signal
+    }).then(function (response) {
+      if (!response.ok) throw new Error('No se confirmó la solicitud');
+      return response.json();
+    }).then(function (result) {
+      // Solo una confirmación explícita acredita el guardado. HTTP 200 por sí solo no basta.
+      if (!result || result.success !== true) throw new Error('No se confirmó el guardado');
+      if (envioId !== requestId) return;
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event: 'generate_lead', form_id: 'recursoForm', lead_source: 'recurso', recurso: recursoEnviado });
+      mostrarDescarga(nombre, pdfEnviado);
     }).catch(function () {
-      mostrarDescarga(nombre, PDF_URLS[pdfActual]);
+      if (envioId !== requestId) return;
+      document.getElementById('recursoDescargaAlternativa').href = pdfEnviado;
+      errorEnvio.hidden = false;
     }).finally(function () {
+      clearTimeout(timeout);
+      if (envioId !== requestId) return;
+      requestController = null;
       btnTexto.textContent = 'Acceder a la guía';
       btnSubmit.disabled = false;
     });
