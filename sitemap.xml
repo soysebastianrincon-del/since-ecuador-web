@@ -95,9 +95,11 @@ layout: null
   {%- for service in site.servicios %}
   <url>
     <loc>{{ site.url }}{{ service.url }}</loc>
+    {%- comment %} En una colección, service.date sin fecha propia es la hora del build: solo cuenta si es distinta {% endcomment %}
+    {%- assign fecha_s = service.date | date: '%s' %}{% assign build_s = site.time | date: '%s' %}
     {%- if service.last_modified_at %}
     <lastmod>{{ service.last_modified_at | date_to_xmlschema }}</lastmod>
-    {%- elsif service.date %}
+    {%- elsif fecha_s != build_s %}
     <lastmod>{{ service.date | date_to_xmlschema }}</lastmod>
     {%- endif %}
     <changefreq>weekly</changefreq>

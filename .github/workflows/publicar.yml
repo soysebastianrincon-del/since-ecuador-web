@@ -53,21 +53,5 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@v4
 
-  # Avisa a IndexNow (Bing, Yandex...) de las URLs que cambiaron en este push.
-  # La clave es pública por diseño: el archivo <clave>.txt está en la raíz del sitio.
-  indexnow:
-    needs: deploy
-    runs-on: ubuntu-latest
-    permissions:
-      contents: read
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-      - name: Notificar URLs cambiadas a IndexNow
-        env:
-          HOST: agenciamarketingecuador.com
-          KEY: 0032867f820524c4b1f7debc99de2857
-        run: |
-          python3 scripts/indexnow.py --host "$HOST" --key "$KEY" --no-wait \
-            --before "${{ github.event.before }}" --after "${{ github.sha }}"
+  # IndexNow y Search Console los avisa el repo central Klerpson/indexar-clientes (cada 4 h, solo
+  # URLs cambiadas). Aquí no se avisa: el mismo cambio llegaba dos veces a IndexNow con la misma clave.
