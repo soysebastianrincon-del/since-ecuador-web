@@ -505,7 +505,9 @@
       if (zona.tagName === "FOOTER") return "pie";
       if (zona.id) return zona.id;
     }
-    return "sin-ubicacion";
+    // Sin zona reconocible: se identifica por la página (p. ej. "pagina-contacto")
+    // para que GA4 no reciba un valor vacío en button_location.
+    return "pagina-" + (location.pathname.split("/").filter(Boolean)[0] || "inicio");
   }
 
   // via "app" y "web" solo en computador y por elección del visitante (las mismas
