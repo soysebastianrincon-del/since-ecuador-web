@@ -1,10 +1,10 @@
 /**
  * canales.js — medición de todos los canales de contacto, igual en todos los sitios
- * Versión 3.1 (evolución de lead-whatsapp.js 2.2; lo reemplaza, no conviven)
+ * Versión 3.2 (evolución de lead-whatsapp.js 2.2; lo reemplaza, no conviven)
  *
  * QUÉ HACE
  *   1. WhatsApp: mensaje prellenado, evento de siempre (data-wa-event, por
- *      defecto "whatsapp_click", uno por clic) y recuperación del lead si el
+ *      defecto "whatsapp_click") y recuperación del lead si el
  *      usuario vuelve enseguida sin haber escrito. Los tags de GTM que ya
  *      existen siguen funcionando sin tocarlos.
  *      - Móvil (también iPad): wa.me en la misma pestaña; el sistema abre la app.
@@ -15,6 +15,11 @@
  *        a whatsapp://send o a web.whatsapp.com/send, sin la página intermedia
  *        de wa.me. Tras abrir la app queda 8 s un aviso "¿No se abrió? Usar
  *        WhatsApp Web"; si vuelve rápido de la web (QR), el cuadro ofrece la app.
+ *      - El evento de WhatsApp se mide cuando WhatsApp realmente se abre: en
+ *        móvil, en el clic; en computador, al elegir "App" o "Web" (o en el clic
+ *        directo si ya hay preferencia guardada). Abrir el cuadro de elección
+ *        NO cuenta. El aviso "¿No se abrió?" y el cuadro de recuperación usan
+ *        sus propios eventos (whatsapp_web_fallback, lead_recovery_*).
  *      - Sin JS el href sigue siendo wa.me, que funciona en todo dispositivo.
  *   2. Teléfono, SMS, correo y agenda: un evento "contact_click" con
  *      contact_method = phone | sms | email | booking. Antes no se medían.
@@ -40,7 +45,7 @@
 (function () {
   "use strict";
 
-  var VERSION = "3.1";
+  var VERSION = "3.2";
   var body = document.body;
   if (!body) return;
 
@@ -430,11 +435,12 @@
   }
 
   // Primer clic en computador: el visitante elige y se recuerda.
-  function elegirVia(numero, mensaje) {
+  // "medir" (opcional) registra el evento de WhatsApp: solo al elegir App o Web.
+  function elegirVia(numero, mensaje, medir) {
     var t = textos();
     abrirCuadro(t.elegir, t.elegirSub, [
-      { texto: t.app, clase: "lead-wa-btn--wa", accion: function (b, cerrar) { cerrar(); abrirVia("app", numero, mensaje); } },
-      { texto: t.web, clase: "lead-wa-btn--wa", accion: function (b, cerrar) { cerrar(); abrirVia("web", numero, mensaje); } },
+      { texto: t.app, clase: "lead-wa-btn--wa", accion: function (b, cerrar) { cerrar(); if (medir) medir(); abrirVia("app", numero, mensaje); } },
+      { texto: t.web, clase: "lead-wa-btn--wa", accion: function (b, cerrar) { cerrar(); if (medir) medir(); abrirVia("web", numero, mensaje); } },
       botonCopiar(numero)
     ]);
   }
@@ -558,22 +564,26 @@
     var mensaje = construirMensaje(enlace);
     var esA = enlace.tagName === "A" && enlace.hasAttribute("href");
 
-    Analytics.whatsapp(ubicacionDe(enlace), enlace);
+    // Se mide cuando WhatsApp realmente se abre, no al abrir el cuadro de elección.
+    var ubicacion = ubicacionDe(enlace);
+    var medir = function () { Analytics.whatsapp(ubicacion, enlace); };
 
     // Ctrl/Cmd/Shift/rueda: el navegador abre wa.me donde el usuario pidió.
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) {
+      medir();
       if (esA) enlace.setAttribute("href", destinoDe(numero, mensaje));
       return;
     }
     e.preventDefault();
     if (esMovil) {
+      medir();
       Recuperacion.armar(numero, mensaje);
       window.location.href = destinoDe(numero, mensaje);
       return;
     }
     var via = preferencia();
-    if (via) abrirVia(via, numero, mensaje);
-    else elegirVia(numero, mensaje);
+    if (via) { medir(); abrirVia(via, numero, mensaje); }
+    else elegirVia(numero, mensaje, medir);
   }
 
   // Captura: se mide antes de que cualquier otro manejador cancele el clic.
@@ -634,7 +644,7 @@
     atribucion: atribucion,
     push: function (d) { Analytics.push(d); },
     probarCuadro: mostrarCuadro,
-    probarEleccion: function () { elegirVia(CONFIG.phone, construirMensaje(null)); },
+    probarEleccion: function () { elegirVia(CONFIG.phone, construirMensaje(null), function () { Analytics.whatsapp("prueba", null); }); },
     olvidarPreferencia: function () { try { localStorage.removeItem(K_PREF); } catch (e) {} },
     diagnostico: function () {
       var wa = document.querySelectorAll(SELECTOR_WA);
