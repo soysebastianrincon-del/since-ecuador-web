@@ -57,7 +57,8 @@
 
 /* Contorno: acciones secundarias sobre fondo claro (fuente preferida al final de los posts).
    Sin la flotación de .btn: el movimiento queda para el botón sólido. El texto largo pasa a
-   varias líneas en móvil. .btn.btn-outline:hover gana al :hover de los enlaces de .post_content. */
+   varias líneas en móvil. .btn.btn-outline:hover anula el translateY del :hover general de
+   los enlaces (a:where(...) en universal.css). */
 .btn-outline {
   border: 2px solid currentColor;
   background-color: transparent;
