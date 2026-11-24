@@ -203,7 +203,7 @@ table {
     inline-size: min(100%, 680px);
   }
 
-  iframe{width: min(100%, 600px);}
+  iframe{width: min(100%, 600px); border: 0;}
 }
 
 .two_columns_left {
