@@ -619,6 +619,11 @@ section#resultados .hover:hover {
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
   gap: 2rem;
   margin: 4rem 0;
+
+  /* Con 4 planes: 2 por fila en lugar de 3 + 1 */
+  &:has(> .paquete-card:nth-child(4):last-child) {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+  }
 }
 
 .paquete-card {
