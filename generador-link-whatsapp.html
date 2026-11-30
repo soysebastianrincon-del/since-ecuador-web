@@ -1,0 +1,160 @@
+---
+layout: general
+title: "Generador de link de WhatsApp gratis con QR | Since Ecuador"
+description: "Crea tu link de WhatsApp con mensaje prellenado, código QR y botón para tu web. Gratis, sin registro y con mensajes listos para clínicas, restaurantes y hoteles."
+h1: "Generador de link de WhatsApp gratis"
+excerpt: "Escribe tu número y tu mensaje y obtén al instante tu link wa.me, un código QR y un botón para pegar en tu web."
+permalink: /generador-link-whatsapp/
+hero: /img/since-contacto.avif
+jpg: /img/since-contacto-1440.jpg
+resumen: "Escribe tu número de WhatsApp con el código de país y tu mensaje, y obtén al instante tu link wa.me, un código QR descargable y un botón listo para pegar en tu web. Es gratis, no pide registro y todo se genera en tu navegador."
+faq_visible: true
+faq_titulo: "Preguntas frecuentes sobre el link de WhatsApp"
+faq:
+  - pregunta: "¿Qué es un link de WhatsApp?"
+    respuesta: "Es una dirección web que abre un chat de WhatsApp con tu número cuando alguien la toca. Tiene la forma wa.me/ seguido de tu número con código de país, y puede llevar un mensaje ya escrito."
+  - pregunta: "¿Cómo creo un link de WhatsApp con mensaje?"
+    respuesta: "Escribe tu número con el código de país (+593 para Ecuador), redacta el mensaje que quieres recibir y copia el link que aparece. Quien lo toque verá el chat contigo con ese texto ya escrito, listo para enviar."
+  - pregunta: "¿El link funciona con WhatsApp Business?"
+    respuesta: "Sí. El link abre el chat del número que indiques, sea una cuenta de WhatsApp o de WhatsApp Business."
+  - pregunta: "¿Cómo uso el código QR?"
+    respuesta: "Descárgalo como imagen e imprímelo en tu local, tarjetas, menú o publicidad. Al escanearlo con la cámara del celular se abre el chat con tu mensaje prellenado."
+  - pregunta: "¿Guardan mi número o mi mensaje?"
+    respuesta: "No. El link, el código QR y el botón se generan en tu navegador; el número y el mensaje no se envían a ningún servidor."
+---
+
+<div data-lw>
+  <section class="wrapper lw-section" aria-labelledby="lw-titulo-herramienta">
+    <div class="lw-tool">
+      <div class="lw-card">
+        <h2 id="lw-titulo-herramienta">1. Escribe tu número y tu mensaje</h2>
+
+        <div class="lw-field">
+          <label for="lw-numero">Número de WhatsApp</label>
+          <div class="lw-phone">
+            <select data-lw-pais aria-label="Código de país">
+              <option value="593" selected>Ecuador +593</option>
+              <option value="57">Colombia +57</option>
+              <option value="51">Perú +51</option>
+              <option value="52">México +52</option>
+              <option value="34">España +34</option>
+              <option value="1">EE. UU. +1</option>
+            </select>
+            <input id="lw-numero" data-lw-numero type="tel" inputmode="tel" autocomplete="off" placeholder="99 999 9999" aria-describedby="lw-ayuda-numero lw-error">
+          </div>
+          <p class="lw-hint" id="lw-ayuda-numero">Sin el código de país. Si tu número empieza con 0, no importa: lo quitamos por ti.</p>
+          <p class="lw-error" id="lw-error" data-lw-error role="alert"></p>
+        </div>
+
+        <div class="lw-field">
+          <label for="lw-plantilla">Tipo de negocio (opcional)</label>
+          <select id="lw-plantilla" data-lw-plantilla>
+            <option value="general" selected>General</option>
+            <option value="clinica">Clínica o consultorio</option>
+            <option value="restaurante">Restaurante</option>
+            <option value="hotel">Hotel</option>
+            <option value="b2b">Empresa (B2B)</option>
+          </select>
+        </div>
+
+        <div class="lw-field">
+          <label for="lw-mensaje">Mensaje prellenado</label>
+          <textarea id="lw-mensaje" data-lw-mensaje maxlength="500">Hola, vi tu publicación y quiero más información. ¿Me puedes ayudar?</textarea>
+          <p class="lw-hint">Es el texto que verá quien te escriba. Máximo 500 caracteres.</p>
+        </div>
+
+        <noscript>
+          <p class="lw-hint">Para generar el link aquí necesitas activar JavaScript. Mientras tanto, puedes armarlo a mano: escribe https://wa.me/ seguido de tu número con código de país, sin espacios ni signos. Ejemplo: https://wa.me/593999999999</p>
+        </noscript>
+      </div>
+
+      <div class="lw-card">
+        <h2>2. Copia tu link, tu QR o tu botón</h2>
+        <p class="lw-vacio" data-lw-vacio>Escribe tu número y aquí aparecerán tu link de WhatsApp, tu código QR y el botón para tu web.</p>
+        <div class="lw-output" data-lw-salida hidden>
+
+        <div class="lw-field">
+          <label for="lw-enlace">Tu link de WhatsApp</label>
+          <div class="lw-row">
+            <input id="lw-enlace" data-lw-enlace type="text" readonly>
+            <button type="button" class="lw-btn" data-lw-accion="copiar-enlace">Copiar link</button>
+          </div>
+          <a class="lw-btn lw-btn--ghost" data-lw-probar data-lw-accion="probar-enlace" data-track-ignore data-wa-ignore href="https://wa.me/" target="_blank" rel="noopener noreferrer nofollow" title="Probar tu link en una pestaña nueva">Probar el link</a>
+        </div>
+
+        <div class="lw-field">
+          <span class="lw-label">Tu código QR</span>
+          <div class="lw-qr">
+            <canvas data-lw-qr role="img" aria-label="Código QR que abre tu chat de WhatsApp"></canvas>
+            <button type="button" class="lw-btn" data-lw-accion="descargar-qr">Descargar QR (PNG)</button>
+          </div>
+        </div>
+
+        <div class="lw-field">
+          <label for="lw-texto-boton">Texto de tu botón</label>
+          <input id="lw-texto-boton" data-lw-texto-boton type="text" maxlength="40" value="Escríbenos por WhatsApp">
+          <label for="lw-codigo">Código del botón para pegar en tu web</label>
+          <div class="lw-row">
+            <textarea id="lw-codigo" data-lw-codigo readonly rows="4"></textarea>
+            <button type="button" class="lw-btn" data-lw-accion="copiar-codigo">Copiar código</button>
+          </div>
+        </div>
+
+        <p class="lw-status" data-lw-estado role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrapper lw-section flow" aria-labelledby="lw-titulo-ejemplos">
+    <div class="highlighted-title text_center">
+      <h2 id="lw-titulo-ejemplos">Mensajes listos para tu tipo de negocio</h2>
+    </div>
+    <p class="text_center">Un buen mensaje prellenado le dice a tu negocio qué quiere la persona, así respondes más rápido. Elige uno y cámbialo a tu gusto.</p>
+    <div class="lw-templates">
+      <article class="lw-template">
+        <h3>Clínica o consultorio</h3>
+        <p data-lw-ejemplo="clinica">Hola, quiero agendar una cita de valoración. ¿Qué horarios tienen disponibles esta semana?</p>
+        <button type="button" class="lw-btn lw-btn--ghost" data-lw-usar="clinica">Usar este mensaje</button>
+      </article>
+      <article class="lw-template">
+        <h3>Restaurante</h3>
+        <p data-lw-ejemplo="restaurante">Hola, quiero reservar una mesa para 4 personas el sábado a las 8 p. m. ¿Tienen disponibilidad?</p>
+        <button type="button" class="lw-btn lw-btn--ghost" data-lw-usar="restaurante">Usar este mensaje</button>
+      </article>
+      <article class="lw-template">
+        <h3>Hotel</h3>
+        <p data-lw-ejemplo="hotel">Hola, quiero cotizar una habitación doble del 10 al 12 del próximo mes. ¿Qué tarifas manejan?</p>
+        <button type="button" class="lw-btn lw-btn--ghost" data-lw-usar="hotel">Usar este mensaje</button>
+      </article>
+      <article class="lw-template">
+        <h3>Empresa (B2B)</h3>
+        <p data-lw-ejemplo="b2b">Hola, represento a una empresa y queremos una cotización. ¿Con quién puedo hablar para revisar los detalles?</p>
+        <button type="button" class="lw-btn lw-btn--ghost" data-lw-usar="b2b">Usar este mensaje</button>
+      </article>
+    </div>
+  </section>
+</div>
+
+<section class="wrapper lw-section flow">
+  <div class="highlighted-title text_center">
+    <h2>Cómo se arma un link de WhatsApp</h2>
+  </div>
+  <p>Un link de WhatsApp tiene tres partes: la dirección <strong>https://wa.me/</strong>, tu número con código de país escrito solo con dígitos, y, si quieres, <strong>?text=</strong> seguido del mensaje con los espacios y tildes codificados. Para un número de Ecuador, el código es 593 y se quita el 0 inicial del celular. Por ejemplo: <strong>https://wa.me/593999999999?text=Hola</strong>.</p>
+  <p>El generador hace esa codificación por ti, así que no tienes que preocuparte por los símbolos.</p>
+</section>
+
+<section class="wrapper lw-section lw-next flow">
+  <div class="highlighted-title text_center">
+    <h2>Qué hacer después de crear tu link</h2>
+  </div>
+  <p>Tener el link es el primer paso. Lo que sigue es atender bien a quien escribe:</p>
+  <ul>
+    <li>Aprende a convertir esos chats en ventas con la <a href="{{ '/blog/estrategia-ventas-whatsapp/' | relative_url }}" title="Estrategia de ventas por WhatsApp Business B2B en Ecuador">estrategia de ventas por WhatsApp Business</a>.</li>
+    <li>Descubre cómo responder 24/7 sin dejar a nadie esperando en la <a href="{{ '/blog/automatizacion-marketing-whatsapp-ia-ecuador/' | relative_url }}" title="Automatización de ventas por WhatsApp con IA en Ecuador">automatización de ventas por WhatsApp con IA</a>.</li>
+    <li>Si quieres que un asistente atienda esos mensajes por ti, conoce el <a href="{{ '/servicios/agente-ia-ventas/' | relative_url }}" title="Agente de inteligencia artificial para ventas en Ecuador">agente de IA para ventas</a>.</li>
+  </ul>
+</section>
+
+<script src="{{ '/js/qrcode-generator.js' | relative_url }}" defer></script>
+<script src="{{ '/js/link-whatsapp.js' | relative_url }}?v=1" defer></script>
