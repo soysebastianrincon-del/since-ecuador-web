@@ -13,3 +13,7 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 
 - Se crean `ESTADO-DEL-PROYECTO.md` y este historial (faltaban tras `b707ae6`).
 - Decisión de Julián: lectura preliminar el 3-dic y veredicto el 10-dic con la ventana del 2 al 8-dic, porque la del 25-nov al 1-dic cae en los 7 días posteriores al core update. Ninguna página tocada.
+
+### 2026-12-02 — Canonical propio en el generador de link de WhatsApp
+
+- `/generador-link-whatsapp/` apuntaba con canonical a `agenciasincemarketing.com/generador-link-whatsapp/`, que da 404 (`1df5d5d`). Se quitó la línea: ahora el canonical es la propia URL de Ecuador. Pedido de Julián, pese a la pausa, porque bloqueaba la indexación.

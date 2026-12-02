@@ -12,7 +12,7 @@ Antes de editar, lee `.claude/CLAUDE.md` (servicios, front matter, tono de marca
 - **Redirecciones:** carpeta `_redirects/` (por ejemplo, `/servicios/creacion-audiovisual/` → redes sociales).
 - **Medición:** GTM `GTM-KMQGBW4K` · GA4 `properties/525233801` · Search Console `https://agenciamarketingecuador.com/` (cuenta «seo») · Bing [confirmar]. `whatsapp_contact` se dispara al abrir WhatsApp desde el 18-nov (`d4a850d`). Hasta el 4-nov el aviso de cookies arrancaba en denegado: para comparar visitas con periodos anteriores, se usa Search Console.
 - **Indexación:** `sitemap.xml` con `lastmod` real desde el 10-nov (`2a4edfc`); el aviso a buscadores sale de `~/dev/apps/indexar-clientes`. Informes automáticos: `informe-seo` (`clientes.since-ecuador`).
-- **Canonical cruzado:** el post de Guayaquil de Colombia apunta a Ecuador (`/blog/agencia-marketing-digital-guayaquil-ecuador/`). En sentido contrario, `recursos-gratuitos.html`, `testimonios-de-clientes.html` y `generador-link-whatsapp.html` de Ecuador apuntan a Colombia (comprobado el 2-dic).
+- **Canonical cruzado:** el post de Guayaquil de Colombia apunta a Ecuador (`/blog/agencia-marketing-digital-guayaquil-ecuador/`). En sentido contrario, `recursos-gratuitos.html` y `testimonios-de-clientes.html` de Ecuador apuntan a Colombia (comprobado el 2-dic). `/generador-link-whatsapp/` tiene canonical propio desde el 2-dic.
 
 ## En curso: 4 iniciativas; esperan el veredicto del 10-dic
 
@@ -23,13 +23,12 @@ Antes de editar, lee `.claude/CLAUDE.md` (servicios, front matter, tono de marca
 | Estrategias del 5-nov (herramientas nuevas) | Sin aval registrado de Julián. Primera jugada publicada: `/generador-link-whatsapp/` (30-nov, `c8170b8`, y ajuste de Camilo el 1-dic, `1df5d5d`) | Que Julián apruebe o descarte las demás | `planes/2026-11-05-resumen-estrategias-since.md` |
 | Migración al tema compartido `since-tema` | Sin empezar. Solo cambia la presentación (URL, title, description, H1, contenido, schema y enlaces se quedan igual), por plantilla y en lotes medidos 28 días | Inventario de lo que le falta al tema antes de migrar | `~/dev/sitios/since-web/_plans/planes/2026-12-02-mexico-y-rediseno.md` |
 
-## Pendientes nuestros: 5
+## Pendientes nuestros: 4
 
-1. **Canonical roto en `/generador-link-whatsapp/`:** desde `1df5d5d` (Camilo, 1-dic) apunta a `https://agenciasincemarketing.com/generador-link-whatsapp/`, que da 404 (comprobado el 2-dic). Así Google no indexa la página de Ecuador. Arreglo propuesto: canonical propio. Espera el sí de Julián por la pausa de cambios.
-2. **`/generador-link-whatsapp/` se publicó dentro de la ventana de medición** (30-nov y 1-dic). Es una URL nueva, permitida por el plan del 28-nov; al medir, se anota como factor. [confirmar] si ya está en el sitemap y en `indexar-clientes`.
-3. **Los cambios del 24 y 25-nov** (`acf3ebb` guía de costos, `bab0dc6` paquete Saturno) también caen en la ventana: se anotan como factor al medir.
-4. Refrescar las SERP de Ubersuggest antes de editar (varias son anteriores al update).
-5. Sección «presencia internacional» en la home y /nosotros/, como componente del tema, después del veredicto (demo aprobada el 2-dic: https://claude.ai/artifact/64qRWUhJcVVzcSGqeaa8jv).
+1. **`/generador-link-whatsapp/` se publicó dentro de la ventana de medición** (30-nov y 1-dic) y su canonical se corrigió el 2-dic (apuntaba a una URL de Colombia que da 404). Es una URL nueva, permitida por el plan del 28-nov; al medir, se anota como factor. Está en el sitemap; [confirmar] que `indexar-clientes` la avise.
+2. **Los cambios del 24 y 25-nov** (`acf3ebb` guía de costos, `bab0dc6` paquete Saturno) también caen en la ventana: se anotan como factor al medir.
+3. Refrescar las SERP de Ubersuggest antes de editar (varias son anteriores al update).
+4. Sección «presencia internacional» en la home y /nosotros/, como componente del tema, después del veredicto (demo aprobada el 2-dic: https://claude.ai/artifact/64qRWUhJcVVzcSGqeaa8jv).
 
 ## Pendientes de Since: 6 datos (pedidos el 2026-11-28)
 
