@@ -1,3 +1,5 @@
+> Estado: ejecutado en código (2026-09-17). Plan de Sofi. Lo que dependía del deploy y de Search Console (re-medición con datos de campo) no quedó registrado [confirmar].
+
 # Plan de ejecución — SEO técnico (auditoría Lighthouse)
 
 **Fecha:** 2026-09-16
@@ -15,7 +17,7 @@ Solo SEO técnico: rendimiento / Core Web Vitals, HTML válido, rastreo, indexac
 - Contenido escaso en `/blog/categoria/casos-estudio/` (262 palabras): es on-page, no técnico.
 - `noindex, follow` en las 4 páginas legales (SEO 61–69): es intencional, no se corrige.
 
-## Qué NO se repite (ya hecho en `_plans/2026-08-31-auditoria-seo-tecnico.md`)
+## Qué NO se repite (ya hecho en `_plans/archivo/2026-08-31-auditoria-seo-tecnico.md`)
 
 Canonical sin barra final en 10 landings, og:image/sitemap con imágenes inexistentes, BlogPosting y LocalBusiness JSON-LD duplicados, categorías huérfanas, imágenes rotas, `hero` sin `/` inicial en categorías, página con meta-refresh en el sitemap. Tampoco se proponen 301 de servidor (GitHub Pages no los soporta; el meta-refresh de `_layouts/redirections.html` es la técnica correcta).
 
@@ -39,11 +41,11 @@ La sección "Links rotos" del CSV viene vacía: no hay 404 internos reportados.
 
 | Fase | Archivo | Prioridad | Esfuerzo estimado |
 | --- | --- | --- | --- |
-| 0 | [fase-0-validacion.md](fase-0-validacion.md) | Bloqueante | 1–2 h |
-| 1 | [fase-1-core-web-vitals.md](fase-1-core-web-vitals.md) | Crítica | 4–6 h |
-| 2 | [fase-2-html-rastreo-indexacion.md](fase-2-html-rastreo-indexacion.md) | Alta | 3–4 h |
-| 3 | [fase-3-javascript-tbt.md](fase-3-javascript-tbt.md) | Media | 3–5 h |
-| 4 | [fase-4-verificacion-monitoreo.md](fase-4-verificacion-monitoreo.md) | Cierre | 1–2 h |
+| 0 | [fase-0-validacion.md](2026-09-17-sofi-fase-0-validacion.md) | Bloqueante | 1–2 h |
+| 1 | [fase-1-core-web-vitals.md](2026-09-17-sofi-fase-1-core-web-vitals.md) | Crítica | 4–6 h |
+| 2 | [fase-2-html-rastreo-indexacion.md](2026-09-17-sofi-fase-2-html-rastreo-indexacion.md) | Alta | 3–4 h |
+| 3 | [fase-3-javascript-tbt.md](2026-09-17-sofi-fase-3-javascript-tbt.md) | Media | 3–5 h |
+| 4 | [fase-4-verificacion-monitoreo.md](2026-09-17-sofi-fase-4-verificacion-monitoreo.md) | Cierre | 1–2 h |
 
 ## Reglas de ejecución
 

@@ -1,6 +1,8 @@
+> Estado: vigente (2026-11-28). Sin cambios en el sitio hasta medir el 3-dic.
+
 # Caída de noviembre y gaps frente al top 10 — Since Ecuador (2026-11-28)
 
-Documento hermano en `since-web/_plans/2026-11-28-caida-core-update-y-gaps-tfidf.md`. Complementa los tres estudios del 5-nov (`2026-11-05-*`), que proponen herramientas nuevas y no analizan la caída.
+Documento hermano en `since-web/_plans/planes/2026-11-28-caida-core-update-y-gaps-tfidf.md`. Complementa los tres estudios del 5-nov (`2026-11-05-*`), que proponen herramientas nuevas y no analizan la caída.
 
 Julián pidió revisar el diagnóstico del equipo sobre la caída de los dos sitios y convertirlo en trabajo. Fuentes: Search Console (propiedad `https://agenciamarketingecuador.com/`), historial de git, SERP de Ubersuggest (Ecuador, sin refrescar: recogidas entre el 31-ago y el 22-nov) y el HTML servido de cada página del top.
 

@@ -1,3 +1,5 @@
+> Estado: ejecutado (2026-09-17). Fase del plan de Sofi: `archivo/2026-09-16-sofi-plan-seo-tecnico.md`.
+
 # Fase 1 — Core Web Vitals (CLS y LCP)
 
 **Prioridad:** crítica

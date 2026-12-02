@@ -1,3 +1,5 @@
+> Estado: en curso (2026-11-05). Pendiente del aval del usuario: no hay registro de aprobación. La primera jugada, el generador de link de WhatsApp, se publicó el 2026-11-30 (commit `c8170b8`); las demás siguen sin empezar.
+
 # Estudio: gaps de competencia + estrategias internacionales de contenido interactivo — Since Ecuador
 
 **Fecha:** 5 de noviembre de 2026
@@ -45,7 +47,7 @@
 | Estudios con datos propios que ganan enlaces y citas en IA | Siege Media (estudios trimestrales para clientes: +3.500 enlaces para Huntress en 15 meses) | No tiene datos propios publicados |
 | Diagnóstico o autoevaluación como gancho | HubSpot Website/AEO Grader, agencias con "website grader" | Solo el formulario de contacto |
 
-**Pendiente técnico relacionado:** `recursos-gratuitos.html` y `testimonios-de-clientes.html` tienen el `canonical` apuntando a **agenciasincemarketing.com** (otro dominio) y `sitemap: false`. Ya estaba anotado en `_plans/2026-09-26-revision-visibilidad-organica.md`. Si `/recursos-gratuitos/` va a ser el hub de herramientas, **hay que arreglarlo antes**. Si no, la autoridad que ganen las herramientas se va a otro dominio.
+**Pendiente técnico relacionado:** `recursos-gratuitos.html` y `testimonios-de-clientes.html` tienen el `canonical` apuntando a **agenciasincemarketing.com** (otro dominio) y `sitemap: false`. Ya estaba anotado en `_plans/archivo/2026-09-26-revision-visibilidad-organica.md`. Si `/recursos-gratuitos/` va a ser el hub de herramientas, **hay que arreglarlo antes**. Si no, la autoridad que ganen las herramientas se va a otro dominio.
 
 ---
 

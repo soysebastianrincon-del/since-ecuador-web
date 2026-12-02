@@ -1,6 +1,8 @@
+> Estado: ejecutado (2026-08-31)
+
 # Plan de optimización on-page — 3 páginas con datos reales de GSC
 
-**Estado:** ejecutado 2026-08-31 (ver sección "Ejecución" al final). Continúa el punto 5 de `_plans/2026-08-31-auditoria-seo-tecnico.md`.
+**Estado:** ejecutado 2026-08-31 (ver sección "Ejecución" al final). Continúa el punto 5 de `_plans/archivo/2026-08-31-auditoria-seo-tecnico.md`.
 **Fuente de datos:** Google Search Console, 2026-08-01 a 2026-08-28, a nivel de página y de query.
 
 ## Resumen ejecutivo
@@ -110,7 +112,7 @@ Se agregaron **7 enlaces desde 6 páginas** (más de los 3 mínimos del plan ori
 - `casos-exito.html` — enlace contextual en el CTA final
 - `_servicios/administracion-redes-sociales.html`, `_servicios/campanas-ads-y-embudos-de-venta.html`, `_servicios/posicionamiento-web-seo.html` — tarjeta nueva en "Recursos relacionados"
 
-**Hallazgo durante la ejecución:** los campos de front matter `related_services:`/`related_categories:` que casi todos los posts declaran **no alimentan ningún widget automático** — se verificó contra `_includes/` y `_layouts/`. El único lugar donde existe una variable llamada `related_services` es en `_layouts/servicios.html`, pero es una variable Liquid local (`site.servicios | sample: 3`) sin relación con el campo de front matter del mismo nombre. Las secciones "Recursos relacionados sobre X" en las páginas de servicio son HTML curado a mano, no generado dinámicamente. Esto significa que **declarar `related_services` en un post no lo enlaza a ningún lado por sí solo** — hay que agregar el enlace manualmente donde corresponda, como se hizo acá. Vale la pena revisar si conviene automatizar esto en algún momento (ver propuesta de skill al final de `_plans/2026-08-31-auditoria-seo-tecnico.md`).
+**Hallazgo durante la ejecución:** los campos de front matter `related_services:`/`related_categories:` que casi todos los posts declaran **no alimentan ningún widget automático** — se verificó contra `_includes/` y `_layouts/`. El único lugar donde existe una variable llamada `related_services` es en `_layouts/servicios.html`, pero es una variable Liquid local (`site.servicios | sample: 3`) sin relación con el campo de front matter del mismo nombre. Las secciones "Recursos relacionados sobre X" en las páginas de servicio son HTML curado a mano, no generado dinámicamente. Esto significa que **declarar `related_services` en un post no lo enlaza a ningún lado por sí solo** — hay que agregar el enlace manualmente donde corresponda, como se hizo acá. Vale la pena revisar si conviene automatizar esto en algún momento (ver propuesta de skill al final de `_plans/archivo/2026-08-31-auditoria-seo-tecnico.md`).
 
 ### 2. `/servicios/posicionamiento-web-seo/` — sección Quito + canibalización
 - **Corrección al diagnóstico original:** la sección "SEO para empresas en Quito y Guayaquil" con enlace a `/marketing-digital-quito/` **ya existía**, igual que el enlace de vuelta desde esa landing hacia el servicio de SEO — el plan asumía un hueco que no era tal. Se corrigió el anchor text en ambas direcciones ("Ver marketing en Quito" → "Ver agencia SEO en Quito"; "✨ Ver servicio" → "✨ Ver servicio de SEO en Quito") para mayor especificidad semántica.
@@ -123,4 +125,4 @@ Se agregó una sección nueva "Cómo trabajamos" (2 párrafos + 1 enlace) entre 
 Build local (`bundle exec jekyll build`) sin errores tras cada cambio. Se confirmaron por conteo de ocurrencias en el HTML compilado los 7 enlaces hacia el post de "mejores agencias" y los enlaces bidireccionales SEO↔Quito.
 
 ### Pendiente de esta ejecución
-Nada de esto está desplegado (ver punto 1 de "Pendiente" en `_plans/2026-08-31-auditoria-seo-tecnico.md`). Medir resultados en GSC a partir de 30 días **después** del deploy, no desde hoy.
+Nada de esto está desplegado (ver punto 1 de "Pendiente" en `_plans/archivo/2026-08-31-auditoria-seo-tecnico.md`). Medir resultados en GSC a partir de 30 días **después** del deploy, no desde hoy.

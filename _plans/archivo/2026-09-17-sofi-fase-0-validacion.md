@@ -1,3 +1,5 @@
+> Estado: ejecutado (2026-09-17). Fase del plan de Sofi: `archivo/2026-09-16-sofi-plan-seo-tecnico.md`.
+
 # Fase 0 — Validación de datos y línea base
 
 **Prioridad:** bloqueante (nada de las fases 1–3 se toca antes de esto)
@@ -8,7 +10,7 @@
 
 1. El CSV y PageSpeed (Ubersuggest, móvil, home) no coinciden: CLS 1.005 vs 0.000, LCP 3.9 s vs 2.0 s. Puede ser distinto dispositivo (desktop vs móvil), caché, o que la herramienta del CSV mida el CLS con el banner de cookies o sin CSS cargado.
 2. El CSV solo da el puntaje. No dice **qué auditoría** baja SEO a 92 ni Best Practices a 75.
-3. `_plans/2026-08-31-auditoria-seo-tecnico.md` dejó pendiente el deploy. Hay que confirmar que esos cambios están en producción antes de medir.
+3. `_plans/archivo/2026-08-31-auditoria-seo-tecnico.md` dejó pendiente el deploy. Hay que confirmar que esos cambios están en producción antes de medir.
 
 ## Tareas
 

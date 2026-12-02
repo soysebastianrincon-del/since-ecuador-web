@@ -1,3 +1,5 @@
+> Estado: ejecutado (2026-09-23)
+
 # Auditoría de Content Freshness — since-ecuador
 
 **Fecha:** 2026-09-23
@@ -14,7 +16,7 @@ Sofi pidió una auditoría de Content Freshness completa: fechas de publicación
 - HTML real renderizado en `_site/` (recién regenerado por el servidor Jekyll local — mismo contenido que `http://127.0.0.1:4000/`), parseado con BeautifulSoup para enlazado interno y schema JSON-LD.
 - Front matter real de los 68 archivos fuente (`_posts/`, `_servicios/`, páginas raíz).
 - Documentación interna: `CLAUDE.md`, `.claude/docs/plan-enlazado-interno.md`, `.claude/docs/frontmatter-variables.md`, `.claude/assets/referencias/estilo-redaccion.md`.
-- Trabajo previo relevante ya documentado en esta carpeta: `_plans/2026-08-31-plan-optimizacion-onpage-ctr.md` (ya resolvió una canibalización puntual entre `/servicios/posicionamiento-web-seo/` y `/blog/cuanto-cuesta-seo-ecuador/` para la query "cuanto cuesta el seo", reformulando la pregunta del FAQ de la página de servicio) y `_plans/2026-08-31-auditoria-seo-tecnico.md` / `_plans/2026-09-17-informe-ejecutivo-seo-tecnico-fases-0-4.md` (SEO técnico ya corregido: CWV, HTML, schema duplicado, sitemap, JS). Este documento no repite ni contradice ese trabajo — lo continúa donde el freshness de contenido queda fuera de su alcance.
+- Trabajo previo relevante ya documentado en esta carpeta: `_plans/archivo/2026-08-31-plan-optimizacion-onpage-ctr.md` (ya resolvió una canibalización puntual entre `/servicios/posicionamiento-web-seo/` y `/blog/cuanto-cuesta-seo-ecuador/` para la query "cuanto cuesta el seo", reformulando la pregunta del FAQ de la página de servicio) y `_plans/archivo/2026-08-31-auditoria-seo-tecnico.md` / `_plans/archivo/2026-09-17-informe-ejecutivo-seo-tecnico-fases-0-4.md` (SEO técnico ya corregido: CWV, HTML, schema duplicado, sitemap, JS). Este documento no repite ni contradice ese trabajo — lo continúa donde el freshness de contenido queda fuera de su alcance.
 
 ---
 
@@ -111,7 +113,7 @@ Esto se ejecuta en la misma pasada que el Hallazgo 1 (mismos 21 archivos), como 
 
 `.claude/docs/plan-enlazado-interno.md` ya establece que cada landing de ciudad debe recibir "2-3 enlaces a posts con keyword local" — no se está cumpliendo para Ambato, Loja y Manta.
 
-Nota metodológica que corrige la versión anterior de este documento: se verificó que el campo `related_services` del front matter **no genera ningún enlace automáticamente** (confirmado en `_plans/2026-08-31-plan-optimizacion-onpage-ctr.md` contra `_includes/` y `_layouts/` reales) — los 36 posts sí tienen al menos un enlace real a un servicio en el cuerpo, pero porque se escribió a mano en cada uno, no por ese campo. Vale saberlo para no asumir que declarar `related_services` en un post nuevo lo va a enlazar solo a nada.
+Nota metodológica que corrige la versión anterior de este documento: se verificó que el campo `related_services` del front matter **no genera ningún enlace automáticamente** (confirmado en `_plans/archivo/2026-08-31-plan-optimizacion-onpage-ctr.md` contra `_includes/` y `_layouts/` reales) — los 36 posts sí tienen al menos un enlace real a un servicio en el cuerpo, pero porque se escribió a mano en cada uno, no por ese campo. Vale saberlo para no asumir que declarar `related_services` en un post nuevo lo va a enlazar solo a nada.
 
 ### Qué se va a hacer
 
@@ -136,7 +138,7 @@ Se construye la página real del servicio, con la misma plantilla `layout: servi
 
 **Evidencia:** se filtraron las 1.469 queries de 16 meses por patrón de pregunta: 281 queries reales. `/blog/cuanto-cuesta-marketing-digital-ecuador/` (el post más genérico de precios) rankea en posiciones 1-9 para docenas de variantes de "cuánto cuesta X", incluyendo preguntas que le corresponden a posts específicos que **ya existen y ya tienen su propio precio publicado**: `cuanto-cuesta-seo-ecuador`, `cuanto-cuesta-google-ads-ecuador`, `cuanto-cuesta-branding-ecuador`, `cuanto-cuesta-video-corporativo-ecuador`, `cuanto-cuesta-manejo-redes-sociales-ecuador`, `cuanto-cuesta-pagina-web-ecuador`. En varios casos el post correcto sí gana la query (ej. "cuanto cuesta el seo" → `cuanto-cuesta-seo-ecuador`, posición 1.9), pero en otros el genérico se queda con la query que le correspondía al específico (ej. "cuanto cuesta un manual de marca", 10 impresiones, la responde `/servicios/branding/` en vez de `/blog/cuanto-cuesta-branding-ecuador/`).
 
-Esto es continuación directa del trabajo ya hecho el 2026-08-31 (`_plans/2026-08-31-plan-optimizacion-onpage-ctr.md`), que resolvió el mismo tipo de problema para una sola query ("cuanto cuesta el seo" entre el servicio de SEO y su post de precio). Este hallazgo es más amplio: afecta a 6 posts de precio distintos frente a un solo post genérico.
+Esto es continuación directa del trabajo ya hecho el 2026-08-31 (`_plans/archivo/2026-08-31-plan-optimizacion-onpage-ctr.md`), que resolvió el mismo tipo de problema para una sola query ("cuanto cuesta el seo" entre el servicio de SEO y su post de precio). Este hallazgo es más amplio: afecta a 6 posts de precio distintos frente a un solo post genérico.
 
 **Aclaración explícita, siguiendo la instrucción de Sofi:** este hallazgo y su solución **no tocan ningún precio**. No se compara qué precio es mejor, no se inventa ninguna cifra nueva, y donde un servicio no tiene precio publicado, se deja sin precio. Es un problema de a qué URL debe ir cada intención de búsqueda — título, H1 y primer párrafo — usando en cada caso el precio que esa página ya tiene publicado, tal cual está hoy.
 

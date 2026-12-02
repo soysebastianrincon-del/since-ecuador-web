@@ -1,7 +1,9 @@
+> Estado: en curso (2026-11-05). Pendiente del aval del usuario: no hay registro de aprobación. La primera jugada, el generador de link de WhatsApp, se publicó el 2026-11-30 (commit `c8170b8`); las demás siguen sin empezar.
+
 # Resumen: estrategias que podemos implementar en Since Ecuador
 
 **Fecha:** 5 de noviembre de 2026
-**Basado en:** `2026-11-05-estudio-estrategias-eeuu-ecuador-v2.md` (ahí están el detalle completo y las fuentes)
+**Basado en:** `planes/2026-11-05-estudio-estrategias-eeuu-ecuador-v2.md` (ahí están el detalle completo y las fuentes)
 **Objetivo:** atraer usuarios y vender los servicios de Since.
 **Estado:** pendiente de tu aval. No se ha tocado nada del sitio.
 

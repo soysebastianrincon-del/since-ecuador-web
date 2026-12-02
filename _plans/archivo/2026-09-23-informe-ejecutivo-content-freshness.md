@@ -1,10 +1,12 @@
+> Estado: ejecutado (2026-09-23)
+
 # Informe Ejecutivo — Auditoría de Content Freshness
 
 **Proyecto:** since-ecuador (agenciamarketingecuador.com)
 **Fecha de ejecución:** 23 de septiembre de 2026
 **Preparado por:** Sofi Cuspián (SEO), con asistencia de Claude
 **Estado:** Auditoría ejecutada y verificada en el entorno local. **Pendiente de revisión final y despliegue a producción.**
-**Documento técnico de referencia:** `_plans/2026-09-23-auditoria-content-freshness.md` (contiene el detalle técnico completo, archivo por archivo, de cada cambio)
+**Documento técnico de referencia:** `_plans/archivo/2026-09-23-auditoria-content-freshness.md` (contiene el detalle técnico completo, archivo por archivo, de cada cambio)
 
 ---
 
@@ -107,4 +109,4 @@ Se recomienda volver a revisar Search Console a los 30 y 60 días de que estos c
 2. Confirmar en producción, después del despliegue, la dirección `/instrucciones-rebuild/`.
 3. Revisión de resultados en Search Console a 30 y 60 días, según lo descrito arriba.
 
-El detalle técnico completo — archivo por archivo, con cada verificación realizada — queda documentado en `_plans/2026-09-23-auditoria-content-freshness.md`, dentro de este mismo repositorio, para cualquier consulta adicional.
+El detalle técnico completo — archivo por archivo, con cada verificación realizada — queda documentado en `_plans/archivo/2026-09-23-auditoria-content-freshness.md`, dentro de este mismo repositorio, para cualquier consulta adicional.

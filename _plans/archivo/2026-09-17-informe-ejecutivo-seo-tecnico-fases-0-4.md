@@ -1,3 +1,5 @@
+> Estado: ejecutado (2026-09-17)
+
 # Informe de ejecución — Auditoría y optimización SEO técnico
 
 **Sitio:** agenciamarketingecuador.com
@@ -143,9 +145,9 @@ Lo que no se pudo verificar con datos reales — porque depende de una URL públ
 
 Detalle técnico completo, archivo por archivo, en `_plans/sofi/`:
 
-- `_plans/sofi/README.md` — plan general, alcance y estado.
-- `_plans/sofi/fase-0-validacion.md` — validación de datos y línea base real.
-- `_plans/sofi/fase-1-core-web-vitals.md` — CLS, LCP, imágenes.
-- `_plans/sofi/fase-2-html-rastreo-indexacion.md` — HTML, sitemap, datos estructurados.
-- `_plans/sofi/fase-3-javascript-tbt.md` — JavaScript, TBT, limpieza de código.
-- `_plans/sofi/fase-4-verificacion-monitoreo.md` — sitemap, validación HTML, imágenes, verificación final y limpieza.
+- `_plans/archivo/2026-09-16-sofi-plan-seo-tecnico.md` — plan general, alcance y estado.
+- `_plans/archivo/2026-09-17-sofi-fase-0-validacion.md` — validación de datos y línea base real.
+- `_plans/archivo/2026-09-17-sofi-fase-1-core-web-vitals.md` — CLS, LCP, imágenes.
+- `_plans/archivo/2026-09-17-sofi-fase-2-html-rastreo-indexacion.md` — HTML, sitemap, datos estructurados.
+- `_plans/archivo/2026-09-17-sofi-fase-3-javascript-tbt.md` — JavaScript, TBT, limpieza de código.
+- `_plans/archivo/2026-09-17-sofi-fase-4-verificacion-monitoreo.md` — sitemap, validación HTML, imágenes, verificación final y limpieza.

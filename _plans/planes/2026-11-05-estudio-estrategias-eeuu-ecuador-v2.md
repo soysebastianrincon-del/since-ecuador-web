@@ -1,10 +1,12 @@
+> Estado: en curso (2026-11-05). Pendiente del aval del usuario: no hay registro de aprobación. La primera jugada, el generador de link de WhatsApp, se publicó el 2026-11-30 (commit `c8170b8`); las demás siguen sin empezar.
+
 # Estudio profundo v2: estrategias de agencias top (EE. UU. y otros mercados) que Since puede ser la primera en aplicar en Ecuador
 
 **Fecha:** 5 de noviembre de 2026
 **Sitio:** agenciamarketingecuador.com
 **Objetivo de negocio:** atraer usuarios y **vender servicios de Since**.
 **Estado:** investigación terminada, **pendiente de tu aval**. No se tocó ningún archivo del sitio.
-**Reemplaza y amplía:** `2026-11-05-estudio-gaps-contenido-interactivo.md`. Las propuestas de herramientas de ese documento siguen vigentes y aparecen aquí integradas en el plan.
+**Reemplaza y amplía:** `planes/2026-11-05-estudio-gaps-contenido-interactivo.md`. Las propuestas de herramientas de ese documento siguen vigentes y aparecen aquí integradas en el plan.
 
 ---
 
@@ -45,7 +47,7 @@ Donde **sí hay espacio para ser los primeros** es en lo que las agencias de EE.
 
 | Hecho | Fuente | Implicación |
 |---|---|---|
-| El equipo está en **Bogotá** y atiende Ecuador a distancia | `/como-trabajamos/`, `_plans/2026-10-08-kit-comercial-ecuador.md` | Las estrategias **presenciales** (eventos, visitas) rinden menos. Las que **generan confianza a distancia** (video, demo en vivo, casos con nombre, transparencia) rinden más |
+| El equipo está en **Bogotá** y atiende Ecuador a distancia | `/como-trabajamos/`, `_plans/informes/2026-10-08-kit-comercial-ecuador.md` | Las estrategias **presenciales** (eventos, visitas) rinden menos. Las que **generan confianza a distancia** (video, demo en vivo, casos con nombre, transparencia) rinden más |
 | Objeciones documentadas: (1) desconfianza al enterarse de que son de Colombia; (2) esperan que alguien vaya a grabar | Kit comercial | Las jugadas 1, 3 y 9 atacan directamente la objeción (1) |
 | **Precios públicos**: redes desde $180/mes, Google Ads desde $220/mes; contrato mes a mes | `precios-redes-sociales-ecuador.html`, `precios-google-ads-ecuador.html`, kit | Since **ya practica** la transparencia de precios estilo WebFX. Falta convertirla en herramienta (cotizador) |
 | El agente IA se vende con **"pide una demo gratis"** por WhatsApp | `_servicios/agente-ia-ventas.html` | La demo depende de que alguien responda. Una demo instantánea quita esa fricción |

@@ -1,3 +1,5 @@
+> Estado: ejecutado (2026-09-26)
+
 # 2026-09-26 — Revisión de visibilidad orgánica (réplica del diagnóstico de since-web)
 
 ## Contexto

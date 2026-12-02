@@ -1,8 +1,10 @@
+> Estado: ejecutado (2026-11-07)
+
 # Encabezados H1–H3 con keyword (2026-11-07)
 
 ## Contexto
 
-Regla de Juli: cada H1–H3 lleva una keyword real, distinta en cada encabezado de la misma URL y elegida por intención de búsqueda. Leídos en orden, los encabezados cuentan la oferta. Se reescriben las fórmulas prohibidas ("Por qué elegir Since…", "Cómo trabajamos", "Conoce…", "¿Listo…?", "¿Tienes una empresa en…?", "Servicios relacionados:", "Ventajas…") y los encabezados sin keyword. Ningún encabezado ofrece algo gratis. Este sitio solo usa keywords de Ecuador. Complementa `2026-09-28-mapa-keywords-subtitulos.md`.
+Regla de Juli: cada H1–H3 lleva una keyword real, distinta en cada encabezado de la misma URL y elegida por intención de búsqueda. Leídos en orden, los encabezados cuentan la oferta. Se reescriben las fórmulas prohibidas ("Por qué elegir Since…", "Cómo trabajamos", "Conoce…", "¿Listo…?", "¿Tienes una empresa en…?", "Servicios relacionados:", "Ventajas…") y los encabezados sin keyword. Ningún encabezado ofrece algo gratis. Este sitio solo usa keywords de Ecuador. Complementa `estrategia/2026-09-28-mapa-keywords-subtitulos.md`.
 
 ## Hallazgos
 

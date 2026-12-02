@@ -1,3 +1,5 @@
+> Estado: ejecutado (2026-09-17). Fase del plan de Sofi: `archivo/2026-09-16-sofi-plan-seo-tecnico.md`.
+
 # Fase 4 — Verificación, despliegue y monitoreo
 
 **Prioridad:** cierre
@@ -67,7 +69,7 @@ Hallazgos y correcciones, todos en `sitemap.xml`:
 1. **Home duplicada.** El bucle de "páginas genéricas" no excluía `/` cuando ya había una entrada dedicada para la home más arriba en el archivo → se agregó la condición de exclusión que faltaba.
 2. **Categorías de blog duplicadas.** Existía un bucle legado que iteraba `site.category_order` (de `_config.yml`) generando una `<url>` por categoría, en paralelo al bucle de páginas genéricas que **ya** incluye las páginas físicas de categoría (`blog/categoria/*/index.html`) y sí respeta `noindex` por página. El bucle legado no respetaba `noindex` y duplicaba las URLs. Se eliminó y se dejó un comentario explicando por qué. Para no perder el `changefreq`/`priority` que ese bucle les daba, se agregó `sitemap: {changefreq: weekly, priority: 0.6}` al frontmatter de `blog/categoria/casos-estudio/index.html` y `blog/categoria/estrategias-marketing/index.html` (las únicas dos categorías con página física hoy).
 3. **6 imágenes de servicios rotas en `<image:image>`.** El bucle de `site.servicios` armaba `<image:loc>` con `service.hero` tal cual, pero las páginas de servicio **no** tienen un archivo AVIF sin sufijo — solo variantes `-440`/`-768`/`-1024`/`-1440`/`-1920` (confirmado leyendo `_includes/hero-picture.html`, que siempre sufija). Se corrigió agregando el sufijo `-1920` antes de armar la URL, igual que hace `hero-picture.html`.
-4. **1 imagen rota en `blog/index.html`.** El frontmatter tenía `hero: img/blog-since.avif` (sin el `/` inicial). La página en sí renderizaba bien porque el layout usa el filtro `relative_url`, que normaliza esa falta; pero el sitemap arma la URL de imagen con concatenación de string directa, sin ese filtro, así que exponía el typo como una URL de imagen rota. Se agregó el `/` que faltaba. Es el mismo patrón de bug ("hero sin `/` inicial") que ya se había corregido antes en otras páginas — ver "Qué NO se repite" en `_plans/sofi/README.md`.
+4. **1 imagen rota en `blog/index.html`.** El frontmatter tenía `hero: img/blog-since.avif` (sin el `/` inicial). La página en sí renderizaba bien porque el layout usa el filtro `relative_url`, que normaliza esa falta; pero el sitemap arma la URL de imagen con concatenación de string directa, sin ese filtro, así que exponía el typo como una URL de imagen rota. Se agregó el `/` que faltaba. Es el mismo patrón de bug ("hero sin `/` inicial") que ya se había corregido antes en otras páginas — ver "Qué NO se repite" en `_plans/archivo/2026-09-16-sofi-plan-seo-tecnico.md`.
 
 Estado final del script: 0 errores (XML válido, todas las `<loc>` existen en `_site`, sin duplicados, sin `noindex`/canonical ajena colada).
 

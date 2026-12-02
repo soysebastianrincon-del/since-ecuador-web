@@ -1,3 +1,5 @@
+> Estado: ejecutado (2026-10-08)
+
 # 2026-10-08 — Objeciones "equipo en Colombia" y "quiero grabación presencial"
 
 ## Contexto
@@ -86,7 +88,7 @@ Since trabaja a distancia con clientes de todas las ciudades y no ofrece producc
 - **`llms.txt`:** oficina en Bogotá y enlace a `/como-trabajamos/`.
 
 **Kit comercial**
-- `_plans/2026-10-08-kit-comercial-ecuador.md`: guion de WhatsApp, respuestas a objeciones, guion del video del equipo, estructura de la propuesta, guía de grabación para el cliente y qué medir.
+- `_plans/informes/2026-10-08-kit-comercial-ecuador.md`: guion de WhatsApp, respuestas a objeciones, guion del video del equipo, estructura de la propuesta, guía de grabación para el cliente y qué medir.
 
 **QA**
 - Build OK y JSON-LD válido en las 7 páginas tocadas.

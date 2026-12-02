@@ -1,3 +1,5 @@
+> Estado: ejecutado (2026-08-31)
+
 # Auditoría técnica SEO y corrección de bugs — 2026-08-31
 
 ## Contexto

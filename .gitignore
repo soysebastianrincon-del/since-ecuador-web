@@ -6,3 +6,6 @@ _site/
 # Claude AI (configuración personal de cada equipo)
 .claude/settings.local.json
 .claude/scheduled_tasks.lock
+
+# Material del cliente (portadas y fotos originales): fuera de git, sin respaldo propio
+_plans/material/
