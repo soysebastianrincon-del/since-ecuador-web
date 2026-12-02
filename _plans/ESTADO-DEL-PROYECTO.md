@@ -21,7 +21,7 @@ Antes de editar, lee `.claude/CLAUDE.md` (servicios, front matter, tono de marca
 | Caída de noviembre | Diagnosticada el 28-nov. Veredicto el 10-dic (decisión de Julián, 2-dic) | Lectura preliminar el 3-dic; veredicto el 10-dic con la ventana del 2 al 8-dic | `planes/2026-11-28-caida-core-update-y-gaps-tfidf.md` |
 | Gaps TF-IDF y bloques de páginas en otros idiomas | Pendiente, después del veredicto | Un tipo de cambio por página y como máximo un tercio de las páginas con clics a la vez. 10 tarjetas en Trello (etiqueta Since Ecuador) | mismo plan |
 | Estrategias del 5-nov (herramientas nuevas) | Sin aval registrado de Julián. Primera jugada publicada: `/generador-link-whatsapp/` (30-nov, `c8170b8`, y ajuste de Camilo el 1-dic, `1df5d5d`) | Que Julián apruebe o descarte las demás | `planes/2026-11-05-resumen-estrategias-since.md` |
-| Migración al tema compartido `since-tema` | Sin empezar. Solo cambia la presentación (URL, title, description, H1, contenido, schema y enlaces se quedan igual), por plantilla y en lotes medidos 28 días | Inventario de lo que le falta al tema antes de migrar | `~/dev/sitios/since-web/_plans/planes/2026-12-02-mexico-y-rediseno.md` |
+| Migración al tema compartido `since-tema` | Sin empezar. Solo cambia la presentación (URL, title, description, H1, contenido, schema y enlaces se quedan igual), por plantilla y en lotes medidos 28 días | Inventario hecho el 2-dic; Julián decide D1 a D4 | `~/dev/sitios/since-web/_plans/planes/2026-12-02-requisitos-migracion-tema.md` |
 
 ## Pendientes nuestros: 4
 

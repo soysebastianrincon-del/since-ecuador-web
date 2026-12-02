@@ -17,3 +17,7 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 ### 2026-12-02 — Canonical propio en el generador de link de WhatsApp
 
 - `/generador-link-whatsapp/` apuntaba con canonical a `agenciasincemarketing.com/generador-link-whatsapp/`, que da 404 (`1df5d5d`). Se quitó la línea: ahora el canonical es la propia URL de Ecuador. Pedido de Julián, pese a la pausa, porque bloqueaba la indexación.
+
+### 2026-12-02 — Inventario para migrar Ecuador al tema compartido
+
+- Lo que le falta al tema para alojar Ecuador: `since-web/_plans/planes/2026-12-02-requisitos-migracion-tema.md`.
