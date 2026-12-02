@@ -1,5 +1,7 @@
 # CLAUDE.md - Archivo Maestro de Skills para Since Marketing
 
+**Antes de cualquier trabajo, lee `_plans/ESTADO-DEL-PROYECTO.md`:** estado, pendientes y mediciones del sitio.
+
 ## Descripción del Proyecto: Since Marketing
 
 Since Marketing es una agencia de marketing digital especializada en estrategias de crecimiento para empresas en Latinoamérica. Este repositorio es el sitio Ecuador, desarrollado con Jekyll y alojado en `https://agenciamarketingecuador.com`.
