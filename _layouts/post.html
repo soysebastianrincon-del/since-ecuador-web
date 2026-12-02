@@ -67,7 +67,7 @@ layout: default
       <a href="{{ author.linkedin }}" rel="nofollow noreferrer noopener" target="_blank" class="btn btn-secondary" title="Perfil de {{ page.author }} en LinkedIn">Ver perfil en LinkedIn</a>
       {% endif %}
       {% if author.website %}
-      <a href="{{ author.website }}" rel="noopener noreferrer" target="_blank" class="btn btn-primary" title="Mira la web del SEO Julián Franco">Mira la web del SEO Julián Franco</a>
+      <a href="{{ author.website }}" rel="noopener noreferrer" target="_blank" class="btn btn-primary" title="{{ author.website_label | default: 'Ver su web' }}">{{ author.website_label | default: 'Ver su web' }}</a>
       {% endif %}
     </div>
   </div>
