@@ -8,7 +8,7 @@ Antes de editar, lee `.claude/CLAUDE.md` (servicios, front matter, tono de marca
 
 ## agenciamarketingecuador.com en GitHub Pages con GitHub Actions
 
-- **Repo y publicación:** `Klerpson/since-ecuador` (privado), rama `main`. Cada push corre `.github/workflows/publicar.yml`: Jekyll (Ruby 3.3, versión del `Gemfile.lock`), minifica el JS con esbuild 0.28.2, indexa con Pagefind 1.5.2 y publica en GitHub Pages. El dominio va en `CNAME` y en la configuración de Pages.
+- **Repo y publicación:** `Klerpson/since-ecuador` (privado), rama `main`. Cada push corre `.github/workflows/publicar.yml`: Jekyll (Ruby 3.3, versión del `Gemfile.lock`), minifica el JS con esbuild 0.28.2, indexa con Pagefind 1.5.2 y publica en GitHub Pages. El dominio va en `CNAME` y en la configuración de Pages. Decisión de Julián (2-dic): pasará a Cloudflare Pages en la cuenta de Since, como Colombia y México, en un cambio aparte de cualquier lote de migración.
 - **Redirecciones:** carpeta `_redirects/` (por ejemplo, `/servicios/creacion-audiovisual/` → redes sociales).
 - **Medición:** GTM `GTM-KMQGBW4K` · GA4 `properties/525233801` · Search Console `https://agenciamarketingecuador.com/` (cuenta «seo») · Bing [confirmar]. `whatsapp_contact` se dispara al abrir WhatsApp desde el 18-nov (`d4a850d`). Hasta el 4-nov el aviso de cookies arrancaba en denegado: para comparar visitas con periodos anteriores, se usa Search Console.
 - **Indexación:** `sitemap.xml` con `lastmod` real desde el 10-nov (`2a4edfc`); el aviso a buscadores sale de `~/dev/apps/indexar-clientes`. Informes automáticos: `informe-seo` (`clientes.since-ecuador`).
