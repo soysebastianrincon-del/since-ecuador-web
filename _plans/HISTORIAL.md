@@ -21,3 +21,8 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 ### 2026-12-02 — Inventario para migrar Ecuador al tema compartido
 
 - Lo que le falta al tema para alojar Ecuador: `since-web/_plans/planes/2026-12-02-requisitos-migracion-tema.md`.
+
+### 2026-12-02 — SERP y TF-IDF repetidos sin gastar créditos
+
+- SERP de Google del 2-dic con `gl=ec` (6 consultas, incluidas «plan de marketing digital» y «manejo de redes sociales», antes vacías) y páginas del top leídas con `curl`; 0 créditos de Ubersuggest. Ninguna página tocada.
+- Tabla de gaps: `planes/2026-12-02-gaps-tfidf-serp-refrescadas.md`.
