@@ -26,3 +26,8 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 
 - SERP de Google del 2-dic con `gl=ec` (6 consultas, incluidas «plan de marketing digital» y «manejo de redes sociales», antes vacías) y páginas del top leídas con `curl`; 0 créditos de Ubersuggest. Ninguna página tocada.
 - Tabla de gaps: `planes/2026-12-02-gaps-tfidf-serp-refrescadas.md`.
+
+### 2026-12-03 — Fuente por fila y fecha de corte en las páginas de precios (Sofía)
+
+- `/precios-redes-sociales-ecuador/` y `/precios-google-ads-ecuador/`: tabla de precios de mercado con fuente enlazada por fila (`nofollow`), fecha de corte 3-dic y aviso de que no son tarifas de Since. Los rangos sin fuente se cambiaron por los publicados (redes $200–390 y $599–790; gestión de Google Ads $129–300, $400–490 y desde $890); `resumen` y FAQ schema alineados.
+- Fuera, por decisión del equipo: cómo se cobra, acceso a cuentas y comparar cotizaciones. La guía de costos no se toca hasta el 22-dic (28 días desde `acf3ebb`). Tarjeta: https://trello.com/c/uq4LZlTH
