@@ -44,3 +44,7 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - `/blog/manejo-profesional-redes-sociales/`: 3 fuera (texto y dos H2). Se arregló el índice: el enlace a «Los tres niveles» apuntaba a un ancla que no existía.
 - `/servicios/administracion-redes-sociales/`: 11 fuera (dos H2, tres H3, alts y textos de tarjetas). Title, H1, FAQ y schema sin cambios.
 - Tarjeta: https://trello.com/c/kN0K7wzo
+
+### 2026-12-04 — Servicio SEO: visibilidad en ChatGPT y Gemini
+
+- `/servicios/posicionamiento-web-seo/`: el bloque «Posicionamiento en Google sostenible» pasa a «Visibilidad en Google, ChatGPT y Gemini a largo plazo» (unas 15 palabras más) y la tarjeta de recursos «4 estrategias» se cambia por la guía «Cómo aparecer en ChatGPT y Gemini». Title, H1 y FAQ sin cambios. Tarjeta: https://trello.com/c/hopUAGC6
