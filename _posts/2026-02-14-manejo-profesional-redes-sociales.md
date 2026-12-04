@@ -7,7 +7,7 @@ excerpt: "No todas las agencias que administran tus redes te hacen crecer. La di
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-02-14 09:00:00 -0500
-last_modified_at: 2026-11-05
+last_modified_at: 2026-12-04
 hero: /img/manejo-redes-sociales-ecuador.avif
 jpg: /img/manejo-redes-sociales-ecuador.jpg
 alt: "Equipo de community managers trabajando en Quito"
@@ -31,13 +31,13 @@ faq:
     respuesta: "Porque se enfoca en vanity metrics (likes, impresiones, seguidores) en vez de business metrics (leads, conversiones, ventas), tiene alta rotación y usa el mismo estilo genérico para todos sus clientes. Cada mes sin resultados, la marca pierde posicionamiento frente a su competencia."
 ---
 
-En Ecuador, todavía existe la creencia de que el "manejo de redes sociales" es solo publicar fotos bonitas tres veces por semana.
+Todavía existe la creencia de que el "manejo de redes sociales" es solo publicar fotos bonitas tres veces por semana.
 
 **En este artículo**
 
 - [El problema del "sobrinity manager"](#por-qué-el-sobrinity-manager-destruye-tu-marca)
-- [Los tres niveles del mercado](#los-tres-niveles-del-mercado-y-qué-cambia-entre-ellos)
-- [Qué debe incluir un manejo profesional](#qué-debe-incluir-un-servicio-profesional-de-redes-sociales-en-ecuador)
+- [Los tres niveles del mercado](#los-tres-niveles-de-agencias-de-redes-sociales)
+- [Qué debe incluir un manejo profesional](#qué-debe-incluir-un-servicio-profesional-de-redes-sociales)
 - [Caso real: ROI de 8x](#caso-real-restaurante-en-cumbayá)
 
 > **En resumen:**
@@ -60,7 +60,7 @@ El mercado ecuatoriano está saturado de freelancers que cobran tarifas irrisori
 
 **Un manejo profesional no se trata de "postear". Se trata de construir un canal de ventas sostenible.**
 
-## Los tres niveles de agencias de redes sociales en Ecuador
+## Los tres niveles de agencias de redes sociales
 
 Hablemos claro de dinero. Estos son los tres niveles reales del mercado local:
 
@@ -76,7 +76,7 @@ El mayor riesgo del freelancer no es el precio, es la **alta rotación** y la fa
 
 La agencia estratégica cobra más porque **asume responsabilidad sobre los resultados**, no solo sobre la ejecución. Esa diferencia vale exactamente lo que cuesta.
 
-## Qué debe incluir un servicio profesional de redes sociales en Ecuador
+## Qué debe incluir un servicio profesional de redes sociales
 
 Si vas a contratar una agencia hoy, **exige esto en el contrato**:
 

@@ -36,3 +36,11 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 
 - `/blog/mejores-agencias-marketing-digital-ecuador/`: 7 fichas (bio.ec, Blue Nova, Esteban Eras, Jhon Linares, Monkey Plus, Roeh y Since) con qué es y sede, años, clientes, especialidad, precio publicado y fuente, todo tomado de la web de cada agencia el 3-dic. Método de selección y fecha en el texto, y H2 «Cuándo no elegir a Since». `last_modified_at` 2026-12-03. Encabezados propios: 4 → 13.
 - Quedaron fuera Medium Multimedia e Intelligenta: su web no se pudo consultar ese día. El párrafo de Since decía «planes desde $550/mes»: corregido a $180/mes, como el resumen. Tarjeta: https://trello.com/c/eyKs4RNH
+
+### 2026-12-04 — Menos repetición de «Ecuador» según el TF-IDF del 2-dic
+
+- Julián pidió el 3-dic editar con lo descubierto. Un solo tipo de cambio por página: bajar «Ecuador», el término que más sobra frente al top.
+- `/blog/plan-de-marketing-digital-como-hacerlo/`: 4 menciones fuera (texto, enlace y alt).
+- `/blog/manejo-profesional-redes-sociales/`: 3 fuera (texto y dos H2). Se arregló el índice: el enlace a «Los tres niveles» apuntaba a un ancla que no existía.
+- `/servicios/administracion-redes-sociales/`: 11 fuera (dos H2, tres H3, alts y textos de tarjetas). Title, H1, FAQ y schema sin cambios.
+- Tarjeta: https://trello.com/c/kN0K7wzo

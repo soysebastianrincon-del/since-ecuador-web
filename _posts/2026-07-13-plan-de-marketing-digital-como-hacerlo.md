@@ -7,10 +7,10 @@ excerpt: "Un plan no es una lista de publicaciones: es la diferencia entre inver
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-07-13 09:00:00 -0500
-last_modified_at: 2026-07-13 09:00:00 -0500
+last_modified_at: 2026-12-04 09:00:00 -0500
 hero: /img/plan-marketing-digital-paso-a-paso-ecuador.avif
 jpg: /img/agencia-marketing-digital-guayaquil-ecuador.jpg
-alt: "Plan de marketing digital paso a paso para empresas en Ecuador"
+alt: "Plan de marketing digital paso a paso para empresas"
 tags: [plan-de-marketing-digital, estrategia-digital, marketing-digital-ecuador]
 sitemap: { changefreq: monthly, priority: 0.7 }
 related_services: [administracion-redes-sociales, campanas-ads-y-embudos-de-venta]
@@ -26,7 +26,7 @@ faq:
     respuesta: "Sí, incluso más que una empresa grande, porque el margen de error es menor. Un plan simple de una página evita gastar en canales equivocados y permite enfocar el presupuesto donde sí hay retorno."
 ---
 
-La mayoría de empresas en Ecuador no fracasan en marketing digital por falta de esfuerzo, sino por falta de plan. Publican, pautan y prueban cosas sueltas, y al final del mes nadie sabe qué funcionó. Un plan de marketing digital resuelve justo eso: convierte "queremos vender más por internet" en un mapa concreto.
+La mayoría de empresas no fracasan en marketing digital por falta de esfuerzo, sino por falta de plan. Publican, pautan y prueban cosas sueltas, y al final del mes nadie sabe qué funcionó. Un plan de marketing digital resuelve justo eso: convierte "queremos vender más por internet" en un mapa concreto.
 
 A diferencia de un listado de tácticas, aquí el foco es el **proceso** para construir tu propio plan, con un ejemplo aplicado.
 
@@ -74,7 +74,7 @@ Ese plan cabe en una página y ya es infinitamente mejor que "publiquemos más".
 
 ## Del plan de marketing digital a la ejecución
 
-Tener el plan es la mitad; ejecutarlo con constancia es la otra. Si todavía estás en la base, primero entiende [qué es el marketing digital](/blog/que-es-marketing-digital-guia-ecuador/); si buscas tácticas concretas para Ecuador, mira las [4 estrategias que sí generan ventas](/blog/estrategias-marketing-digital/).
+Tener el plan es la mitad; ejecutarlo con constancia es la otra. Si todavía estás en la base, primero entiende [qué es el marketing digital](/blog/que-es-marketing-digital-guia-ecuador/); si buscas tácticas concretas, mira las [4 estrategias que sí generan ventas](/blog/estrategias-marketing-digital/).
 
 ## Preguntas frecuentes sobre el plan de marketing digital
 
@@ -94,7 +94,7 @@ Sí, más que una empresa grande: el margen de error es menor. Un plan simple de
   <h3>Más guías de estrategia digital:</h3>
   <ul>
     <li><a href="/blog/que-es-marketing-digital-guia-ecuador/">Qué es el marketing digital: guía base</a></li>
-    <li><a href="/blog/estrategias-marketing-digital/">4 estrategias de marketing digital para Ecuador</a></li>
+    <li><a href="/blog/estrategias-marketing-digital/">4 estrategias de marketing digital</a></li>
     <li><a href="/blog/cuanto-cuesta-marketing-digital-ecuador/">Cuánto cuesta el marketing digital en Ecuador</a></li>
   </ul>
   <h3>Servicios para ejecutar tu plan de marketing:</h3>
