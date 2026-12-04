@@ -100,3 +100,16 @@ Ninguna en el sitio. Este documento y sus scripts de lectura (en el scratchpad d
 | Sofia | Costo de un empleado con prestaciones frente a la agencia en «cómo elegir agencia» | https://trello.com/c/BaDMWzsW |
 
 Se crearon 13 en total; las otras 3 son solo del sitio hermano. Ninguna página existente se toca antes de la medición del 3-dic.
+
+## Lectura del 3-dic (hecha el 4-dic): no hay recuperación
+
+Search Console, solo Ecuador. Clics / impresiones / posición. Base 1 = 26-oct a 1-nov; base 2 = 2 a 8-nov; después = 25-nov a 1-dic.
+
+| Página | Base 1 | Base 2 | Después | Lectura |
+|---|---|---|---|---|
+| Sitio completo | 24 / 2.225 / 16,5 | 37 / 2.202 / 15,8 | 26 / 3.654 / 29,5 | No recuperó la posición; las impresiones suben |
+| `/` | 1 / 383 / 26,2 | 2 / 413 / 25,3 | 0 / 843 / 31,5 | No recuperó |
+| `/blog/cuanto-cuesta-marketing-digital-ecuador/` | 0 / 51 / 6,5 | 1 / 73 / 2,5 | 0 / 72 / 8,1 | No recuperó |
+| `/marketing-digital-quito/` | 1 / 131 / 31,7 | 0 / 127 / 34,6 | 0 / 335 / 56,3 | No recuperó |
+
+Decisión: sin reversiones en Ecuador (no hay una página con un cambio propio que explique la caída). Se vuelve a leer el 10-dic con la ventana del 2 al 8-dic. El 4-dic se publicaron cambios de repetición en el plan de marketing, manejo de redes y el servicio de redes (`e91c38f`).
