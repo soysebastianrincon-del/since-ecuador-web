@@ -48,3 +48,10 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 ### 2026-12-04 — Servicio SEO: visibilidad en ChatGPT y Gemini
 
 - `/servicios/posicionamiento-web-seo/`: el bloque «Posicionamiento en Google sostenible» pasa a «Visibilidad en Google, ChatGPT y Gemini a largo plazo» (unas 15 palabras más) y la tarjeta de recursos «4 estrategias» se cambia por la guía «Cómo aparecer en ChatGPT y Gemini». Title, H1 y FAQ sin cambios. Tarjeta: https://trello.com/c/hopUAGC6
+
+### 2026-12-07 — Plazo, propiedad y costo anual en diseño web (Sofía)
+
+- `/servicios/creacion-paginas-web/`: una línea bajo los planes con cronograma, web propia sin permanencia y hosting a $0 en la corporativa. Sale un párrafo de cierre sin datos, para no alargar la página. Title, H1, precios, FAQ y schema sin cambios.
+- `/blog/cuanto-cuesta-pagina-web-ecuador/`: un párrafo tras la tabla con los tres datos que se piden antes de firmar y lo que incluye la web corporativa.
+- Solo se usó lo ya publicado o decidido (sin permanencia: Julián, 28-sep). Sin plazo en semanas, titular del dominio ni costo del segundo año de catálogo y Shopify: Since no los ha confirmado.
+- Medir el 4-ene (28 días). Colombia, desde el 1-ene: su página cambió el 4-dic. Tarjeta: https://trello.com/c/PhrdcGSn
