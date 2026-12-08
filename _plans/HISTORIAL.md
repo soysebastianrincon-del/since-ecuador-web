@@ -61,3 +61,9 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Respuesta de Since (13:17): el mismo diseño en los tres países con `since-tema`; logo amarillo y blanco sobre fondo negro, menú y página en blanco, separadores plateados, pie negro y sin naranja; cada sitio se presenta como agencia de su país; se retira el plan más pequeño de redes; el equipo propone los precios de web y SEO de 2027.
 - Creados: `_plans/ficha.md` y `_plans/informes/2026-12-08-keywords-ecuador.md` (mapa de una keyword por URL y canibalización de la home). Mercados y pedido en `since-web/_plans/informes/`. Ninguna página tocada. Sin commits todavía.
 - Plan y orden: `~/dev/claude-personal/planes/2026-12-08-since-tres-proyectos-por-pais-plan.md` y `2026-12-08-since-por-pais-fichas-y-estudio-de-keywords-de-colombia-ecua.md`.
+
+### 2026-12-08 (tarde) - Respuestas de Julián en la ficha
+- Por qué: Julián respondió a las 14:41 las preguntas del pedido a Since.
+- Respuestas de Julián (14:41): ningún país incluye video; se retira toda oferta gratis; «desde 2018» y «más de 100 empresas»; Julián es el asociado profesional que gerencia la web y el SEO, y sus precios de web y SEO son los de juli.com.co; permanencia: ninguna; cada país es una agencia propia que enlaza a los otros dos como sedes aparte; facturación, impuestos, titularidad, aprobaciones y contactos de Ecuador y México están fuera del alcance.
+- Cambió: `_plans/ficha.md` (29/25 a 9/14 en `[dato]`/`[confirmar]`) y `_plans/ESTADO-DEL-PROYECTO.md`. Los cambios de sitio (gratis, video, más de 100, precios de juli, dirección de Bogotá) están en `since-web/_plans/informes/2026-12-08-fichas-hallazgos.md` y esperan el veredicto del 10-dic. Ninguna página tocada. Commit previo: `eb10605`.
+- Plan y orden: `~/dev/claude-personal/planes/2026-12-08-since-por-pais-fichas-y-estudio-de-keywords-de-colombia-ecua.md` (casilla 10).
