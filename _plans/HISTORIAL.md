@@ -55,3 +55,9 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - `/blog/cuanto-cuesta-pagina-web-ecuador/`: un párrafo tras la tabla con los tres datos que se piden antes de firmar y lo que incluye la web corporativa.
 - Solo se usó lo ya publicado o decidido (sin permanencia: Julián, 28-sep). Sin plazo en semanas, titular del dominio ni costo del segundo año de catálogo y Shopify: Since no los ha confirmado.
 - Medir el 4-ene (28 días). Colombia, desde el 1-ene: su página cambió el 4-dic. Tarjeta: https://trello.com/c/PhrdcGSn
+
+### 2026-12-08 - Ecuador como proyecto propio: ficha, estudio de keywords y respuesta de Since
+- Por qué: Julián cree que Ecuador está penalizado por compartir contenido con Colombia. Search Console no muestra penalización por duplicado: las 10 URL principales están indexadas con su canónica. Decisiones de Julián: cada sitio atiende solo su país (este deja Bogotá, Medellín y Cali; Venezuela y Panamá van con Colombia) y el teléfono de Colombia es 316 052 0942.
+- Respuesta de Since (13:17): el mismo diseño en los tres países con `since-tema`; logo amarillo y blanco sobre fondo negro, menú y página en blanco, separadores plateados, pie negro y sin naranja; cada sitio se presenta como agencia de su país; se retira el plan más pequeño de redes; el equipo propone los precios de web y SEO de 2027.
+- Creados: `_plans/ficha.md` y `_plans/informes/2026-12-08-keywords-ecuador.md` (mapa de una keyword por URL y canibalización de la home). Mercados y pedido en `since-web/_plans/informes/`. Ninguna página tocada. Sin commits todavía.
+- Plan y orden: `~/dev/claude-personal/planes/2026-12-08-since-tres-proyectos-por-pais-plan.md` y `2026-12-08-since-por-pais-fichas-y-estudio-de-keywords-de-colombia-ecua.md`.
