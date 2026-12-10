@@ -1,6 +1,6 @@
 # Estado del proyecto Since Marketing Ecuador (since-ecuador)
 
-> Actualizado: 2026-12-08 · último commit registrado: eb10605
+> Actualizado: 2026-12-10 · último commit registrado: 11d60aa
 
 El sitio está en SEO continuo y sin cambios en páginas existentes desde el 28-nov, a la espera de medir la caída de noviembre (posición media 16,3 → 23,7). El 2-dic Julián decidió que el veredicto se da el 10-dic, igual que en Colombia. Después se migrará al tema compartido `since-tema`, una plantilla a la vez.
 
