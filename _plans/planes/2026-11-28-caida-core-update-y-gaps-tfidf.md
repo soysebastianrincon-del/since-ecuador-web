@@ -113,3 +113,24 @@ Search Console, solo Ecuador. Clics / impresiones / posición. Base 1 = 26-oct a
 | `/marketing-digital-quito/` | 1 / 131 / 31,7 | 0 / 127 / 34,6 | 0 / 335 / 56,3 | No recuperó |
 
 Decisión: sin reversiones en Ecuador (no hay una página con un cambio propio que explique la caída). Se vuelve a leer el 10-dic con la ventana del 2 al 8-dic. El 4-dic se publicaron cambios de repetición en el plan de marketing, manejo de redes y el servicio de redes (`e91c38f`).
+
+## Veredicto del 10-dic: no hay recuperación; sin reversiones en Ecuador
+
+El «December 2026 core update» sigue solo preanunciado al 10-dic (Search Status Dashboard), así que la ventana vale. El «December 2026 spam update» empezó el 8-dic y toca el último día.
+
+Search Console, solo Ecuador (`ecu`). Clics / impresiones / posición. Base 1 = 26-oct a 1-nov; base 2 = 2 a 8-nov; después = 2 a 8-dic.
+
+| Página | Base 1 | Base 2 | Después | Lectura |
+|---|---|---|---|---|
+| Sitio completo | 24 / 2.225 / 16,5 | 37 / 2.202 / 15,8 | 27 / 3.391 / 30,2 | No recuperó la posición; impresiones +54 % |
+| `/` | 1 / 383 / 26,2 | 2 / 413 / 25,3 | 1 / 790 / 36,5 | No recuperó |
+| `/blog/mejores-agencias-marketing-digital-ecuador/` | 0 / 166 / 59,1 | 0 / 209 / 47,4 | 0 / 257 / 75,8 | No recuperó |
+| `/marketing-digital-quito/` | 1 / 131 / 31,7 | 0 / 127 / 34,6 | 2 / 324 / 51,7 | No recuperó (página de Sofía) |
+| `/servicios/posicionamiento-web-seo/` | 0 / 121 / 39,7 | 0 / 105 / 37,3 | 1 / 330 / 41,8 | Igual; impresiones ×3 |
+| `/marketing-digital-guayaquil/` | 0 / 35 / 18,6 | 0 / 20 / 23,9 | 0 / 156 / 54,0 | Más impresiones, peor posición |
+| `/servicios/administracion-redes-sociales/` | 0 / 26 / 19,8 | 1 / 29 / 14,5 | 1 / 143 / 32,3 | Fuera de la comparación (cambio `e91c38f` del 4-dic) |
+| `/blog/cuanto-cuesta-marketing-digital-ecuador/` | 0 / 51 / 6,5 | 1 / 73 / 2,5 | 2 / 66 / 5,6 | Estable |
+| `/blog/que-es-seo-y-como-funciona-ecuador/` | 0 / 31 / 27,3 | 0 / 79 / 22,7 | 2 / 86 / 26,4 | Estable |
+| `/blog/como-elegir-agencia-marketing/` | 0 / 62 / 11,8 | 0 / 44 / 12,0 | 0 / 8 / 36,9 | No recuperó |
+
+Decisión: sin reversiones aquí. Ninguna página de Ecuador tiene un cambio propio de noviembre que explique su caída; la posición media baja por la entrada de consultas nuevas con peor posición (más impresiones). Las reversiones de la tarjeta https://trello.com/c/ZEdKS6Zq solo aplican a Colombia (`since-web`, commit `5c509be`). Los cambios de las respuestas del 8-dic quedan desbloqueados, con un tipo de cambio por página.

@@ -67,3 +67,7 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Respuestas de Julián (14:41): ningún país incluye video; se retira toda oferta gratis; «desde 2018» y «más de 100 empresas»; Julián es el asociado profesional que gerencia la web y el SEO, y sus precios de web y SEO son los de juli.com.co; permanencia: ninguna; cada país es una agencia propia que enlaza a los otros dos como sedes aparte; facturación, impuestos, titularidad, aprobaciones y contactos de Ecuador y México están fuera del alcance.
 - Cambió: `_plans/ficha.md` (29/25 a 9/14 en `[dato]`/`[confirmar]`) y `_plans/ESTADO-DEL-PROYECTO.md`. Los cambios de sitio (gratis, video, más de 100, precios de juli, dirección de Bogotá) están en `since-web/_plans/informes/2026-12-08-fichas-hallazgos.md` y esperan el veredicto del 10-dic. Ninguna página tocada. Commit previo: `eb10605`.
 - Plan y orden: `~/dev/claude-personal/planes/2026-12-08-since-por-pais-fichas-y-estudio-de-keywords-de-colombia-ecua.md` (casilla 10).
+
+### 2026-12-10 - Veredicto de la caída de noviembre en Ecuador
+- Por qué: medición acordada por Julián el 2-dic (ventana 2 a 8-dic); el core update de diciembre seguía sin desplegarse.
+- Resultado: sin recuperación de posición (30,2 frente a 16,5), con impresiones +54 % y clics 27 frente a 24 y 37. Sin reversiones en este sitio; las de Colombia van en `since-web` (`5c509be`). Tabla en `planes/2026-11-28-caida-core-update-y-gaps-tfidf.md`.
