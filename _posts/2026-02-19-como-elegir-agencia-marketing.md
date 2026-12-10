@@ -8,7 +8,7 @@ excerpt: "Hay más de 200 'agencias' de marketing en Quito y Guayaquil. Menos de
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-02-19 09:00:00 -0500
-last_modified_at: 2026-05-28 09:00:00 -0500
+last_modified_at: 2026-12-10 09:00:00 -0500
 hero: /img/agencias-marketing-digital-ecuador.avif
 jpg: /img/agencias-marketing-digital-ecuador.jpg
 alt: "Reunión estratégica en agencia de marketing digital ecuatoriana"
@@ -29,6 +29,8 @@ faq:
     respuesta: "Garantizar el #1 en Google en un mes (nadie controla el algoritmo, el SEO toma 4-6 meses mínimo), prometer seguidores reales que en realidad son bots o cuentas compradas, y decir que son expertos en todo cuando las mejores agencias se especializan en una disciplina."
   - pregunta: "¿Por qué varían tanto los precios entre agencias en Ecuador?"
     respuesta: "Por seniority: $300/mes suele significar que tu marca está en manos de alguien aprendiendo el oficio, $800-1,200/mes un equipo junior con supervisión mínima, y $1,500+/mes un estratega senior que ya cometió errores con el dinero de otros y sabe qué evitar."
+  - pregunta: "¿Cuánto cuesta tener un community manager en nómina en Ecuador?"
+    respuesta: "Con el salario básico unificado de 2026 ($482, Acuerdo Ministerial MDT-2025-195), el costo para el empleador es de unos $641 al mes el primer año y $681 desde el segundo. Suma el aporte patronal al IESS (11.15%), SECAP e IECE (1%), décimo tercero, décimo cuarto, 15 días de vacaciones y, desde el segundo año, fondos de reserva (8.33%). Es el piso de una sola persona, sin selección, capacitación, equipo ni software."
 ---
 
 Elegir una agencia de marketing digital en Ecuador es como buscar mecánico: todos dicen que saben arreglar el problema, **pero pocos te muestran qué hicieron realmente y con qué resultados**.
@@ -97,6 +99,28 @@ En Ecuador verás propuestas de $300 y de $3,000 por lo que "parece ser lo mismo
 - **$1,500+/mes** → Un estratega senior que ya cometió errores con el dinero de otros y sabe exactamente qué evitar
 
 **El costo real de una mala agencia no es lo que les pagas mensualmente.** Es el costo de oportunidad de los 6 meses que perdiste mientras tu competencia avanzaba.
+
+### Un community manager en nómina cuesta desde $641 al mes en Ecuador (2026)
+
+Un community manager con el salario básico unificado de 2026 ($482) le cuesta a tu empresa unos $641 al mes el primer año y $681 desde el segundo, cuando se suman los fondos de reserva.
+
+| Concepto (2026)                                   | Monto mensual | Fuente                                                                                                                                       |
+| ------------------------------------------------- | ------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Salario básico unificado 2026                     | $482          | [Acuerdo Ministerial MDT-2025-195](https://procuraduria.utpl.edu.ec/NormativaExterna/ACUERDO%20MINISTERIAL%20MDT%202025%20195.pdf)          |
+| Aporte patronal al IESS (11.15%)                  | $54           | [Tasas de aportación del IESS](https://www.iess.gob.ec/documents/13718/54965/Tasasdeaportacion.pdf)                                                          |
+| SECAP e IECE (1%)                                 | $5            | [Primicias, 22 de abril de 2026](https://www.primicias.ec/economia/proyectos-ley-financiamiento-secap-iess-aportes-empleadores-ministerio-trabajo-121033/) (0.5% SECAP + 0.5% IECE; el total patronal de 12.15% coincide con PwC, abajo)              |
+| Décimo tercero (1/12 del sueldo)                  | $40           | [Código del Trabajo, art. 111](https://www.trabajo.gob.ec/wp-content/uploads/2024/01/CODIGO_DEL_TRABAJO-CT.pdf)                             |
+| Décimo cuarto (un SBU de $482 al año)             | $40           | [Código del Trabajo, art. 113](https://www.trabajo.gob.ec/wp-content/uploads/2024/01/CODIGO_DEL_TRABAJO-CT.pdf)                             |
+| Vacaciones (15 días al año, provisión)            | $20           | [Código del Trabajo, art. 69](https://www.trabajo.gob.ec/wp-content/uploads/2024/01/CODIGO_DEL_TRABAJO-CT.pdf)                              |
+| **Total el primer año**                           | **$641**      |                                                                                                                                              |
+| Fondos de reserva (8.33%, desde el segundo año)   | $40           | [Código del Trabajo, arts. 95 y 196](https://www.trabajo.gob.ec/wp-content/uploads/2024/01/CODIGO_DEL_TRABAJO-CT.pdf)             |
+| **Total desde el segundo año**                    | **$681**      |                                                                                                                                              |
+
+Montos en USD, redondeados al dólar. PwC da 12.15% como aporte total del empleador ([Worldwide Tax Summaries, Ecuador](https://taxsummaries.pwc.com/ecuador/individual/other-taxes)).
+
+Esos $641–$681 caen dentro del rango medio de planes de manejo de redes ($599–$790 al mes) y superan el bajo ($200–$390). Los rangos salen de [precios publicados por tres proveedores de Ecuador](/precios-redes-sociales-ecuador/), consultados el 3 de diciembre de 2026: la agencia Eaweb ($200 + IVA), el community manager independiente Esteban Eras ($275 a $650) y la agencia bio.ec ($599 a $790, IVA incluido).
+
+Ojo con la comparación: los $641 pagan a una sola persona con el salario básico unificado. No incluyen selección, capacitación, computador ni licencias de software, y una agencia pone estrategia, diseño y community management en la misma cuenta.
 
 ## La pregunta que debes hacerle a una agencia antes de firmar
 

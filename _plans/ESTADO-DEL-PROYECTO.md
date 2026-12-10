@@ -26,7 +26,7 @@ Antes de editar, lee `.claude/CLAUDE.md` (servicios, front matter, tono de marca
 | Migración al tema compartido `since-tema` | Sin empezar. Solo cambia la presentación (URL, title, description, H1, contenido, schema y enlaces se quedan igual), por plantilla y en lotes medidos 28 días. El 8-dic Since confirmó el mismo diseño en los tres países | Inventario hecho el 2-dic; Julián decide D1 a D4; paleta nueva en el pendiente 6 | `~/dev/sitios/since-web/_plans/planes/2026-12-02-requisitos-migracion-tema.md` |
 | Ecuador como proyecto propio (fases 0 y 1 hechas el 8-dic) | Ficha y estudio de keywords de Ecuador listos (GSC con 399 clics en 91 días, Ubersuggest `locId` 2218). Falta el SERP local (casilla 4) | Fases 2 y 3 después del veredicto del 10-dic | `informes/2026-12-08-keywords-ecuador.md`, `~/dev/sitios/since-web/_plans/informes/2026-12-08-mercados.md` |
 
-## Pendientes nuestros: 9
+## Pendientes nuestros: 11
 
 1. **`/generador-link-whatsapp/` se publicó dentro de la ventana de medición** (30-nov y 1-dic) y su canonical se corrigió el 2-dic (apuntaba a una URL de Colombia que da 404). Es una URL nueva, permitida por el plan del 28-nov; al medir, se anota como factor. Está en el sitemap; [confirmar] que `indexar-clientes` la avise.
 2. **Los cambios del 24 y 25-nov** (`acf3ebb` guía de costos, `bab0dc6` paquete Saturno) también caen en la ventana: se anotan como factor al medir.
@@ -37,6 +37,9 @@ Antes de editar, lee `.claude/CLAUDE.md` (servicios, front matter, tono de marca
 7. **Corregir el mercado viejo** (lista en mercados §8.2): `.claude/CLAUDE.md` (Colombia, Venezuela y Panamá como mercado secundario), `_includes/schema.html` (`areaServed`), `<html lang="es">` a `es-EC`, `humans.txt` y `llms.txt`. De la ficha: el video que prometen los planes de redes (`_servicios/administracion-redes-sociales.html` y el kit comercial), `{{site.nit}}` sin definir en `aviso-legal.md` y `terminos-condiciones.md`, y la dirección de Bogotá en mapa y schema.
 8. Sección «presencia internacional» en la home y /nosotros/ (demo del 2-dic: https://claude.ai/artifact/64qRWUhJcVVzcSGqeaa8jv): pasa a enlaces a Colombia y México como sedes aparte, nunca como filiales, y sin decir que se atiende desde otro país (Julián, 2026-12-08).
 9. **Cambios de sitio por las respuestas del 8-dic** (grupos en `~/dev/sitios/since-web/_plans/informes/2026-12-08-fichas-hallazgos.md`): quitar «gratis» (21 archivos) y el video de los planes de redes, «más de 70» a «más de 100», precios de web y SEO iguales a los de juli, bloque del asociado con enlace a juli.com.co, dirección de Bogotá, menciones de permanencia y `{{site.nit}}`. Orden aparte, después del veredicto del 10-dic y con `eq-guardian` por URL.
+
+10. **Precios de redes en la página de Quito** (`title`, `description`, FAQ y tarjeta: $180 y $975) y en `/precios-redes-sociales-ecuador/`: la ficha retira el plan de $180 y deja los demás en revisión. Se cambian con los planes nuevos de Since, en la orden del pendiente 9. El post «cómo elegir agencia» enlaza a esa página desde el 10-dic.
+11. **SBU 2027:** el post `/blog/como-elegir-agencia-marketing/` calcula sobre el SBU 2026 ($482). Cuando se publique el instrumento oficial del SBU 2027 (anunciado en $500 el 23-nov), actualizar la tabla.
 
 ## Pendientes de Since: 3 datos, reescritos en el pedido de `since-web`
 
@@ -60,6 +63,7 @@ Retiradas el 8-dic (Julián): facturación y pago, RUC, titularidad de dominio y
 | Fecha | Qué se mide | Dónde queda |
 |---|---|---|
 | 2026-12-03 | Lectura preliminar, sin veredicto: 25-nov a 1-dic contra 26-oct a 1-nov y 2 a 8-nov. Cae en los 7 días posteriores al core update de noviembre (terminó el 24-nov) | `planes/2026-11-28-caida-core-update-y-gaps-tfidf.md` |
+| 2027-01-10 | Primera lectura de la serie de `/marketing-digital-quito/` y `/blog/como-elegir-agencia-marketing/` (cambios del 10-dic) | `registro-cambios-seo.md` |
 | 2026-12-10 | **Veredicto de la caída**: ventana del 2 al 8-dic contra las mismas bases. Solo vale si el «December 2026 core update» (preanunciado el 24-nov) no empezó antes del 8-dic | mismo plan |
 
 ## Mapa de `_plans`
