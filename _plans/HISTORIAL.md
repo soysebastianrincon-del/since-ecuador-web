@@ -71,3 +71,9 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 ### 2026-12-10 - Veredicto de la caída de noviembre en Ecuador
 - Por qué: medición acordada por Julián el 2-dic (ventana 2 a 8-dic); el core update de diciembre seguía sin desplegarse.
 - Resultado: sin recuperación de posición (30,2 frente a 16,5), con impresiones +54 % y clics 27 frente a 24 y 37. Sin reversiones en este sitio; las de Colombia van en `since-web` (`5c509be`). Tabla en `planes/2026-11-28-caida-core-update-y-gaps-tfidf.md`.
+
+### 2026-12-10 — Quito con menos repetición y costo de un empleado en «cómo elegir agencia» (Sofía)
+- Por qué: tarjetas https://trello.com/c/7YZk4kAO y https://trello.com/c/BaDMWzsW; la regla del 8-dic (`ventanas-de-medicion.md`) permite publicar mejoras sin esperar. Sofía decidió hacer solo Ecuador (Colombia y Bogotá quedan sin tocar).
+- `/marketing-digital-quito/`: «Quito» 25 → 10 en texto visible; frase citable de servicios, caso Holographic Ecuador sin cifras y VAB del 25 % con fuente (El Comercio) en lugar del «30 % del PIB» sin fuente; fuera las métricas que la ficha no respalda y «Primera consulta gratis» de la description. Title, H1 y precios sin cambios.
+- `/blog/como-elegir-agencia-marketing/`: H3 y tabla del costo de nómina sobre el SBU 2026 ($641 el primer año y $681 desde el segundo), cada fila con fuente oficial o estudio, frente a los rangos de `/precios-redes-sociales-ecuador/`; FAQ nueva.
+- Material: `informes/2026-12-10-material-costo-empleado.md` y `informes/2026-12-10-consultas-gsc.md`. Orden: `archivo/2026-12-10-tarjetas-de-since-quito-y-costo-de-un-empleado.md`. Registro: `registro-cambios-seo.md` (nuevo). Medir el 2027-01-10. Trello sin tocar hasta autorización de Sofía.
