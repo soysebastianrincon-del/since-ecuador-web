@@ -1,4 +1,4 @@
-{%- capture _wa_href -%}https://wa.me/{{ site.telefono | remove: '+' }}?text={{ include.wa_text | default: 'Hola, quiero información sobre sus servicios de marketing digital' | url_encode }}{%- endcapture -%}
+{%- capture _wa_href -%}https://wa.me/{{ site.telefono | remove: '+' }}?text={{ include.wa_text | default: 'Hola, quiero información sobre sus servicios de marketing digital' | url_encode | replace: '+', '%20' }}{%- endcapture -%}
 {%- assign _es_wa = false -%}{%- unless include.no_wa -%}{%- if include.href == nil or include.href contains 'wa.me/' -%}{%- assign _es_wa = true -%}{%- endif -%}{%- endunless -%}
 {%- assign _blank = include.blank | default: _es_wa -%}
 <a href="{{ include.href | default: _wa_href }}" data-pagefind-ignore{% unless include.no_wa %} data-whatsapp-link{% endunless %}{% if include.location %} data-location="{{ include.location }}"{% endif %} class="btn {{ include.class | default: 'btn-primary' }}" title="{{ include.title | default: 'Contacto con la Agencia de Marketing Digital Since' }}" rel="noopener noreferrer nofollow"{% if _blank %} target="_blank"{% endif %}>

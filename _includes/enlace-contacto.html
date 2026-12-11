@@ -9,8 +9,8 @@
     attrs      otros atributos literales (data-whatsapp-link, aria-label…)
 {%- endcomment -%}
 {%- assign _msg = include.msg -%}
-{%- if include.msg_texto -%}{%- assign _msg = include.msg_texto | url_encode -%}{%- endif -%}
-{%- if include.tipo == nil or include.tipo == 'wa' -%}{%- unless _msg -%}{%- assign _msg = 'Hola, quiero información sobre sus servicios de marketing digital' | url_encode -%}{%- endunless -%}{%- assign _target = include.target | default: '_blank' -%}{%- assign _rel = include.rel | default: 'noopener' -%}{%- else -%}{%- assign _target = include.target -%}{%- assign _rel = include.rel -%}{%- endif -%}
+{%- if include.msg_texto -%}{%- assign _msg = include.msg_texto | url_encode | replace: '+', '%20' -%}{%- endif -%}
+{%- if include.tipo == nil or include.tipo == 'wa' -%}{%- unless _msg -%}{%- assign _msg = 'Hola, quiero información sobre sus servicios de marketing digital' | url_encode | replace: '+', '%20' -%}{%- endunless -%}{%- assign _target = include.target | default: '_blank' -%}{%- assign _rel = include.rel | default: 'noopener' -%}{%- else -%}{%- assign _target = include.target -%}{%- assign _rel = include.rel -%}{%- endif -%}
 {%- case include.tipo -%}
   {%- when 'tel' -%}{%- capture _href -%}tel:{{ site.telefono }}{%- endcapture -%}
   {%- when 'mailto' -%}{%- capture _href -%}mailto:{{ site.email }}{%- endcapture -%}
