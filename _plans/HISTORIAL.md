@@ -85,3 +85,7 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Por qué: tarjeta «Pedir a Since los 6 datos» (https://trello.com/c/uA7yMWpS). Julián respondió el 11-dic: todo queda a nombre del cliente, sin permanencia, el SEO lo hace él (desde 2019), el NIT no va y los plazos son los de juli.com.co.
 - Cambió: nota bajo los planes de `/servicios/campanas-ads-y-embudos-de-venta/` y `/servicios/administracion-redes-sociales/`.
 - En espera: página de SEO (nota de quién hace el SEO, plazos de juli.com.co y precio 2027 de $1.600.000 COP, que aquí se publica en USD).
+
+### 2026-12-11 — WhatsApp sin cuadro «¿App o WhatsApp Web?»
+- Se quita el cuadro propio; cada botón es `https://wa.me/NUM?text=…` con `target="_blank"` y la medición es un solo push al dataLayer en el clic. Commit 4e29980 (local, sin push). Plan: `~/dev/claude-personal/planes/2026-12-11-whatsapp-sin-cuadro.md`.
+- Vuelve a medir en el clic; los botones salen con `?text=` y `_blank`.
