@@ -80,3 +80,8 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 
 ### 2026-12-10 — Diseño web: plazo y costo de los años siguientes (Sofía)
 - `/servicios/creacion-paginas-web/`: la línea del 7-dic pasa a dar el plazo (3 a 6 semanas; 4 a 8 desde WordPress), dominio, código y accesos a tu nombre, y qué se paga desde el segundo año (solo el dominio en la corporativa; Shopify aparte). Las FAQ de plazo y de pago único dejan de contradecirlo. Fuente: juli.com.co (ficha, «Rol de Julián»). Precios sin cambios. Tarjeta: https://trello.com/c/PhrdcGSn
+
+### 2026-12-11 - Titularidad de cuentas en redes y Ads
+- Por qué: tarjeta «Pedir a Since los 6 datos» (https://trello.com/c/uA7yMWpS). Julián respondió el 11-dic: todo queda a nombre del cliente, sin permanencia, el SEO lo hace él (desde 2019), el NIT no va y los plazos son los de juli.com.co.
+- Cambió: nota bajo los planes de `/servicios/campanas-ads-y-embudos-de-venta/` y `/servicios/administracion-redes-sociales/`.
+- En espera: página de SEO (nota de quién hace el SEO, plazos de juli.com.co y precio 2027 de $1.600.000 COP, que aquí se publica en USD).
