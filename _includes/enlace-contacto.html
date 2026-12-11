@@ -10,10 +10,11 @@
 {%- endcomment -%}
 {%- assign _msg = include.msg -%}
 {%- if include.msg_texto -%}{%- assign _msg = include.msg_texto | url_encode -%}{%- endif -%}
+{%- if include.tipo == nil or include.tipo == 'wa' -%}{%- unless _msg -%}{%- assign _msg = 'Hola, quiero información sobre sus servicios de marketing digital' | url_encode -%}{%- endunless -%}{%- assign _target = include.target | default: '_blank' -%}{%- assign _rel = include.rel | default: 'noopener' -%}{%- else -%}{%- assign _target = include.target -%}{%- assign _rel = include.rel -%}{%- endif -%}
 {%- case include.tipo -%}
   {%- when 'tel' -%}{%- capture _href -%}tel:{{ site.telefono }}{%- endcapture -%}
   {%- when 'mailto' -%}{%- capture _href -%}mailto:{{ site.email }}{%- endcapture -%}
   {%- when 'compartir' -%}{%- capture _href -%}https://wa.me/?text={{ _msg }}{%- endcapture -%}
   {%- else -%}{%- capture _href -%}https://wa.me/{{ site.telefono | remove: '+' }}{% if _msg %}?text={{ _msg }}{% endif %}{%- endcapture -%}
 {%- endcase -%}
-<a href="{{ _href }}"{% if include.location %} data-location="{{ include.location }}"{% endif %}{% if include.class %} class="{{ include.class }}"{% endif %}{% if include.target %} target="{{ include.target }}"{% endif %}{% if include.rel %} rel="{{ include.rel }}"{% endif %}{% if include.attrs %} {{ include.attrs }}{% endif %}>{{ include.texto }}</a>
+<a href="{{ _href }}"{% if include.location %} data-location="{{ include.location }}"{% endif %}{% if include.class %} class="{{ include.class }}"{% endif %}{% if _target %} target="{{ _target }}"{% endif %}{% if _rel %} rel="{{ _rel }}"{% endif %}{% if include.attrs %} {{ include.attrs }}{% endif %}>{{ include.texto }}</a>
