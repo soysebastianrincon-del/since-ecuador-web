@@ -84,7 +84,7 @@ No todas las agencias necesitan hacer todo, pero hay servicios core que cualquie
 
 **Email marketing automatizado:** Secuencias de nurturing, segmentación por comportamiento, diseño responsive. Muchas agencias ecuatorianas ignoran email porque piensan que "nadie lo lee". Error. El email sigue siendo el canal con mejor ROI (42:1 promedio) cuando se hace bien.
 
-**[Branding y diseño gráfico]({{ '/servicios/branding/' | relative_url }} "Branding y manual de marca en Ecuador"):** Identidad visual profesional, manual de marca, aplicaciones para digital y print. Inversión única: paquetes de $200, $500 y $850 USD.
+**[Branding y diseño gráfico]({{ '/servicios/branding/' | relative_url }} "Branding y manual de marca en Ecuador"):** Identidad visual profesional, manual de marca, aplicaciones para digital y print. Inversión única: paquetes de $230, $500 y $850 USD.
 
 En Since ofrecemos estos 6 servicios porque representan el <a href="{{ '/servicios/administracion-redes-sociales/' | relative_url }}" title="Administración profesional de redes sociales">stack mínimo viable</a> para generar resultados medibles en marketing digital.
 
@@ -375,6 +375,6 @@ Agencias profesionales ajustan estrategia basándose en data mensual. Si despué
   <figcaption>Estrategias de marketing digital que generan leads cualificados y ROI en Guayaquil y Ecuador.</figcaption>
 </figure>
 
-¿Buscas directamente un partner? Conoce nuestra <a href="{{ '/marketing-digital-guayaquil/' | relative_url }}" title="Agencia de marketing digital en Guayaquil">agencia de marketing digital en Guayaquil</a>, con planes desde $180/mes.
+¿Buscas directamente un partner? Conoce nuestra <a href="{{ '/marketing-digital-guayaquil/' | relative_url }}" title="Agencia de marketing digital en Guayaquil">agencia de marketing digital en Guayaquil</a>, con planes desde $250/mes.
 
 Si necesitas apoyo con marketing digital que genere resultados medibles (no solo likes), revisa nuestros <a href="{{ '/casos-exito/' | relative_url }}" title="Casos de éxito verificables en Ecuador, Colombia y Venezuela">casos de éxito en Ecuador</a> y nuestro <a href="{{ '/servicios/creacion-paginas-web/' | relative_url }}" title="Servicio de creación de páginas web optimizadas">servicio de diseño web</a> orientado a conversión, no a solo verse bonito.

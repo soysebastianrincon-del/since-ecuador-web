@@ -89,3 +89,9 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 ### 2026-12-11 — WhatsApp sin cuadro «¿App o WhatsApp Web?»
 - Se quita el cuadro propio; cada botón es `https://wa.me/NUM?text=…` con `target="_blank"` y la medición es un solo push al dataLayer en el clic. Commit 4e29980 (local, sin push). Plan: `~/dev/claude-personal/planes/2026-12-11-whatsapp-sin-cuadro.md`.
 - Vuelve a medir en el clic; los botones salen con `?text=` y `_blank`.
+
+### 2026-12-12 - Precios nuevos de Ecuador (Julián)
+- Por qué: Julián pidió comparar los precios de Ecuador con el mercado (12-dic: ninguno por encima; web y Ads en la parte baja) y fijó los nuevos.
+- Cambió: web corporativa desde $900 sin límite de URLs (con rasgos de juli.com.co: código sin base de datos ni plugins, HTML semántico y schema, hosting sin costo, código y dominio del cliente, hitos con fecha y métrica acordada); tienda Shopify desde $1.500; SEO desde $400/mes; gestión de Ads desde $270/mes; redes desde $250/mes (Mercurio); branding desde $230 (Brandbook Basic). En servicios, home, páginas de precios, landings de ciudad y sector, buscador y 7 posts.
+- Sin tocar: rangos de mercado de los posts, planes superiores, `landing-leadsy.html` (tachado «Desde $220 USD» y precio de $165).
+- Sigue en espera el 7-ene: nota de quién hace el SEO y plazos de juli.com.co en la página de SEO.

@@ -46,11 +46,11 @@ es:
       url: /contacto/
       conversion: true
     - match: [redes sociales precio, redes sociales precios, precio redes sociales, precios redes sociales, precio de redes, precios de redes, precio de manejo, precios de manejo, planes de redes, planes de manejo, paquetes de redes, cuanto cuesta el manejo, community manager precio, cuanto cobra un community manager]
-      titulo: "Precios de redes sociales en Ecuador 2026: desde $180/mes"
+      titulo: "Precios de redes sociales en Ecuador 2026: desde $250/mes"
       texto: "Qué incluye cada plan de manejo de redes sociales, qué no incluye y cómo elegir la opción correcta para tu empresa."
       url: /precios-redes-sociales-ecuador/
     - match: [google ads precio, google ads precios, precio google ads, precios google ads, precio de google ads, precios de google ads, costo google ads, cuanto cuesta google ads, cuanto cuesta la publicidad en google, cuanto cobran por google ads]
-      titulo: "Precios de Google Ads en Ecuador 2026: desde $220/mes"
+      titulo: "Precios de Google Ads en Ecuador 2026: desde $270/mes"
       texto: "Planes de gestión, pauta sugerida, qué incluye cada nivel y cómo elegir sin quemar presupuesto."
       url: /precios-google-ads-ecuador/
     - match: [ia, inteligencia artificial, agente, agentes, chatbot, bot, automatizar, automatizacion, crm]
@@ -62,24 +62,24 @@ es:
       texto: "Generación de leads cualificados con LinkedIn Ads, SEO B2B y embudos de venta en Quito y Guayaquil."
       url: /servicios/marketing-b2b/
     - match: [redes sociales, redes, community manager, instagram, facebook, tiktok, social media, contenido]
-      titulo: "Manejo de redes sociales en Ecuador: planes desde $180/mes"
+      titulo: "Manejo de redes sociales en Ecuador: planes desde $250/mes"
       texto: "Estrategia, diseño y pauta para empresas en Ecuador. Sin contratos anuales. Resultados medibles desde el primer mes."
       url: /servicios/administracion-redes-sociales/
     - match: [google ads, meta ads, ads, publicidad, pauta, anuncios, campana, campanas, embudo, embudos, sem, ppc]
-      titulo: "Google Ads y Meta Ads en Ecuador: gestión desde $220/mes"
+      titulo: "Google Ads y Meta Ads en Ecuador: gestión desde $270/mes"
       texto: "Google Ads, Meta Ads y LinkedIn Ads mes a mes. Sin juniors: tu cuenta la supervisa el CEO directamente."
       url: /servicios/campanas-ads-y-embudos-de-venta/
     - match: [seo, posicionamiento, posicionar, google, buscadores]
-      titulo: "Agencia SEO en Ecuador: planes desde $375/mes"
-      texto: "SEO desde $45.5 USD/hora o $375 USD/mes. No prometemos el #1 en Google: construimos autoridad temática. Resultados en 90 días."
+      titulo: "Agencia SEO en Ecuador: planes desde $400/mes"
+      texto: "SEO desde $45.5 USD/hora o $400 USD/mes. No prometemos el #1 en Google: construimos autoridad temática. Resultados en 90 días."
       url: /servicios/posicionamiento-web-seo/
     - match: [pagina web, paginas web, sitio web, sitios web, diseno web, desarrollo web, tienda online, tienda virtual, shopify, ecommerce, landing, catalogo]
-      titulo: "Diseño de páginas web en Ecuador desde $750 USD"
+      titulo: "Diseño de páginas web en Ecuador desde $900 USD"
       texto: "Tres paquetes: corporativa, catálogo sin pago en línea y tienda Shopify. Pago único, sin mensualidades."
       url: /servicios/creacion-paginas-web/
     - match: [logo, logos, logotipo, branding, brandbook, manual de marca, marca, identidad visual, identidad corporativa]
       titulo: "Brandbook y manual de marca en Ecuador desde $200"
-      texto: "Brandbooks y manuales de marca que definen la identidad visual de tu empresa. Paquetes desde $200 USD."
+      texto: "Brandbooks y manuales de marca que definen la identidad visual de tu empresa. Paquetes desde $230 USD."
       url: /servicios/branding/
     - match: [clinica, clinicas, medico, medicos, consultorio, consultorios, pacientes, salud, odontologo, dental]
       titulo: "Marketing digital para clínicas en Ecuador"
@@ -91,7 +91,7 @@ es:
       url: /marketing-digital-hoteles-ecuador/
     - match: [precio, precios, costo, costos, cuesta, cuanto, cobra, cobran, cobrar, tarifa, tarifas, plan, planes, paquete, paquetes, presupuesto]
       titulo: "Precios de marketing digital en Ecuador 2026 por servicio"
-      texto: "Cuánto cobra una agencia de marketing en Ecuador: redes sociales desde $180/mes, Google Ads, SEO, diseño web y branding."
+      texto: "Cuánto cobra una agencia de marketing en Ecuador: redes sociales desde $250/mes, Google Ads, SEO, diseño web y branding."
       url: /blog/cuanto-cuesta-marketing-digital-ecuador/
   wa: "Hola, busqué «{q}» en la web de Since Marketing Ecuador y quiero información para mi empresa."
   t:
