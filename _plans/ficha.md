@@ -33,13 +33,13 @@ Precios de redes, Ads y branding: los que hoy publica el sitio, todos `[confirma
 
 | Servicio | Precio | Cómo se escribe el precio | Fuente |
 |---|---|---|---|
-| Manejo de redes sociales, plan de $180 | se deja de ofrecer (Since, 2026-12-08) | no se publica | `_servicios/administracion-redes-sociales.html` publica «desde $180/mes» hasta el cambio |
+| Manejo de redes sociales, plan de $180 | retirado; Mercurio sube a $250 (Julián, 2026-12-12) | no se publica | — |
 | Manejo de redes sociales, planes de $400, $525 y $975 al mes | en revisión | [dato] | `_servicios/administracion-redes-sociales.html` |
-| Manejo de redes sociales, «desde» nuevo | [dato] | [dato] | planes nuevos que Since va a definir |
-| Google Ads, Meta Ads y LinkedIn Ads (gestión, pauta aparte) | desde $220/mes | «desde $220/mes, mes a mes» | `_servicios/campanas-ads-y-embudos-de-venta.html` |
-| Posicionamiento web SEO | los de juli (SEO B2B desde $3.000.000 COP/mes; equipo dedicado desde $4.500.000; por hora $45,5 USD; SEO internacional bilingüe desde 1.500 USD/mes) | cómo se muestran en USD: [decide Julián] | `~/dev/sitios/juli/_data/precios.yml`; el sitio hoy publica desde $375/mes y $45,5 por hora en `_servicios/posicionamiento-web-seo.html` y cambia |
-| Creación de páginas web (corporativa, catálogo, tienda Shopify) | los de juli (corporativa desde $3.000.000 COP, pago único; Shopify desde $4.500.000; mantenimiento 32 USD por hora) | cómo se muestran en USD: [decide Julián] | `~/dev/sitios/juli/_data/precios.yml`; el sitio hoy publica desde $750 en `_servicios/creacion-paginas-web.html` y cambia |
-| Branding: Brandbook Basic, Standar y Classic | $200, $500 y $850 | «desde $200 USD» | `_servicios/branding.html` |
+| Manejo de redes sociales, «desde» nuevo | desde $250/mes (Julián, 2026-12-12) | «desde $250/mes» | `_servicios/administracion-redes-sociales.html` (Mercurio) |
+| Google Ads, Meta Ads y LinkedIn Ads (gestión, pauta aparte) | desde $270/mes (Julián, 2026-12-12) | «desde $270/mes, mes a mes» | `_servicios/campanas-ads-y-embudos-de-venta.html` |
+| Posicionamiento web SEO | plan mensual en español desde $400 USD/mes (Julián, 2026-12-12); por hora $45,5 USD | «desde $400/mes» | `_servicios/posicionamiento-web-seo.html` |
+| Creación de páginas web (corporativa, catálogo, tienda Shopify) | corporativa desde $900 USD sin límite de URLs; catálogo desde $1.000; Shopify desde $1.500 (Julián, 2026-12-12) | «desde $900 USD» | `_servicios/creacion-paginas-web.html` |
+| Branding: Brandbook Basic, Standar y Classic | $230, $500 y $850 (Basic, Julián, 2026-12-12) | «desde $230 USD» | `_servicios/branding.html` |
 | Marketing B2B | [dato] | [dato] | `_servicios/marketing-b2b.html` (sin precio en el `description`) |
 | Agente de IA para ventas | no se publica precio; la información se da aparte (Julián, 2026-12-08) | sin cifra | `_servicios/agente-ia-ventas.html` (sin cifra en el sitio hoy) |
 
