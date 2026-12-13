@@ -242,11 +242,18 @@
       });
     </script>
 
+    {%- comment -%}
+      GTM solo en producción y en el dominio real (tarjeta https://trello.com/c/LGyHiMC7, 2026-12-13).
+      `jekyll serve` no lo carga (el workflow usa JEKYLL_ENV=production); el host evita además que
+      un build de producción servido en local (127.0.0.1) o una vista previa mida.
+    {%- endcomment %}
+    {%- if jekyll.environment == "production" %}
     <!-- ② Google Tag Manager — VA DESPUÉS DEL CONSENT DEFAULT -->
-    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    <script>if(location.hostname.replace(/^www\./,'')==='agenciamarketingecuador.com')(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
     new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
     j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
     })(window,document,'script','dataLayer','GTM-KMQGBW4K');</script>
     <!-- End Google Tag Manager -->
+    {%- endif %}
   </head>

@@ -95,3 +95,9 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Cambió: web corporativa desde $900 sin límite de URLs (con rasgos de juli.com.co: código sin base de datos ni plugins, HTML semántico y schema, hosting sin costo, código y dominio del cliente, hitos con fecha y métrica acordada); tienda Shopify desde $1.500; SEO desde $400/mes; gestión de Ads desde $270/mes; redes desde $250/mes (Mercurio); branding desde $230 (Brandbook Basic). En servicios, home, páginas de precios, landings de ciudad y sector, buscador y 7 posts.
 - Sin tocar: rangos de mercado de los posts, planes superiores, `landing-leadsy.html` (tachado «Desde $220 USD» y precio de $165).
 - Sigue en espera el 7-ene: nota de quién hace el SEO y plazos de juli.com.co en la página de SEO.
+
+### 2026-12-13 — GTM solo en el dominio real
+- Por qué: GA4 recibía visitas de localhost, 127.0.0.1 y vistas previas (tarjeta https://trello.com/c/LGyHiMC7).
+- Cambió en `_includes/head.html` y `_layouts/default.html`: GTM y su noscript solo con `JEKYLL_ENV=production` (lo pone el workflow), y gtm.js solo se pide si el host es `agenciamarketingecuador.com`, con o sin www.
+- Comprobado el 2026-12-14: build de producción y local sin errores (en local no sale el código de Google o solo se pide en el dominio real), el HTML cambia solo en ese bloque frente a `main`, y `auditoria.py` sin problemas nuevos.
+- Sin publicar: rama `gtm-solo-produccion`, espera el sí. Falta la excepción de host en el contenedor de GTM (cuenta de GTM, con el sí de Julián o Camilo).

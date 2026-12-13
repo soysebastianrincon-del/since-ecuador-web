@@ -15,10 +15,12 @@ layout: compress
 {%- endcapture -%}
 {%- assign _wa_asunto = _wa_asunto | strip -%}
 <body data-wa-phone="{{ site.telefono }}" data-wa-event="whatsapp_contact" data-wa-message="Hola, quiero información sobre sus servicios de marketing digital{% if _wa_asunto != '' %} ({{ _wa_asunto | escape }}){% endif %}"{% if page.title %} data-wa-context="{{ page.title | escape }}"{% endif %}{% include buscador-indice.html %}>
+  {%- if jekyll.environment == "production" %}
   <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KMQGBW4K"
   height="0" width="0" hidden title="Google Tag Manager"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
+  {%- endif %}
   {% include nav.html %}
   {% unless page.sin_hero %}{% include header.html %}{% endunless %}
   {% if page.resumen %}
