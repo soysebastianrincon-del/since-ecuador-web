@@ -1,6 +1,6 @@
 # Estado del proyecto Since Marketing Ecuador (since-ecuador)
 
-> Actualizado: 2026-12-13 · último commit registrado: 4e29980 · rama local `gtm-solo-produccion` sin push (espera el sí)
+> Actualizado: 2026-12-13 · último commit registrado: 45eafb0
 
 El sitio está en SEO continuo y sin cambios en páginas existentes desde el 28-nov, a la espera de medir la caída de noviembre (posición media 16,3 → 23,7). El 2-dic Julián decidió que el veredicto se da el 10-dic, igual que en Colombia. Después se migrará al tema compartido `since-tema`, una plantilla a la vez.
 
@@ -12,7 +12,7 @@ Antes de editar, lee `.claude/CLAUDE.md` (servicios, front matter, tono de marca
 
 - **Repo y publicación:** `Klerpson/since-ecuador` (privado), rama `main`. Cada push corre `.github/workflows/publicar.yml`: Jekyll (Ruby 3.3, versión del `Gemfile.lock`), minifica el JS con esbuild 0.28.2, indexa con Pagefind 1.5.2 y publica en GitHub Pages. El dominio va en `CNAME` y en la configuración de Pages. Decisión de Julián (2-dic): pasará a Cloudflare Pages en la cuenta de Since, como Colombia y México, en un cambio aparte de cualquier lote de migración.
 - **Redirecciones:** carpeta `_redirects/` (por ejemplo, `/servicios/creacion-audiovisual/` → redes sociales).
-- **Medición:** GTM `GTM-KMQGBW4K` · GA4 `properties/525233801` · Search Console `https://agenciamarketingecuador.com/` (cuenta «seo») · Bing [confirmar]. `whatsapp_contact` se dispara al abrir WhatsApp desde el 18-nov (`d4a850d`). Hasta el 4-nov el aviso de cookies arrancaba en denegado: para comparar visitas con periodos anteriores, se usa Search Console. **2026-12-13, sin publicar (rama `gtm-solo-produccion`):** GTM solo carga en `agenciamarketingecuador.com`; falta la excepción de host en el contenedor (https://trello.com/c/LGyHiMC7).
+- **Medición:** GTM `GTM-KMQGBW4K` · GA4 `properties/525233801` · Search Console `https://agenciamarketingecuador.com/` (cuenta «seo») · Bing [confirmar]. `whatsapp_contact` se dispara al abrir WhatsApp desde el 18-nov (`d4a850d`). Hasta el 4-nov el aviso de cookies arrancaba en denegado: para comparar visitas con periodos anteriores, se usa Search Console. **Desde el 2026-12-14 (`45eafb0`):** GTM solo carga en `agenciamarketingecuador.com`; falta la excepción de host en el contenedor (https://trello.com/c/LGyHiMC7).
 - **Indexación:** `sitemap.xml` con `lastmod` real desde el 10-nov (`2a4edfc`); el aviso a buscadores sale de `~/dev/apps/indexar-clientes`. Informes automáticos: `informe-seo` (`clientes.since-ecuador`).
 - **Canonical cruzado:** el post de Guayaquil de Colombia apunta a Ecuador (`/blog/agencia-marketing-digital-guayaquil-ecuador/`). En sentido contrario, `recursos-gratuitos.html` y `testimonios-de-clientes.html` de Ecuador apuntan a Colombia (comprobado el 2-dic). `/generador-link-whatsapp/` tiene canonical propio desde el 2-dic.
 

@@ -100,4 +100,4 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Por qué: GA4 recibía visitas de localhost, 127.0.0.1 y vistas previas (tarjeta https://trello.com/c/LGyHiMC7).
 - Cambió en `_includes/head.html` y `_layouts/default.html`: GTM y su noscript solo con `JEKYLL_ENV=production` (lo pone el workflow), y gtm.js solo se pide si el host es `agenciamarketingecuador.com`, con o sin www.
 - Comprobado el 2026-12-14: build de producción y local sin errores (en local no sale el código de Google o solo se pide en el dominio real), el HTML cambia solo en ese bloque frente a `main`, y `auditoria.py` sin problemas nuevos.
-- Sin publicar: rama `gtm-solo-produccion`, espera el sí. Falta la excepción de host en el contenedor de GTM (cuenta de GTM, con el sí de Julián o Camilo).
+- Publicado el 2026-12-14 con el sí de Camilo (commit `45eafb0` en `main`; despliegue correcto). Falta la excepción de host en el contenedor de GTM (cuenta de GTM, con el sí de Julián o Camilo).
