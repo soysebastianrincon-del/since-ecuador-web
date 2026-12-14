@@ -38,7 +38,7 @@ La respuesta más habitual del mercado ecuatoriano a la pregunta del precio es: 
 
 Since publica el precio de sus servicios principales en su página. Los valores de esta sección se revisaron el **14 de diciembre de 2026** y están en dólares estadounidenses. Los planes mensuales son mes a mes, y el presupuesto de anuncios se paga aparte.
 
-### Planes de manejo de redes sociales desde USD 250 al mes
+### Planes de manejo de redes sociales en Ecuador desde USD 250 al mes
 
 | Plan | Precio mensual | Alcance principal |
 |------|----------------|-------------------|
