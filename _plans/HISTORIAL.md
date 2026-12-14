@@ -101,3 +101,8 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Cambió en `_includes/head.html` y `_layouts/default.html`: GTM y su noscript solo con `JEKYLL_ENV=production` (lo pone el workflow), y gtm.js solo se pide si el host es `agenciamarketingecuador.com`, con o sin www.
 - Comprobado el 2026-12-14: build de producción y local sin errores (en local no sale el código de Google o solo se pide en el dominio real), el HTML cambia solo en ese bloque frente a `main`, y `auditoria.py` sin problemas nuevos.
 - Publicado el 2026-12-14 con el sí de Camilo (commit `45eafb0` en `main`; despliegue correcto). Falta la excepción de host en el contenedor de GTM (cuenta de GTM, con el sí de Julián o Camilo).
+
+### 2026-12-14 — Post de costos de marketing digital y enlace de Quito (rama, sin publicar)
+- Por qué: Julián eligió el 14-dic trabajar Quito y el post de costos. Search Console (14-nov a 11-dic frente a 17-oct a 13-nov): el post pasó de 26 a 12 clics (pos. 4,5 → 5,9) y perdió consultas de precios de agencia («agencia de marketing digital precios», «marketing digital quito precios» de pos. 7 a 17). Quito sube en sus consultas locales («agencia de marketing digital quito» de 42 a 26) y su posición media cae por consultas nacionales en posición 65 a 70.
+- Cambió en la rama `seo/ecuador-costos-quito`: el post suma las tarifas de Since por servicio, la sección de precios por ciudad y una FAQ; salen cifras sin fuente. Quito solo gana el enlace a la home con «agencia de marketing digital en Ecuador», para no mezclar más cambios con la serie del 10-dic.
+- Sin tocar: title y H1 del post, rangos de mercado, title, H1 y precios de Quito (pendiente 10). PR en borrador; se publica con el sí de Julián.
