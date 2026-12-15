@@ -2,7 +2,7 @@
 version: home
 layout: default
 tema: componentes
-css: [portada]
+css: [portada, secciones]
 title: "Agencia de marketing digital en Ecuador | Planes desde $250/mes"
 description: "Agencia de marketing digital en Ecuador con más de 8 años generando ventas reales. Redes sociales, Google Ads, SEO y diseño web. Planes desde $250/mes. Sin contratos anuales."
 h1: "Agencia de marketing digital en Ecuador que convierte estrategia en ventas"
@@ -138,6 +138,7 @@ faq:
   <div class="ancho columnas">
     <div class="cabeza columnas__fija aparece">
       <h2 id="mide">Agencia de publicidad en Ecuador que mide estrategia, pauta y contenido en ventas</h2>
+      {% include tema/grupo.html tipo="pauta" %}
     </div>
     <div class="pila aparece">
       <p>Cada estrategia arranca con una auditoría real de tu negocio: qué canal ya funciona, cuál está drenando presupuesto sin retorno y qué competencia real tienes en Google, Meta o TikTok en tu ciudad.</p>
@@ -161,6 +162,7 @@ faq:
     <div class="cabeza aparece">
       <h2 id="precios-t">Precios de marketing digital en Ecuador por servicio</h2>
       <p>El precio de una agencia de marketing digital en Ecuador depende del servicio, de cuántas redes o campañas lleva y de si se paga al mes o una sola vez. Estos son los precios de Since en dólares, tomados de cada página de servicio. La pauta publicitaria se paga aparte, directo a Google o Meta.</p>
+      {% include tema/pantalla.html tipo="plan" %}
     </div>
     <div class="scroll aparece">
       <table class="tabla stack">
@@ -198,6 +200,7 @@ faq:
     <div class="cabeza aparece">
       <h2 id="ciudades-t">Marketing digital en Ecuador: estamos en tu ciudad y en tu sector</h2>
       <p>Más de 8 años generando resultados para empresas en Quito, Guayaquil, Cuenca y todo el país. Si estás comparando <a href="{{ '/marketing-digital-quito/' | relative_url }}" title="Agencia de marketing digital en Quito">agencias de marketing en Quito</a>, conoce nuestros servicios, planes y forma de trabajo para empresas de la capital.</p>
+      {% include tema/grupo.html tipo="seo" %}
     </div>
     <div class="columnas aparece">
       <div class="pila">

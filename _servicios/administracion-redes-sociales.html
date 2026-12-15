@@ -1,7 +1,7 @@
 ---
 layout: servicios
 tema: componentes
-css: [portada]
+css: [portada, secciones]
 title: "Manejo de Redes Sociales Ecuador | Planes desde $250/mes | Since"
 description: "Gestión profesional de redes sociales para empresas en Ecuador. Estrategia, diseño y pauta desde $250/mes. Sin contratos anuales. Resultados medibles desde el primer mes."
 h1: Manejo de redes sociales en Ecuador para empresas que quieren resultados
@@ -142,6 +142,7 @@ faq:
     <div class="cabeza columnas__fija aparece">
       <h2 id="incluye">Qué incluye la gestión de redes sociales en Ecuador además de publicar</h2>
       <p>Un community manager de principio a fin planea, diseña, escribe, responde y mide. Esto es lo que suma el equipo de Since a ese trabajo diario.</p>
+      {% include tema/grupo.html tipo="redes" %}
     </div>
     <div class="srv__lista">
       {%- for f in page.incluye %}
@@ -158,6 +159,7 @@ faq:
     <div class="cabeza aparece">
       <h2 id="paquetes-t">Precios de manejo de redes sociales en Ecuador: desde $250 al mes</h2>
       <p>Cuatro planes según cuántas redes llevamos, cuántos diseños hacemos y qué campañas manejamos. El plan de entrada, Mercurio, cuesta $250 al mes. Urano, Saturno y Júpiter se cotizan según el alcance: te enviamos el precio en dólares con lo que incluye por escrito.</p>
+      {% include tema/pantalla.html tipo="redes" %}
     </div>
     <div class="columnas aparece">
       <div class="pila">
@@ -217,6 +219,7 @@ faq:
       </ul>
       <h2 id="equipo-t">¿Buscas una agencia de redes sociales en Ecuador? Este es el equipo que lleva tus cuentas</h2>
       <p>Tus redes pasan por Juliana Piedrahita, social media manager; Dayana Moreno y Michelle Cosme, social media; María Paula Torres, directora creativa, y Laura Torres, trafficker digital, que arma y ajusta las campañas.</p>
+      {% include tema/pantalla.html tipo="plan" %}
     </div>
     <div class="columnas aparece">
       <div class="pila">
@@ -248,6 +251,7 @@ faq:
   <div class="ancho cabeza cabeza--centro aparece">
     <h2 id="esperar">Resultados del manejo de redes sociales: primeras métricas entre 30 y 60 días</h2>
     <p>El crecimiento orgánico empieza a notarse entre el primer y el segundo mes. Las ventas y los leads tardan según tu sector y lo madura que esté la estrategia, por eso sugerimos evaluar a los 3 meses. Since mide cada mes y te dice qué publicaciones y campañas trajeron mensajes; no garantiza seguidores ni ventas.</p>
+    {% include tema/grupo.html tipo="pauta" %}
   </div>
 </section>
 

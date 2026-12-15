@@ -2,7 +2,7 @@
 version: paginas-web
 layout: servicios
 tema: componentes
-css: [portada]
+css: [portada, secciones]
 title: "Diseño de páginas web en Ecuador | Desde $900 USD | Since"
 description: "Tres paquetes de desarrollo web en Ecuador desde $900 USD: corporativa, catálogo sin pago en línea y tienda Shopify. Pago único, sin mensualidades."
 h1: "Diseño de páginas web en Ecuador: corporativas, catálogo y tiendas online"
@@ -62,6 +62,7 @@ otros:
       <h2 id="que-incluye">Diseño de páginas web en Ecuador a código: rápidas, a tu nombre y en un solo pago</h2>
       <p>Si tu web tarda en abrir o parece de otra década, el cliente que llegó desde Google se va antes de escribirte. Since diseña páginas web que cargan en menos de 2 segundos, salen con el SEO técnico resuelto y llevan al visitante directo a WhatsApp.</p>
       <p>El diseño y la estrategia los pone la agencia de marketing; el código y el SEO, Julián Franco, socio de Since en desarrollo web desde 2009. Tú recibes una web que es tuya, con dominio y código a tu nombre.</p>
+      {% include tema/grupo.html tipo="web" %}
     </div>
     <div class="srv__lista">
       {%- for f in page.incluye %}
@@ -78,6 +79,7 @@ otros:
     <div class="cabeza aparece">
       <h2 id="precios-t">Precios de diseño de páginas web en Ecuador: desde $900 USD, sin mensualidades</h2>
       <p>Tres paquetes en dólares y en un solo pago, sin letra pequeña. Elige según el momento de tu negocio: presencia corporativa, catálogo para cotizar o tienda para cobrar en línea.</p>
+      {% include tema/pantalla.html tipo="web" %}
     </div>
     <div class="scroll aparece">
       <table class="tabla stack">
@@ -134,6 +136,7 @@ otros:
     <div class="cabeza aparece">
       <h2 id="codigo">Diseño web en Quito y todo Ecuador: código estático frente a WordPress</h2>
       <p>La diferencia no se ve el día del lanzamiento. Se ve al año, cuando una web sigue rápida y la otra pide actualizaciones, parches y otro pago al proveedor.</p>
+      {% include tema/grupo.html tipo="web" %}
     </div>
     <div class="columnas aparece">
       <div class="pila">
@@ -170,6 +173,7 @@ otros:
   <div class="ancho columnas">
     <div class="cabeza columnas__fija aparece">
       <h2 id="cotiza">Cotiza tu página web o landing page en Ecuador</h2>
+      {% include tema/pantalla.html tipo="web" %}
     </div>
     <div class="pila aparece">
       <p>Tu página web es el vendedor que atiende a las tres de la mañana, la vitrina que ve quien te busca en Google y la primera impresión de tu marca. Si se ve presentable pero no trae mensajes, ya te está costando clientes.</p>

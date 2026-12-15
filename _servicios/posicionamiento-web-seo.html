@@ -1,7 +1,7 @@
 ---
 layout: servicios
 tema: componentes
-css: [portada]
+css: [portada, secciones]
 title: "Agencia SEO en Ecuador | Planes desde $400/mes | Since"
 description: "Agencia SEO en Ecuador: planes desde $400/mes o $45.5/hora. Sin promesas de #1: autoridad temática y primeros movimientos en 60-90 días."
 h1: "Agencia SEO en Ecuador: posicionamiento web que genera leads"
@@ -64,6 +64,7 @@ otros:
       <p>Si tu competencia sale primero en Google, el cliente que te buscaba le escribe a ella. Una agencia SEO corrige la base técnica de tu web, decide qué página responde cada búsqueda y escribe el contenido que Google posiciona en Quito, Guayaquil, Cuenca y el resto del país.</p>
       <p>En Since ese trabajo lo hacen dos especialistas: la agencia de marketing y Julián Franco, socio en posicionamiento web desde 2016. El objetivo se fija en contactos y ventas, y el reporte de cada mes sale de Search Console.</p>
       <p>¿Estás comparando cotizaciones? Antes de pedir tres propuestas imposibles de comparar, revisa <a href="{{ '/blog/cuanto-cuesta-seo-ecuador/' | relative_url }}" title="Cuánto cuesta el SEO en Ecuador">los rangos reales de precios de SEO en Ecuador</a>, qué incluye cada nivel y qué promesas conviene evitar.</p>
+      {% include tema/pantalla.html tipo="seo" %}
     </div>
     <div class="srv__lista">
       {%- for f in page.incluye %}
@@ -80,6 +81,7 @@ otros:
     <div class="cabeza aparece">
       <h2 id="asesoria">Asesor SEO, consultor o agencia SEO en Ecuador: cuál te conviene</h2>
       <p>En Ecuador mucha gente busca «asesor SEO», «experto SEO» o «consultor SEO» antes que «agencia». La diferencia está en quién ejecuta: el asesor te dice qué cambiar y la agencia también lo hace. En Since puedes contratar cualquiera de las dos modalidades, con la misma persona detrás.</p>
+      {% include tema/grupo.html tipo="seo" %}
     </div>
     <div class="columnas aparece">
       <div class="pila">
@@ -131,6 +133,7 @@ otros:
     <div class="cabeza aparece">
       <h2 id="plazos">Cuánto tarda el posicionamiento web: primeros movimientos en 60 a 90 días</h2>
       <p>Los contactos que llegan desde Google se notan entre el cuarto y el sexto mes de trabajo constante. El plazo real depende de cuánto compiten tus rivales en Ecuador y de cómo esté tu web el día que se empieza.</p>
+      {% include tema/grupo.html tipo="pauta" %}
     </div>
     <div class="columnas aparece">
       <div class="pila">
@@ -150,6 +153,7 @@ otros:
     <div class="cabeza aparece">
       <h2 id="sectores">Posicionamiento SEO por sector en Ecuador: turismo, salud, B2B y restaurantes</h2>
       <p>El SEO genérico compite contra todo el mundo. El SEO de nicho pelea solo en el terreno donde tu negocio tiene ventaja, y en Ecuador ese terreno suele estar libre.</p>
+      {% include tema/grupo.html tipo="salud" %}
     </div>
     <div class="srv__lista aparece">
       <div class="srv__item"><span class="srv__n">01</span><h3>SEO para turismo y hoteles en Ecuador</h3><div class="srv__panel"><p>Búsquedas de viajeros con la decisión casi tomada: «hotel en Cuenca», «hostal en Baños», «operadora turística Galápagos». Tu web capta la reserva antes de que el viajero llegue a Booking o TripAdvisor.</p><a class="flecha" href="{{ '/marketing-digital-hoteles-ecuador/' | relative_url }}"><span>Ver marketing para turismo y hoteles</span></a></div></div>
@@ -205,6 +209,7 @@ otros:
   <div class="ancho pila">
     <div class="cabeza aparece">
       <h2 id="guias">Guías de SEO en Ecuador para decidir antes de contratar</h2>
+      {% include tema/grupo.html tipo="seo" %}
     </div>
     <div class="srv__lista aparece">
       <div class="srv__item"><span class="srv__n">01</span><h3>Qué es el SEO y cómo funciona en Ecuador</h3><div class="srv__panel"><p>La base para entender el posicionamiento en Google antes de invertir, sin tecnicismos.</p><a class="flecha" href="{{ '/blog/que-es-seo-y-como-funciona-ecuador/' | relative_url }}"><span>Entender qué es el SEO</span></a></div></div>
