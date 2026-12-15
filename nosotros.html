@@ -1,7 +1,7 @@
 ---
 layout: general
 tema: componentes
-css: [portada]
+css: [portada, equipo]
 title: "Agencia Since Marketing Digital en Ecuador"
 description: "Since Marketing, agencia de marketing digital en Ecuador: trabaja desde 2018, suma más de 100 empresas entre todos sus países y tiene equipo propio. Conócelo."
 author: "Sebastián Rincón"
@@ -89,16 +89,8 @@ faq:
 
 {% include tema/dif.html id="cifras" titulo="Since Marketing en cifras: desde 2018, más de 100 empresas y 3 países" items=page.cifras boton="Hablar con Since" mensaje="Hola, conocí a Since en su sitio de Ecuador y quiero cotizar un servicio." ubicacion="cifras-nosotros" garantia="Sin permanencia mínima en ningún servicio" %}
 
-<section class="banda" id="equipo" aria-labelledby="equipo-t">
-  <div class="ancho pila aparece">
-    <div class="cabeza">
-      <h2 id="equipo-t">Equipo de publicidad digital detrás de tus resultados</h2>
-      <p>Diecisiete personas, cada una en su oficio: estrategia, diseño, pauta, redes, web, inteligencia artificial y atención comercial.</p>
-    </div>
-    {% include tema/equipo-fila.html personas=page.equipo titulo="Equipo de Since Marketing." etiqueta="Equipo de Since Marketing" %}
-    {% include tema/logos.html sin_banda=true rotulo="Plataformas y partners de Since" items=page.partners %}
-  </div>
-</section>
+{%- capture equipo_despues %}{% include tema/logos.html sin_banda=true rotulo="Plataformas y partners de Since" items=page.partners %}{% endcapture %}
+{% include tema/equipo.html id="equipo" titulo="Equipo de publicidad digital detrás de tus resultados" intro="Diecisiete personas, cada una en su oficio: estrategia, diseño, pauta, redes, web, inteligencia artificial y atención comercial." personas=page.equipo etiqueta="Equipo de Since Marketing" despues=equipo_despues %}
 
 <section class="banda banda--plata" aria-labelledby="roles">
   <div class="ancho columnas">
