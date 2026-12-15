@@ -1,0 +1,25 @@
+{%- comment -%}
+  Hojas del sitio después de tema.css.
+  Páginas armadas con los componentes del tema (tema: componentes): solo los widgets (WhatsApp flotante, cookies y buscador).
+  El resto conserva su cuerpo de antes: capa compat del tema y el CSS viejo de Ecuador dentro de @layer compat.viejo.
+{%- endcomment -%}
+{%- if page.tema == "componentes" %}
+  <link rel="stylesheet" href="{{ '/css/styles-home.css' | relative_url }}">
+{%- else %}
+  <link rel="stylesheet" href="{{ '/assets/tema/compat.css' | relative_url }}">
+  <style>
+  @layer compat.viejo {
+  {% include css/critical.css %}
+  {% include css/buttons.css %}
+  {% include css/buscador-boton.css %}
+  {% if page.slider_set or page.logo_group or page.url == '/nosotros/' %}{% include css/slider.css %}{% endif %}
+  {% if page.testimonios.size > 0 %}{% include css/testimonios.css %}{% endif %}
+  {% if page.testimonios_video %}{% include css/testimonios-video.css %}{% endif %}
+  {% if page.url == '/contacto/' %}{% include css/contacto.css %}{% endif %}
+  {% if page.url == '/recursos-gratuitos/' %}{% include css/recursos.css %}{% endif %}
+  {% if page.url == '/servicios/agente-ia-ventas/' %}{% include css/agente-ia-ventas.css %}{% endif %}
+  {% if page.url == '/generador-link-whatsapp/' %}{% include css/herramienta-link-whatsapp.css %}{% endif %}
+  }
+  </style>
+  <link rel="stylesheet" href="{{ '/css/styles-pages.css' | relative_url }}">
+{%- endif %}

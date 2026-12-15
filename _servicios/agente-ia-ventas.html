@@ -22,252 +22,133 @@ faq:
     respuesta: "El servicio incluye Go High Level, uno de los CRM más completos del mercado. Tiene pipelines para ver en qué etapa está cada cliente, automatizaciones, integración con WhatsApp API, email marketing, SMS y funciones de call center, todo en un solo sistema."
   - pregunta: "¿Funciona para cualquier tipo de negocio en Ecuador?"
     respuesta: "Sí. Implementamos agentes de IA para clínicas estéticas, tiendas e-commerce, consultorios médicos, hoteles, inmobiliarias y negocios B2B en Quito, Guayaquil, Cuenca, Ambato, Manta, Loja y todo Ecuador. El agente se entrena con la información específica de tu empresa, productos y procesos de venta."
+tema: componentes
+css: [portada]
+last_modified_at: 2026-12-15
+wa_mensaje: "Hola, vengo de la página del agente de IA de Since Ecuador y quiero una demostración para mi negocio."
+tel:
+  - { oscuro: true }
+  - { oscuro: false }
+  - { oscuro: true }
+  - { oscuro: false }
+pasos:
+  - { titulo: "Diagnóstico y diseño del agente", texto: "Revisamos tu negocio, tus procesos de venta, las objeciones que más escuchas y los canales por donde te escriben, y diseñamos un agente hecho para tu empresa en Ecuador." }
+  - { titulo: "Entrenamiento con tu información", texto: "Cargamos productos, precios, políticas, respuestas a objeciones y flujos de venta. El agente aprende a contestar como lo haría tu mejor asesor." }
+  - { titulo: "Integración y configuración del CRM", texto: "Conectamos el agente con Go High Level, armamos los pipelines, activamos WhatsApp, la web y las redes, y programamos las automatizaciones según tu forma de vender." }
+  - { titulo: "Lanzamiento y optimización continua", texto: "Encendemos el agente, leemos sus primeras conversaciones y ajustamos respuestas, flujos y criterios de calificación para que convierta más desde el primer mes." }
+cifras:
+  - { valor: "24/7", pieza: anios, texto: "de disponibilidad: el agente contesta de noche, en feriados y mientras tu equipo descansa." }
+  - { valor: "100 %", pieza: matriz, texto: "conversacional: el cliente escribe como habla, sin menús ni botones." }
+  - { valor: "6", pieza: equipo, texto: "canales: WhatsApp, chat web, Instagram, Facebook, SMS y llamadas de voz automatizadas." }
+otros:
+  - { titulo: Campañas de Google Ads y Meta Ads, url: /servicios/campanas-ads-y-embudos-de-venta/, enlace: Ver las campañas de anuncios, desde: "270", unidad: "al mes, pauta aparte", texto: "Anuncios que llevan conversaciones a tu WhatsApp para que el agente las atienda y las califique." }
+  - { titulo: Manejo de redes sociales, url: /servicios/administracion-redes-sociales/, enlace: Ver el manejo de redes sociales, desde: "250", unidad: al mes, texto: "Publicaciones y campañas en Meta que generan los mensajes directos que el agente responde." }
+  - { titulo: Marketing B2B, url: /servicios/marketing-b2b/, enlace: Ver el marketing B2B, texto: "Si le vendes a empresas, el agente califica prospectos y tu equipo recibe solo las reuniones que valen." }
+  - { titulo: Creación de páginas web, url: /servicios/creacion-paginas-web/, enlace: Ver el diseño de páginas web, desde: "900", unidad: "", texto: "La web donde vive el chat del agente, con cada servicio en su propia página." }
 ---
 
-<section class="wrapper">
-  <div class="highlighted-title text_center">
-    <h2>Agente de IA para ventas: por qué supera a un chatbot de botones</h2>
-  </div>
-  <div class="three_columns">
-    <div>
-      <h3>Conversaciones con lenguaje natural por WhatsApp</h3>
-      <p>Un chatbot tradicional limita al cliente a opciones predefinidas. Nuestro agente de IA entiende el contexto completo de cada conversación, responde con naturalidad y adapta cada respuesta a lo que el cliente realmente necesita en Ecuador.</p>
-      <p>Si en medio de una consulta el cliente cambia de tema o hace una pregunta nueva, el agente no se bloquea: responde con fluidez y siempre orienta hacia la siguiente acción de venta. Qué tareas conviene delegarle y cuáles no, lo detallamos en <a href="{{ '/blog/automatizacion-marketing-whatsapp-ia-ecuador/' | relative_url }}" title="Automatización de marketing y ventas por WhatsApp con IA en Ecuador">automatización de ventas por WhatsApp con IA</a>.</p>
-    </div>
+{% include tema/hero.html h1="Agente de IA que vende por ti" h1_marca="las 24 horas en Ecuador" texto="Since diseña, entrena e implementa un agente de inteligencia artificial que contesta por WhatsApp, califica a cada prospecto y lo deja en tu CRM listo para cerrar, también a las 11 de la noche de un domingo. Go High Level viene incluido." boton="Quiero una demostración" mensaje=page.wa_mensaje ubicacion="hero" secundario="Ver cómo funciona" secundario_url="#proceso" secundario_ubicacion="hero-agente-ia-proceso" garantia="Demostración de 30 minutos con un negocio como el tuyo, sin compromiso" tel=page.tel %}
 
-    <div>
-      <img src="{{ 'img/agente-ia-conversacional-ventas-ecuador.avif' | relative_url }}"
-           width="376"
-           height="500"
-           alt="Agente de inteligencia artificial conversacional para ventas en Ecuador" title="Agente de inteligencia artificial conversacional para ventas en Ecuador"
-           loading="lazy"
-           decoding="async">
+<section class="banda" aria-labelledby="chatbot">
+  <div class="ancho columnas">
+    <div class="cabeza columnas__fija aparece">
+      <h2 id="chatbot">Agente de IA para ventas: por qué supera a un chatbot de botones</h2>
+      <p>Un agente de IA para ventas conversa con tu cliente como lo haría tu mejor asesor: entiende la pregunta, responde con los datos de tu negocio y lo lleva a la compra o a la cita. El chatbot de botones solo ofrece un menú, y el cliente que no encuentra su opción se va.</p>
+      <img src="{{ 'img/agente-ia-conversacional-ventas-ecuador.avif' | relative_url }}" width="376" height="500" alt="Agente de inteligencia artificial conversacional para ventas en Ecuador" title="Agente de inteligencia artificial conversacional para ventas en Ecuador" loading="lazy" decoding="async">
     </div>
-
-    <div>
-      <h3>IA entrenada con la información de tu negocio</h3>
-      <p>El agente aprende todo sobre tu empresa antes de atender al primer cliente:</p>
-      <ul class="lista-desordenada">
-        <li>Catálogo completo de productos o servicios</li>
-        <li>Precios, promociones y condiciones comerciales</li>
-        <li>Manejo de objeciones frecuentes de tu sector</li>
-        <li>Tono de marca y estilo de comunicación</li>
-        <li>Flujos de venta y criterios de calificación de leads</li>
-        <li>Procesos de agendamiento o cierre según tu negocio</li>
-      </ul>
+    <div class="srv__lista">
+      <div class="srv__item aparece"><span class="srv__n">01</span><h3>Conversaciones con lenguaje natural por WhatsApp</h3><div class="srv__panel"><p>El agente lee el contexto completo de la conversación y adapta cada respuesta a lo que pide el cliente. Si a mitad de la consulta cambia de tema, sigue el hilo sin trabarse y vuelve a la siguiente acción de venta.</p><p>Qué tareas conviene delegarle y cuáles no está en la guía de <a href="{{ '/blog/automatizacion-marketing-whatsapp-ia-ecuador/' | relative_url }}" title="Automatización de marketing y ventas por WhatsApp con IA en Ecuador">automatización de ventas por WhatsApp con IA</a>.</p></div></div>
+      <div class="srv__item aparece"><span class="srv__n">02</span><h3>IA entrenada con la información de tu negocio</h3><div class="srv__panel"><p>Antes de atender al primer cliente, el agente aprende tu empresa:</p><ul><li>Catálogo completo de productos o servicios.</li><li>Precios, promociones y condiciones comerciales que tú definas.</li><li>Objeciones frecuentes de tu sector y cómo responderlas.</li><li>Tono de marca y estilo de comunicación.</li><li>Flujos de venta y criterios para calificar leads.</li><li>Cómo se agenda o se cierra en tu negocio.</li></ul></div></div>
     </div>
   </div>
 </section>
 
-{% include cta-gradient.html
-  title="¿Cuántos clientes perdiste hoy por no responder a tiempo? Cada mensaje sin respuesta es una venta que se va con tu competencia. Mientras tu equipo descansa, tu agente de IA sigue vendiendo en Ecuador."
-%}
-
-<section class="wrapper">
-  <div class="two_columns">
-    <div>
-      <img src="{{ 'img/crm-go-high-level-automatizacion-ecuador.avif' | relative_url }}"
-           width="600"
-           height="800"
-           alt="CRM Go High Level integrado con agente de inteligencia artificial para ventas en Ecuador" title="CRM Go High Level integrado con agente de inteligencia artificial para ventas en Ecuador"
-           loading="lazy"
-           decoding="async">
+<section class="banda banda--plata" aria-labelledby="crm">
+  <div class="ancho pila">
+    <div class="cabeza aparece">
+      <h2 id="crm">Agente de IA con CRM Go High Level incluido: cada prospecto a la vista</h2>
+      <p>¿Cuántos clientes se fueron hoy con tu competencia porque nadie les contestó a tiempo? El agente no trabaja solo: llega conectado a <strong>Go High Level</strong>, un CRM que guarda cada conversación y te muestra en qué etapa está cada cliente en Ecuador.</p>
     </div>
-    <article class="flow">
-      <div class="content">
+    <div class="columnas aparece">
+      <div class="pila">
+        <img src="{{ 'img/crm-go-high-level-automatizacion-ecuador.avif' | relative_url }}" width="600" height="800" alt="CRM Go High Level integrado con agente de inteligencia artificial para ventas en Ecuador" title="CRM Go High Level integrado con agente de inteligencia artificial para ventas en Ecuador" loading="lazy" decoding="async">
+      </div>
+      <div class="pila">
         <h3>CRM Go High Level incluido: visibilidad total de cada prospecto</h3>
-        <p>Tu agente de IA no llega solo. Viene integrado con <strong>Go High Level</strong>, uno de los CRM más potentes del mercado, para que tengas control total de cada cliente en Ecuador.</p>
-
+        <p>El historial de cada cliente queda en un solo lugar, para que cualquier persona de tu equipo retome la conversación donde la dejó el agente.</p>
         <h3>Pipeline de ventas automático en el CRM</h3>
-        <p>El agente mueve a cada prospecto entre etapas del pipeline (en conversación, potencial, cerrado) según cómo avanza la conversación. Sin intervención manual, sin leads olvidados en Quito o Guayaquil.</p>
-
+        <p>El agente mueve a cada prospecto entre etapas (en conversación, potencial, cerrado) según avanza la charla. Nadie tiene que actualizarlo a mano y ningún lead de Quito o Guayaquil queda olvidado.</p>
         <h3>WhatsApp, email, SMS y redes en un solo CRM</h3>
-        <p>WhatsApp API, email marketing, SMS, call center y redes sociales centralizados en un único sistema. Tu equipo ve todo el historial de cada cliente en tiempo real.</p>
+        <p>WhatsApp API, email marketing, SMS, call center y redes sociales en un mismo sistema, con el historial de cada cliente en tiempo real.</p>
+        <h3>Automatización de ventas con inteligencia artificial 24/7</h3>
+        <p>El CRM registra cada interacción, cambia estados, dispara seguimientos y avisa a tu equipo cuando un lead está listo para cerrar. Tú recibes los prospectos calificados. Para cerrarlos, sigue esta <a href="{{ '/blog/estrategia-ventas-whatsapp/' | relative_url }}" title="Ventas por WhatsApp Business en Ecuador: estrategia B2B 2026">estrategia de ventas por WhatsApp Business con seguimiento que convierte</a>.</p>
+        {% include tema/boton-cta.html texto="Quiero ver cómo funciona" mensaje="Hola, quiero ver cómo funciona el agente de IA con el CRM Go High Level." ubicacion="crm-agente-ia" estilo="flecha" %}
       </div>
-    </article>
-  </div>
-
-  <div class="text_center">
-    <h3>Automatización de ventas con inteligencia artificial 24/7</h3>
-    <p>El CRM registra cada interacción, actualiza estados, dispara seguimientos automáticos y notifica a tu equipo cuando un lead está listo para cerrar. Tú solo recibes los prospectos calificados. Para cerrarlos, sigue esta <a href="{{ '/blog/estrategia-ventas-whatsapp/' | relative_url }}" title="Ventas por WhatsApp Business en Ecuador: estrategia B2B 2026">estrategia de ventas por WhatsApp Business con seguimiento que convierte</a>.</p>
-    {% include button.html text="Quiero ver cómo funciona" %}
-  </div>
-</section>
-
-<section class="wrapper">
-  <h2>Cómo implementamos tu agente de inteligencia artificial en 4 pasos</h2>
-  <div class="two_columns">
-    <div class="numbered-section">
-      <div class="content">
-        <h3>Diagnóstico y diseño del agente</h3>
-        <p>Analizamos tu negocio, procesos de venta, objeciones frecuentes y canales de comunicación para diseñar un agente completamente adaptado a tu empresa en Ecuador.</p>
-      </div>
-      <div class="background-number" aria-hidden="true">1</div>
-    </div>
-    <div class="numbered-section">
-      <div class="content">
-        <h3>Entrenamiento con tu información</h3>
-        <p>Cargamos todo el conocimiento de tu empresa: productos, precios, políticas, manejo de objeciones y flujos de venta. El agente aprende a responder exactamente como lo haría tu mejor asesor.</p>
-      </div>
-      <div class="background-number" aria-hidden="true">2</div>
-    </div>
-  </div>
-  <div class="two_columns">
-    <div class="numbered-section">
-      <div class="content">
-        <h3>Integración y configuración del CRM</h3>
-        <p>Conectamos el agente con Go High Level, configuramos los pipelines, activamos los canales (WhatsApp, web, redes) y programamos las automatizaciones según tus procesos de negocio.</p>
-      </div>
-      <div class="background-number" aria-hidden="true">3</div>
-    </div>
-    <div class="numbered-section">
-      <div class="content">
-        <h3>Lanzamiento y optimización continua</h3>
-        <p>Activamos el agente, monitoreamos las primeras conversaciones y ajustamos respuestas, flujos y criterios de calificación para maximizar conversiones desde el primer mes en Ecuador.</p>
-      </div>
-      <div class="background-number" aria-hidden="true">4</div>
     </div>
   </div>
 </section>
 
-<section class="wrapper">
-  <div class="two_columns two_columns_left">
-    <div>
-      <img src="{{ 'img/agente-ia-whatsapp-ventas-ecuador.avif' | relative_url }}"
-           width="600"
-           height="400"
-           alt="Agente de IA para ventas por WhatsApp 24/7 en Ecuador" title="Agente de IA para ventas por WhatsApp 24/7 en Ecuador"
-           loading="lazy"
-           decoding="async">
-    </div>
-    <article class="flow">
-      <div class="content">
-        <h3>Inteligencia artificial para cualquier negocio en Ecuador</h3>
-        <p>No importa si eres una clínica estética en Quito, una tienda online en Guayaquil o un hotel en Cuenca. El agente se adapta completamente a tu sector, tu tono y tus procesos de venta.</p>
+{% include tema/pasos.html id="proceso" titulo="Cómo implementamos tu agente de inteligencia artificial en 4 pasos" intro="Del análisis de tu negocio al agente respondiendo clientes reales, con ajustes desde la primera semana." pasos=page.pasos %}
 
-        <h3>IA para retail, salud, hoteles y B2B en Ecuador</h3>
-        <ul class="lista-desordenada">
-          <li>🏥 <strong>Clínicas estéticas y salud:</strong> agenda valoraciones y filtra por tipo de tratamiento</li>
-          <li>🛒 <strong>E-commerce y tiendas:</strong> venta completa sin intervención humana</li>
-          <li>🏨 <strong>Hoteles y turismo:</strong> reservas directas e información 24/7</li>
-          <li>🏠 <strong>Inmobiliarias:</strong> calificación de compradores y agendamiento de visitas</li>
-          <li>⚖️ <strong>Servicios legales:</strong> identificación de casos y agendamiento de citas</li>
-          <li>🏢 <strong>Negocios B2B:</strong> cualificación de prospectos empresariales</li>
+{% include tema/dif.html id="cifras" titulo="Agente de IA para ventas: 24/7, sin botones y en 6 canales" intro="El agente entiende el contexto de cada conversación y siempre apunta a la conversión, en Quito, en Guayaquil o en cualquier ciudad del Ecuador." items=page.cifras boton="Quiero una demostración" mensaje="Hola, vi cómo funciona el agente de IA de Since y quiero una demostración para mi negocio." ubicacion="cifras-agente-ia" garantia="Demostración de 30 minutos, sin compromiso" %}
+
+<section class="banda" aria-labelledby="sectores">
+  <div class="ancho columnas">
+    <div class="cabeza columnas__fija aparece">
+      <h2 id="sectores">Inteligencia artificial para ventas en cualquier negocio de Ecuador</h2>
+      <p>Da igual si tienes una clínica estética en Quito, una tienda online en Guayaquil o un hotel en Cuenca: el agente se ajusta a tu sector, a tu tono y a la forma en que vendes.</p>
+      <img src="{{ 'img/agente-ia-whatsapp-ventas-ecuador.avif' | relative_url }}" width="600" height="400" alt="Agente de IA para ventas por WhatsApp 24/7 en Ecuador" title="Agente de IA para ventas por WhatsApp 24/7 en Ecuador" loading="lazy" decoding="async">
+    </div>
+    <div class="pila aparece">
+      <h3>IA para retail, salud, hoteles y B2B en Ecuador</h3>
+      <ul>
+        <li><strong>Clínicas estéticas y salud:</strong> agenda valoraciones y filtra por tipo de tratamiento.</li>
+        <li><strong>E-commerce y tiendas:</strong> venta completa sin intervención humana.</li>
+        <li><strong>Hoteles y turismo:</strong> reservas directas e información a toda hora.</li>
+        <li><strong>Inmobiliarias:</strong> calificación de compradores y agenda de visitas.</li>
+        <li><strong>Servicios legales:</strong> identificación del caso y agenda de citas.</li>
+        <li><strong>Negocios B2B:</strong> calificación de prospectos empresariales, como en el <a href="{{ '/servicios/marketing-b2b/' | relative_url }}">marketing B2B en Ecuador</a>.</li>
+      </ul>
+      <p>Implementamos agentes de inteligencia artificial para empresas en <a href="{{ '/marketing-digital-quito/' | relative_url }}" title="Agente IA ventas Quito">Quito</a>, <a href="{{ '/marketing-digital-guayaquil/' | relative_url }}" title="Agente IA ventas Guayaquil">Guayaquil</a>, <a href="{{ '/marketing-digital-cuenca/' | relative_url }}" title="Agente IA ventas Cuenca">Cuenca</a>, <a href="{{ '/marketing-digital-ambato/' | relative_url }}" title="Agente IA ventas Ambato">Ambato</a>, <a href="{{ '/marketing-digital-manta/' | relative_url }}" title="Agente IA ventas Manta">Manta</a>, <a href="{{ '/marketing-digital-loja/' | relative_url }}" title="Agente IA ventas Loja">Loja</a> y el resto del país.</p>
+    </div>
+  </div>
+</section>
+
+<section class="banda banda--plata" id="empezar" aria-labelledby="empezar-t">
+  <div class="ancho pila">
+    <div class="cabeza aparece">
+      <h2 id="empezar-t">Agencia de IA en Ecuador: elige cómo empezar con tu agente</h2>
+      <p>Sin tecnicismos y sin contratos largos. Eliges el siguiente paso y Since se encarga del resto.</p>
+    </div>
+    <div class="columnas aparece">
+      <div class="pila">
+        <h3>Demostración del agente de IA en vivo</h3>
+        <p>Te mostramos el agente funcionando para un negocio como el tuyo durante 30 minutos, sin compromiso. Ves cómo respondería a tus clientes en Ecuador antes de decidir.</p>
+        <h3>Agente de IA para ventas en todo Ecuador: qué recibes</h3>
+        <ul>
+          <li>Respuestas automáticas a toda hora en WhatsApp, web e Instagram.</li>
+          <li>CRM Go High Level incluido y configurado.</li>
+          <li>Entrenamiento con tus productos, precios y manejo de objeciones.</li>
+          <li>Implementación en pocos días, sin tecnicismos.</li>
+          <li>Acompañamiento después del lanzamiento, sin contratos largos.</li>
         </ul>
+        <p>El precio no se publica: depende de los canales y de las integraciones que necesites, y te lo damos junto con la demostración.</p>
+        <div class="cta">{% include tema/boton-cta.html texto="Reservar mi demostración" mensaje="Hola, quiero una demostración del agente de IA para ventas." ubicacion="demo-agente-ia" %}</div>
       </div>
-    </article>
-  </div>
-</section>
-
-<section class="wrapper flow">
-  <div class="highlighted-title text_center">
-    <h2>Resultados del agente de IA en tus ventas</h2>
-  </div>
-  <div class="three_columns">
-    <div class="services_data">
-      <p class="emoji-grande">⚡</p>
-      <span>24/7</span>
-      <p>disponibilidad</p>
-      <p>sin interrupciones</p>
-    </div>
-    <div class="services_data">
-      <p class="emoji-grande">💬</p>
-      <span>100%</span>
-      <p>conversacional</p>
-      <p>sin botones</p>
-    </div>
-    <div class="services_data">
-      <p class="emoji-grande">🔗</p>
-      <span>+10</span>
-      <p>canales</p>
-      <p>integrados</p>
-    </div>
-  </div>
-  <hr>
-  <p class="lead-centrado lead-centrado--70">A diferencia de los sistemas de botones y menús predefinidos, nuestro agente de IA entiende el contexto completo de cada conversación. Se adapta a lo que el cliente necesita en tiempo real y siempre orienta hacia la conversión, tanto en Quito como en Guayaquil o cualquier ciudad del Ecuador.</p>
-</section>
-
-<section class="wrapper flow">
-  <div class="highlighted-title text_center highlighted-title--ancho">
-    <h2>Agencia de IA en Ecuador: elige cómo empezar con tu agente</h2>
-  </div>
-  <p class="lead-centrado u-mb-0">Sin tecnicismos. Sin contratos largos. Solo elige el siguiente paso y nosotros hacemos el resto.</p>
-  <div class="cta-options">
-    <div class="cta-option">
-      <p class="emoji-grande emoji-grande--sep">🎯</p>
-      <h3>Demostración del agente de IA en vivo</h3>
-      <p>Te mostramos el agente funcionando en vivo para un negocio como el tuyo. 30 minutos, sin compromiso. Verás exactamente cómo respondería a tus clientes en Ecuador.</p>
-      {% include enlace-contacto.html msg="Hola%2C+quiero+una+demo+del+agente+de+IA+para+ventas" class="cta-btn primary" texto="Quiero mi demo gratis →" %}
-    </div>
-    <div class="cta-option">
-      <p class="emoji-grande emoji-grande--sep">💬</p>
-      <h3>Asesor de automatización con IA por WhatsApp</h3>
-      <p>¿Tienes dudas sobre si funciona para tu sector o cómo se integra con tus herramientas? Escríbenos por WhatsApp y te respondemos en minutos.</p>
-      {% include enlace-contacto.html msg="Hola%2C+quiero+información+sobre+el+agente+de+IA+para+ventas" class="cta-btn secondary" texto="Escribir por WhatsApp →" %}
-    </div>
-  </div>
-</section>
-
-<section class="wrapper">
-  <div class="highlighted-title text_center">
-    <h2>Preguntas frecuentes sobre el agente de inteligencia artificial para ventas en Ecuador</h2>
-  </div>
-  <div class="two_columns">
-    <div>
-      {% for item in page.faq %}
-      <h3>{{ item.pregunta }}</h3>
-      <p>{{ item.respuesta }}</p>
-      {% endfor %}
-    </div>
-  </div>
-</section>
-
-<section class="wrapper flow">
-  <div class="highlighted-title text_center highlighted-title--ancho">
-    <h2>Activa tu agente de IA para ventas en Ecuador</h2>
-  </div>
-  <p class="lead-centrado lead-centrado--62 u-mb-0">Implementación completa, CRM incluido y acompañamiento real. Empieza con una demo gratis y mira el agente respondiendo como tu mejor asesor.</p>
-
-  <div class="two_columns">
-    <div class="paquete-card featured">
-      <div class="popular-badge">⭐ El plan favorito de las empresas en Ecuador</div>
-      <div class="paquete-content flow">
-        <div class="logo-rating">
-          <div class="stars">★★★★★</div>
-          <span class="confianza-titular">Empresas en Quito, Guayaquil y Cuenca ya venden con IA</span>
-        </div>
-        <h3 class="titulo-tarjeta">Agente de IA para ventas en todo Ecuador</h3>
-        <p>Atiende, califica y cierra ventas 24/7 por WhatsApp, web y redes sociales — sin que tu equipo levante un dedo.</p>
-        <ul class="lista-servicios">
-          <li><span class="dot primary"></span> Respuestas automáticas 24/7 en WhatsApp, web e Instagram</li>
-          <li><span class="dot primary"></span> CRM Go High Level incluido y totalmente configurado</li>
-          <li><span class="dot primary"></span> Entrenado con tus productos, precios y manejo de objeciones</li>
-          <li><span class="dot primary"></span> Implementación en pocos días, sin tecnicismos</li>
-          <li><span class="dot primary"></span> Sin permanencia ni contratos largos</li>
-        </ul>
-      </div>
-      <div class="paquete-footer flow">
-        <div class="valor">
-          <span>Demo gratis</span>
-          <h5>30 min · sin compromiso</h5>
-        </div>
-        <p>
-          {% include enlace-contacto.html msg="Hola%2C+quiero+reservar+mi+agente+de+IA+para+ventas" class="cta-btn primary" texto="📅 Reservar mi agente →" %}
-          {% include enlace-contacto.html msg="Hola%2C+quiero+adquirir+el+agente+de+IA+para+ventas" class="cta-btn secondary" texto="⚡ Adquirir el servicio →" %}
-        </p>
-        <p class="legal-text">⚡ Respuesta en minutos por WhatsApp&nbsp;&nbsp;·&nbsp;&nbsp;🔒 Tus datos están protegidos&nbsp;&nbsp;·&nbsp;&nbsp;✅ Acompañamiento incluido</p>
+      <div class="pila">
+        <h3>Asesor de automatización con IA por WhatsApp</h3>
+        <p>¿Dudas si sirve para tu sector o cómo se conecta con tus herramientas? Escríbenos por WhatsApp y un asesor te responde.</p>
+        {% include tema/boton-cta.html texto="Escribir por WhatsApp" mensaje="Hola, quiero información sobre el agente de IA para ventas." ubicacion="asesor-agente-ia" estilo="flecha" %}
+        <h3>Asesoría sobre agentes de IA para tu empresa en Ecuador</h3>
+        <p>Si ya tienes un equipo de ventas, la asesoría define qué parte de la atención toma el agente y en qué momento pasa el cliente a una persona. También puedes escribir a {% include enlace-contacto.html tipo="mailto" texto=site.email %}.</p>
+        {% include tema/boton-cta.html texto="Adquirir el servicio" mensaje="Hola, quiero adquirir el agente de IA para ventas." ubicacion="adquirir-agente-ia" estilo="flecha" %}
       </div>
     </div>
-
-    <div class="flow">
-      <h3>Asesoría sobre agentes de IA para tu empresa en Ecuador</h3>
-      <p>Escríbenos o llámanos y un asesor te muestra el agente funcionando para un negocio como el tuyo. Te respondemos en minutos.</p>
-      {% include formulario.html %}
-      <address class="u-fs-normal">
-        <p><strong>Since Marketing Ecuador</strong> · Ecuador</p>
-        <p>📞 {% capture enlace_texto %}{{ site.telefono_visible | replace: ' ', '&nbsp;' }}{% endcapture %}{% include enlace-contacto.html tipo="tel" texto=enlace_texto %}&nbsp;&nbsp;·&nbsp;&nbsp;✉️ {% include enlace-contacto.html tipo="mailto" texto=site.email %}</p>
-        <p>Implementamos agentes de inteligencia artificial para empresas en <a href="{{ '/marketing-digital-quito/' | relative_url }}" title="Agente IA ventas Quito">Quito</a>, <a href="{{ '/marketing-digital-guayaquil/' | relative_url }}" title="Agente IA ventas Guayaquil">Guayaquil</a>, <a href="{{ '/marketing-digital-cuenca/' | relative_url }}" title="Agente IA ventas Cuenca">Cuenca</a>, <a href="{{ '/marketing-digital-ambato/' | relative_url }}" title="Agente IA ventas Ambato">Ambato</a>, <a href="{{ '/marketing-digital-manta/' | relative_url }}" title="Agente IA ventas Manta">Manta</a>, <a href="{{ '/marketing-digital-loja/' | relative_url }}" title="Agente IA ventas Loja">Loja</a> y en todo el país.</p>
-      </address>
-    </div>
   </div>
 </section>
+
+{% include tema/faq.html id="preguntas" titulo="Preguntas frecuentes sobre el agente de inteligencia artificial para ventas en Ecuador" %}
+
+{% include tema/srv.html id="otros" clase="banda--plata" titulo="Anuncios, redes y marketing B2B para llenar de conversaciones a tu agente de IA" items=page.otros %}
+
+{% include tema/cierre.html titulo="Activa tu agente de IA para ventas en Ecuador" texto="Implementación completa, CRM incluido y acompañamiento real. Empieza por la demostración y mira al agente respondiendo como tu mejor asesor." boton="Reservar mi agente" mensaje="Hola, quiero reservar mi agente de IA para ventas." ubicacion="cierre-agente-ia" garantia="Demostración de 30 minutos, sin compromiso" %}

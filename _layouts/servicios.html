@@ -1,6 +1,11 @@
 ---
 layout: default
 ---
+{%- comment -%} Servicio rehecho con los componentes del tema (tema: componentes): la página trae su propio hero, preguntas,
+otros servicios y cierre; la miga de pan visible sale y la del schema se queda en _includes/schema.html. {%- endcomment -%}
+{%- if page.tema == "componentes" -%}
+{{ content }}
+{%- else %}
 
 <div class="breadcrumbs wrapper" data-pagefind-ignore>
   <span>
@@ -57,3 +62,4 @@ layout: default
   </div>
 </section>
 {% endif %}
+{%- endif %}

@@ -1,90 +1,20 @@
 ---
-layout: compress
+layout: tema-base
 ---
-{% include head.html %}
-
 {%- comment -%}
-  Asunto del mensaje de WhatsApp: el h1 de la pagina, o su titulo si no hay h1.
-  En la portada se deja vacio a proposito: alli el titulo es el SEO completo
-  y en un chat se lee mal.
+  Desde el 2026-12-14 el esqueleto (head, cabecera, pie y scripts) es el del tema since-tema: tema-base, con los enganches
+  seo.html, schema.html, analitica-*.html, cuerpo-atributos.html, head-extra.html, menu-extra.html, pie-extra.html y cierre-body.html.
+  Las páginas no cambian su layout: page.layout sigue decidiendo el schema y el hero.
+  tema: componentes en el front matter = página armada con los componentes del tema (sin hero viejo ni capa compat).
 {%- endcomment -%}
-{%- capture _wa_asunto -%}
-  {%- unless page.url == '/' or page.url == '/index.html' -%}
-    {{ page.h1 | default: page.title }}
-  {%- endunless -%}
-{%- endcapture -%}
-{%- assign _wa_asunto = _wa_asunto | strip -%}
-<body data-wa-phone="{{ site.telefono }}" data-wa-event="whatsapp_contact" data-wa-message="Hola, quiero información sobre sus servicios de marketing digital{% if _wa_asunto != '' %} ({{ _wa_asunto | escape }}){% endif %}"{% if page.title %} data-wa-context="{{ page.title | escape }}"{% endif %}{% include buscador-indice.html %}>
-  {%- if jekyll.environment == "production" %}
-  <!-- Google Tag Manager (noscript) -->
-  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KMQGBW4K"
-  height="0" width="0" hidden title="Google Tag Manager"></iframe></noscript>
-  <!-- End Google Tag Manager (noscript) -->
-  {%- endif %}
-  {% include nav.html %}
+{%- if page.tema == "componentes" -%}
+{{ content }}
+{%- else -%}
   {% unless page.sin_hero %}{% include header.html %}{% endunless %}
   {% if page.resumen %}
   <section class="wrapper">
     <p class="resumen"><strong>En resumen:</strong> {{ page.resumen }}</p>
   </section>
   {% endif %}
-  <main id="main-content">{{ content }}</main>
-  {% include footer.html %}
-  {%- comment -%}
-    _includes/scripts.html se elimino del repo en la Fase 4 (2026-09-17,
-    codigo muerto confirmado y borrado con autorizacion de Sofi). Ya no se
-    incluye aqui porque js/code.js (AnimationsModule, BlogSliderModule,
-    FloatingMessageModule) hace exactamente lo mismo, mejor guardado (con
-    carga condicional segun el DOM) y sin duplicar trabajo. Con los dos
-    incluidos a la vez habia dos IntersectionObserver separados sobre los
-    mismos .animate-element y dos bucles de requestAnimationFrame compitiendo
-    por el mismo slider .tarjeta-blog (Fase 3, 2026-09-17).
-  {%- endcomment -%}
-  {% include cookie-banner.html %}
-  {% include buscador-dialogo.html %}
-
-  
-  <!-- whatsapp button -->
-  <div class="whatsapp-floating-container" data-pagefind-ignore>
-  {% capture enlace_texto %}
-    <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
-      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.482"/>
-    </svg>
-  {% endcapture %}{% include enlace-contacto.html msg_texto="Hola, quiero información sobre sus servicios de marketing digital" location="flotante" rel="nofollow noopener noreferrer" class="whatsapp-float" attrs='data-whatsapp-link aria-label="Contactar por WhatsApp" title="Escribir por WhatsApp"' texto=enlace_texto %}
-</div>
-
-  <!-- scrool top -->
-  <button id="scroll-to-top" class="scroll-to-top" type="button" aria-label="Volver arriba" title="Volver arriba">
-    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/>
-    </svg>
-  </button>
-
-  <!-- Functions Scripts -->
-  
-  <script src="{{ '/js/code.js' | relative_url }}" defer></script>
-  {% if page.url == '/' or page.url == '/index.html' %}
-  <script src="{{ '/js/astronauts.js' | relative_url }}" defer></script>
-  {% endif %}
-
-  {%- comment -%}
-    lordicon.js (CDN externo) se quito de aqui: cargaba en /nosotros/ pero no
-    hay ningun <lord-icon> en esa pagina ni en el resto del sitio (busqueda
-    completa del repo, Fase 3, 2026-09-17) — se descargaba y parseaba sin
-    tener nada que animar. aviso-legal.md si menciona LordIcon.com en la
-    seccion de propiedad intelectual (atribucion de "iconos animados"): puede
-    que hubiera iconos en una version anterior de la pagina. Queda para que
-    Sofi/Julian decidan si esa mencion legal se actualiza o si los iconos se
-    reintroducen — no se toca el contenido legal ni se inventan iconos.
-  {%- endcomment -%}
-  <script src="{{ '/js/parallax.js' | relative_url }}" defer></script>
-{%- comment -%}
-  canales.js 3.1 (sustituye a lead-whatsapp.js 2.1) mide TODOS los clics hacia
-  WhatsApp, abre WhatsApp (movil: wa.me; computador: pregunta app o Web una
-  vez y lo recuerda) y ensena el cuadro de recuperacion de lead. Respeta el
-  numero propio de cada enlace, que en estas paginas de ciudad puede no ser
-  el general. Evento: data-wa-event="whatsapp_contact" del <body>.
-{%- endcomment -%}
-<script src="{{ '/js/canales.js' | relative_url }}?v=3.2" defer></script>
-</body>
-
-</html>
+  {{ content }}
+{%- endif %}

@@ -10,6 +10,21 @@ mapa: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.3!2d-74.065446
 telefono: "+593995171362"
 telefono_visible: "+593 99 517 1362"  # mismo número que telefono, con espacios para mostrarlo en texto
 
+# Tema compartido since-tema (desde el 2026-12-14). Claves que leen sus componentes.
+theme: since-tema
+pais: ec                          # marca Ecuador en el selector de país del pie
+moneda: USD
+separador_miles: "."
+cta_modo: whatsapp                # todos los CTA del tema van a WhatsApp con el mensaje de cada botón
+whatsapp_numero: "593995171362"   # el mismo número de telefono, sin el +
+wa_mensaje: "Hola, quiero información sobre sus servicios de marketing digital"
+cta_barra: Cotizar
+logo_alt: "Since Marketing Ecuador"
+pie_texto: "Agencia de marketing digital para empresas de Ecuador: redes sociales, Google Ads, SEO y páginas web."
+sass:
+  style: compressed
+  sourcemap: never
+
 # Social media
 social:
   instagram: https://www.instagram.com/sincemarketingecuador

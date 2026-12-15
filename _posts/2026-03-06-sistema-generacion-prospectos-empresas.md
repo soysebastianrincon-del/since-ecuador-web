@@ -8,7 +8,7 @@ excerpt: "Las llamadas en frío tienen una tasa de éxito del 2%. Este sistema d
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-03-06 09:00:00 -0500
-last_modified_at: 2026-09-23
+last_modified_at: 2026-12-15
 hero: /img/sistema-generacion-prospectos-b2b.avif
 jpg: /img/sistema-generacion-prospectos-b2b.jpg
 alt: "Diagrama de flujo de generación de leads B2B"
@@ -132,5 +132,5 @@ El sistema tarda en construirse, pero una vez que funciona, es **autónomo y esc
   </ul>
 </div>
 
-Si quieres un punto de partida concreto, descarga gratis nuestra [guía de pautas publicitarias](/recursos-gratuitos/) para estructurar campañas que no quemen presupuesto.
+Si quieres un punto de partida concreto, descarga nuestra [guía de pautas publicitarias](/recursos-gratuitos/) para estructurar campañas que no quemen presupuesto.
 

@@ -255,7 +255,7 @@ class WhatsAppModule {
    * corre, el boton queda visible como antes.
    */
   hideWhileHero() {
-    const hero = document.querySelector("header.hero, header.hero-services");
+    const hero = document.querySelector("header.hero, header.hero-services, section.hero, section.portada");
     if (!hero || !("IntersectionObserver" in window)) return;
 
     const observer = new IntersectionObserver(([entry]) => {

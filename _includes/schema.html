@@ -83,18 +83,6 @@
           {
             "@type": "Country",
             "name": "Ecuador"
-          },
-          {
-            "@type": "Country",
-            "name": "Colombia"
-          },
-          {
-            "@type": "Country",
-            "name": "Panamá"
-          },
-          {
-            "@type": "Country",
-            "name": "Venezuela"
           }
         ],
         "serviceType": "Marketing Digital",
@@ -158,14 +146,10 @@
           "url": "{{ '/img/since-logo.png' | absolute_url }}"
         },
         "image": "{{ '/img/since-logo.png' | absolute_url }}",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Carrera 59 # 152-52, piso 4",
-          "addressLocality": "Bogotá",
-          "addressRegion": "Bogotá D.C.",
-          "addressCountry": "CO"
+        "areaServed": {
+          "@type": "Country",
+          "name": "Ecuador"
         },
-        "areaServed": ["Ecuador", "Colombia", "Venezuela", "Panamá"],
         "priceRange": "$$$",
         "openingHours": "Mo-Fr 09:00-18:00",
         "sameAs": [
@@ -245,7 +229,7 @@
             "name": "{{ item.pregunta | escape }}",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "{{ item.respuesta | escape }}"
+              "text": "{{ item.respuesta | strip_html | normalize_whitespace | escape }}"
             }
           }{% unless forloop.last %},{% endunless %}
           {% endfor %}
