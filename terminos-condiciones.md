@@ -18,11 +18,9 @@ Al acceder a nuestro Sitio Web o contratar nuestros servicios, aceptas estos Té
 
 ## 2. Sobre nosotros
 
-Since Agencia de Marketing Digital es una agencia especializada en servicios de marketing digital con sede en Bogotá, que opera principalmente en Colombia y Ecuador.
+Since Agencia de Marketing Digital es una agencia especializada en servicios de marketing digital que, en este Sitio Web, ofrece sus servicios a empresas de Ecuador.
 
 - **Denominación social:** {{site.name}}
-- **NIT/RUC:** {{site.nit}}
-- **Dirección:** {{site.direccion}}
 - **Correo electrónico:** {{site.email}}
 - **Teléfono:** {{site.telefono}}
 

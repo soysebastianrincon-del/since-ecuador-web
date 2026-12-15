@@ -8,7 +8,7 @@ excerpt: "Las estrategias genéricas de YouTube no funcionan aquí. El mercado e
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-02-08 09:00:00 -0500
-last_modified_at: 2026-09-23
+last_modified_at: 2026-12-15
 hero: /img/marketing-digital-ecuador-estrategias.avif
 jpg: /img/marketing-digital-ecuador-estrategias.jpg
 alt: "Equipo analizando estrategias de marketing digital en Ecuador"
@@ -117,7 +117,7 @@ La tendencia para 2026 es la **eficiencia en lugar de presencia masiva**. No nec
 
 ¿Tu estrategia actual está adaptada a estas realidades o sigues aplicando tácticas de hace varios años?
 
-Si quieres que revisemos tu estrategia digital y te digamos honestamente qué está funcionando y qué no, [agenda una consultoría gratuita aquí](/contacto/).
+Si quieres que revisemos tu estrategia digital y te digamos honestamente qué está funcionando y qué no, [agenda una consultoría aquí](/contacto/).
 
 <div class="related-links">
   <h3>Más guías sobre canales de marketing digital:</h3>
@@ -134,5 +134,5 @@ Si quieres que revisemos tu estrategia digital y te digamos honestamente qué es
   </ul>
 </div>
 
-Si quieres un punto de partida concreto, descarga gratis nuestra [guía de estrategia de marketing digital](/recursos-gratuitos/).
+Si quieres un punto de partida concreto, descarga nuestra [guía de estrategia de marketing digital](/recursos-gratuitos/).
 

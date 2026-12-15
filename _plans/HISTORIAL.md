@@ -101,3 +101,10 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Cambió en `_includes/head.html` y `_layouts/default.html`: GTM y su noscript solo con `JEKYLL_ENV=production` (lo pone el workflow), y gtm.js solo se pide si el host es `agenciamarketingecuador.com`, con o sin www.
 - Comprobado el 2026-12-14: build de producción y local sin errores (en local no sale el código de Google o solo se pide en el dominio real), el HTML cambia solo en ese bloque frente a `main`, y `auditoria.py` sin problemas nuevos.
 - Publicado el 2026-12-14 con el sí de Camilo (commit `45eafb0` en `main`; despliegue correcto). Falta la excepción de host en el contenedor de GTM (cuenta de GTM, con el sí de Julián o Camilo).
+
+### 2026-12-15 — Rediseño con `since-tema` v0.5.0 y fase 2 (Julián: «De una vez. Cuida sobre todo el contenido SEO»)
+- Por qué: Since aprobó el diseño de México y Julián pidió Ecuador como piloto, con la fase 2 a la vez.
+- Cambió: home, `/servicios/`, los 7 servicios, contacto y nosotros rehechos con componentes del tema (`tema: componentes`), mismas URL, H1 y canonical; más texto en todas (home 2.040 → 2.177 palabras). El resto toma la piel `@layer compat` sin cambiar su HTML. Fase 2 en todo el sitio: sin Bogotá ni dirección, sin «gratis», sin video, «más de 100» con la aclaración de países, precios en USD de la ficha, `areaServed` solo EC, bloque de Julián en SEO, web y nosotros.
+- Schema: FAQPage nuevo en contacto y nosotros; respuestas sin HTML (`strip_html`); fuera las ofertas de SEO que la página ya no muestra, las de Ads inventadas y el `aggregateRating` de 47 reseñas sin respaldo en web; la home pierde los 2 VideoObject de testimonios.
+- Comprobado: comparador sin pérdidas de palabras ni enlaces (salvo los 2 .mp4 de testimonio); únicos cambios de title/H1/description son de fase 2 o de mayúsculas; similitud con Colombia entre 0,001 y 0,119; sin desbordes a 390 y 320 px en 15 páginas; `tema.css` 5.620 B gzip; GTM sigue solo en producción y en el dominio real.
+- Tema: `since-tema` pasa a público y se etiqueta `v0.5.0`; el `Gemfile` lo pide por `git:` y `tag:`.

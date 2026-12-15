@@ -1,7 +1,10 @@
 ---
 layout: compress
 ---
+{%- comment -%} CSS de Ecuador anterior al tema (2026-12-14): va dentro de la capa compat.viejo para que el tema y su capa compat.tema ganen. {%- endcomment -%}
+@layer compat.viejo {
 {% include css/universal.css %}
+{% include css/widgets.css %}
 {% include css/header.css %}
 {% include css/pages.css %}
 {% include css/slider.css %}
@@ -9,3 +12,4 @@ layout: compress
 {% include css/queries.css %}
 {% include css/footer.css %}
 {% include css/buscador.css %}
+}

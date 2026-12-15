@@ -7,7 +7,7 @@ excerpt: "La pregunta que nadie responde directamente. Aquí están los rangos r
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-03-18 09:00:00 -0500
-last_modified_at: 2026-11-24 09:00:00 -0500
+last_modified_at: 2026-12-15
 hero: /img/estrategias-marketing-digital-since.avif
 jpg: /img/agencia-marketing-digital-guayaquil-ecuador.jpg
 alt: "Precios de marketing digital en Ecuador 2026"
@@ -41,9 +41,9 @@ Precios consultados el **24 de noviembre de 2026** en nuestra página de manejo 
 | Plan | Precio mensual | Alcance principal |
 |------|----------------|-------------------|
 | Mercurio | USD 250 | 6 diseños, 1 red social y 1 campaña básica en Meta |
-| Urano | USD 400 | 15 diseños, 2 redes sociales y gestión de 3 campañas en Meta |
-| Saturno | USD 525 | 25 diseños, 3 redes sociales y embudo de ventas básico |
-| Júpiter | USD 975 | 35 diseños, 4 redes sociales y optimización de campañas en Meta y Google Ads |
+| Urano | A cotizar según el alcance | 15 diseños, 2 redes sociales y gestión de 3 campañas en Meta |
+| Saturno | A cotizar según el alcance | 25 diseños, 3 redes sociales y embudo de ventas básico |
+| Júpiter | A cotizar según el alcance | 35 diseños, 4 redes sociales y optimización de campañas en Meta y Google Ads |
 
 Consulta las [inclusiones de cada plan de manejo de redes sociales]({{ '/servicios/administracion-redes-sociales/' | relative_url }}) y la [página de precios de redes sociales en Ecuador]({{ '/precios-redes-sociales-ecuador/' | relative_url }}) para comparar el servicio completo.
 
@@ -90,7 +90,7 @@ Es el servicio más contratado y el que mayor dispersión de precios tiene en el
 
 **Lo que no te dicen en el plan básico:** Un plan de $150–$200 generalmente lo ejecuta una sola persona para 20–30 clientes en simultáneo. El resultado es contenido genérico, sin investigación del mercado ni del sector, sin ajuste según lo que funciona y lo que no.
 
-**En Since** el plan más básico parte desde **$250/mes** (Paquete Mercurio: 6 diseños mensuales, gestión de 1 red social y 1 campaña publicitaria básica en Meta). El plan completo (Júpiter) es **$975/mes**, con 4 redes, embudo de ventas y optimización de campañas en Meta y Google Ads. Detalle en <a href="{{ '/precios-redes-sociales-ecuador/' | relative_url }}">precios de redes sociales en Ecuador</a>.
+**En Since** el plan más básico parte desde **$250/mes** (Paquete Mercurio: 6 diseños mensuales, gestión de 1 red social y 1 campaña publicitaria básica en Meta). El plan completo (Júpiter) se cotiza según el alcance, con 4 redes, embudo de ventas y optimización de campañas en Meta y Google Ads. Detalle en <a href="{{ '/precios-redes-sociales-ecuador/' | relative_url }}">precios de redes sociales en Ecuador</a>.
 
 → [Ver todos los planes de manejo de redes sociales con precios](/precios-redes-sociales-ecuador/)
 

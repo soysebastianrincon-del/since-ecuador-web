@@ -1,11 +1,9 @@
 ---
 layout: compress
 ---
-{% include css/universal.css %}
-{% include css/header.css %}
-{% include css/pages.css %}
-{% include css/slider.css %}
-{% include css/testimonios.css %}
-{% include css/queries.css %}
-{% include css/footer.css %}
+{%- comment -%} Páginas armadas con el tema (tema: componentes): solo los widgets del sitio, en la capa compat. {%- endcomment -%}
+@layer compat.viejo {
+{% include css/widgets.css %}
+{% include css/buscador-boton.css %}
 {% include css/buscador.css %}
+}

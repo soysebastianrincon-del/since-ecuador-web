@@ -1,0 +1,43 @@
+# Menú del tema since-tema (cabecera y pie). Los mismos enlaces y title que _includes/nav.html hasta el 2026-12-14.
+# La cabecera muestra cada grupo como un enlace a su índice; los hijos salen en el pie.
+- texto: Servicios
+  url: /servicios/
+  title: Servicios de marketing digital en Ecuador
+  prefijo: /servicios/
+  hijos:
+    - { texto: Administración de redes sociales, url: /servicios/administracion-redes-sociales/, title: Administración de redes sociales }
+    - { texto: Diseño páginas web, url: /servicios/creacion-paginas-web/, title: Diseño páginas web }
+    - { texto: Posicionamiento SEO, url: /servicios/posicionamiento-web-seo/, title: Posicionamiento SEO }
+    - { texto: Publicidad digital, url: /servicios/campanas-ads-y-embudos-de-venta/, title: Publicidad digital }
+    - { texto: Diseño y branding, url: /servicios/branding/, title: Diseño y branding }
+    - { texto: Agente de IA para ventas, url: /servicios/agente-ia-ventas/, title: Agente de IA para ventas }
+    - { texto: Marketing B2B, url: /servicios/marketing-b2b/, title: Marketing B2B }
+- texto: Ciudades
+  url: /ciudades/
+  title: Marketing digital en las ciudades de Ecuador
+  hijos:
+    - { texto: Marketing digital en Quito, url: /marketing-digital-quito/, title: Marketing digital en Quito }
+    - { texto: Marketing digital en Guayaquil, url: /marketing-digital-guayaquil/, title: Marketing digital en Guayaquil }
+    - { texto: Marketing digital en Cuenca, url: /marketing-digital-cuenca/, title: Marketing digital en Cuenca }
+    - { texto: Marketing digital en Manta, url: /marketing-digital-manta/, title: Marketing digital en Manta }
+    - { texto: Marketing digital en Ambato, url: /marketing-digital-ambato/, title: Marketing digital en Ambato }
+    - { texto: Marketing digital en Loja, url: /marketing-digital-loja/, title: Marketing digital en Loja }
+- texto: Industrias
+  url: /sectores/
+  title: Marketing digital por industria en Ecuador
+  hijos:
+    - { texto: Hoteles y turismo, url: /marketing-digital-hoteles-ecuador/, title: Marketing digital para hoteles en Ecuador }
+    - { texto: Clínicas y salud, url: /marketing-digital-clinicas-ecuador/, title: Marketing digital para clínicas en Ecuador }
+- texto: Blog y recursos
+  url: /blog/
+  title: Blog de marketing digital
+  prefijo: /blog/
+  hijos:
+    - { texto: Testimonios de clientes, url: /testimonios-de-clientes/, title: Testimonios de clientes de Since }
+    - { texto: Casos de éxito, url: /casos-exito/, title: Casos de éxito de Since }
+    - { texto: Blog de marketing, url: /blog/, title: Blog de marketing digital }
+    - { texto: Precios de redes sociales, url: /precios-redes-sociales-ecuador/, title: Precios de manejo de redes sociales en Ecuador }
+    - { texto: Precios de Google Ads, url: /precios-google-ads-ecuador/, title: Precios de Google Ads en Ecuador }
+    - { texto: Recursos gratuitos, url: /recursos-gratuitos/, title: Recursos gratuitos de marketing digital }
+- { texto: Nosotros, url: /nosotros/, title: Página de nosotros de Since }
+- { texto: Contacto, url: /contacto/, title: Página de contacto de Since }

@@ -42,7 +42,7 @@ es:
   promos:
     - match: [contacto, contactar, contactarlos, whatsapp, telefono, numero, celular, llamar, llamada, reunion, cita, asesoria, cotizar, cotizacion]
       titulo: "Contacta a Since Marketing desde Ecuador"
-      texto: "Escríbenos por WhatsApp a nuestro número de Ecuador. Equipo en Bogotá con el mismo horario que Quito y Guayaquil. Mes a mes, sin permanencia."
+      texto: "Escríbenos por WhatsApp a nuestro número de Ecuador. Atendemos de lunes a viernes en el horario de Quito y Guayaquil. Mes a mes, sin permanencia."
       url: /contacto/
       conversion: true
     - match: [redes sociales precio, redes sociales precios, precio redes sociales, precios redes sociales, precio de redes, precios de redes, precio de manejo, precios de manejo, planes de redes, planes de manejo, paquetes de redes, cuanto cuesta el manejo, community manager precio, cuanto cobra un community manager]

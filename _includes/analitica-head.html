@@ -1,0 +1,54 @@
+{%- comment -%} Consent Mode v2 y GTM de Ecuador, copiados de head.html (2026-12-14). Reemplaza al analitica-head.html del tema. {%- endcomment -%}
+    <!-- ① Consent Mode v2 — DEBE IR ANTES DEL SNIPPET GTM -->
+    <!-- Estado inicial "denied" para quien no ha elegido. Si el visitante ya eligió
+         en una visita anterior (localStorage cookie-consent = full | essential),
+         se aplica su elección aquí, antes de GTM. Hasta el 2026-09-26 se restauraba
+         al final del <body> (cookie-banner.html), tarde para GTM: GA4 perdió la
+         mayoría de sesiones desde el 2026-05-29. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      /* 2026-11-04: analítica activa por defecto (el aviso informa del uso de estadísticas) salvo que
+         el visitante haya elegido "Solo esenciales"; publicidad solo con "Aceptar todas". En el EEE,
+         Reino Unido y Suiza todo arranca denegado hasta aceptar (RGPD). Con todo denegado por
+         defecto GA4 veía cerca de un tercio de las visitas que reporta Search Console. */
+      var eleccion = '';
+      try { eleccion = localStorage.getItem('cookie-consent') || ''; } catch (e) {}
+      var adsConsent = eleccion === 'full' ? 'granted' : 'denied';
+      var analyticsConsent = eleccion === 'essential' ? 'denied' : 'granted';
+      gtag('consent', 'default', {
+        'ad_storage':         'denied',
+        'analytics_storage':  'denied',
+        'ad_user_data':       'denied',
+        'ad_personalization': 'denied',
+        'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT',
+                   'NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],
+        'wait_for_update':    500
+      });
+      gtag('consent', 'default', {
+        'ad_storage':         adsConsent,
+        'analytics_storage':  analyticsConsent,
+        'ad_user_data':       adsConsent,
+        'ad_personalization': adsConsent,
+        'wait_for_update':    500
+      });
+      if (eleccion) gtag('consent', 'update', {
+        'ad_storage': adsConsent, 'analytics_storage': eleccion === 'full' ? 'granted' : 'denied',
+        'ad_user_data': adsConsent, 'ad_personalization': adsConsent
+      });
+    </script>
+
+    {%- comment -%}
+      GTM solo en producción y en el dominio real (tarjeta https://trello.com/c/LGyHiMC7, 2026-12-13).
+      `jekyll serve` no lo carga (el workflow usa JEKYLL_ENV=production); el host evita además que
+      un build de producción servido en local (127.0.0.1) o una vista previa mida.
+    {%- endcomment %}
+    {%- if jekyll.environment == "production" %}
+    <!-- ② Google Tag Manager — VA DESPUÉS DEL CONSENT DEFAULT -->
+    <script>if(location.hostname.replace(/^www\./,'')==='agenciamarketingecuador.com')(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-KMQGBW4K');</script>
+    <!-- End Google Tag Manager -->
+    {%- endif %}

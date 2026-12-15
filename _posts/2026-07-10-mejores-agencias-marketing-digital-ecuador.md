@@ -8,7 +8,7 @@ excerpt: "No existe 'la mejor agencia' universal: existe la mejor para tu presup
 category: estrategias-marketing
 author: "Julián Franco"
 date: 2026-07-10 09:00:00 -0500
-last_modified_at: 2026-12-03 15:30:00 -0500
+last_modified_at: 2026-12-15
 hero: /img/mejores-agencias-marketing-digital-ecuador-2026.avif
 jpg: /img/mejores-agencias-marketing-digital-ecuador-2026.jpg
 alt: "Comparativa de las mejores agencias de marketing digital en Ecuador 2026"
@@ -105,8 +105,8 @@ Nadie pagó por aparecer y no tenemos acuerdos con ninguna. El orden es alfabét
 
 ### Since Marketing
 
-- **Qué es y dónde está:** agencia de marketing digital orientada a ventas, con oficina en Bogotá y clientes en Ecuador, Colombia, Venezuela y Panamá.
-- **Años:** más de 8, con más de 70 clientes.
+- **Qué es y dónde está:** agencia de marketing digital orientada a ventas que trabaja a distancia con empresas de Ecuador, por videollamada y WhatsApp.
+- **Años:** más de 8, con más de 100 empresas atendidas, sumando todos los países donde trabaja Since.
 - **Clientes:** pymes y empresas medianas que miden leads y ventas.
 - **Especialidad:** redes sociales orientadas a ventas, Google y Meta Ads, SEO y páginas web.
 - **Precio publicado:** redes desde $250/mes y gestión de Ads desde $270/mes.
@@ -128,13 +128,13 @@ Si quieres el proceso paso a paso para evaluar propuestas, tenemos una guía ded
 
 ## ¿Dónde encaja Since entre las agencias de marketing digital en Quito y Guayaquil?
 
-Somos una <a href="{{ '/' | relative_url }}" title="Agencia de marketing digital en Ecuador">agencia de marketing digital en Ecuador</a> orientada a performance, para pymes y empresas medianas en Ecuador: planes desde $250/mes, sin contratos anuales, con reportes de ventas y leads. Si eso es lo que buscas, revisa nuestros [servicios de marketing digital]({{ '/servicios/' | relative_url }}) o una [consulta gratuita]({{ '/contacto/' | relative_url }}). Si buscas en tu ciudad, conoce nuestra [agencia de marketing digital en Guayaquil]({{ '/marketing-digital-guayaquil/' | relative_url }}) o nuestra [agencia de marketing digital en Quito]({{ '/marketing-digital-quito/' | relative_url }}).
+Somos una <a href="{{ '/' | relative_url }}" title="Agencia de marketing digital en Ecuador">agencia de marketing digital en Ecuador</a> orientada a performance, para pymes y empresas medianas en Ecuador: planes desde $250/mes, sin contratos anuales, con reportes de ventas y leads. Si eso es lo que buscas, revisa nuestros [servicios de marketing digital]({{ '/servicios/' | relative_url }}) o [agenda una consulta]({{ '/contacto/' | relative_url }}). Si buscas en tu ciudad, conoce nuestra [agencia de marketing digital en Guayaquil]({{ '/marketing-digital-guayaquil/' | relative_url }}) o nuestra [agencia de marketing digital en Quito]({{ '/marketing-digital-quito/' | relative_url }}).
 
 ## Cuándo no elegir a Since
 
 Una comparativa que solo recomienda a quien la escribe no le sirve a nadie. Estos son los casos en que otra agencia de esta lista, o de fuera, te conviene más:
 
-- **Necesitas reuniones presenciales cada semana en tu ciudad.** Trabajamos en remoto desde Bogotá. Si tu equipo quiere a la agencia en la sala, busca una con oficina cerca.
+- **Necesitas reuniones presenciales cada semana en tu ciudad.** Trabajamos en remoto, por videollamada y WhatsApp. Si tu equipo quiere a la agencia en la sala, busca una con oficina cerca.
 - **Tu campaña incluye TV, radio, vallas o eventos.** No compramos medios tradicionales ni hacemos BTL. Para eso está un holding o una agencia de publicidad tradicional.
 - **Necesitas video o producción audiovisual.** Dejamos de ofrecerla.
 - **Nadie en tu empresa puede atender los leads.** Medimos el trabajo en ventas. Si los mensajes de WhatsApp esperan días por respuesta, la pauta se pierde con nosotros o con cualquier otra agencia.

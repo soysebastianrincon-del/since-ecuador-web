@@ -6,7 +6,7 @@ h1: "Redes sociales para hoteles en Ecuador: cómo pasar de fotos bonitas a rese
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-03-28 10:00:00 -0500
-last_modified_at: 2026-09-23
+last_modified_at: 2026-12-15
 hero: /img/redes-sociales-hoteles-ecuador.avif
 hero_responsive: true
 jpg: /img/redes-sociales-hoteles-ecuador.jpg
@@ -157,9 +157,9 @@ El manejo profesional de redes sociales para un hotel en Ecuador con una estrate
 | Completo | $650/mes | 3 redes sociales, 32+ publicaciones, reportes de reservas |
 | Profesional | $750/mes | 2 redes sociales, estrategia, 24 publicaciones/mes, diseño y copies estratégicos |
 
-Estos son los precios de nuestros planes [Mercurio, Urano y Júpiter](/servicios/administracion-redes-sociales/) adaptados al sector hotelero.
+Estos rangos sirven de referencia para el sector hotelero. En Since, los planes de [manejo de redes sociales](/servicios/administracion-redes-sociales/) parten desde $250/mes con Mercurio, y Urano y Júpiter se cotizan según el alcance.
 
-Lo que no incluyen: el presupuesto de pauta para publicidad pagada (Meta Ads). Si quieres campañas de reservas directas además del manejo orgánico, el costo de gestión de campaña parte desde $300/mes adicionales.
+Lo que no incluyen: el presupuesto de pauta para publicidad pagada (Meta Ads). Si quieres campañas de reservas directas además del manejo orgánico, la gestión de campañas de Since parte desde $270/mes, mes a mes, con la pauta aparte.
 
 ## Cómo medir si las redes sociales de tu hotel generan reservas directas
 

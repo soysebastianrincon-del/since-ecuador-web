@@ -1,182 +1,71 @@
 ---
 layout: general
+tema: componentes
+css: [portada]
 title: "Servicios de marketing digital en Ecuador | Since"
 description: Estrategias en redes sociales, SEO, branding, diseño web y campañas digitales para empresas en Ecuador. Soluciones efectivas que generan resultados reales.
 hero: /img/nosotros-since-marketing-digital.avif
 h1: Servicios de marketing digital en Ecuador
 excerpt: Estrategias efectivas y resultados medibles para empresas en Ecuador
+last_modified_at: 2026-12-15
+servicios:
+  - { titulo: "Administración y manejo de redes sociales", url: /servicios/administracion-redes-sociales/, enlace: Ver el manejo de redes sociales, desde: 250, unidad: "al mes", texto: "Donde tu marca conecta con quienes de verdad te compran en Ecuador: planificación del contenido del mes, diseño gráfico, textos que venden, gestión de la comunidad y campañas en Meta." }
+  - { titulo: "Campañas de Google Ads, Meta Ads y embudos de venta", url: /servicios/campanas-ads-y-embudos-de-venta/, enlace: Ver las campañas de Ads, desde: 270, unidad: "al mes, más la pauta", texto: "Pauta digital y SEM con campañas armadas para tu negocio, embudos de venta completos, ajustes al ROI cada semana e informes que se entienden. La pauta se paga directo a Google o Meta." }
+  - { titulo: "Posicionamiento web SEO en Ecuador", url: /servicios/posicionamiento-web-seo/, enlace: Ver el posicionamiento SEO, desde: 400, unidad: "al mes", texto: "Tu página como un activo que trae clientes sin pagar cada clic: auditoría técnica, investigación de palabras clave de Ecuador, optimización de los contenidos que ya tienes y seguimiento en Search Console." }
+  - { titulo: "Diseño de páginas web y tiendas Shopify", url: /servicios/creacion-paginas-web/, enlace: Ver el diseño de páginas web, desde: 900, unidad: "en un solo pago", texto: "Sitios que convierten visitas en clientes, sin mensualidades: diseño adaptado al celular, carga rápida, estructura SEO desde el código y botones de WhatsApp donde el cliente decide." }
+  - { titulo: "Branding y manual de marca", url: /servicios/branding/, enlace: Ver el branding, desde: 230, unidad: "brandbook básico", texto: "Marcas con propósito para el público ecuatoriano: valores, identidad visual propia, voz y tono, y un manual de marca para que tu empresa se vea igual en cada canal." }
+  - { titulo: "Agente de IA para ventas", url: /servicios/agente-ia-ventas/, enlace: Ver el agente de IA, texto: "Diseñamos, entrenamos e implementamos tu agente comercial de IA: atiende por WhatsApp a toda hora, califica a cada interesado y deja la cita o la venta lista en el CRM Go High Level." }
+  - { titulo: "Marketing B2B para empresas que venden a empresas", url: /servicios/marketing-b2b/, enlace: Ver el marketing B2B, texto: "Leads cualificados para tu equipo comercial en Quito y Guayaquil: LinkedIn Ads, SEO B2B, contenido técnico y embudos de venta para distribuidoras, importadoras e industria." }
+cifras:
+  - { valor: "+100", pieza: matriz, texto: "empresas atendidas por Since desde 2018, sumando todos los países donde trabaja." }
+  - { valor: "8 años", pieza: anios, texto: "de experiencia en marketing digital y publicidad, desde 2018." }
+  - { valor: "4 oficios", pieza: equipo, texto: "en cada cuenta: estrategia, diseño, pauta y redes, supervisados por la dirección." }
 ---
+{% include tema/hero.html h1="Servicios de marketing digital" h1_marca="en Ecuador" texto="¿Sabes qué necesita tu empresa para vender más por internet, o solo sabes que lo que haces no alcanza? Estos son los servicios de marketing digital de Since en Ecuador: redes sociales, Google Ads, SEO, páginas web, branding, marketing B2B y agentes de IA, cada uno con su precio en dólares y sin permanencia." boton="Cotizar por WhatsApp" mensaje="Hola, vengo de la página de servicios de Since Ecuador y quiero saber cuál le conviene a mi empresa." ubicacion="hero" secundario="Ver los siete servicios" secundario_url="#servicios" secundario_ubicacion="hero-servicios-lista" garantia="Mes a mes y sin permanencia en ningún servicio." pantalla="plan" %}
 
-<section class="bg_cta">
-  <div class="wrapper text-center">
-    <h2>Marketing digital para empresas de Quito, Guayaquil y todo Ecuador</h2>
-    <p>En Since integramos redes, pauta, SEO y web en una sola estrategia para empresas de Quito, Guayaquil y todo Ecuador. Revisa también las <a href="{{ '/ciudades/' | relative_url }}" title="Ciudades donde trabaja Since">ciudades</a> y los <a href="{{ '/sectores/' | relative_url }}" title="Sectores donde trabaja Since">sectores</a> donde trabajamos.</p>
+{% include tema/srv.html id="servicios" titulo="Siete servicios de marketing digital en Ecuador, con su precio en dólares" intro="Puedes contratar un servicio solo o combinarlos. Cada uno tiene su página con lo que incluye, cómo trabajamos y preguntas frecuentes." items=page.servicios %}
+
+<section class="banda banda--plata" aria-labelledby="cual">
+  <div class="ancho columnas">
+    <div class="cabeza columnas__fija aparece">
+      <h2 id="cual">¿Qué servicio de marketing digital necesita tu empresa en Ecuador?</h2>
+      <p>Depende de dónde se cae la venta. En Since combinamos estrategia, creatividad y datos para empezar por el canal que más pesa en tus resultados, no por el que más se vende.</p>
+    </div>
+    <div class="pila aparece">
+      <div class="pila">
+        <h3>Si nadie te encuentra en Google: SEO y página web</h3>
+        <p>Cuando la gente busca lo que vendes y aparece tu competencia, el trabajo empieza por el <a href="{{ '/servicios/posicionamiento-web-seo/' | relative_url }}" title="Agencia SEO en Ecuador">posicionamiento SEO</a> y por una <a href="{{ '/servicios/creacion-paginas-web/' | relative_url }}" title="Diseño de páginas web en Ecuador">página web</a> que responda rápido en el celular.</p>
+      </div>
+      <div class="pila">
+        <h3>Si tienes visitas pero no ventas: Google Ads y embudos de venta</h3>
+        <p>Si ya hay tráfico y no llegan mensajes, la pauta digital necesita un embudo: anuncio, página, WhatsApp y seguimiento. Ahí entran las <a href="{{ '/servicios/campanas-ads-y-embudos-de-venta/' | relative_url }}" title="Google Ads y embudos de venta en Ecuador">campañas de Ads con embudo</a>.</p>
+      </div>
+      <div class="pila">
+        <h3>Si publicas y nadie compra: manejo de redes sociales con estrategia</h3>
+        <p>Publicar todos los días no vende por sí solo. El <a href="{{ '/servicios/administracion-redes-sociales/' | relative_url }}" title="Manejo de redes sociales en Ecuador">manejo de redes sociales</a> de Since parte de qué publicación trae mensajes y cuál solo trae likes.</p>
+      </div>
+      <div class="pila">
+        <h3>Si vendes a otras empresas: marketing B2B con LinkedIn</h3>
+        <p>Distribuidoras, importadoras e industria necesitan llegar a quien decide la compra. El <a href="{{ '/servicios/marketing-b2b/' | relative_url }}" title="Marketing B2B en Ecuador">marketing B2B</a> junta LinkedIn Ads, SEO y contenido técnico para tu equipo comercial.</p>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="wrapper services_list">
-  <div class="two_columns">
-    <div class="service-card animate-element slide-from-left">
-      <img src="{{ 'img/redes-sociales-since.avif' | relative_url }}" width="600" height="340" loading="lazy" decoding="async" alt="Administración de redes sociales en Ecuador" title="Administración de redes sociales en Ecuador">
+<section class="banda" aria-labelledby="integrados">
+  <div class="ancho columnas">
+    <div class="cabeza columnas__fija aparece">
+      <h2 id="integrados">Servicios de marketing integrados: SEO, pauta, redes y web en un solo equipo</h2>
     </div>
-    <div class="service-content">
-      <h3>Administración y manejo de redes sociales</h3>
-      <p>Donde tu marca cobra vida y conecta con quienes realmente importan en Ecuador. Creamos contenido estratégico que convierte seguidores en clientes.</p>
-      <ul class="lista-desordenada">
-        <li>Planificación estratégica de contenido</li>
-        <li>Diseño gráfico profesional</li>
-        <li>Copywriting persuasivo</li>
-        <li>Gestión de comunidad</li>
-      </ul>
-      <a href="{{ '/servicios/administracion-redes-sociales/' | relative_url }}" class="btn btn-secondary">✨ Conoce el servicio</a>
-    </div>
-  </div>
-
-  <div class="two_columns two_columns_left">
-    <div class="service-card animate-element slide-from-right">
-      <img src="{{ 'img/diseno-web-since.avif' | relative_url }}" width="600" height="340" loading="lazy" decoding="async" alt="Diseño de página web en Ecuador" title="Diseño de página web en Ecuador">
-    </div>
-    <div class="service-content">
-      <h3>Diseño de páginas web</h3>
-      <p>Sitios web que convierten visitantes en clientes sin costos mensuales ni complicaciones técnicas.</p>
-      <ul class="lista-desordenada">
-        <li>Diseño responsive para todos los dispositivos</li>
-        <li>Velocidad de carga ultrarrápida</li>
-        <li>Estructura SEO técnicamente perfecta</li>
-        <li>Implementación de llamados a la acción efectivos</li>
-      </ul>
-      <a href="{{ '/servicios/creacion-paginas-web/' | relative_url }}" class="btn btn-secondary">✨ Conoce el servicio</a>
-    </div>
-  </div>
-
-  <div class="two_columns">
-    <div class="service-card animate-element slide-from-left">
-      <img src="{{ 'img/seo-since.avif' | relative_url }}" width="600" height="340" loading="lazy" decoding="async" alt="Posicionamiento web SEO en Ecuador" title="Posicionamiento web SEO en Ecuador">
-    </div>
-    <div class="service-content">
-      <h3>Posicionamiento web SEO</h3>
-      <p>Estrategias de posicionamiento que convierten tu web en un activo rentable para tu empresa en Ecuador.</p>
-      <ul class="lista-desordenada">
-        <li>Auditoría técnica completa</li>
-        <li>Investigación estratégica de keywords</li>
-        <li>Optimización de contenidos existentes</li>
-        <li>Monitoreo y ajustes continuos</li>
-      </ul>
-      <a href="{{ '/servicios/posicionamiento-web-seo/' | relative_url }}" class="btn btn-secondary">✨ Conoce el servicio</a>
-    </div>
-  </div>
-
-  <div class="two_columns two_columns_left">
-    <div class="service-card animate-element slide-from-right">
-      <img src="{{ 'img/campanas-embudos-since.avif' | relative_url }}" width="600" height="340" loading="lazy" decoding="async" alt="Campañas digitales y embudos de venta en Ecuador" title="Campañas digitales y embudos de venta en Ecuador">
-    </div>
-    <div class="service-content">
-      <h3>Campañas de Google Ads, Meta Ads y embudos de venta</h3>
-      <p>Estrategias publicitarias supervisadas directamente por nuestro director con total transparencia en los resultados.</p>
-      <ul class="lista-desordenada">
-        <li>Creación de campañas personalizadas</li>
-        <li>Diseño integral de embudos de venta</li>
-        <li>Optimización constante del ROI</li>
-        <li>Informes transparentes y accionables</li>
-      </ul>
-      <a href="{{ '/servicios/campanas-ads-y-embudos-de-venta/' | relative_url }}" class="btn btn-secondary">✨ Conoce el servicio</a>
-    </div>
-  </div>
-
-  <div class="two_columns">
-    <div class="service-card animate-element slide-from-left">
-      <img src="{{ 'img/branding-since.avif' | relative_url }}" width="600" height="340" loading="lazy" decoding="async" alt="Branding estratégico en Ecuador" title="Branding estratégico en Ecuador">
-    </div>
-    <div class="service-content">
-      <h3>Branding y manual de marca</h3>
-      <p>Construimos marcas con propósito que perduran y generan conexiones genuinas con tu audiencia ecuatoriana.</p>
-      <ul class="lista-desordenada">
-        <li>Definición de propósito y valores</li>
-        <li>Diseño de identidad visual única</li>
-        <li>Desarrollo de voz y tono de marca</li>
-        <li>Creación de manual de marca completo</li>
-      </ul>
-      <a href="{{ '/servicios/branding/' | relative_url }}" class="btn btn-secondary">✨ Conoce el servicio</a>
-    </div>
-  </div>
-  <div class="two_columns two_columns_left">
-    <div class="service-card animate-element slide-from-right">
-      <img src="{{ 'img/agente-ia-ventas-since-ecuador.avif' | relative_url }}" width="600" height="340" loading="lazy" decoding="async" alt="Agente de IA para ventas que atiende por WhatsApp en Ecuador" title="Agente de IA para ventas en Ecuador">
-    </div>
-    <div class="service-content">
-      <h3>Agente de IA para ventas</h3>
-      <p>Diseñamos, entrenamos e implementamos tu agente comercial de IA para que atienda, califique y convierta clientes automáticamente.</p>
-      <ul class="lista-desordenada">
-        <li>Atención 24/7 por WhatsApp</li>
-        <li>Calificación de leads</li>
-        <li>Cierre de negocios automatizado</li>
-        <li>CRM Go High Level incluido</li>
-      </ul>
-      <a href="{{ '/servicios/agente-ia-ventas/' | relative_url }}" class="btn btn-secondary">✨ Conoce el servicio</a>
-    </div>
-  </div>
-  <div class="two_columns">
-    <div class="service-card animate-element slide-from-left">
-      <img src="{{ 'img/marketing-b2b-since-ecuador.avif' | relative_url }}" width="600" height="340" loading="lazy" decoding="async" alt="Marketing B2B para empresas en Ecuador" title="Marketing B2B en Ecuador">
-    </div>
-    <div class="service-content">
-      <h3>Marketing B2B</h3>
-      <p>Generación de leads cualificados para empresas que venden a otras empresas, con estrategias omnicanal en Quito y Guayaquil.</p>
-      <ul class="lista-desordenada">
-        <li>LinkedIn Ads</li>
-        <li>SEO B2B</li>
-        <li>Embudos de venta</li>
-        <li>Leads cualificados para tu equipo comercial</li>
-      </ul>
-      <a href="{{ '/servicios/marketing-b2b/' | relative_url }}" class="btn btn-secondary">✨ Conoce el servicio</a>
-    </div>
-  </div>
-
-</section>
-
-<section class="bg_cta">
-  <div class="wrapper">
-    <h2>Servicios de marketing integrados: SEO, pauta, redes y web</h2>
-    <p>En Since entendemos que los servicios aislados no generan el mismo impacto que una estrategia integrada. Nuestro director supervisa personalmente cada proyecto.</p>
-  </div>
-</section>
-
-<section class="wrapper">
-  <h2 class="text_center">Agencia de marketing digital en Ecuador con +8 años de experiencia</h2>
-  <div class="three_columns">
-    <div class="services_data">
-      <span> +8 </span>
-      <p>años de</p>
-      <p>experiencia</p>
-    </div>
-    <div class="services_data">
-      <span> +70 </span>
-      <p>clientes</p>
-      <p>satisfechos</p>
-    </div>
-    <div class="services_data">
-      <span> 100% </span>
-      <p>servicios</p>
-      <p>personalizados</p>
-    </div>
-  </div>
-  <hr>
-  <p class="text_center">Nos diferenciamos por nuestro enfoque estratégico y orientado a resultados. No nos conformamos con métricas superficiales; nos comprometemos con el crecimiento real de tu negocio en Ecuador.</p>
-</section>
-
-<section class="wrapper">
-  <div class="two_columns">
-    <div class="highlighted-title">
-      <h2>¿Qué servicio de marketing digital necesita tu empresa?</h2>
-      <p>El mundo digital evoluciona constantemente. En Since combinamos estrategia, creatividad y datos para desarrollar soluciones que realmente impactan en tu línea de resultados.</p>
-    </div>
-    <div class="flow cta-contacto">
-      <img src="{{ 'img/garantias-since-ecuador.avif' | relative_url }}"
-           width="600" height="480"
-           alt="Equipo de Since Agencia de Marketing Digital Ecuador" title="Equipo de Since Agencia de Marketing Digital Ecuador"
-           loading="lazy" decoding="async" />
-      <p>Sin formularios. Sin esperas. Habla directo con el estratega que escala tu marca.</p>
-      {% include button-whatsapp.html text="Escríbenos por WhatsApp" %}
+    <div class="pila aparece">
+      <p>Los servicios aislados no dan el mismo resultado que una estrategia integrada. Cuando las redes, la pauta, el SEO y la página web los lleva el mismo equipo, el mensaje es uno solo y cada dólar se mide con las mismas métricas: leads, ventas y costo por cliente.</p>
+      <p>La dirección de Since supervisa cada proyecto. No nos conformamos con métricas superficiales: el compromiso es con el crecimiento real de tu negocio en Ecuador, mes a mes y sin contratos de permanencia.</p>
+      <h3>Marketing digital para empresas de Quito, Guayaquil y todo Ecuador</h3>
+      <p>Trabajamos con empresas de todo el país por videollamada y WhatsApp. Revisa también las <a href="{{ '/ciudades/' | relative_url }}" title="Ciudades de Ecuador donde trabaja Since">ciudades</a> y los <a href="{{ '/sectores/' | relative_url }}" title="Sectores donde trabaja la agencia Since">sectores</a> donde trabajamos, como clínicas, hoteles e industria.</p>
     </div>
   </div>
 </section>
+
+{% include tema/dif.html id="cifras" titulo="Agencia de marketing digital en Ecuador con más de 8 años de experiencia" items=page.cifras boton="Cotizar por WhatsApp" mensaje="Hola, vi la experiencia de Since en su página de servicios de Ecuador y quiero cotizar." ubicacion="cifras-servicios" garantia="Mes a mes y sin permanencia en ningún servicio." %}
+
+{% include tema/cierre.html titulo="Cotiza tu servicio de marketing digital en Ecuador por WhatsApp" texto="Sin formularios ni esperas: cuéntanos qué vende tu empresa y cuánto quieres invertir, y habla directo con el estratega que va a llevar tu marca. Te decimos qué servicio te conviene y cuánto cuesta en dólares." boton="Escríbenos por WhatsApp" mensaje="Hola, vengo de la página de servicios de Since Ecuador y quiero una cotización." ubicacion="cierre-servicios" garantia="Mes a mes y sin permanencia en ningún servicio" %}
