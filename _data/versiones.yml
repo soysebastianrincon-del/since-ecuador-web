@@ -1,0 +1,12 @@
+# hreflang entre las sedes de Since (mercados 2026-12-08, §3). Mismo archivo en since-web y since-ecuador.
+# Cada conjunto lista todas sus versiones; x-default = es-CO. México (es-MX) entra cuando sincemarketing.mx
+# responda 200 con canonical propio. Solo páginas con similitud < 0,30 (home, páginas web, agente de IA).
+home:
+  es-CO: https://agenciasincemarketing.com/
+  es-EC: https://agenciamarketingecuador.com/
+paginas-web:
+  es-CO: https://agenciasincemarketing.com/servicios/creacion-paginas-web/
+  es-EC: https://agenciamarketingecuador.com/servicios/creacion-paginas-web/
+agente-ia:
+  es-CO: https://agenciasincemarketing.com/servicios/agente-ia-ventas/
+  es-EC: https://agenciamarketingecuador.com/servicios/agente-ia-ventas/

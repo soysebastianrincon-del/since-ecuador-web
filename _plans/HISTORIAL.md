@@ -120,3 +120,7 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - `landing-leadsy.html` (no publicada): sin precios tachados, sin «50 % dto.» y sin el CSS que ya no se usaba.
 - `/recursos-gratuitos/` y `/generador-link-whatsapp/` mantienen «gratis» en title y H1 (decisión de Julián).
 - Comparador: solo cambian schema y entre 8 y 30 palabras en 3 páginas, por las cifras retiradas.
+
+### 2026-12-15 — hreflang con Colombia y `<html lang="es-EC">` (tarjeta WnmGdvx1 de Colombia, sin push)
+- Por qué: el hreflang de Colombia solo vale si Ecuador apunta de vuelta (mercados 2026-12-08, §3.4).
+- Cambió: `html_lang: "es-EC"` en `_config.yml` (lo lee `tema-base`); `_data/versiones.yml` y `_includes/hreflang.html`, iguales a los de since-web, llamados desde `_includes/seo.html`; `version:` en home, páginas web y agente de IA. El build solo cambia el `lang` y esas 3 cabeceras.

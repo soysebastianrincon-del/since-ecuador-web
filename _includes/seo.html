@@ -29,6 +29,7 @@
       rel="canonical"
       href="{% if page.canonical %}{{ page.canonical | absolute_url }}{% else %}{{ page.url | replace:'index.html','' | absolute_url }}{% endif %}"
     >
+    {% include hreflang.html %}
 
     <!-- DNS Prefetch y Preconexiones -->
     <link rel="dns-prefetch" href="//fonts.googleapis.com" >

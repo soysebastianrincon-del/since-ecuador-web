@@ -4,6 +4,7 @@ baseurl: ""
 title: Since Marketing Ecuador
 description: Since Marketing - Agencia de Marketing Digital especializada en estrategias de crecimiento para empresas en Ecuador.
 lang: "es"
+html_lang: "es-EC"  # <html lang> del tema; hreflang con Colombia (mercados 2026-12-08, §3.4)
 email: contacto@agenciasincemarketing.com
 # Mapa incrustado de la ficha de Google Maps de la sede (Cra. 59 #152-52, Bogotá). Lo pinta _includes/mapa.html.
 mapa: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.3!2d-74.0654466!3d4.738245!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f8530b31dcf4b%3A0x601e2469bd3972c!2sSince%20%7C%20Agencia%20de%20marketing%20digital!5e0!3m2!1ses-419!2sco!4v1795004812838!5m2!1ses-419!2sco"
