@@ -7,5 +7,5 @@
     {{ page.h1 | default: page.title }}
   {%- endunless -%}
 {%- endcapture -%}
-{%- assign _wa_asunto = _wa_asunto | strip -%}
+{%- assign _wa_asunto = _wa_asunto | strip %}
  data-wa-phone="{{ site.telefono }}" data-wa-event="whatsapp_contact" data-wa-message="Hola, quiero información sobre sus servicios de marketing digital{% if _wa_asunto != '' %} ({{ _wa_asunto | escape }}){% endif %}"{% if page.title %} data-wa-context="{{ page.title | escape }}"{% endif %}{% include buscador-indice.html %}

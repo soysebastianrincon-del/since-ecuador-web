@@ -6,4 +6,13 @@ layout: compress
 {% include css/widgets.css %}
 {% include css/buscador-boton.css %}
 {% include css/buscador.css %}
+{%- comment -%} Sin compat.css, el buscador no tiene las variables viejas: se traducen a los tokens del tema solo dentro del buscador. {%- endcomment -%}
+:where(.buscador, .buscador-pagina, .buscador-boton) {
+  --color-primary: var(--negro); --color-primary-dark: var(--negro); --color-secondary: var(--texto-2);
+  --bg-main: var(--plata-xl); --bg-grey: var(--carta); --bg-content: var(--blanco-d);
+  --text-primary: var(--negro); --text-grey: var(--texto-2); --text-grey-dark: var(--texto-2); --text-black: var(--negro);
+  --shadow-card: 0 0 0 1px var(--plata); --radius-sm: var(--radio-s); --radius-card: var(--radio);
+  --space-m: clamp(1.5rem, 1.2rem + 1vw, 2rem); --space-xl: clamp(3.5rem, 2rem + 5vw, 6rem);
+  --font: "Roboto", system-ui, sans-serif;
+}
 }
