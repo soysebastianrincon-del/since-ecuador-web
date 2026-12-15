@@ -102,6 +102,12 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Comprobado el 2026-12-14: build de producción y local sin errores (en local no sale el código de Google o solo se pide en el dominio real), el HTML cambia solo en ese bloque frente a `main`, y `auditoria.py` sin problemas nuevos.
 - Publicado el 2026-12-14 con el sí de Camilo (commit `45eafb0` en `main`; despliegue correcto). Falta la excepción de host en el contenedor de GTM (cuenta de GTM, con el sí de Julián o Camilo).
 
+### 2026-12-14 — Post de costos de marketing digital y enlace de Quito (publicado el 2026-12-15)
+- Por qué: Julián eligió el 14-dic trabajar Quito y el post de costos. Search Console (14-nov a 11-dic frente a 17-oct a 13-nov): el post pasó de 26 a 12 clics (pos. 4,5 → 5,9) y perdió consultas de precios de agencia. Quito sube en sus consultas locales («agencia de marketing digital quito» de 42 a 26) y su posición media cae por consultas nacionales en posición 65 a 70.
+- Cambió en la rama `seo/ecuador-costos-quito`: el post suma las tarifas de Since por servicio, la sección de precios por ciudad y una FAQ; los rangos de mercado de redes y Google Ads quedan iguales a las páginas de precios (fuentes del 3-dic) y salen los rangos y cifras sin fuente. Quito gana el enlace a la home con «agencia de marketing digital en Ecuador».
+- Revisión del 14-dic con 3 agentes (SEO, medición y riesgos): publicar la guía y el enlace de Quito juntos, porque la serie de Quito ya mezcla el 10 y el 12-dic. Ojo: el 3-dic el equipo dejó la guía sin tocar hasta el 22-dic; el 12-dic ya cambió por los precios nuevos.
+- Sin tocar: title y H1 del post, y title y H1 de Quito. Los precios de Quito ya están en $250 desde el 12-dic (el pendiente 10 de ESTADO está desactualizado). Publicado el 15-dic con el sí de Julián (merge del PR 1).
+
 ### 2026-12-15 — Rediseño con `since-tema` v0.5.0 y fase 2 (Julián: «De una vez. Cuida sobre todo el contenido SEO»)
 - Por qué: Since aprobó el diseño de México y Julián pidió Ecuador como piloto, con la fase 2 a la vez.
 - Cambió: home, `/servicios/`, los 7 servicios, contacto y nosotros rehechos con componentes del tema (`tema: componentes`), mismas URL, H1 y canonical; más texto en todas (home 2.040 → 2.177 palabras). El resto toma la piel `@layer compat` sin cambiar su HTML. Fase 2 en todo el sitio: sin Bogotá ni dirección, sin «gratis», sin video, «más de 100» con la aclaración de países, precios en USD de la ficha, `areaServed` solo EC, bloque de Julián en SEO, web y nosotros.
