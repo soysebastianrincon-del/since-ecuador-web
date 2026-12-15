@@ -124,3 +124,11 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 ### 2026-12-15 — hreflang con Colombia y `<html lang="es-EC">` (tarjeta WnmGdvx1 de Colombia, sin push)
 - Por qué: el hreflang de Colombia solo vale si Ecuador apunta de vuelta (mercados 2026-12-08, §3.4).
 - Cambió: `html_lang: "es-EC"` en `_config.yml` (lo lee `tema-base`); `_data/versiones.yml` y `_includes/hreflang.html`, iguales a los de since-web, llamados desde `_includes/seo.html`; `version:` en home, páginas web y agente de IA. El build solo cambia el `lang` y esas 3 cabeceras.
+
+### 2026-12-15 — Equipo duotono, tarjetas a 3 columnas y piezas que acompañan las secciones largas (tema v0.6.0 y v0.7.0)
+- Por qué: Juli vio servicios con bloques de solo texto, tarjetas apretadas en 4 o 5 columnas y el carrusel del equipo anticuado.
+- Cambió: Nosotros con `tema/equipo.html`, retratos duotono del 21st 38219, sin carrusel y a 3 columnas en celular. Las tarjetas `srv__lista` y `cas__rejilla` van a 3 columnas como máximo; los pasos de 5 o más van en filas de 3. Hay piezas `tema/grupo.html` y pantallas en las secciones largas de servicios y en la mitad baja de la home (`css: [portada, secciones]`; piezas nuevas `ia` y `marca`).
+- Herramienta: `_plans/herramientas/secciones-sin-visual.py`, que marca tramos de más de 250 palabras sin visual y rejillas de más de 3 columnas. La regla quedó en las skills `metodo-web` e `interactividad-wow-seo`.
+- Comprobado: comparador sin pérdidas, QA a 1280, 390 y 320 px con y sin movimiento, y despliegue en vivo.
+- Falta: los posts (más de 70 tramos largos por sitio) y la tanda de astronautas sin fondo, que espera el visto bueno de Juli.
+
