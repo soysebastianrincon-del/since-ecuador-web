@@ -40,7 +40,6 @@ Antes de editar, lee `.claude/CLAUDE.md` (servicios, front matter, tono de marca
 
 10. **Precios de redes en la página de Quito** (`title`, `description`, FAQ y tarjeta: $180 y $975) y en `/precios-redes-sociales-ecuador/`: la ficha retira el plan de $180 y deja los demás en revisión. Se cambian con los planes nuevos de Since, en la orden del pendiente 9. El post «cómo elegir agencia» enlaza a esa página desde el 10-dic.
 11. **SBU 2027:** el post `/blog/como-elegir-agencia-marketing/` calcula sobre el SBU 2026 ($482). Cuando se publique el instrumento oficial del SBU 2027 (anunciado en $500 el 23-nov), actualizar la tabla.
-13. **Datos sin fuente que siguen publicados** (15-dic): FAQ de B2B (CPC de LinkedIn $4–$12, 80 %, 90 %, 35 %), plazos de branding (15 a 30 días, 2 revisiones), Shopify «hasta 200 productos», pauta mínima «entre $250 y $300», horario 9:00 a 18:00. Verificar con `eq-verificador` o quitar.
 12. Cambio de WhatsApp sin cuadro subido a `main` el 2026-12-11. Medir la tasa de clics de WhatsApp por sesión y dispositivo, 4 semanas antes y 4 después (paso 6 del plan `~/dev/claude-personal/planes/2026-12-11-whatsapp-sin-cuadro.md`).
 
 ## Pendientes de Since: 3 datos, reescritos en el pedido de `since-web`

@@ -114,3 +114,9 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Schema: FAQPage nuevo en contacto y nosotros; respuestas sin HTML (`strip_html`); fuera las ofertas de SEO que la página ya no muestra, las de Ads inventadas y el `aggregateRating` de 47 reseñas sin respaldo en web; la home pierde los 2 VideoObject de testimonios.
 - Comprobado: comparador sin pérdidas de palabras ni enlaces (salvo los 2 .mp4 de testimonio); únicos cambios de title/H1/description son de fase 2 o de mayúsculas; similitud con Colombia entre 0,001 y 0,119; sin desbordes a 390 y 320 px en 15 páginas; `tema.css` 5.620 B gzip; GTM sigue solo en producción y en el dominio real.
 - Tema: `since-tema` pasa a público y se etiqueta `v0.5.0`; el `Gemfile` lo pide por `git:` y `tag:`.
+
+### 2026-12-15 — Fuera las cifras sin fuente y los descuentos de landing-leadsy (Julián: «hazlo»)
+- B2B: CPC de LinkedIn ($4–$12), 80 %, 90 % y 35 % salen de la FAQ visible y del JSON-LD; las respuestas siguen completas. Branding: sin plazo de 15 a 30 días ni «2 revisiones» (se fijan en la propuesta). Ads: sin pauta mínima de $250 a $300. Web: sin «hasta 200 productos».
+- `landing-leadsy.html` (no publicada): sin precios tachados, sin «50 % dto.» y sin el CSS que ya no se usaba.
+- `/recursos-gratuitos/` y `/generador-link-whatsapp/` mantienen «gratis» en title y H1 (decisión de Julián).
+- Comparador: solo cambian schema y entre 8 y 30 palabras en 3 páginas, por las cifras retiradas.
