@@ -142,3 +142,8 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Cambió: garantía nueva bajo los botones y fuera las preguntas y frases de permanencia; fuera la promesa de 90 días. Redes Urano $400, Saturno $550 y Júpiter $975 + IVA; anuncios Arranque $220, Crecimiento $380 y Expansión $550 + IVA; Mercurio salió (no está en el documento). «+100 empresas» sin «todos los países». Sin respuesta a comentarios ni mensajes. Equipo del documento (Emilio Cruz cofundador), con fotos de Drive para Natalia Barraneche, Vanessa Castellanos y Jeferson Timote.
 - Comprobado: build y comparador contra ec-tag, sin desborde a 390 y 320 px.
 - Falta: correo de contacto (pregunta a Sebastián); términos y condiciones sin tocar.
+
+### 2026-12-16 — Home sin tabla de precios; sección de ecommerce en su lugar
+- Por qué: Julián prefirió los precios en cada página y usar el espacio para SEO. Search Console (90 días): consultas de precio 31 de 6.876 impresiones, 0 clics; «agencia de ecommerce» 313 impr. (pos. 52) y «agencias ecommerce ecuador» 93 (pos. 25) sin sección que las responda.
+- Cambió: fuera la tabla; los «desde» siguen en las tarjetas. Nueva sección de ecommerce (página catálogo, tienda Shopify, campañas) con CTA `ecommerce-home`; se perdió `precios-home`. Los bloques «agencia o freelancer» y «agencia mkt, agencia SEM» pasaron a «Agencia de publicidad en Ecuador que mide…».
+- Comprobado: build, comparador (solo la home cambia), captura a 1280 y sin desborde a 390 y 320 px.
