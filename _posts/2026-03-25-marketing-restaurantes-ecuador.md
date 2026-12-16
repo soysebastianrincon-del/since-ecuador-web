@@ -24,6 +24,7 @@ faq:
     respuesta: "Instagram sigue siendo la más efectiva para la decisión de compra, TikTok está creciendo fuerte en ciudades con demografía joven, y Google My Business es el más importante para capturar intención de compra activa. La combinación de las tres con consistencia supera cualquier apuesta por una sola plataforma."
   - pregunta: "¿Puedo hacer marketing digital para mi restaurante yo mismo?"
     respuesta: "Sí, si tienes tiempo consistente para hacerlo bien. El error más común es empezar con energía y bajar la frecuencia de publicación después de 3 semanas, lo que daña más que no haber empezado. Si no hay 1-2 horas diarias dedicadas a las redes, delegar es más eficiente que hacerlo a medias."
+css: [portada, secciones]
 ---
 
 > **En resumen:** El marketing digital para restaurantes en Ecuador funciona cuando combina **Google Business Profile optimizado, contenido en redes que muestra el producto real y campañas geolocalizadas** para llenar mesas entre semana. La meta es vender directo y reducir la dependencia (y comisiones) de las apps de delivery.
@@ -35,6 +36,8 @@ El problema no es el delivery. El problema es cuando el delivery es tu única es
 Esta guía te muestra qué hace el marketing digital para restaurantes en Ecuador que sí convierte: llenar mesas entre semana, generar pedidos directos y construir una audiencia que te pertenece.
 
 ## Por qué el marketing digital de tu restaurante en Ecuador no llena mesas
+
+{% include tema/grupo.html tipo="carta" %}
 
 Tres problemas aparecen de forma consistente en restaurantes ecuatorianos que buscan crecer digitalmente:
 
@@ -51,6 +54,8 @@ La demanda natural del restaurante tiene un pico el fin de semana. El marketing 
 
 ### Instagram: el canal principal del sector gastronómico
 
+{% include tema/grupo.html tipo="redes" %}
+
 Instagram es el canal con mayor ROI para restaurantes en Ecuador porque la decisión de a dónde ir a comer es visual antes que racional. El 70% de los ecuatorianos que van a un restaurante nuevo lo descubrieron antes en redes sociales.
 
 Pero hay dos tipos de restaurantes en Instagram: los que publican fotos y los que tienen una estrategia. La diferencia está en:
@@ -61,6 +66,8 @@ Pero hay dos tipos de restaurantes en Instagram: los que publican fotos y los qu
 - **Historias diarias:** el algoritmo de Instagram premia la consistencia en Stories. Usarlas para mostrar el especial del día, el ambiente en tiempo real y responder preguntas frecuentes.
 
 ### Google My Business: el canal más subestimado
+
+{% include tema/grupo.html tipo="seo" %}
 
 Cuando alguien busca "restaurante de comida ecuatoriana en Cuenca" o "mejores cafeterías en Quito", lo que aparece primero no es Instagram: es Google Maps. Un perfil de Google My Business bien optimizado con fotos actualizadas, horarios correctos, respuestas a reseñas y menú visible convierte más que cualquier anuncio pagado para búsquedas locales.
 
@@ -73,6 +80,8 @@ Lo básico que muchos restaurantes no tienen:
 
 ### Facebook Ads y Meta Ads: para llenar mesas entre semana
 
+{% include tema/grupo.html tipo="redes" %}
+
 La publicidad pagada en Meta tiene una segmentación que pocas industrias aprovechan tan bien como la gastronómica: puedes llegar a personas que se encuentran físicamente a menos de 3 km de tu restaurante, que tienen interés en gastronomía y que han visitado páginas similares.
 
 Una campaña de $150/mes bien configurada puede generar 30–50 reservas adicionales por mes en un restaurante de tamaño medio en Quito o Guayaquil. El ROAS de esta inversión, si el ticket promedio es $25, justifica la campaña en la primera semana.
@@ -83,6 +92,8 @@ Lo que funciona en Meta Ads para restaurantes ecuatorianos:
 - **Campañas de eventos:** cenas especiales, lanzamiento de menú, noches de jazz. El evento da urgencia que la publicidad genérica no tiene.
 
 ### WhatsApp Business: reservas y pedidos directos sin comisión
+
+{% include tema/grupo.html tipo="ia" %}
 
 En Ecuador, WhatsApp es el canal de cierre de ventas más efectivo para restaurantes. Una vez que el cliente llega al perfil de Instagram o a la web, el camino directo es una DM o un mensaje de WhatsApp.
 
@@ -123,6 +134,8 @@ La estrategia para capturar ese segundo pedido:
 
 ## ¿Cuánto debería invertir un restaurante en marketing digital?
 
+{% include tema/grupo.html tipo="carta" %}
+
 Un restaurante pequeño en Ecuador puede empezar con $550/mes en gestión de redes sociales y $150-$300/mes en pauta. Eso no convierte al negocio en una máquina de reservas, pero sí permite medir qué platos, horarios y promociones mueven gente.
 
 Para un restaurante mediano en Quito, Guayaquil o Cuenca, el rango sano está entre $900 y $1.800/mes sumando gestión, pauta y producción básica de contenido. Menos que eso obliga a elegir: o haces contenido constante, o haces pauta, o mejoras Google Maps. Las tres cosas a medias terminan en el mismo lugar: publicaciones bonitas y mesas vacías de lunes a jueves.
@@ -136,6 +149,8 @@ Para un restaurante mediano en Quito, Guayaquil o Cuenca, el rango sano está en
 La pregunta no es si puedes pagar marketing. La pregunta es cuánto te cuesta seguir pagando comisiones de delivery mientras no construyes un canal propio.
 
 ## Qué resultados esperar del marketing para restaurantes en 90 días
+
+{% include tema/grupo.html tipo="carta" %}
 
 Con una estrategia digital bien ejecutada para un restaurante de tamaño medio en Ecuador (ticket promedio $15–$30, capacidad de 40–60 personas), estos son rangos reales:
 

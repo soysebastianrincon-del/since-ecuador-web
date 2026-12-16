@@ -24,6 +24,7 @@ faq:
     respuesta: "Conviene revisar las métricas cada mes y ajustar el plan cada trimestre. El mercado, los costos de pauta y los resultados cambian; un plan que no se revisa se vuelve un documento muerto en pocas semanas."
   - pregunta: "¿Una pyme pequeña necesita un plan de marketing digital?"
     respuesta: "Sí, incluso más que una empresa grande, porque el margen de error es menor. Un plan simple de una página evita gastar en canales equivocados y permite enfocar el presupuesto donde sí hay retorno."
+css: [portada, secciones]
 ---
 
 La mayoría de empresas no fracasan en marketing digital por falta de esfuerzo, sino por falta de plan. Publican, pautan y prueban cosas sueltas, y al final del mes nadie sabe qué funcionó. Un plan de marketing digital resuelve justo eso: convierte "queremos vender más por internet" en un mapa concreto.
@@ -41,6 +42,9 @@ A diferencia de un listado de tácticas, aquí el foco es el **proceso** para co
 ¿A quién le vendes? No es "todo el mundo". Es un perfil concreto: dónde está, qué problema tiene, qué lo frena a comprar. En Ecuador, no le hablas igual a una pyme de Guayaquil que a un consultorio de Cuenca.
 
 ### Paso 3: diagnostica tu punto de partida
+
+{% include tema/grupo.html tipo="ficha" %}
+
 Antes de planear, mira qué tienes: ¿la web convierte?, ¿las redes tienen comunidad real?, ¿ya recibes mensajes que no atiendes bien? Este diagnóstico evita pagar por construir algo que ya existe o por ignorar una fuga obvia.
 
 ### Paso 4: elige los canales (no todos)

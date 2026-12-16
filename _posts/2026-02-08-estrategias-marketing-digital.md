@@ -30,6 +30,7 @@ faq:
     respuesta: "Con un chatbot híbrido (ManyChat, Sirena) que precalifica al cliente antes de pasarlo a un asesor humano. Mandar tráfico directo a WhatsApp sin filtro solo genera mensajes de \"¿Precio?\" sin calificación comercial."
   - pregunta: "¿Qué necesita un negocio para dominar el SEO local en Ecuador?"
     respuesta: "Un Google Business Profile completo con fotos reales (las cuentas incompletas tienen 3 veces menos visibilidad), keywords geolocalizadas específicas por barrio o zona, y reseñas de clientes que mencionen su ubicación."
+css: [portada, secciones]
 ---
 
 Ecuador no es Colombia ni Estados Unidos. **Copiar tendencias globales sin adaptarlas a nuestra realidad local es la receta perfecta para quemar presupuesto.**
@@ -83,6 +84,8 @@ Cuando alguien en Samborondón busca "mejores restaurantes italianos", no quiere
 - **Reseñas con ubicación:** Incentiva a clientes a dejar reseñas mencionando su barrio: "Excelente servicio en su local de Urdesa". Google indexa esas palabras clave.
 
 ## Estrategia 3: TikTok como motor de búsqueda (no de bailes)
+
+{% include tema/grupo.html tipo="redes" %}
 
 Para la Gen Z y los Millennials ecuatorianos, **TikTok es un motor de búsqueda**, no solo entretenimiento. Buscan "dónde comer en Cuenca" o "tiendas de ropa en Ambato" directamente en la app.
 

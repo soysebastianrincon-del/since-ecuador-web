@@ -132,6 +132,19 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Comprobado: comparador sin pérdidas, QA a 1280, 390 y 320 px con y sin movimiento, y despliegue en vivo.
 - Falta: los posts (más de 70 tramos largos por sitio) y la tanda de astronautas sin fondo, que espera el visto bueno de Juli.
 
+## 2026-12-16 · Ritmo visual en clínicas, hoteles y los 8 posts con más clics
+
+- Lote 1 (2b504c6): piezas del tema en clínicas y hoteles; ya no queda ningún tramo largo.
+- Lote 2 (b7c95a5): 8 posts con más clics de Search Console (90 días) con piezas bajo los títulos que abrían tramos largos; queda uno de 251 palabras en estrategias. Tema since-tema v0.11.6 desde `main`.
+- Comprobado: comparador sin diferencias, QA a 1280, 390 y 320 px y despliegue del lote 1.
+- Pendiente para Juli: el post de precios y la ficha siguen con Mercurio a USD 250 y «desde $250/mes»; el PDF de Since del 2026-12-16 trae otros precios. Hay que alinearlos.
+
+## 2026-12-16 · Movimiento en las tarjetas de precios (tema v0.11.8)
+
+- Por qué: Julián pidió activar en Ecuador el movimiento y destacar el plan del medio de precios que salió en Colombia (modelo de 21st Pricing Plan Tilt 46292, en CSS y JS nativos).
+- Cambio: Gemfile en since-tema v0.11.8 y `precios` en el `css:` de `_servicios/branding.html` y `_servicios/campanas-ads-y-embudos-de-venta.html`. Con mouse desde 900 px, la tarjeta se inclina hasta 5° y se eleva; el plan del medio va destacado (Acelerador en Ads y Standar en branding: tarjeta negra, sello «Recomendado» y marcado en el celular) con la luz que recorre su borde mientras se ve, por pedido de Julián. Sin cambios de texto ni de precios (`last_modified_at` igual).
+- Comprobado: inclinación y vuelta a reposo a 1280, sin desborde y con un panel por vez a 390 y 320, sin errores de JS ni archivos 404. Orden: `claude-personal/planes/2026-12-16-movimiento-de-las-tarjetas-de-precios-en-ecuador-y-mexico-te.md`.
+
 ### 2026-12-16 — Ciudades, sectores, precios, recursos, casos y testimonios pasan al tema (since-tema v0.10.0)
 - Cambió: Quito, Guayaquil, Cuenca, Ambato, Loja, Manta, clínicas, hoteles, cómo trabajamos, ciudades, sectores, recursos gratuitos, casos y testimonios con componentes del tema (`tema/bloques.html`); las dos de precios con includes del tema en su orden; cierre de WhatsApp al final de las páginas de ciudad y sector; otras ciudades y los índices se arman solos con la clave `ciudad` o `sector`.
 - Comprobado: comparador contra v0.9.4 sin pérdidas de texto, precios ni enlaces propios; sin desborde a 390 y 320 px.

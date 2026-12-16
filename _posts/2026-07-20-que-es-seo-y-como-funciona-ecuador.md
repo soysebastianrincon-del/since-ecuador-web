@@ -24,6 +24,7 @@ faq:
     respuesta: "Los principales son: SEO técnico (estructura, velocidad, indexación), SEO de contenido u on-page (textos que responden la búsqueda) y SEO off-page o de autoridad (enlaces y reputación). El SEO local, clave en Ecuador, es una rama que optimiza para búsquedas por ciudad."
   - pregunta: "¿Cuánto tarda el SEO en dar resultados?"
     respuesta: "Entre 3 y 6 meses para resultados medibles, asumiendo una base técnica sana. El SEO no es inmediato como la pauta, pero su ventaja es que el tráfico que genera no se detiene cuando dejas de pagar."
+css: [portada, secciones]
 ---
 
 Si la publicidad pagada es alquilar visibilidad, el SEO es comprar la casa. Mientras pagues anuncios, apareces; el día que dejas de pagar, desapareces. El SEO busca lo contrario: que Google te muestre de forma orgánica, sin pagar por cada clic. Pero antes de invertir en él, conviene entender bien qué es y cómo funciona.
@@ -34,9 +35,13 @@ Esta es una guía desde cero, sin jerga. (Si ya entiendes el concepto y buscas p
 
 ## ¿Qué es el SEO? Definición sencilla
 
+{% include tema/grupo.html tipo="seo" %}
+
 SEO significa "optimización para motores de búsqueda". En cristiano: es hacer que tu sitio sea, a los ojos de Google, **el más útil y fácil de entender** sobre un tema, para que aparezca arriba cuando alguien lo busca. No es un truco para engañar a Google; es alinear tu contenido con lo que la gente realmente busca.
 
 ## Cómo funciona el SEO: lo que hace Google en tres pasos
+
+{% include tema/grupo.html tipo="seo" %}
 
 1. **Rastrea:** unos robots recorren la web y leen tus páginas.
 2. **Indexa:** Google entiende de qué trata cada página y la guarda en su índice.
@@ -56,6 +61,8 @@ El SEO trabaja para que en cada uno de esos pasos tu sitio salga bien parado: qu
 En Ecuador, el **SEO local** merece atención especial: muchas búsquedas incluyen la ciudad, y posicionar para "Quito", "Guayaquil" o "Cuenca" suele ser más alcanzable que pelear por términos nacionales. Si quieres apoyo en tu ciudad, conoce nuestro [marketing digital en Guayaquil]({{ '/marketing-digital-guayaquil/' | relative_url }}) y nuestro [marketing digital en Quito]({{ '/marketing-digital-quito/' | relative_url }}).
 
 ## Posicionamiento SEO en Ecuador: por qué importa y cuánto tarda
+
+{% include tema/grupo.html tipo="web" %}
 
 El SEO no es inmediato. Da resultados medibles entre 3 y 6 meses, y exige una base técnica sana. Por eso desconfía de quien promete el #1 en un mes: o es superficial o usa técnicas que Google termina penalizando. La recompensa de hacerlo bien es enorme: tráfico que sigue llegando sin pagar por cada visita, mes tras mes.
 
