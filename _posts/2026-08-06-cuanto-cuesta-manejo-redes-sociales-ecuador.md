@@ -56,7 +56,7 @@ Antes de firmar, pide que te detallen por escrito cuántas publicaciones mensual
 
 Un freelancer en Ecuador suele cobrar entre $150 y $350/mes por gestión básica de una red social, dependiendo de su experiencia. Es una opción viable para negocios muy pequeños o presupuestos muy ajustados, pero depende de una sola persona: sin respaldo si se enferma, sin diseñador dedicado y sin estratega que audite resultados.
 
-Una agencia como Since ofrece equipo (estratega, diseñador, community manager) y consistencia si tu volumen de contenido crece. Para negocios que ya facturan de forma estable y necesitan crecer, la agencia suele ofrecer mejor relación entre costo y resultado sostenido. Si estás evaluando proveedores, te ayudará leer <a href="{{ '/blog/manejo-profesional-redes-sociales/' | relative_url }}">cómo elegir una agencia de manejo de redes sociales y qué exigirle</a>.
+Una agencia como Since ofrece equipo (estratega, diseñador, social media manager) y consistencia si tu volumen de contenido crece. Para negocios que ya facturan de forma estable y necesitan crecer, la agencia suele ofrecer mejor relación entre costo y resultado sostenido. Si estás evaluando proveedores, te ayudará leer <a href="{{ '/blog/manejo-profesional-redes-sociales/' | relative_url }}">cómo elegir una agencia de manejo de redes sociales y qué exigirle</a>.
 
 ## Factores que afectan el costo en Quito, Guayaquil y ciudades intermedias
 

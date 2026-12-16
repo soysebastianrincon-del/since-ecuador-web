@@ -12,7 +12,7 @@
 - **Sector:** agencia de marketing digital (`.claude/CLAUDE.md`) [confirmar]. Sector con normas propias (salud, legal, financiero): no.
 - **Sedes y dirección:** el sitio se presenta como la agencia de Ecuador, para que el cliente no tema por facturación, impuestos ni bancos. No se inventa ninguna dirección en Ecuador y el sitio no dice que desde Colombia se atiende a Ecuador (Julián, 2026-12-08). Enlaza a los sitios de Colombia y México como sedes aparte, nunca como filiales. Hoy el sitio publica la dirección de Bogotá (Cra. 59 #152-52, piso 4) en el schema y en el mapa de `_config.yml`, y `como-trabajamos.html` y `_includes/equipo-remoto.html` dicen que se atiende a distancia desde Bogotá: todo eso sale en la orden de cambios del sitio.
 - **Teléfono, WhatsApp y correo:**
-  - Teléfonos, correos y direcciones de Ecuador: son de Since y hoy no existen; no se piden ni se publican, y se cargan cuando Since los entregue (Julián, 2026-12-08). El sitio todavía publica +593995171362 (`.claude/CLAUDE.md`; `_config.yml`: `telefono`, `telefono_visible`): [decide Julián] si se retira hasta que Since lo confirme.
+  - Teléfono de Ecuador: +593 995171362 (documento «Webs since.pdf», sección DATOS DE CONTACTO, 2026-12-16; coincide con `_config.yml`). Correo del documento: contacto@sinceagenciamarketing.com, pendiente de confirmar con Sebastián; el sitio sigue con el actual. Direcciones de Ecuador: «desde pendiente» en el documento, no se publican. Antes: El sitio publicaba +593995171362 (`.claude/CLAUDE.md`; `_config.yml`: `telefono`, `telefono_visible`): [decide Julián] si se retira hasta que Since lo confirme.
   - Correo: el sitio usa contacto@agenciasincemarketing.com (`_config.yml`: `email`), que es el de Colombia. El correo propio de Ecuador se carga cuando Since lo entregue.
   - El `.claude/CLAUDE.md` de este repo aún lista los teléfonos de Colombia y Venezuela: no son de este mercado (ver informe).
 - **Horario:** lunes a viernes, 09:00 a 18:00 (`_includes/schema.html`, `openingHours`) [confirmar]. Zona horaria: America/Guayaquil, UTC-5; no se pide a Since.
@@ -33,10 +33,8 @@ Precios de redes, Ads y branding: los que hoy publica el sitio, todos `[confirma
 
 | Servicio | Precio | Cómo se escribe el precio | Fuente |
 |---|---|---|---|
-| Manejo de redes sociales, plan de $180 | retirado; Mercurio sube a $250 (Julián, 2026-12-12) | no se publica | — |
-| Manejo de redes sociales, planes de $400, $525 y $975 al mes | en revisión | [dato] | `_servicios/administracion-redes-sociales.html` |
-| Manejo de redes sociales, «desde» nuevo | desde $250/mes (Julián, 2026-12-12) | «desde $250/mes» | `_servicios/administracion-redes-sociales.html` (Mercurio) |
-| Google Ads, Meta Ads y LinkedIn Ads (gestión, pauta aparte) | desde $270/mes (Julián, 2026-12-12) | «desde $270/mes, mes a mes» | `_servicios/campanas-ads-y-embudos-de-venta.html` |
+| Manejo de redes sociales, planes Urano $400 + IVA, Saturno $550 + IVA y Júpiter $975 + IVA al mes | los del documento «Webs since.pdf», sección PRECIOS ECUADOR (Since, 2026-12-16); el plan Mercurio ($250) no está en el documento y se retiró | «desde $400 + IVA al mes» | `_servicios/administracion-redes-sociales.html`, `precios-redes-sociales-ecuador.html` |
+| Publicidad en Google y Meta (gestión; la inversión en anuncios se paga aparte, directo a Google o Meta): Arranque $220 + IVA, Crecimiento $380 + IVA y Expansión $550 + IVA al mes | los del documento «Webs since.pdf», sección PRECIOS ECUADOR (Since, 2026-12-16) | «desde $220 + IVA al mes» | `_servicios/campanas-ads-y-embudos-de-venta.html`, `precios-google-ads-ecuador.html` |
 | Posicionamiento web SEO | plan mensual en español desde $400 USD/mes (Julián, 2026-12-12); por hora $45,5 USD | «desde $400/mes» | `_servicios/posicionamiento-web-seo.html` |
 | Creación de páginas web (corporativa, catálogo, tienda Shopify) | corporativa desde $900 USD sin límite de URLs; catálogo desde $1.000; Shopify desde $1.500 (Julián, 2026-12-12) | «desde $900 USD» | `_servicios/creacion-paginas-web.html` |
 | Branding: Brandbook Basic, Standar y Classic | $230, $500 y $850 (Basic, Julián, 2026-12-12) | «desde $230 USD» | `_servicios/branding.html` |
@@ -47,8 +45,8 @@ Precios de redes, Ads y branding: los que hoy publica el sitio, todos `[confirma
 - **Servicios que se ofrecen:** administración de redes sociales, campañas Ads y embudos de venta, posicionamiento web SEO, creación de páginas web, branding, marketing B2B y agente de IA para ventas (carpeta `_servicios/`) [confirmar].
 - **Lo que se ofrece sin costo:** nada. Se retira toda oferta gratis (Julián, 2026-12-08): ni «14 días gratis» de `landing-leadsy.html`, ni `recursos-gratuitos.html`, ni diagnósticos gratis, ni el «Gratis, sin registro» de `generador-link-whatsapp.html`. Las herramientas pueden seguir publicadas sin la palabra gratis.
 - **Descuentos y promociones vigentes:** ninguno. Regla de Since para el sitio: nunca ofrecer descuentos ni promociones (`.claude/CLAUDE.md`).
-- **Condiciones:** ningún servicio tiene permanencia mínima: Since apuesta por que el buen servicio haga quedarse al cliente (Julián, 2026-12-08; coincide con el kit del 2026-10-08: mes a mes y cancelación sin penalización, `como-trabajamos.html`). La pauta se paga aparte, directo a Google o Meta (kit). Cómo se factura y se paga, y el costo de renovación de una web: facturación y pagos, fuera del alcance web y SEO (Julián, 2026-12-08); la renovación es la de juli.com.co.
-- **Garantías:** ninguna. SEO sin promesa de #1 (`description` del servicio SEO) [confirmar].
+- **Condiciones:** el sitio ya no menciona permanencia ni «mes a mes» como promesa (decisión de Julián, 2026-12-16: «solo dejar de decirlo»); Since sigue trabajando igual. En su lugar, la garantía corta bajo los botones dice que las cuentas y los accesos quedan a nombre del cliente desde el primer día. La pauta se paga aparte, directo a Google o Meta (kit). Cómo se factura y se paga, y el costo de renovación de una web: facturación y pagos, fuera del alcance web y SEO (Julián, 2026-12-08); la renovación es la de juli.com.co.
+- **Garantías:** ninguna; se quitó la promesa de 90 días del sitio (documento «Webs since.pdf», 2026-12-16). SEO sin promesa de #1 (`description` del servicio SEO) [confirmar].
 - **Lo que este negocio no hace:**
   - Creación audiovisual y producción de video: Since ya no la ofrece (decisión de Julián, 2026-12-08; `.claude/CLAUDE.md`). `/servicios/creacion-audiovisual/` redirige a redes sociales.
   - Tomar fotos y videos en el negocio del cliente: no; el cliente graba con el guion que le da Since (kit; `como-trabajamos.html`).
@@ -108,3 +106,7 @@ Pendiente el inventario de `eq-controles` (`dependencias.py` y rastreo del sitio
 | Google Tag Manager (`GTM-KMQGBW4K`) | Medición | Excepción de analítica |
 | Pagefind 1.5.2 y esbuild 0.28.2 (`.github/workflows/publicar.yml`) | Buscador del sitio y minificado del JS en el build | [dato] confirmar con `eq-controles` |
 | Go High Level (CRM del agente de IA) | CRM del servicio de IA (`_servicios/agente-ia-ventas.html`) | Parte del servicio que se vende, no del sitio |
+
+## Equipo (documento «Webs since.pdf», sección EQUIPOS, 2026-12-16)
+
+Lista oficial: Sebastián Rincón (CEO), Emilio Cruz (cofundador, solo en Ecuador, y trafficker digital), María Paula Torres (directora creativa), social media managers Dayana Moreno, Michelle Cosme, Kariane Acosta, Natalia Barraneche y Vanessa Castellanos; traffickers digitales Laura Torres, Sergio Cruz, Emilio Cruz y Jeferson Timote; Julián Franco (desarrollador web senior); ejecutivas comerciales Katherine Guarín y Albany Duarte; Natalia Valbuena (coordinadora administrativa y de operaciones); Michael Tilaguy (especialista en automatización e IA, Leadsy). El sitio muestra a los que tienen foto en el repo. Faltan por foto: Natalia Barraneche, Vanessa Castellanos y Jeferson Timote. Se quitaron del sitio María Camila, Julian Jaramillo, Daniel Pérez y Juliana Piedrahita.

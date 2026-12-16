@@ -157,9 +157,9 @@ El manejo profesional de redes sociales para un hotel en Ecuador con una estrate
 | Completo | $650/mes | 3 redes sociales, 32+ publicaciones, reportes de reservas |
 | Profesional | $750/mes | 2 redes sociales, estrategia, 24 publicaciones/mes, diseño y copies estratégicos |
 
-Estos rangos sirven de referencia para el sector hotelero. En Since, los planes de [manejo de redes sociales](/servicios/administracion-redes-sociales/) parten desde $250/mes con Mercurio, y Urano y Júpiter se cotizan según el alcance.
+Estos rangos sirven de referencia para el sector hotelero. En Since, los planes de [manejo de redes sociales](/servicios/administracion-redes-sociales/) parten desde $400/mes + IVA con Urano; Saturno cuesta $550 + IVA y Júpiter $975 + IVA al mes.
 
-Lo que no incluyen: el presupuesto de pauta para publicidad pagada (Meta Ads). Si quieres campañas de reservas directas además del manejo orgánico, la gestión de campañas de Since parte desde $270/mes, mes a mes, con la pauta aparte.
+Lo que no incluyen: el presupuesto de pauta para publicidad pagada (Meta Ads). Si quieres campañas de reservas directas además del manejo orgánico, la gestión de campañas de Since parte desde $220/mes + IVA, con la pauta aparte.
 
 ## Cómo medir si las redes sociales de tu hotel generan reservas directas
 

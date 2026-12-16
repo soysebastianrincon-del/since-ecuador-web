@@ -136,3 +136,9 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Cambió: Quito, Guayaquil, Cuenca, Ambato, Loja, Manta, clínicas, hoteles, cómo trabajamos, ciudades, sectores, recursos gratuitos, casos y testimonios con componentes del tema (`tema/bloques.html`); las dos de precios con includes del tema en su orden; cierre de WhatsApp al final de las páginas de ciudad y sector; otras ciudades y los índices se arman solos con la clave `ciudad` o `sector`.
 - Comprobado: comparador contra v0.9.4 sin pérdidas de texto, precios ni enlaces propios; sin desborde a 390 y 320 px.
 - Falta: en 8 páginas el JSON-LD de preguntas no coincide con las preguntas visibles (ya era así); se dejó como estaba hasta que Julián decida. Contorno del mapa de Ecuador para `tema/mapa.html`. Publicar espera el sí de Julián.
+
+### 2026-12-16 — Sin permanencia ni garantía de 90 días; precios del documento de Since (tema v0.11.0)
+- Por qué: Julián pidió quitar la permanencia de las tres webs («solo dejar de decirlo») y aplicar el documento «Webs since.pdf» (en `since-web/_plans/`), con la orden de no salirse de él en ningún caso.
+- Cambió: garantía nueva bajo los botones y fuera las preguntas y frases de permanencia; fuera la promesa de 90 días. Redes Urano $400, Saturno $550 y Júpiter $975 + IVA; anuncios Arranque $220, Crecimiento $380 y Expansión $550 + IVA; Mercurio salió (no está en el documento). «+100 empresas» sin «todos los países». Sin respuesta a comentarios ni mensajes. Equipo del documento (Emilio Cruz cofundador), con fotos de Drive para Natalia Barraneche, Vanessa Castellanos y Jeferson Timote.
+- Comprobado: build y comparador contra ec-tag, sin desborde a 390 y 320 px.
+- Falta: correo de contacto (pregunta a Sebastián); términos y condiciones sin tocar.
