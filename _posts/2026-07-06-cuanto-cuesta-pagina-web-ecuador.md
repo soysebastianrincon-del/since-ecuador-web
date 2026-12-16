@@ -24,6 +24,7 @@ faq:
     respuesta: "Una plantilla sirve para validar rápido y con bajo presupuesto. Un desarrollo a medida y con código limpio rinde mejor en velocidad, SEO y mantenimiento a largo plazo. La decisión depende de si el sitio es un experimento o un activo comercial central."
   - pregunta: "¿El precio de la página web incluye el posicionamiento en Google?"
     respuesta: "No necesariamente. Un buen sitio nace optimizado técnicamente para SEO, pero posicionar en Google es un trabajo continuo aparte (contenido, autoridad y optimización mensual). Conviene aclarar en la cotización qué incluye y qué no."
+css: [portada, secciones]
 ---
 
 "¿Cuánto me cobras por una página web?" es probablemente la pregunta peor respondida del sector en Ecuador, porque la respuesta honesta empieza con otra pregunta: **¿qué tiene que hacer esa página?**
@@ -56,6 +57,8 @@ Cuando una persona cotiza $300 por un sitio y otra $1.500, no están vendiendo l
 - **Seguridad y mantenimiento**, que en plataformas frágiles se vuelven un costo oculto recurrente.
 
 ## Página web con plantilla vs. desarrollo a medida
+
+{% include tema/grupo.html tipo="web" %}
 
 Una plantilla (tipo Wix o un tema prearmado) es una opción legítima para validar una idea rápido y con poco presupuesto. El problema aparece cuando el sitio se vuelve el canal comercial central del negocio: ahí la velocidad, el SEO y el mantenimiento de un desarrollo a medida y con código limpio terminan pagando la diferencia. La pregunta correcta no es "¿cuál es más barato?", sino "¿este sitio es un experimento o un activo?".
 

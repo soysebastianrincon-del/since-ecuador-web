@@ -24,6 +24,7 @@ faq:
     respuesta: "Sí. De hecho es donde más rinde, porque permite empezar con presupuestos bajos y medir resultados desde el primer mes. Una pyme puede comenzar con un solo canal bien ejecutado y escalar a medida que ve retorno."
   - pregunta: "¿Cuánto tarda en dar resultados el marketing digital?"
     respuesta: "Depende del canal. La publicidad pagada puede generar contactos en días; el SEO y el contenido tardan entre 3 y 6 meses. Una estrategia sólida combina algo rápido (pauta) con algo que construye a futuro (SEO y marca)."
+css: [portada, secciones]
 ---
 
 Antes de pagar por anuncios o de contratar a una agencia, vale la pena responder una pregunta que muchos dueños de negocio en Ecuador saltan por pena a preguntar: **¿qué es exactamente el marketing digital?**
@@ -39,6 +40,8 @@ El marketing digital es la disciplina que usa medios digitales para conseguir qu
 Esa medición es lo que cambia el juego para una empresa en Ecuador. Permite invertir poco, ver qué funciona y poner más dinero solo donde hay retorno.
 
 ## Cómo funciona el marketing digital: el recorrido del cliente con ejemplos
+
+{% include tema/grupo.html tipo="pauta" %}
 
 Todo el marketing digital se ordena alrededor de un recorrido sencillo, que en la práctica tiene tres momentos:
 
@@ -67,6 +70,8 @@ Las pymes representan cerca del **99,5% del tejido empresarial ecuatoriano** y g
 Además, el comportamiento de compra ya es digital: una porción mayoritaria de las compras online de los ecuatorianos menores de 35 años nace de una interacción en redes sociales. Estar bien posicionado dejó de ser opcional.
 
 ## Estrategias de marketing digital: el error de confundir actividad con estrategia
+
+{% include tema/grupo.html tipo="redes" %}
 
 Publicar todos los días no es una estrategia. Pagar anuncios sin saber qué los hace rentables tampoco. El marketing digital funciona cuando hay un objetivo claro (más leads, más ventas, más recompra), un canal elegido a propósito y una forma de medir si está funcionando. Esas tres piezas se ordenan en un [plan de marketing digital con objetivos, canales, presupuesto y métricas]({{ '/blog/plan-de-marketing-digital-como-hacerlo/' | relative_url }} "Cómo hacer un plan de marketing digital paso a paso").
 

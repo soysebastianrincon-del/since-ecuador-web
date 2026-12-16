@@ -26,6 +26,7 @@ faq:
     respuesta: "Un consultor SEO freelance en Ecuador suele cobrar entre $200 y $800/mes según experiencia y alcance. Es más económico que una agencia, pero depende de una sola persona: sin equipo de contenidos, diseño ni respaldo si se enferma o renuncia."
   - pregunta: "¿Qué incluye un plan SEO serio?"
     respuesta: "Debe incluir auditoría técnica, investigación de keywords, optimización on-page, contenidos, enlazado interno, seguimiento en Search Console y reportes con posiciones y tráfico orgánico."
+css: [portada, secciones]
 ---
 
 El SEO en Ecuador puede costar una auditoría puntual por horas, un plan mensual desde $400 o una estrategia completa de growth desde $1.625/mes. La diferencia no está en una palabra elegante dentro de la propuesta. Está en la profundidad del trabajo, el idioma, la competencia del mercado y la cantidad de meses que estás dispuesto a sostener el proceso.
@@ -79,6 +80,8 @@ Lo más grave: muchas veces publica contenido genérico que termina peleando con
 
 ## ¿Cuándo conviene invertir en SEO?
 
+{% include tema/grupo.html tipo="seo" %}
+
 El SEO conviene cuando tu negocio tiene una de estas condiciones:
 
 **Hay búsquedas activas para lo que vendes.** Si la gente busca "agencia SEO Ecuador", "diseño web Quito" o "marketing digital Guayaquil", Google ya tiene demanda. Tu problema es aparecer.
@@ -99,6 +102,8 @@ El SEO mensual sirve cuando quieres competir por keywords y crecer tráfico org�
 
 ## Señales de alerta antes de contratar una agencia SEO
 
+{% include tema/grupo.html tipo="ficha" %}
+
 Huye si escuchas alguna de estas frases:
 
 - "Garantizamos el primer lugar en Google".
@@ -118,6 +123,8 @@ Si vendes un servicio con ticket promedio de $1.500 y cierras 1 de cada 5 leads,
 Pero si tu ticket es $40 y necesitas cientos de ventas para recuperar la inversión, quizá te conviene empezar por campañas Ads o marketplaces antes de empujar SEO agresivo. Si dudas entre ambos canales, la comparativa [SEO vs. Google Ads en Ecuador]({{ '/blog/seo-vs-google-ads-cual-elegir-ecuador/' | relative_url }} "SEO vs. Google Ads en Ecuador: cuál elegir") cruza costo, tiempo de resultados y tipo de negocio.
 
 ## Cómo empezar con SEO sin arriesgar presupuesto
+
+{% include tema/grupo.html tipo="seo" %}
 
 Primero audita. Después optimiza las páginas con intención comercial. Luego publica contenido que alimente esas páginas.
 

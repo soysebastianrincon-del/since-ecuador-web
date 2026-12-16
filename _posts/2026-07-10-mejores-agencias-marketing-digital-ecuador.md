@@ -25,6 +25,7 @@ faq:
     respuesta: "Más que un nombre, busca evidencia: una agencia o consultor SEO serio te muestra posiciones reales en Search Console de sus clientes, explica su metodología sin prometer el #1 garantizado y trabaja con contratos de mínimo 3-6 meses porque el SEO toma tiempo. Quien garantiza resultados en 30 días es señal de alerta."
   - pregunta: "¿Qué debo preguntar antes de contratar una agencia de marketing?"
     respuesta: "Cinco preguntas clave: ¿quién ejecutará mi cuenta (equipo propio o subcontratado)?, ¿qué casos de éxito verificables tienen en mi sector?, ¿qué métricas reportan (ventas o vanidad)?, ¿cuál es el costo total incluyendo pauta?, y ¿qué pasa si quiero cancelar? Las respuestas evasivas valen más que mil portafolios."
+css: [portada, secciones]
 ---
 
 > **En resumen:** La mejor agencia de marketing digital en Ecuador depende de tu etapa y presupuesto: los **holdings internacionales** sirven a grandes marcas ($5.000+/mes), las **agencias performance** como Since a pymes que exigen resultados medibles (desde $220/mes + IVA), los **especialistas** a necesidades puntuales (SEO, Ads) y los **freelancers** a presupuestos mínimos con más riesgo. Compara casos verificables, precios por escrito y reportes de ventas antes de firmar.
@@ -69,6 +70,8 @@ Nadie pagó por aparecer y no tenemos acuerdos con ninguna. El orden es alfabét
 
 ### Esteban Eras
 
+{% include tema/grupo.html tipo="ficha" %}
+
 - **Qué es y dónde está:** community manager en Quito que trabaja con su equipo bajo su propio nombre.
 - **Años:** 8 en gestión de redes sociales.
 - **Clientes:** dueños de negocio y empresas que quieren delegar sus redes. No nombra sectores.
@@ -105,6 +108,8 @@ Nadie pagó por aparecer y no tenemos acuerdos con ninguna. El orden es alfabét
 
 ### Since Marketing
 
+{% include tema/grupo.html tipo="pauta" %}
+
 - **Qué es y dónde está:** agencia de marketing digital orientada a ventas que trabaja a distancia con empresas de Ecuador, por videollamada y WhatsApp.
 - **Años:** más de 8, con más de 100 empresas atendidas por Since desde 2018.
 - **Clientes:** pymes y empresas medianas que miden leads y ventas.
@@ -113,6 +118,8 @@ Nadie pagó por aparecer y no tenemos acuerdos con ninguna. El orden es alfabét
 - **Fuente:** [nosotros]({{ '/nosotros/' | relative_url }}), [precios de redes]({{ '/precios-redes-sociales-ecuador/' | relative_url }}) y [precios de Google Ads]({{ '/precios-google-ads-ecuador/' | relative_url }})
 
 ## Cómo elegir la mejor agencia digital en Ecuador: 5 criterios
+
+{% include tema/grupo.html tipo="ficha" %}
 
 **1. Casos de éxito verificables en Ecuador.** No mockups: resultados con nombres, cifras y contexto. En Since publicamos [casos de éxito]({{ '/casos-exito/' | relative_url }}) con métricas reales como CTR 7% y 15+ leads/día para Holographic Ecuador.
 
@@ -127,6 +134,8 @@ Si quieres el proceso paso a paso para evaluar propuestas, tenemos una guía ded
 **5. Especialización en tu modelo de negocio.** No es lo mismo B2C que B2B. Si vendes a empresas, revisa experiencia específica como nuestro servicio de [marketing B2B]({{ '/servicios/marketing-b2b/' | relative_url }}).
 
 ## ¿Dónde encaja Since entre las agencias de marketing digital en Quito y Guayaquil?
+
+{% include tema/grupo.html tipo="pauta" %}
 
 Somos una <a href="{{ '/' | relative_url }}" title="Agencia de marketing digital en Ecuador">agencia de marketing digital en Ecuador</a> orientada a performance, para pymes y empresas medianas en Ecuador: planes desde $220/mes + IVA, con reportes de ventas y leads. Si eso es lo que buscas, revisa nuestros [servicios de marketing digital]({{ '/servicios/' | relative_url }}) o [agenda una consulta]({{ '/contacto/' | relative_url }}). Si buscas en tu ciudad, conoce nuestra [agencia de marketing digital en Guayaquil]({{ '/marketing-digital-guayaquil/' | relative_url }}) o nuestra [agencia de marketing digital en Quito]({{ '/marketing-digital-quito/' | relative_url }}).
 

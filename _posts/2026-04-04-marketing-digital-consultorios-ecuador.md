@@ -24,6 +24,7 @@ faq:
     respuesta: "Tres cosas: consistencia de ejecución sin depender del tiempo del médico, conocimiento de las restricciones publicitarias del sector salud para evitar bloqueos de cuenta, y optimización continua basada en datos sobre qué contenido genera más consultas y qué palabras clave generan más tráfico."
   - pregunta: "¿Cuánto tiempo tarda en verse el impacto en nuevos pacientes?"
     respuesta: "Con Google My Business y sistema de reseñas bien ejecutados, entre 30 y 60 días. Con manejo de redes sociales, 60-90 días para ver el primer paciente que llega desde Instagram o TikTok. Con SEO orgánico, de 3 a 6 meses para posicionamientos competitivos."
+css: [portada, secciones]
 ---
 
 > **En resumen:** Un consultorio médico en Ecuador necesita tres pilares digitales: **SEO local (Google Business Profile + página web), reputación gestionada (reseñas) y redes sociales educativas** con agendamiento por WhatsApp. Con presupuestos desde $550/mes es viable un sistema constante de captación de pacientes.
@@ -35,6 +36,8 @@ El problema es que el boca a boca solo funciona cuando el paciente satisfecho re
 El marketing digital para consultorios en Ecuador no reemplaza el boca a boca. Lo amplifica.
 
 ## Por qué la agenda de tu consultorio médico en Ecuador tiene huecos
+
+{% include tema/grupo.html tipo="salud" %}
 
 Cuatro situaciones aparecen de forma consistente en consultorios privados en Ecuador que buscan crecer sin aumentar costos operativos:
 
@@ -48,6 +51,8 @@ Cuatro situaciones aparecen de forma consistente en consultorios privados en Ecu
 
 ## Marketing para consultorio médico vs. clínica grande: qué cambia
 
+{% include tema/grupo.html tipo="redes" %}
+
 Un consultorio médico privado tiene recursos y dinámica distintos a una clínica con múltiples especialidades. La estrategia debe reflejar eso:
 
 - **Presupuesto más ajustado:** el ROI de cada inversión tiene que ser directo y medible
@@ -58,6 +63,8 @@ Un consultorio médico privado tiene recursos y dinámica distintos a una clíni
 ## Marketing digital para consultorio médico en 5 pasos
 
 ### Paso 1: Google My Business perfecto antes que cualquier otra cosa
+
+{% include tema/grupo.html tipo="seo" %}
 
 Antes de Instagram, antes de anuncios pagados, antes de web nueva: el perfil de Google My Business tiene que estar perfecto. Es la primera inversión de tiempo y tiene el retorno más alto de cualquier acción de marketing para un consultorio.
 
@@ -76,6 +83,8 @@ Con este perfil bien configurado, el 40–60% de los consultorios médicos en Ec
 
 ### Paso 2: sistema de reseñas activo y sostenido
 
+{% include tema/grupo.html tipo="salud" %}
+
 El objetivo no es tener muchas reseñas. Es tener más reseñas que los 3 competidores más cercanos y con calificación media superior a 4.5.
 
 La estrategia de reseñas más efectiva para consultorios en Ecuador:
@@ -92,6 +101,8 @@ Este sistema, aplicado de forma consistente, genera entre 5 y 15 reseñas nuevas
 
 ### Paso 3: web mínima que convierte (no necesitas diseño costoso)
 
+{% include tema/grupo.html tipo="web" %}
+
 Una web para un consultorio médico privado no necesita ser compleja. Necesita responder cinco preguntas que el paciente tiene antes de agendar:
 
 1. ¿Quién es el especialista y qué formación tiene?
@@ -103,6 +114,8 @@ Una web para un consultorio médico privado no necesita ser compleja. Necesita r
 Una página de 5 secciones bien construida con velocidad de carga adecuada, las palabras clave de búsqueda local en los textos y un botón de WhatsApp visible en mobile convierte mejor que un sitio web de 20 páginas mal estructurado.
 
 ### Paso 4: Instagram como canal de autoridad médica
+
+{% include tema/grupo.html tipo="redes" %}
 
 El error más frecuente de médicos en Instagram Ecuador: intentar publicitar servicios directamente. El algoritmo los penaliza, los pacientes no confían y muchos posts violentan sin querer las restricciones de Meta.
 
@@ -120,6 +133,8 @@ Lo que sí funciona: contenido educativo que posiciona al especialista como refe
 
 ### Paso 5: WhatsApp Business como canal de agendamiento
 
+{% include tema/grupo.html tipo="ia" %}
+
 El 80% de los ecuatorianos prefiere WhatsApp para comunicarse con proveedores de servicios, incluyendo médicos. Un número de WhatsApp Business configurado correctamente convierte más que cualquier formulario de contacto en una web.
 
 Configuración mínima necesaria:
@@ -130,6 +145,8 @@ Configuración mínima necesaria:
 - Respuesta rápida a las 5 consultas más frecuentes
 
 ## ¿Cuánto invertir en marketing digital para un consultorio médico en Ecuador?
+
+{% include tema/grupo.html tipo="salud" %}
 
 La inversión depende del objetivo y del tipo de especialidad. Un rango orientativo por nivel:
 

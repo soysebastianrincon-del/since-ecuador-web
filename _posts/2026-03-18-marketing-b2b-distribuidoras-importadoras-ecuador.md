@@ -23,6 +23,7 @@ faq:
     respuesta: "Para una distribuidora con facturación de $50,000-$200,000/mes, la inversión mensual típica va de $1,350 a $3,150: gestión y pauta de Google Ads, CRM de WhatsApp (Kommo o similar) y SEO técnico de contenido, generando entre 15 y 40 leads de alta intención al mes."
   - pregunta: "¿Por qué es tan importante la velocidad de respuesta en WhatsApp para distribuidoras B2B?"
     respuesta: "Porque el comprador suele estar cotizando con 2 o 3 proveedores al mismo tiempo, y el primero que responde con información útil tiene ventaja. Integrar WhatsApp Business API con CRM, en vez de usar el celular personal del vendedor, aumentó el cierre de leads entre 30% y 40% en los casos implementados."
+css: [portada, secciones]
 ---
 
 > **En resumen:** Las distribuidoras e importadoras en Ecuador consiguen clientes B2B combinando **Google Ads en búsquedas de intención comercial, WhatsApp con CRM para gestionar cotizaciones y SEO** para posicionar sus líneas de producto. El objetivo no son seguidores: son cotizaciones y reuniones de negocio medibles.
@@ -50,6 +51,8 @@ Y mientras sus dueños piensan que "el marketing digital es para las marcas de c
 
 ## Por qué el marketing digital funciona en la distribución B2B
 
+{% include tema/grupo.html tipo="pauta" %}
+
 Las distribuidoras e importadoras tienen una característica que pocas industrias tienen: **sus clientes ya saben lo que necesitan**.
 
 Un contratista eléctrico que busca "cable #12 AWG Quito" no está explorando opciones. Está listo para comprar hoy. Lo mismo aplica para el gerente de mantenimiento que busca "filtros hidráulicos Cat en Ecuador", o el comprador de una empresa de alimentos que necesita "empaques al vacío al por mayor Guayaquil".
@@ -67,6 +70,8 @@ El resultado: ese tráfico de alta intención llega a un competidor que sí invi
 No todos los canales digitales funcionan igual en este sector. La lógica de consumo masivo (redes sociales orgánicas, influencers, viralidad) no aplica en B2B de distribución. Lo que sí funciona:
 
 ### Canal 1: Google Ads de búsqueda, el más rentable a corto plazo
+
+{% include tema/grupo.html tipo="seo" %}
 
 Las búsquedas de proveedores en Google tienen una intención de compra que ningún otro canal puede igualar.
 
@@ -89,6 +94,8 @@ El ROAS típico de campañas Google Ads bien configuradas para distribución en 
 
 ### Canal 2: WhatsApp Business API con CRM, el más rentable para conversión
 
+{% include tema/grupo.html tipo="ia" %}
+
 En Ecuador, el cierre comercial B2B ocurre en WhatsApp. No en el email, no en el formulario, no en la llamada de teléfono fijo. En WhatsApp.
 
 El problema de las distribuidoras es que ese WhatsApp suele ser el celular personal del vendedor. Cuando el vendedor se va de vacaciones, se enferma o renuncia, los leads se pierden junto con él.
@@ -103,6 +110,8 @@ La solución es integrar **WhatsApp Business API con un CRM multi-agente** (Komm
 Esta sola mejora — de WhatsApp personal a WhatsApp Business API con CRM — aumentó el cierre de leads entre un 30% y 40% en los casos donde la hemos implementado.
 
 ### Canal 3: SEO de contenido técnico, el más rentable a largo plazo
+
+{% include tema/grupo.html tipo="redes" %}
 
 El SEO de distribución no es escribir "artículos de blog sobre marketing". Es crear contenido técnico que responde exactamente las preguntas que hace el comprador antes de decidir un proveedor:
 
@@ -125,6 +134,8 @@ El prospecto busca un producto o proveedor en Google. La campaña aparece en los
 **El error más común:** Llevar el clic a la página de inicio del sitio web. El clic debe ir a una landing page específica para esa búsqueda, con el producto que se anunció, el precio o rango de precio, y un botón de "Cotizar por WhatsApp" como llamado a la acción principal.
 
 ### Paso 2: conversión por WhatsApp con respuesta inmediata
+
+{% include tema/grupo.html tipo="ia" %}
 
 El prospecto hace clic en "Cotizar por WhatsApp". Llega a una conversación con la empresa donde recibe:
 

@@ -75,6 +75,8 @@ Si tu estrategia digital dirige a los usuarios a un formulario largo de contacto
 
 ## Estrategia 2: SEO local para dominar las búsquedas de tu ciudad
 
+{% include tema/grupo.html tipo="seo" %}
+
 Cuando alguien en Samborondón busca "mejores restaurantes italianos", no quiere ver resultados de Bogotá o Miami. El **SEO Local es la fruta más baja** en Ecuador porque muy pocas empresas lo hacen bien.
 
 **Checklist para dominar Google en Ecuador:**
