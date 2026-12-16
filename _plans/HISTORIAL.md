@@ -132,3 +132,7 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Comprobado: comparador sin pérdidas, QA a 1280, 390 y 320 px con y sin movimiento, y despliegue en vivo.
 - Falta: los posts (más de 70 tramos largos por sitio) y la tanda de astronautas sin fondo, que espera el visto bueno de Juli.
 
+### 2026-12-16 — Ciudades, sectores, precios, recursos, casos y testimonios pasan al tema (since-tema v0.10.0)
+- Cambió: Quito, Guayaquil, Cuenca, Ambato, Loja, Manta, clínicas, hoteles, cómo trabajamos, ciudades, sectores, recursos gratuitos, casos y testimonios con componentes del tema (`tema/bloques.html`); las dos de precios con includes del tema en su orden; cierre de WhatsApp al final de las páginas de ciudad y sector; otras ciudades y los índices se arman solos con la clave `ciudad` o `sector`.
+- Comprobado: comparador contra v0.9.4 sin pérdidas de texto, precios ni enlaces propios; sin desborde a 390 y 320 px.
+- Falta: en 8 páginas el JSON-LD de preguntas no coincide con las preguntas visibles (ya era así); se dejó como estaba hasta que Julián decida. Contorno del mapa de Ecuador para `tema/mapa.html`. Publicar espera el sí de Julián.

@@ -4,7 +4,10 @@
   El resto conserva su cuerpo de antes: capa compat del tema y el CSS viejo de Ecuador dentro de @layer compat.viejo.
 {%- endcomment -%}
 {%- if page.tema == "componentes" %}
-  <link rel="stylesheet" href="{{ '/css/styles-home.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/css/styles-home.css' | relative_url }}">
+  {%- if page.url == '/recursos-gratuitos/' %}
+  <style>{% include css/recursos-modal.css %}</style>
+  {%- endif %}
 {%- else %}
   <link rel="stylesheet" href="{{ '/assets/tema/compat.css' | relative_url }}">
   <style>

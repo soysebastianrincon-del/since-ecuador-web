@@ -1,23 +1,39 @@
 ---
 layout: general
-title: "Marketing digital por sector en Ecuador | Since Marketing"
-description: "Estrategias de marketing digital para clínicas y hoteles en Ecuador: captación de pacientes, reservas directas y campañas que cumplen las reglas de cada industria."
-h1: "Marketing digital por sector en Ecuador"
+title: Marketing digital por sector en Ecuador | Since Marketing
+description: 'Estrategias de marketing digital para clínicas y hoteles en Ecuador: captación de pacientes, reservas directas y campañas que cumplen las reglas de cada industria.'
+h1: Marketing digital por sector en Ecuador
 hero: /img/nosotros-since-marketing-digital.avif
-excerpt: "Páginas específicas para las industrias donde más trabajamos."
+excerpt: Páginas específicas para las industrias donde más trabajamos.
 permalink: /sectores/
 last_modified_at: 2026-09-26
+tema: componentes
+css:
+- portada
+- secciones
+hero_bloque:
+  h1: Marketing digital
+  h1_marca: por sector en Ecuador
+  texto: Páginas específicas para las industrias donde más trabajamos.
+  boton: Escribir por WhatsApp
+  mensaje: Hola, quiero marketing digital para mi sector en Ecuador y quiero saber qué estrategia me conviene.
+  ubicacion: hero-sectores
+  garantia: Mes a mes y sin permanencia en ningún servicio.
+  pantalla: plan
+bloques:
+- tipo: indice
+  id: sectores
+  titulo: Marketing digital para clínicas y hoteles en Ecuador
+  intro: Cada sector tiene reglas y ciclos de compra distintos. Estas páginas explican cómo trabajamos en cada uno.
+  clave: sector
+  prefijo: ''
+  enlace: Ver marketing digital para [nombre]
+- tipo: cierre
+  titulo: ¿Tu empresa es industrial o distribuidora?
+  texto: Revisa <a href="/servicios/marketing-b2b/" title="Marketing B2B en Ecuador">marketing B2B</a>. Si buscas por ubicación, revisa las <a href="/ciudades/" title="Ciudades donde trabaja Since">ciudades donde trabajamos</a>.
+  boton: Escribir por WhatsApp
+  mensaje: Hola, quiero marketing digital para mi empresa en Ecuador.
+  ubicacion: cierre-sectores
+  garantia: Mes a mes y sin permanencia en ningún servicio.
 ---
-{% assign sectores_lista = site.pages | where_exp: "p", "p.sector" | sort: "sector" %}
-<section class="wrapper flow">
-  <p>Cada sector tiene reglas y ciclos de compra distintos. Estas páginas explican cómo trabajamos en cada uno.</p>
-  <div class="three_columns">
-    {% for p in sectores_lista %}
-    <div class="hover flow">
-      <h2 class="h4"><a href="{{ p.url | relative_url }}" title="{{ p.title | escape }}">{{ p.sector }}</a></h2>
-      <p>{{ p.excerpt }}</p>
-    </div>
-    {% endfor %}
-  </div>
-  <p>Para empresas industriales y distribuidoras, revisa <a href="{{ '/servicios/marketing-b2b/' | relative_url }}" title="Marketing B2B en Ecuador">marketing B2B</a>. Si buscas por ubicación, revisa las <a href="{{ '/ciudades/' | relative_url }}" title="Ciudades donde trabaja Since">ciudades donde trabajamos</a>.</p>
-</section>
+{% include tema/bloques.html %}

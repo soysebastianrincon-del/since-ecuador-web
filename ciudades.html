@@ -1,23 +1,39 @@
 ---
 layout: general
-title: "Ciudades donde trabajamos en Ecuador | Since Marketing"
-description: "Marketing digital en Quito, Guayaquil, Cuenca, Ambato, Loja y Manta. Mismo equipo y mismos precios en todo Ecuador, con trabajo 100% remoto."
-h1: "Ciudades de Ecuador donde hacemos marketing digital"
+title: Ciudades donde trabajamos en Ecuador | Since Marketing
+description: Marketing digital en Quito, Guayaquil, Cuenca, Ambato, Loja y Manta. Mismo equipo y mismos precios en todo Ecuador, con trabajo 100% remoto.
+h1: Ciudades de Ecuador donde hacemos marketing digital
 hero: /img/nosotros-since-marketing-digital.avif
-excerpt: "Una página por ciudad, con el contexto de su mercado y sus sectores."
+excerpt: Una página por ciudad, con el contexto de su mercado y sus sectores.
 permalink: /ciudades/
 last_modified_at: 2026-09-26
+tema: componentes
+css:
+- portada
+- secciones
+hero_bloque:
+  h1: Ciudades de Ecuador
+  h1_marca: donde hacemos marketing digital
+  texto: Una página por ciudad, con el contexto de su mercado y sus sectores.
+  boton: Escribir por WhatsApp
+  mensaje: Hola, quiero marketing digital para mi negocio en Ecuador y quiero saber cómo trabajan en mi ciudad.
+  ubicacion: hero-ciudades
+  garantia: Mes a mes y sin permanencia en ningún servicio.
+  pantalla: plan
+bloques:
+- tipo: indice
+  id: ciudades
+  titulo: Marketing digital en Quito, Guayaquil, Cuenca, Ambato, Loja y Manta
+  intro: Trabajamos de forma 100% remota con empresas de todo Ecuador. Cada página explica cómo se mueve el mercado digital de esa ciudad y qué sectores atendemos allí.
+  clave: ciudad
+  prefijo: 'Marketing digital en '
+  enlace: Ver marketing digital en [nombre]
+- tipo: cierre
+  titulo: ¿Buscas por industria?
+  texto: Revisa los <a href="/sectores/" title="Sectores donde trabaja Since">sectores donde trabajamos</a> o los <a href="/servicios/" title="Servicios de Since en Ecuador">servicios de Since</a>.
+  boton: Escribir por WhatsApp
+  mensaje: Hola, quiero marketing digital para mi negocio en Ecuador.
+  ubicacion: cierre-ciudades
+  garantia: Mes a mes y sin permanencia en ningún servicio.
 ---
-{% assign ciudades_lista = site.pages | where_exp: "p", "p.ciudad" | sort: "ciudad" %}
-<section class="wrapper flow">
-  <p>Trabajamos de forma 100% remota con empresas de todo Ecuador. Cada página explica cómo se mueve el mercado digital de esa ciudad y qué sectores atendemos allí.</p>
-  <div class="three_columns">
-    {% for p in ciudades_lista %}
-    <div class="hover flow">
-      <h2 class="h4"><a href="{{ p.url | relative_url }}" title="{{ p.title | escape }}">Marketing digital en {{ p.ciudad }}</a></h2>
-      <p>{{ p.excerpt }}</p>
-    </div>
-    {% endfor %}
-  </div>
-  <p>¿Buscas por industria? Revisa los <a href="{{ '/sectores/' | relative_url }}" title="Sectores donde trabaja Since">sectores donde trabajamos</a> o los <a href="{{ '/servicios/' | relative_url }}" title="Servicios de Since en Ecuador">servicios de Since</a>.</p>
-</section>
+{% include tema/bloques.html %}
