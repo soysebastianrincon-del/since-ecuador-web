@@ -1,9 +1,9 @@
 GIT
   remote: https://github.com/Klerpson/since-tema.git
-  revision: 479e5304690f0d351c6aeaf24eb1c3d825bda2e0
-  tag: v0.9.4
+  revision: 286aadd7ba6cba7af4e2e0a2028233269b3da773
+  tag: v0.9.5
   specs:
-    since-tema (0.9.4)
+    since-tema (0.9.5)
       jekyll (>= 4.3, < 5.0)
 
 GEM
