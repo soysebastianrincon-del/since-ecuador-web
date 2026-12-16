@@ -138,3 +138,9 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Lote 2 (b7c95a5): 8 posts con más clics de Search Console (90 días) con piezas bajo los títulos que abrían tramos largos; queda uno de 251 palabras en estrategias. Tema since-tema v0.11.6 desde `main`.
 - Comprobado: comparador sin diferencias, QA a 1280, 390 y 320 px y despliegue del lote 1.
 - Pendiente para Juli: el post de precios y la ficha siguen con Mercurio a USD 250 y «desde $250/mes»; el PDF de Since del 2026-12-16 trae otros precios. Hay que alinearlos.
+
+## 2026-12-16 · Movimiento en las tarjetas de precios (tema v0.11.8)
+
+- Por qué: Julián pidió activar en Ecuador el movimiento y destacar el plan del medio de precios que salió en Colombia (modelo de 21st Pricing Plan Tilt 46292, en CSS y JS nativos).
+- Cambio: Gemfile en since-tema v0.11.8 y `precios` en el `css:` de `_servicios/branding.html` y `_servicios/campanas-ads-y-embudos-de-venta.html`. Con mouse desde 900 px, la tarjeta se inclina hasta 5° y se eleva; el plan del medio va destacado (Acelerador en Ads y Standar en branding: tarjeta negra, sello «Recomendado» y marcado en el celular) con la luz que recorre su borde mientras se ve, por pedido de Julián. Sin cambios de texto ni de precios (`last_modified_at` igual).
+- Comprobado: inclinación y vuelta a reposo a 1280, sin desborde y con un panel por vez a 390 y 320, sin errores de JS ni archivos 404. Orden: `claude-personal/planes/2026-12-16-movimiento-de-las-tarjetas-de-precios-en-ecuador-y-mexico-te.md`.
