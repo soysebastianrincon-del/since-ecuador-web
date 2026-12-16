@@ -132,3 +132,9 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Comprobado: comparador sin pérdidas, QA a 1280, 390 y 320 px con y sin movimiento, y despliegue en vivo.
 - Falta: los posts (más de 70 tramos largos por sitio) y la tanda de astronautas sin fondo, que espera el visto bueno de Juli.
 
+## 2026-12-16 · Ritmo visual en clínicas, hoteles y los 8 posts con más clics
+
+- Lote 1 (2b504c6): piezas del tema en clínicas y hoteles; ya no queda ningún tramo largo.
+- Lote 2 (b7c95a5): 8 posts con más clics de Search Console (90 días) con piezas bajo los títulos que abrían tramos largos; queda uno de 251 palabras en estrategias. Tema since-tema v0.11.6 desde `main`.
+- Comprobado: comparador sin diferencias, QA a 1280, 390 y 320 px y despliegue del lote 1.
+- Pendiente para Juli: el post de precios y la ficha siguen con Mercurio a USD 250 y «desde $250/mes»; el PDF de Since del 2026-12-16 trae otros precios. Hay que alinearlos.
