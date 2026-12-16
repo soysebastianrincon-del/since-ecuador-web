@@ -54,6 +54,8 @@ sys.setrecursionlimit(20000)
 # Etiquetas que cuentan como visual. El <svg> solo cuenta si tiene tamaño
 # (ver SVG_TAMANO_MINIMO): los iconos pequeños no rompen un tramo de texto.
 VISUALES_TAG = {"img", "picture", "video", "iframe", "canvas"}
+# Contenedores que el navegador llena con un visual (el formulario de Kommo se vuelve un iframe al cargar).
+VISUALES_ID = {"kommo-form-placeholder"}
 
 # Componentes del tema que son un visual, por clase exacta (token de class).
 # Para ampliar la lista basta con añadir el nombre aquí.
@@ -190,13 +192,18 @@ def es_visual(el: Tag) -> bool:
         return svg_con_tamano(el)
     if nombre in VISUALES_TAG:
         return True
+    if el.get("id") in VISUALES_ID:
+        return True
     return bool(VISUALES_CLASE.intersection(clases(el)))
 
 
 def es_ignorado(el: Tag) -> bool:
     if el.name in IGNORAR_TAG:
         return True
-    if el.has_attr("hidden") or el.get("aria-hidden") == "true":
+    if el.has_attr("hidden"):
+        return True
+    # Las piezas decorativas (.grupo, .mk) llevan aria-hidden y aun así cuentan como visual.
+    if el.get("aria-hidden") == "true" and not VISUALES_CLASE.intersection(clases(el)):
         return True
     if el.get("role") == "dialog":
         return True
