@@ -1,5 +1,5 @@
 {%- comment -%} Lo propio del pie de Ecuador: WhatsApp y, solo en /contacto/, los créditos (antes en footer.html). {%- endcomment -%}
-  <div class="ancho pie__base">
+  <div class="ancho pie__extra">
     <p><a href="https://wa.me/{{ site.telefono | remove: '+' }}?text={{ 'Hola, quiero información sobre sus servicios de marketing digital' | url_encode | replace: '+', '%20' }}" data-whatsapp-link data-location="pie-icono" rel="nofollow noreferrer noopener" target="_blank" title="Contactar por WhatsApp con Since Agencia de Marketing Digital">WhatsApp {{ site.telefono_visible }}</a></p>
     {%- if page.url == "/contacto/" %}
     <p>Página web y SEO: <a href="https://juli.com.co/servicio-seo-colombia/" target="_blank" rel="noopener">Julián Franco, desarrollador web y SEO</a> · Pauta y redes sociales: <a href="https://sebastianrincon.co/" target="_blank" rel="noopener">Sebastián Rincón, trafficker</a> · Since en Colombia: <a href="https://agenciasincemarketing.com/" target="_blank" rel="noopener">Since Marketing Colombia</a></p>
