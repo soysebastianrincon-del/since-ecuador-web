@@ -26,6 +26,7 @@ faq:
     respuesta: "Depende de cuántos canales active. Con las tarifas de Since, un canal parte de $250/mes y la combinación de redes, Ads y SEO de $920/mes. A eso se suma la pauta, que pagas directo a Meta o Google."
   - pregunta: "¿Los precios de marketing digital en Quito son distintos a los de Guayaquil?"
     respuesta: "En Since no. Los planes cuestan lo mismo en Quito, Guayaquil, Cuenca y el resto de Ecuador: redes sociales desde $250/mes, gestión de Google Ads y Meta Ads desde $270/mes y SEO desde $400/mes."
+css: [portada, secciones]
 ---
 
 Since cobra desde $250/mes por manejo de redes sociales, $270/mes por gestión de Google Ads y Meta Ads y $400/mes por SEO, sin la pauta; otras agencias de Ecuador publican desde $200/mes en redes y desde $129/mes en Google Ads.
@@ -128,6 +129,8 @@ Para el desglose completo de gestión, pauta sugerida y preguntas frecuentes, re
 
 ## 3. Precio del posicionamiento SEO en Ecuador
 
+{% include tema/grupo.html tipo="seo" %}
+
 En SEO es donde más promesas imposibles se hacen.
 
 La regla básica: **nadie que sea serio garantiza el #1 en Google en un mes**. El SEO técnico y de contenido tarda meses en mostrar resultados medibles, y más si el sitio no tiene una base técnica sana.
@@ -143,6 +146,8 @@ Para el desglose completo de niveles de SEO con preguntas frecuentes, revisa [cu
 ---
 
 ## 4. Precio del diseño de páginas web en Ecuador
+
+{% include tema/grupo.html tipo="web" %}
 
 El precio de un sitio web varía según su complejidad, pero también según quién lo hace.
 
@@ -172,6 +177,8 @@ Para el desglose completo de nuestros paquetes de brandbook, revisa [cuánto cue
 
 ## Precios de marketing digital en Quito, Guayaquil y Cuenca
 
+{% include tema/grupo.html tipo="ficha" %}
+
 En Since, el precio del marketing digital es el mismo en Quito, Guayaquil, Cuenca y el resto de Ecuador, y depende del plan elegido. Redes sociales desde $250/mes, gestión de Google Ads y Meta Ads desde $270/mes y SEO desde $400/mes.
 
 Lo que sí cambia por ciudad es el contenido y la segmentación de las campañas. Si tu empresa está en la capital, revisa la página de nuestra [agencia de marketing digital en Quito]({{ '/marketing-digital-quito/' | relative_url }}); si está en la costa, la de [marketing digital en Guayaquil]({{ '/marketing-digital-guayaquil/' | relative_url }}).
@@ -195,6 +202,8 @@ Empieza por el canal que puede traer ventas antes: Google Ads si ya hay búsqued
 ---
 
 ## Cómo medir el retorno de la inversión en marketing digital
+
+{% include tema/grupo.html tipo="pauta" %}
 
 Para saber si una agencia rinde, mira tres cifras:
 

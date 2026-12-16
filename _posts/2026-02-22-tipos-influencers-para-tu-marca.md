@@ -31,6 +31,7 @@ faq:
     respuesta: "El micro-influencer (10k-100k seguidores) suele ser la mejor inversión costo-beneficio: su tasa de engagement puede ser 5-10 veces mayor que la de una macro-celebridad, y su audiencia confía en su criterio, lo que se traduce en ventas directas."
   - pregunta: "¿Cómo se mide si una campaña de influencers funcionó de verdad?"
     respuesta: "No con likes ni comentarios, sino con clics rastreados con UTMs o links acortados por influencer, un código de descuento exclusivo por cada uno para atribuir ventas directamente, y el crecimiento de seguidores con el buyer persona correcto después de la publicación."
+css: [portada, secciones]
 ---
 
 El marketing de influencers en Ecuador ha madurado, y con eso también ha madurado la audiencia ecuatoriana.
@@ -81,6 +82,8 @@ Para la gran mayoría de Pymes ecuatorianas, **los micro-influencers son la mejo
 
 ## Nano-influencers: el recurso más subestimado
 
+{% include tema/grupo.html tipo="redes" %}
+
 Los nano-influencers —el estudiante de gastronomía de la UDLA que recomienda huecas en Quito, la deportista que publica sobre rutinas en el gym de tu barrio— tienen algo que el dinero difícilmente puede comprar: **credibilidad entre gente real**.
 
 Sus seguidores son amigos, familiares, compañeros. Cuando recomiendan algo, es genuino. Para marcas locales que buscan **contenido auténtico (User Generated Content)**, los nano-influencers son el recurso más subestimado del mercado ecuatoriano.
@@ -97,6 +100,8 @@ Si quieres resultados profesionales, **trata al creador como un proveedor profes
 
 ## Cómo medir una campaña con influencers (no mires los likes)
 
+{% include tema/grupo.html tipo="pauta" %}
+
 Las marcas amateur miden el éxito de influencers en likes y comentarios. Las marcas inteligentes miden **lo que importa al negocio**:
 
 **Clics rastreados:** Usa links con UTMs o bit.ly por influencer para saber exactamente cuánto tráfico generó cada uno.
@@ -106,6 +111,8 @@ Las marcas amateur miden el éxito de influencers en likes y comentarios. Las ma
 **Crecimiento de seguidores calificados:** Después de la publicación, ¿te empezaron a seguir perfiles con el buyer persona correcto o cuentas irrelevantes?
 
 ## Marketing de influencers en 2026: 10 micro-influencers antes que una celebridad
+
+{% include tema/grupo.html tipo="marca" %}
 
 > En 2026, vale más campañar simultáneamente con 10 micro-influencers de nicho que pagar una sola celebridad desconectada de tu producto.
 

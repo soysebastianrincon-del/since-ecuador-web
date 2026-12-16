@@ -24,6 +24,7 @@ faq:
     respuesta: "Si el producto cuesta menos de $100, mejor precio público: filtra curiosos y atrae compradores con intención real. Para servicios B2B o de alto valor, un rango referencial tipo \"Desde $XXX - Cotiza aquí\" funciona mejor que el misterio, que genera abandono, no confianza."
   - pregunta: "¿Qué métodos de pago son obligatorios para vender por redes sociales en Ecuador?"
     respuesta: "Transferencia bancaria (Banco Pichincha y Banco Guayaquil son casi obligatorios), un link de pagos como PayPhone, Kushki o Datafast, y apps de pago directo como Deuna, que ganan terreno mes a mes."
+css: [portada, secciones]
 ---
 
 En Ecuador, las redes sociales son "centros comerciales digitales". **El 82% de los usuarios de internet** en nuestro país ha comprado o contactado a una empresa a través de Facebook o Instagram.
@@ -84,6 +85,8 @@ La estrategia de "Precio por Inbox" está muriendo en 2026. **Los usuarios ecuat
 
 ## Táctica 4: prueba social "criolla" en lugar de fotos de stock
 
+{% include tema/grupo.html tipo="redes" %}
+
 No uses fotos de modelos con dientes perfectos agradeciendo genéricamente. **Lo que convierte en Ecuador es lo real**:
 
 - Capturas de pantalla de chats de WhatsApp de clientes agradeciendo (borrando datos sensibles)
@@ -112,11 +115,15 @@ No asumas que todos tienen PayPal. Para vender en Ecuador **necesitas ofrecer**:
 
 ## Táctica 7: humaniza tu marca y muestra la cara
 
+{% include tema/grupo.html tipo="marca" %}
+
 A los ecuatorianos nos gusta **saber a quién le compramos**. Las marcas que muestran al dueño o al equipo en Stories venden más que los logos corporativos fríos.
 
 Muestra el proceso de empaque, celebra los hitos del equipo, sé transparente sobre los tiempos de entrega. Esa autenticidad construye una tribu de clientes que recompran y recomiendan.
 
 ## Caso real: de 5 a más de 50 pedidos semanales vendiendo por redes sociales
+
+{% include tema/grupo.html tipo="carrito" %}
 
 Una tienda de ropa en [Ambato](/marketing-digital-ambato/) con la que trabajamos aplicó estas 7 tácticas y pasó de 5 pedidos semanales a más de 50 en tres meses. **Sin aumentar el presupuesto publicitario**. Solo optimizando la conversión de seguidores existentes.
 

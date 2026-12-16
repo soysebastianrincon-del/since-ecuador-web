@@ -53,7 +53,8 @@ sys.setrecursionlimit(20000)
 
 # Etiquetas que cuentan como visual. El <svg> solo cuenta si tiene tamaño
 # (ver SVG_TAMANO_MINIMO): los iconos pequeños no rompen un tramo de texto.
-VISUALES_TAG = {"img", "picture", "video", "iframe", "canvas"}
+# Una tabla también corta la lectura de corrido (precios, comparativas).
+VISUALES_TAG = {"img", "picture", "video", "iframe", "canvas", "table"}
 # Contenedores que el navegador llena con un visual (el formulario de Kommo se vuelve un iframe al cargar).
 VISUALES_ID = {"kommo-form-placeholder"}
 
@@ -222,6 +223,7 @@ class Recorrido:
         self.umbral = umbral
         self.hallazgos = []
         self.h2 = ""
+        self.h2_faq = False    # bajo un H2 «Preguntas frecuentes…» escrito en el texto (posts en markdown)
         self.ids = []          # pila de ids de ancestros
         self.reiniciar()
 
@@ -245,7 +247,7 @@ class Recorrido:
         self.reiniciar()
 
     def sumar(self, n, en_faq):
-        tipo = "faq" if en_faq else "texto"
+        tipo = "faq" if (en_faq or self.h2_faq) else "texto"
         if self.palabras and self.tipo != tipo:
             self.cerrar_tramo("cambio a " + tipo)
         if not self.palabras:
@@ -271,6 +273,7 @@ class Recorrido:
             return
         if el.name == "h2":
             self.h2 = " ".join(el.get_text(" ", strip=True).split())
+            self.h2_faq = self.h2.lower().startswith("preguntas frecuentes")
             if self.palabras:
                 self.h2s.append(self.h2)
         faq_aqui = en_faq or es_faq(el)

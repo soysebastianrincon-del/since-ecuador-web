@@ -25,6 +25,7 @@ faq:
     respuesta: "El Basic ($230) cubre lo esencial: logo y elementos base. El Standar ($500) añade paleta ampliada, tipografía secundaria y más aplicaciones. El Classic ($850) incluye el manual de marca completo con guías de uso para redes sociales, papelería y señalética."
   - pregunta: "¿Cuánto cuesta un manual de marca en Ecuador?"
     respuesta: "El manual de marca completo (Brandbook Classic) cuesta $850 USD e incluye guías de uso para redes sociales, papelería y señalética. Si solo necesitas el logo y los elementos base de identidad, el Brandbook Basic desde $230 USD también incluye una guía mínima de uso."
+css: [portada, secciones]
 ---
 
 > **En resumen:** El branding en Ecuador cuesta desde $230 USD para un brandbook básico hasta $850 USD para un manual de marca completo (Brandbook Classic). El precio depende del alcance: logo, paleta de color, tipografía, aplicaciones de marca y guías de uso.
@@ -67,6 +68,8 @@ El Brandbook Classic es el único nivel que entrega un manual de marca completo:
 **La agencia o diseñador:** freelancers pueden cobrar menos que una agencia, pero sin el respaldo de un proceso estructurado ni garantía de consistencia entre el logo y las aplicaciones.
 
 ## Branding completo vs. diseño de logo: diferencia de precio y valor
+
+{% include tema/grupo.html tipo="marca" %}
 
 Contratar solo un logo (sin sistema de marca) puede costar menos en el corto plazo, pero genera un problema común: el logo no tiene reglas de uso claras, y cada pieza nueva (redes, papelería, web) termina viéndose distinta. El branding completo cuesta más al inicio, pero evita ese costo oculto de inconsistencia que erosiona la percepción profesional de la marca con el tiempo.
 
