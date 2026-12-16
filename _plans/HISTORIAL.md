@@ -160,3 +160,9 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Por qué: Julián prefirió los precios en cada página y usar el espacio para SEO. Search Console (90 días): consultas de precio 31 de 6.876 impresiones, 0 clics; «agencia de ecommerce» 313 impr. (pos. 52) y «agencias ecommerce ecuador» 93 (pos. 25) sin sección que las responda.
 - Cambió: fuera la tabla; los «desde» siguen en las tarjetas. Nueva sección de ecommerce (página catálogo, tienda Shopify, campañas) con CTA `ecommerce-home`; se perdió `precios-home`. Los bloques «agencia o freelancer» y «agencia mkt, agencia SEM» pasaron a «Agencia de publicidad en Ecuador que mide…».
 - Comprobado: build, comparador (solo la home cambia), captura a 1280 y sin desborde a 390 y 320 px.
+
+### 2026-12-16 — Unión con main y publicación en vivo
+- Por qué: otras sesiones habían publicado en `main` el mismo día (tema v0.11.x, precios en tarjetas, ritmo visual); Julián pidió juntar y publicar («sí, trabaja en main»).
+- Cambió: merge `8f88513`. Donde chocaron, mandan el documento de Since y la decisión de quitar los precios de la home; de main quedan el diseño y las piezas. Plan destacado de Ads: crecimiento.
+- Comprobado: build, comparador contra la construcción de `main` (sin pérdidas de texto), búsqueda de permanencia y precios viejos, despliegue revisado en vivo.
+
