@@ -165,4 +165,7 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Por qué: otras sesiones habían publicado en `main` el mismo día (tema v0.11.x, precios en tarjetas, ritmo visual); Julián pidió juntar y publicar («sí, trabaja en main»).
 - Cambió: merge `8f88513`. Donde chocaron, mandan el documento de Since y la decisión de quitar los precios de la home; de main quedan el diseño y las piezas. Plan destacado de Ads: crecimiento.
 - Comprobado: build, comparador contra la construcción de `main` (sin pérdidas de texto), búsqueda de permanencia y precios viejos, despliegue revisado en vivo.
-
+### 2026-12-17 · Julián Franco como especialista asociado y sin precios de Juli
+- Por qué: plan comercial 2027 (`~/dev/claude-personal/planes/2026-12-17-plan-comercial-2027.md`, «SINCE en 2027»): Juli y Since se presentan como asociados; Julián no figura en el equipo de Since y los precios de Juli no van en esta web.
+- Qué cambió: Julián sale de las listas del equipo de `nosotros` y pasa a «especialista asociado» en alianza, autor y páginas de servicio; se quitan las cifras de web y SEO de Juli (title, description, FAQ, tarjetas `desde:`, `offers` del JSON-LD, posts y buscador) y quedan «según el alcance, con propuesta escrita».
+- Pendiente: los precios propios de Since para web y SEO los decide Sebastián (frente 1 del plan); hasta entonces van sin cifra.

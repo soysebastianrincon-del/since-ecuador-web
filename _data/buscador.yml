@@ -70,11 +70,11 @@ es:
       texto: "Google Ads, Meta Ads y LinkedIn Ads. Sin juniors: tu cuenta la supervisa el CEO directamente."
       url: /servicios/campanas-ads-y-embudos-de-venta/
     - match: [seo, posicionamiento, posicionar, google, buscadores]
-      titulo: "Agencia SEO en Ecuador: planes desde $400/mes"
-      texto: "SEO desde $45.5 USD/hora o $400 USD/mes. No prometemos el #1 en Google: construimos autoridad temática."
+      titulo: "Agencia SEO en Ecuador"
+      texto: "Plan y precio según el alcance, con propuesta escrita. No prometemos el #1 en Google: construimos autoridad temática."
       url: /servicios/posicionamiento-web-seo/
     - match: [pagina web, paginas web, sitio web, sitios web, diseno web, desarrollo web, tienda online, tienda virtual, shopify, ecommerce, landing, catalogo]
-      titulo: "Diseño de páginas web en Ecuador desde $900 USD"
+      titulo: "Diseño de páginas web en Ecuador"
       texto: "Tres paquetes: corporativa, catálogo sin pago en línea y tienda Shopify. Pago único, sin mensualidades."
       url: /servicios/creacion-paginas-web/
     - match: [logo, logos, logotipo, branding, brandbook, manual de marca, marca, identidad visual, identidad corporativa]

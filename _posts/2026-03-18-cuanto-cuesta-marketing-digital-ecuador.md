@@ -17,19 +17,19 @@ related_services: [administracion-redes-sociales, campanas-ads-y-embudos-de-vent
 related_categories: [estrategias-marketing]
 faq:
   - pregunta: "¿Cuánto cobra una agencia de marketing digital en Ecuador?"
-    respuesta: "Since cobra desde $400/mes + IVA por gestión de redes sociales y desde $220/mes + IVA por gestión de campañas Ads; un sistema con redes, Ads y SEO parte de $1.020/mes, sin la pauta. Otras agencias de Ecuador publican desde $200/mes en redes y desde $129/mes en Google Ads, algunas más IVA (consultado el 3 de diciembre de 2026)."
+    respuesta: "Since cobra desde $400/mes + IVA por gestión de redes sociales y desde $220/mes + IVA por gestión de campañas Ads; un sistema con redes y Ads parte de $620/mes + IVA, sin la pauta, y el SEO se cotiza según el alcance. Otras agencias de Ecuador publican desde $200/mes en redes y desde $129/mes en Google Ads, algunas más IVA (consultado el 3 de diciembre de 2026)."
   - pregunta: "¿Cuál es el servicio de marketing digital más barato para empezar?"
     respuesta: "El punto de entrada más común es redes sociales con pauta básica. Si ya existe demanda activa en Google, una campaña de Google Ads puede ser más rentable desde el primer mes."
   - pregunta: "¿El presupuesto de pauta está incluido en el precio de agencia?"
     respuesta: "No debería estar mezclado. El fee de agencia paga la gestión y el presupuesto de pauta va directamente a Meta, Google o LinkedIn desde la cuenta del cliente."
   - pregunta: "¿Cuánto debe invertir una pyme en marketing digital?"
-    respuesta: "Depende de cuántos canales active. Con las tarifas de Since, un canal parte de $220/mes + IVA y la combinación de redes, Ads y SEO de $1.020/mes. A eso se suma la pauta, que pagas directo a Meta o Google."
+    respuesta: "Depende de cuántos canales active. Con las tarifas de Since, un canal parte de $220/mes + IVA y la combinación de redes y Ads de $620/mes + IVA. A eso se suma la pauta, que pagas directo a Meta o Google."
   - pregunta: "¿Los precios de marketing digital en Quito son distintos a los de Guayaquil?"
-    respuesta: "En Since no. Los planes cuestan lo mismo en Quito, Guayaquil, Cuenca y el resto de Ecuador: redes sociales desde $400/mes + IVA, gestión de Google Ads y Meta Ads desde $220/mes + IVA y SEO desde $400/mes."
+    respuesta: "En Since no. Los planes cuestan lo mismo en Quito, Guayaquil, Cuenca y el resto de Ecuador: redes sociales desde $400/mes + IVA, gestión de Google Ads y Meta Ads desde $220/mes + IVA, y SEO según el alcance."
 css: [portada, secciones]
 ---
 
-Since cobra desde $400/mes + IVA por manejo de redes sociales, $220/mes + IVA por gestión de Google Ads y Meta Ads y $400/mes por SEO, sin la pauta; otras agencias de Ecuador publican desde $200/mes en redes y desde $129/mes en Google Ads.
+Since cobra desde $400/mes + IVA por manejo de redes sociales, $220/mes + IVA por gestión de Google Ads y Meta Ads y el SEO se cotiza según el alcance, sin la pauta; otras agencias de Ecuador publican desde $200/mes en redes y desde $129/mes en Google Ads.
 
 La respuesta más habitual del mercado ecuatoriano a la pregunta del precio es: "depende de muchos factores, te mandamos una propuesta". Aquí están las tarifas de Since servicio por servicio y, donde otras agencias de Ecuador publican sus precios, los rangos del mercado con su fuente.
 
@@ -54,9 +54,9 @@ Consulta las [inclusiones de cada plan de manejo de redes sociales]({{ '/servici
 | Servicio | Precio desde | Cómo se cobra |
 |----------|--------------|---------------|
 | Gestión de Google Ads, Meta Ads y LinkedIn Ads | USD 220 + IVA | Al mes, sin la inversión en anuncios, que pagas directo a Google o Meta |
-| Posicionamiento SEO | USD 400 | Al mes |
-| Página web corporativa | USD 900 | Pago por proyecto, sin límite de URL |
-| Tienda en línea con Shopify | USD 1.500 | Pago por proyecto |
+| Posicionamiento SEO | Según el alcance | Propuesta escrita |
+| Página web corporativa | Según el alcance | Pago por proyecto, sin límite de URL |
+| Tienda en línea con Shopify | Según el alcance | Pago por proyecto |
 | Branding (Brandbook Basic) | USD 230 | Pago por proyecto |
 
 El detalle de cada servicio está en [campañas de Google Ads y Meta Ads]({{ '/servicios/campanas-ads-y-embudos-de-venta/' | relative_url }}), [posicionamiento SEO]({{ '/servicios/posicionamiento-web-seo/' | relative_url }}), [creación de páginas web]({{ '/servicios/creacion-paginas-web/' | relative_url }}) y [branding]({{ '/servicios/branding/' | relative_url }}).
@@ -138,7 +138,7 @@ La regla básica: **nadie que sea serio garantiza el #1 en Google en un mes**. E
 
 **El enfoque correcto:** SEO orientado a clusters de contenido y autoridad temática. El objetivo es que tu sitio sea la fuente más completa y útil sobre un tema para un mercado concreto: Ecuador y, mejor aún, una ciudad o un sector. Repetir keywords en el texto no consigue eso.
 
-**En Since** el posicionamiento SEO parte desde **$400/mes**.
+**En Since** el posicionamiento SEO se cotiza según el alcance, con propuesta escrita.
 
 Para el desglose completo de niveles de SEO con preguntas frecuentes, revisa [cuánto cuesta el SEO en Ecuador]({{ '/blog/cuanto-cuesta-seo-ecuador/' | relative_url }}).
 
@@ -156,7 +156,7 @@ El precio de un sitio web varía según su complejidad, pero también según qui
 - Diseño responsive probado en celular
 - Integración con WhatsApp Business y CRM
 
-**En Since** la página web corporativa parte desde **$900**, sin límite de URL, y la tienda con Shopify desde **$1.500**.
+**En Since** la página web corporativa va sin límite de URL y la tienda con Shopify se cotiza según el alcance, ambas con propuesta escrita.
 
 Para el desglose completo por tipo de sitio, revisa [cuánto cuesta una página web en Ecuador]({{ '/blog/cuanto-cuesta-pagina-web-ecuador/' | relative_url }}).
 
@@ -178,7 +178,7 @@ Para el desglose completo de nuestros paquetes de brandbook, revisa [cuánto cue
 
 {% include tema/grupo.html tipo="ficha" %}
 
-En Since, el precio del marketing digital es el mismo en Quito, Guayaquil, Cuenca y el resto de Ecuador, y depende del plan elegido. Redes sociales desde $400/mes + IVA, gestión de Google Ads y Meta Ads desde $220/mes + IVA y SEO desde $400/mes.
+En Since, el precio del marketing digital es el mismo en Quito, Guayaquil, Cuenca y el resto de Ecuador, y depende del plan elegido. Redes sociales desde $400/mes + IVA, gestión de Google Ads y Meta Ads desde $220/mes + IVA, y SEO según el alcance.
 
 Lo que sí cambia por ciudad es el contenido y la segmentación de las campañas. Si tu empresa está en la capital, revisa la página de nuestra [agencia de marketing digital en Quito]({{ '/marketing-digital-quito/' | relative_url }}); si está en la costa, la de [marketing digital en Guayaquil]({{ '/marketing-digital-guayaquil/' | relative_url }}).
 
@@ -192,7 +192,6 @@ Esta es la pregunta real detrás de todas las anteriores, y la respuesta depende
 |-----------------------|----------------------------|
 | Solo redes sociales (plan Urano) | Desde $400 + IVA |
 | Redes sociales y gestión de Ads | Desde $620 + IVA |
-| Redes, Ads y SEO | Desde $1.020 + IVA en redes y Ads |
 
 La pauta se paga aparte, directo a Meta o Google desde tu cuenta, y su monto depende del sector y de la competencia por cada búsqueda.
 
@@ -221,7 +220,7 @@ Esa cuenta pesa más que el precio del contrato. Para saber qué entregables jus
 ## Preguntas frecuentes sobre precios de agencias de marketing en Ecuador
 
 **¿Cuánto cobra una agencia de marketing digital en Ecuador?**
-Since cobra desde $400/mes + IVA por gestión de redes sociales y desde $220/mes + IVA por gestión de campañas Ads; un sistema con redes, Ads y SEO parte de $1.020/mes, sin la pauta. Otras agencias de Ecuador publican desde $200/mes en redes y desde $129/mes en Google Ads, algunas más IVA (consultado el 3 de diciembre de 2026).
+Since cobra desde $400/mes + IVA por gestión de redes sociales y desde $220/mes + IVA por gestión de campañas Ads; un sistema con redes y Ads parte de $620/mes + IVA, sin la pauta, y el SEO se cotiza según el alcance. Otras agencias de Ecuador publican desde $200/mes en redes y desde $129/mes en Google Ads, algunas más IVA (consultado el 3 de diciembre de 2026).
 
 **¿Cuál es el servicio de marketing digital más barato para empezar?**
 El punto de entrada más común es redes sociales con pauta básica. Si ya existe demanda activa en Google, una campaña de Google Ads puede ser más rentable desde el primer mes.
@@ -230,10 +229,10 @@ El punto de entrada más común es redes sociales con pauta básica. Si ya exist
 No debería estar mezclado. El fee de agencia paga la gestión y el presupuesto de pauta va directamente a Meta, Google o LinkedIn desde la cuenta del cliente.
 
 **¿Cuánto debe invertir una pyme en marketing digital?**
-Depende de cuántos canales active. Con las tarifas de Since, un canal parte de $220/mes + IVA y la combinación de redes, Ads y SEO de $1.020/mes. A eso se suma la pauta, que pagas directo a Meta o Google.
+Depende de cuántos canales active. Con las tarifas de Since, un canal parte de $220/mes + IVA y la combinación de redes y Ads de $620/mes + IVA. A eso se suma la pauta, que pagas directo a Meta o Google.
 
 **¿Los precios de marketing digital en Quito son distintos a los de Guayaquil?**
-En Since no. Los planes cuestan lo mismo en Quito, Guayaquil, Cuenca y el resto de Ecuador: redes sociales desde $400/mes + IVA, gestión de Google Ads y Meta Ads desde $220/mes + IVA y SEO desde $400/mes.
+En Since no. Los planes cuestan lo mismo en Quito, Guayaquil, Cuenca y el resto de Ecuador: redes sociales desde $400/mes + IVA, gestión de Google Ads y Meta Ads desde $220/mes + IVA, y SEO según el alcance.
 
 <div class="related-links">
   <h3>Precios de redes, Google Ads y SEO en Ecuador:</h3>
