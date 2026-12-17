@@ -16,6 +16,7 @@ Antes de editar, lee `.claude/CLAUDE.md` (servicios, front matter, tono de marca
 - **Medición:** GTM `GTM-KMQGBW4K` · GA4 `properties/525233801` · Search Console `https://agenciamarketingecuador.com/` (cuenta «seo») · Bing [confirmar]. `whatsapp_contact` se dispara al abrir WhatsApp desde el 18-nov (`d4a850d`). Hasta el 4-nov el aviso de cookies arrancaba en denegado: para comparar visitas con periodos anteriores, se usa Search Console. **Desde el 2026-12-14 (`45eafb0`):** GTM solo carga en `agenciamarketingecuador.com`; falta la excepción de host en el contenedor (https://trello.com/c/LGyHiMC7).
 - **Indexación:** `sitemap.xml` con `lastmod` real desde el 10-nov (`2a4edfc`); el aviso a buscadores sale de `~/dev/apps/indexar-clientes`. Informes automáticos: `informe-seo` (`clientes.since-ecuador`).
 - **Canonical cruzado:** el post de Guayaquil de Colombia apunta a Ecuador (`/blog/agencia-marketing-digital-guayaquil-ecuador/`). En sentido contrario, `recursos-gratuitos.html` y `testimonios-de-clientes.html` de Ecuador apuntan a Colombia (comprobado el 2-dic). `/generador-link-whatsapp/` tiene canonical propio desde el 2-dic.
+- **Último despliegue:** 2026-12-17 · commit b110617 · Actions «publicar» en verde · https://agenciamarketingecuador.com/servicios/creacion-paginas-web/ sin precios de Juli
 
 ## En curso: 5 iniciativas; esperan el veredicto del 10-dic
 
