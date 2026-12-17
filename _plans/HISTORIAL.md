@@ -87,7 +87,7 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - En espera: página de SEO (nota de quién hace el SEO, plazos de juli.com.co y precio 2027 de $1.600.000 COP, que aquí se publica en USD).
 
 ### 2026-12-11 — WhatsApp sin cuadro «¿App o WhatsApp Web?»
-- Se quita el cuadro propio; cada botón es `https://wa.me/NUM?text=…` con `target="_blank"` y la medición es un solo push al dataLayer en el clic. Commit 4e29980 (local, sin push). Plan: `~/dev/claude-personal/planes/2026-12-11-whatsapp-sin-cuadro.md`.
+- Se quita el cuadro propio; cada botón es `https://wa.me/NUM?text=…` con `target="_blank"` y la medición es un solo push al dataLayer en el clic. Commits 9bd564c y 6f3cd10, publicados el mismo día con 4efa44a («Publicar sitio» terminó bien a las 15:34; comprobado el 2026-12-17). Plan: `~/dev/claude-personal/planes/2026-12-11-whatsapp-sin-cuadro.md`.
 - Vuelve a medir en el clic; los botones salen con `?text=` y `_blank`.
 
 ### 2026-12-12 - Precios nuevos de Ecuador (Julián)
