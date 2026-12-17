@@ -267,7 +267,7 @@ img {
 <script src="analytics.js" defer></script>
 
 <!-- Async para scripts de terceros -->
-<script src="https://widget-externo.com/script.js" async></script>
+<script src="https://example.com/script.js" async></script>
 
 <!-- Minimizar JavaScript inline -->
 <!-- Usar event delegation en lugar de múltiples listeners -->
