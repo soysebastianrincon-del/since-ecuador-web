@@ -4,7 +4,6 @@
       "Bash(bundle exec jekyll:*)",
       "Bash(dir:*)",
       "Bash(python -c \"import subprocess; print\\(''python available''\\)\")",
-      "Bash(del /q _serviciosactivity-monitoring.html _serviciosmindfulness-training.html _serviciossleep-tracking.html about.html services.html)",
       "Bash(grep:*)",
       "Bash(done)",
       "Bash(wc:*)",
