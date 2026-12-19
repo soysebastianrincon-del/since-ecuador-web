@@ -20,6 +20,9 @@ Since Marketing Ecuador es una agencia de marketing digital para empresas ecuato
 - [Posicionamiento web SEO](https://agenciamarketingecuador.com/servicios/posicionamiento-web-seo/) - SEO técnico, contenidos, enlazado interno y crecimiento orgánico.
 - [Creación de páginas web](https://agenciamarketingecuador.com/servicios/creacion-paginas-web/) - Sitios web orientados a conversión y posicionamiento.
 - [Branding](https://agenciamarketingecuador.com/servicios/branding/) - Identidad visual y estrategia de marca.
+- [Agencia de ecommerce y tiendas Shopify](https://agenciamarketingecuador.com/servicios/agencia-ecommerce-shopify/) - Tiendas online en Shopify con pasarela de pago, fichas de producto para Google y medición para pautar.
+- [Marketing B2B](https://agenciamarketingecuador.com/servicios/marketing-b2b/) - Generación de leads para empresas que venden a otras empresas.
+- [Agente de IA para ventas](https://agenciamarketingecuador.com/servicios/agente-ia-ventas/) - Asistente comercial con IA que atiende y califica clientes por WhatsApp, con CRM.
 
 ## Cobertura Local
 
