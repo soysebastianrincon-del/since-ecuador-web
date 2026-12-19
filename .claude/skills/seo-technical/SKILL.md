@@ -38,7 +38,7 @@ baseurl: ""
 title: Since Marketing
 description: "Agencia de Marketing Digital especializada en estrategias de crecimiento para empresas en Latinoamérica."
 lang: "es"
-email: contacto@agenciasincemarketing.com
+email: contacto@sinceagenciamarketing.com
 telefono: "+593995171362"
 logo: /img/since-logo.avif
 
