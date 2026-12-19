@@ -1,7 +1,7 @@
 ---
 layout: legal
 title: "Términos y Condiciones | Since Marketing Digital"
-description: "Conoce los términos y condiciones que regulan el uso de nuestros servicios y sitio web. Since Agencia de Marketing Digital, tu aliado en estrategias digitales en Colombia y Ecuador."
+description: "Conoce los términos y condiciones que regulan el uso de nuestros servicios y sitio web. Since, agencia de marketing digital para empresas de Ecuador."
 hero: /img/nosotros-since-marketing-digital.avif
 h1: Términos y Condiciones
 robots: "noindex, follow"

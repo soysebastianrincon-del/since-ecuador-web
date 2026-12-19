@@ -12,4 +12,4 @@ Components: Jekyll
 Software: Jekyll
 
 /* THANKS */
-To our +57 satisfied clients and partners in Colombia and Ecuador.
+To the more than 100 companies that have trusted Since, and to our clients in Ecuador.
