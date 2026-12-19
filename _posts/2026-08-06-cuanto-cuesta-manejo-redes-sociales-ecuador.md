@@ -44,7 +44,7 @@ Dos propuestas que dicen "manejo de redes sociales" pueden diferir en el doble d
 
 - **Número de redes sociales.** Gestionar solo Instagram no es lo mismo que gestionar Instagram, Facebook, LinkedIn y TikTok con líneas de contenido distintas.
 - **Frecuencia de publicación.** Más publicaciones al mes implican más diseño, más redacción y más revisión.
-- **Community management.** Responder comentarios y mensajes en tiempo real es trabajo adicional y no todos los planes lo incluyen.
+- **Community management.** Responder comentarios y mensajes en tiempo real es trabajo adicional. Los planes de Since no lo incluyen: lo hace tu equipo, que conoce a tus clientes.
 - **Gestión de campañas de pauta.** Configurar y optimizar campañas en Meta Ads es un servicio distinto al presupuesto de pauta, que siempre se paga aparte.
 
 Si lo que buscas es ver cuánto cuesta cada plan, está en nuestra página de <a href="{{ '/precios-redes-sociales-ecuador/' | relative_url }}">precios de manejo de redes sociales en Ecuador</a>. Aquí te explicamos por qué los valores cambian de una propuesta a otra.

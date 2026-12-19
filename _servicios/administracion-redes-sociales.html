@@ -1,7 +1,7 @@
 ---
 layout: servicios
 tema: componentes
-css: [portada, secciones]
+css: [portada, secciones, precios]
 title: "Manejo de Redes Sociales Ecuador | Planes desde $400/mes | Since"
 description: "Gestión profesional de redes sociales para empresas en Ecuador. Estrategia, diseño y campañas en Meta desde $400/mes + IVA. Resultados medibles desde el primer mes."
 h1: Manejo de redes sociales en Ecuador para empresas que quieren resultados
@@ -48,6 +48,7 @@ paquetes:
     titulo: Plan Urano
     para: Para empresas que están empezando a crecer
     precio: "$400 + IVA al mes"
+    cop: 400
     incluye:
       - "12 creativos al mes: carruseles, historias o reels"
       - "Textos para cada publicación"
@@ -60,6 +61,7 @@ paquetes:
     titulo: Plan Saturno
     para: Para empresas en expansión
     precio: "$550 + IVA al mes"
+    cop: 550
     incluye:
       - "25 creativos al mes: carruseles, historias o reels"
       - "Textos para cada publicación"
@@ -73,6 +75,7 @@ paquetes:
     titulo: Plan Júpiter
     para: Para empresas que quieren vender en todos los canales
     precio: "$975 + IVA al mes"
+    cop: 975
     incluye:
       - "35 creativos al mes: carruseles, historias o reels"
       - "Textos para cada publicación"
@@ -159,23 +162,7 @@ faq:
       <p>Tres planes según cuántas redes llevamos, cuántos creativos hacemos y qué campañas manejamos: Urano cuesta $400 + IVA al mes, Saturno $550 + IVA y Júpiter $975 + IVA. Cada plan lleva por escrito lo que incluye.</p>
       {% include tema/pantalla.html tipo="redes" %}
     </div>
-    <div class="columnas aparece">
-      {%- for p in page.paquetes %}
-      <div class="pila">
-        <h3>{{ p.titulo }}: {{ p.para | downcase }}</h3>
-        <ul>
-          {%- for i in p.incluye %}
-          <li>{{ i }}</li>
-          {%- endfor %}
-        </ul>
-        <p>Precio: {{ p.precio }}.</p>
-        {%- capture pq_msg %}Hola, vengo de Since Ecuador y quiero cotizar el manejo de redes sociales, paquete {{ p.nombre }}.{% endcapture %}
-        {%- capture pq_ubic %}paquete-redes-{{ p.id }}{% endcapture %}
-        <div class="cta">{% include tema/boton-cta.html estilo="flecha" texto="Cotizar el paquete" mensaje=pq_msg ubicacion=pq_ubic %}</div>
-      </div>
-      {%- endfor %}
-    </div>
-    <p class="nota">Precios en dólares al mes. La pauta en Meta o Google no está incluida: se paga directo a la plataforma. Las cuentas publicitarias y los perfiles quedan a nombre de tu empresa.</p>
+    {% include tema/paquetes.html paquetes=page.paquetes destacado="saturno" unidad="+ IVA al mes" ubicacion="paquete-redes" mensaje_base="Hola, vengo de Since Ecuador y quiero el manejo de redes sociales, plan" nota="Precios en dólares al mes, más IVA. La pauta en Meta o Google no está incluida: se paga directo a la plataforma. Las cuentas publicitarias y los perfiles quedan a nombre de tu empresa." %}
     <div class="scroll aparece">
       <table class="tabla stack">
         <thead><tr><th>Paquete</th><th>Redes</th><th>Creativos al mes</th><th>Campañas</th><th>Seguimiento</th><th>Precio al mes</th></tr></thead>
