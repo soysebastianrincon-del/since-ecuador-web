@@ -13,3 +13,6 @@ layout: compress
 {% include css/footer.css %}
 {% include css/buscador.css %}
 }
+
+/* Bloques de código en artículos: el texto se parte en el celular en vez de desbordar la página */
+pre { max-width: 100%; overflow-x: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
