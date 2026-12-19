@@ -44,7 +44,7 @@ Llevo años construyendo sitios a código limpio para negocios reales de Ecuador
 
 La tabla orienta, pero el número final depende de una variable que casi nadie cotiza: la calidad de lo que no se ve.
 
-Antes de firmar, pide tres datos por escrito: el plazo de entrega, a nombre de quién quedan el dominio, el hosting y los accesos, y cuánto pagas desde el segundo año. En Since, la web corporativa se paga en un pago único, es tuya y no paga hosting.
+Antes de firmar, pide tres datos por escrito: el plazo de entrega, a nombre de quién quedan el dominio, el hosting y los accesos, y cuánto pagas desde el segundo año. En Since, la web corporativa se paga en un pago único, es tuya y no paga hosting. Si lo que necesitas es vender en línea, mira cómo trabaja nuestra [agencia de ecommerce con tiendas Shopify](/servicios/agencia-ecommerce-shopify/).
 
 ## Precio de una página web: por qué dos webs "iguales" cuestan el triple
 
