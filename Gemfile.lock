@@ -1,9 +1,9 @@
 GIT
   remote: https://github.com/Klerpson/since-tema.git
-  revision: f7d1f02b899b95ebc86eb4103fb253d6910f2a61
-  tag: v0.11.8
+  revision: 0f5e59d41aa670283541a66bc07a0f2aa8fbfe3e
+  ref: 0f5e59d41aa670283541a66bc07a0f2aa8fbfe3e
   specs:
-    since-tema (0.11.8)
+    since-tema (0.11.10)
       jekyll (>= 4.3, < 5.0)
 
 GEM
@@ -23,9 +23,9 @@ GEM
     ffi (1.17.4-x64-mingw-ucrt)
     ffi (1.17.4-x86_64-linux-gnu)
     forwardable-extended (2.6.0)
-    google-protobuf (4.37.0-x64-mingw-ucrt)
+    google-protobuf (4.37.1-x64-mingw-ucrt)
       rake (~> 13.3)
-    google-protobuf (4.37.0-x86_64-linux-gnu)
+    google-protobuf (4.37.1-x86_64-linux-gnu)
       rake (~> 13.3)
     http_parser.rb (0.8.1)
     i18n (1.15.2)

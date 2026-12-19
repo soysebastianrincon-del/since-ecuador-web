@@ -1,0 +1,84 @@
+{%- comment -%}
+  Medición propia de Sebastián (2026-12-18), aparte de GTM-KMQGBW4K (cuenta «seo» de Julián):
+  - GA4 G-8TCL7QK065: propiedad «Since Ecuador - agenciamarketingecuador.com» de la cuenta «Since» de Sebastián.
+  - Pixel de Meta 1207841428249915: «Pixel Since Ecuador», portafolio SINCE Colombia.
+  - Microsoft Clarity zv8smcm3mz: proyecto «Since Ecuador».
+  Respeta el aviso de cookies (localStorage cookie-consent):
+  - Pixel de Meta: solo con «Aceptar todas» (full), igual que la publicidad en el consent mode de GTM.
+  - Clarity: salvo «Solo esenciales» (essential), igual que la analítica.
+  - GA4: lo gobierna el consent mode que ya fija analitica-head.html.
+  cookie-banner.html llama a window.sinceMedicion.aceptar() y .rechazar().
+  Reenvía al GA4 propio y al pixel los eventos que el sitio empuja al dataLayer
+  (whatsapp_contact, contact_click, generate_lead, tool_use).
+  Sin comentarios de línea con barras dobles: compress.html deja el HTML en una línea.
+{%- endcomment -%}
+{%- if jekyll.environment == "production" %}
+<script>
+(function () {
+  if (location.hostname.replace(/^www\./, '') !== 'agenciamarketingecuador.com') return;
+  var GA4 = 'G-8TCL7QK065', PIXEL = '1207841428249915', CLARITY = 'zv8smcm3mz';
+  var eleccion = '';
+  try { eleccion = localStorage.getItem('cookie-consent') || ''; } catch (e) {}
+
+  window.dataLayer = window.dataLayer || [];
+  if (typeof window.gtag !== 'function') { window.gtag = function () { dataLayer.push(arguments); }; }
+  var g = document.createElement('script');
+  g.async = true;
+  g.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA4;
+  document.head.appendChild(g);
+  gtag('js', new Date());
+  gtag('config', GA4);
+
+  function cargarPixel() {
+    if (window.fbq) return;
+    !function (f, b, e, v, n, t, s) {
+      if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
+      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0'; n.queue = [];
+      t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
+    }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', PIXEL);
+    fbq('track', 'PageView');
+  }
+
+  function cargarClarity() {
+    if (window.clarity) { window.clarity('consent'); return; }
+    (function (c, l, a, r, i, t, y) {
+      c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+      t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
+      y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+    })(window, document, 'clarity', 'script', CLARITY);
+    window.clarity('consent');
+  }
+
+  var aMeta = { whatsapp_contact: 'Contact', contact_click: 'Contact', generate_lead: 'Lead' };
+  function reenviar(d) {
+    if (!d || typeof d !== 'object' || typeof d.event !== 'string') return;
+    if (!/^(whatsapp_contact|contact_click|generate_lead|tool_use)$/.test(d.event)) return;
+    var params = { send_to: GA4 };
+    for (var k in d) { if (k !== 'event' && k.indexOf('gtm') !== 0 && typeof d[k] !== 'object') params[k] = d[k]; }
+    gtag('event', d.event, params);
+    if (window.fbq && aMeta[d.event]) fbq('track', aMeta[d.event]);
+  }
+  function engancharDataLayer() {
+    var dl = window.dataLayer, previo = dl.push;
+    if (previo.sinceMedicion) return;
+    var nuevo = function () {
+      var r = previo.apply(dl, arguments);
+      for (var i = 0; i < arguments.length; i++) { try { reenviar(arguments[i]); } catch (e) {} }
+      return r;
+    };
+    nuevo.sinceMedicion = true;
+    dl.push = nuevo;
+  }
+  if (document.readyState === 'complete') engancharDataLayer();
+  else window.addEventListener('load', engancharDataLayer);
+
+  window.sinceMedicion = {
+    aceptar: function () { cargarPixel(); cargarClarity(); },
+    rechazar: function () { if (window.clarity) window.clarity('consent', false); }
+  };
+  if (eleccion === 'full') cargarPixel();
+  if (eleccion !== 'essential') cargarClarity();
+})();
+</script>
+{%- endif %}

@@ -7,6 +7,7 @@
   hijos:
     - { texto: Administración de redes sociales, url: /servicios/administracion-redes-sociales/, title: Administración de redes sociales }
     - { texto: Diseño páginas web, url: /servicios/creacion-paginas-web/, title: Diseño páginas web }
+    - { texto: Tiendas online Shopify, url: /servicios/agencia-ecommerce-shopify/, title: Agencia de ecommerce en Ecuador }
     - { texto: Posicionamiento SEO, url: /servicios/posicionamiento-web-seo/, title: Posicionamiento SEO }
     - { texto: Publicidad digital, url: /servicios/campanas-ads-y-embudos-de-venta/, title: Publicidad digital }
     - { texto: Diseño y branding, url: /servicios/branding/, title: Diseño y branding }

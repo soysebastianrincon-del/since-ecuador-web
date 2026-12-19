@@ -38,12 +38,14 @@
     localStorage.setItem(CONSENT_KEY, 'full');
     document.getElementById('cookie-banner').style.display = 'none';
     updateConsentState('full');
+    if (window.sinceMedicion) window.sinceMedicion.aceptar();
   }
 
   function rejectCookies() {
     localStorage.setItem(CONSENT_KEY, 'essential');
     document.getElementById('cookie-banner').style.display = 'none';
     updateConsentState('essential');
+    if (window.sinceMedicion) window.sinceMedicion.rechazar();
   }
 
   /* La elección guardada ya se aplica en el consent default de head.html (antes de GTM).
