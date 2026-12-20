@@ -4,6 +4,7 @@
   url: /servicios/
   title: Servicios de marketing digital en Ecuador
   prefijo: /servicios/
+  desplegable: true
   hijos:
     - { texto: Administración de redes sociales, url: /servicios/administracion-redes-sociales/, title: Administración de redes sociales }
     - { texto: Diseño páginas web, url: /servicios/creacion-paginas-web/, title: Diseño páginas web }
