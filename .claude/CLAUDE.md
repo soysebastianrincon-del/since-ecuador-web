@@ -1,4 +1,4 @@
-# CLAUDE.md - Archivo Maestro de Skills para Since Marketing
+# Since Marketing Ecuador
 
 **Antes de cualquier trabajo, lee `_plans/ESTADO-DEL-PROYECTO.md`:** estado, pendientes y mediciones del sitio.
 
@@ -15,41 +15,33 @@ Since Marketing es una agencia de marketing digital especializada en estrategias
 - **Branding** (Brandbook y Manual de Marca) → `/servicios/branding/`
 - **Marketing B2B** → `/servicios/marketing-b2b/`
 - **Agente de IA para ventas** → `/servicios/agente-ia-ventas/`
+- **Agencia de ecommerce (Shopify)** → `/servicios/agencia-ecommerce-shopify/`
 
 Since ya no ofrece creación audiovisual ni producción de video. `/servicios/creacion-audiovisual/` y los posts de video corporativo redirigen a `/servicios/administracion-redes-sociales/` (`_redirects/`). No volver a ofrecerlo como servicio.
 
 **Cobertura geográfica:**
 
-- Ecuador (principal): Quito, Guayaquil, Cuenca, Ambato, Loja, Manta
-- Colombia: Bogotá, Medellín, Cali (mercado secundario)
-- Venezuela
-- Panamá
+- Ecuador: Quito, Guayaquil, Cuenca, Ambato, Loja, Manta
+- Colombia y México tienen sitio propio y se enlazan como sedes aparte; los casos de otros países se citan como referencia.
 
 **Contacto:**
 
 - Email: `contacto@sinceagenciamarketing.com`
 - Teléfono EC: +593995171362
-- Teléfono CO: 3160520942
-- Teléfono VE: +584141489073
 
 **Estructura del sitio:**
 
 - `_servicios/` → Páginas de servicios (layout: servicios)
 - `_posts/` → Blog de marketing digital (layout: post)
 - `_layouts/` → default, post, servicios, general, legal, categoria, compress, redirections
-- `_includes/` → 25 componentes reutilizables + 11 archivos CSS modulares
-- `_includes/css/` → critical, universal, header, footer, buttons, pages, slider, testimonios, queries, contacto, recursos
-- `css/` → styles.css, styles-home.css, styles-pages.css
+- `_includes/` → componentes reutilizables y CSS modular (`_includes/css/`). El diseño viene de la gema `since-tema` (`theme:` en `_config.yml`, desde el 2026-12-14); las páginas con `tema: componentes` se arman con sus componentes. Antes de tocar un layout o include se confirma si sale del repo o del tema.
+- `css/` → hojas compiladas. La carga está en `_includes/styles.html`, que pone en línea el CSS crítico (`critical.css`, `buttons.css`, `buscador-boton.css`); se lee antes de cambiarla.
+- El JSON-LD sale de `_includes/schema.html` y la FAQ de `_includes/faq-section.html`. El ID de GTM está en `_includes/head.html`. `sitemap.xml` es una plantilla propia en la raíz. Los plugins se leen en `_config.yml` y `Gemfile`.
 - Landings de ciudad en raíz: `marketing-digital-[ciudad].html` (layout: general)
 
 **Colores de marca:**
 
-- Primario: #16262e (azul oscuro)
-- Secundario: #111313 (negro)
-- Acción/Dorado: #b3953b / #ddb308
-- Grises: #797b84, #c1c4ce
-- Blanco: #fbfbfb
-- Border radius: 24px
+La paleta sale del tema `since-tema`; las páginas sin `tema: componentes` usan las variables `--color-*` de `_includes/css/critical.css`.
 
 **Categorías del blog:**
 
@@ -109,52 +101,15 @@ sitemap: {changefreq: monthly, priority: 0.9}
 - Directo, conversacional, orientado a resultados
 - Primera persona empática ("Entiendo tu frustración...") — pero solo cuando va seguida de un diagnóstico concreto
 - Datos concretos, sin vaguedades
-- Persuasión con sesgos psicológicos (escasez, autoridad, prueba social)
-- NUNCA ofrecer descuentos ni promociones
-- NUNCA sonar corporativo o genérico
-- NUNCA capitalizar cada palabra de un subtítulo (solo primera palabra o nombre propio)
+- Persuasión con autoridad y prueba social reales; escasez solo si la ficha trae cupos o plazos reales
+- Sin descuentos, promociones ni nada «gratis» (`_plans/ficha.md`)
+- Sin tono corporativo ni genérico
+- Subtítulos con mayúscula solo en la primera palabra y los nombres propios
 
 **Estilo de redacción (obligatorio para cualquier escritura):**
 
 Ver `.claude/assets/referencias/estilo-redaccion.md` — aplica tanto para contenido nuevo como para optimizaciones de contenido existente. Incluye la voz de Since (irreverente, autoritaria, empática), patrones de IA a evitar, frases prohibidas y reglas de capitalización.
 
-## Guía para la Activación de Skills
+## Skills
 
-### Principios de Activación
-
-1. **Análisis de Intención:** Inferir si el usuario quiere crear contenido nuevo, optimizar existente, investigar, o desarrollar técnicamente.
-2. **Contexto del Proyecto:** Siempre considerar el nicho de Since Marketing (agencia de marketing digital para Ecuador y Latinoamérica).
-3. **Flujo Lógico:** `keyword-research` → `competitor-analysis` → `copywriter` → `dev-jekyll` → `seo-onpage`
-4. **Especificidad:** Priorizar la skill más específica para la solicitud.
-
-### Skills Disponibles
-
-#### 1. `competitor-analysis`
-
-- **Propósito:** Análisis de competencia en SERPs para una keyword específica.
-- **Activación:** "competencia", "qué rankea", "análisis SERP", "top resultados", "qué hace la competencia".
-
-#### 2. `copywriter`
-
-- **Propósito:** Creación de contenido NUEVO (posts, páginas de servicio, landing pages de ciudades).
-- **Activación:** "escribe post", "crea contenido", "redacta página", "nuevo artículo", "/new-post".
-
-#### 3. `dev-jekyll`
-
-- **Propósito:** Maquetación y desarrollo en Jekyll (HTML, CSS, Liquid).
-- **Activación:** "maquetar", "crear layout", "CSS", "Jekyll", "Liquid", trabajo en `_layouts/`, `_includes/`, `.html/.css`.
-
-#### 4. `keyword-research`
-
-- **Propósito:** Investigación de keywords ANTES de crear contenido.
-- **Activación:** "keywords", "volumen de búsqueda", "investigación", "Ubersuggest", CSVs de keywords.
-
-#### 5. `seo-onpage`
-
-- **Propósito:** Optimización de contenido EXISTENTE.
-- **Activación:** "optimizar página", "mejorar SEO de", "revisar contenido", "optimizar post", datos de GSC.
-
-#### 6. `seo-technical`
-
-- **Propósito:** Auditorías y setup técnico SEO.
-- **Activación:** "auditoría técnica", "meta tags", "schema markup", "Core Web Vitals", "robots.txt", "sitemap".
+El sitio usa las skills globales: `metodo-web` y el director `/web` para maquetar, `redaccion-geo` y el director `/seo` para contenido y keywords, `auditar` para lo técnico. Las seis skills locales se retiraron el 2026-12-22 porque las duplicaban y contradecían la ficha; quedan en el historial de git. Los datos de Search Console se consultan por Composio con la cuenta `seo`.
