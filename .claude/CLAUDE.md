@@ -1,5 +1,7 @@
 # Since Marketing Ecuador
 
+> Congelado: no recibe cambios hasta ser cliente SEO; solo se tocan `_plans` y archivos de contexto (lista en ~/dev/centro/sitios.md). Desde el 2026-12-19.
+
 **Antes de cualquier trabajo, lee `_plans/ESTADO-DEL-PROYECTO.md`:** estado, pendientes y mediciones del sitio.
 
 ## Descripción del Proyecto: Since Marketing
