@@ -1,263 +1,141 @@
 ---
 layout: general
+tema: componentes
+css:
+- portada
+- secciones
 title: "Blog de marketing digital | Estrategias y guías para Ecuador"
 description: "Descubre estrategias avanzadas de marketing digital, casos de éxito reales y herramientas profesionales. Contenido exclusivo para empresarios que buscan resultados."
 hero: /img/blog-since.avif
 h1: Estrategias de marketing digital que generan resultados
 excerpt: Contenido profesional para empresarios que toman en serio su crecimiento digital
 ---
+{% include tema/hero.html h1="Blog de marketing digital" h1_marca="escrito por quienes lo ejecutan" texto="Guías prácticas de Google, Meta, SEO y WhatsApp para empresas en Ecuador. Sin teoría de relleno: lo que aplicamos en las cuentas de nuestros clientes." boton="Escribir por WhatsApp" mensaje="Hola, leí el blog de Since Ecuador y quiero hablar sobre mi empresa." ubicacion="hero-blog" garantia="Tus cuentas quedan a tu nombre desde el primer día." pantalla="seo" %}
 
-<!-- Hero Section -->
-<section class="wrapper">
-  <div class="two_columns">
-    <div class="highlighted-title">
-      <h2>Blog de marketing digital para empresas de Ecuador</h2>
-      <p>
-        No encontrarás contenido genérico aquí. Cada artículo está basado en
-        nuestra experiencia directa ayudando a más de 100 empresas a crecer en el
-        mundo digital.
-      </p>
-      <p>
-        Estrategias probadas, casos reales, herramientas evaluadas por
-        profesionales.
-      </p>
-      {% include button.html text="Hablemos de tu proyecto" %}
-    </div>
-    <div class="blog-stats">
-      <div class="stat-item">
-        <p class="h3">+57</p>
-        <p>Clientes han implementado nuestras estrategias</p>
-      </div>
-      <div class="stat-item">
-        <p class="h3">6+</p>
-        <p>Años de experiencia documentada</p>
-      </div>
-      <div class="stat-item">
-        <p class="h3">100%</p>
-        <p>Estrategias probadas en campo</p>
-      </div>
-    </div>
+<section class="banda blog-banda" id="articulos" aria-labelledby="articulos-t">
+  <div class="ancho pila">
+    <div class="cabeza"><h2 id="articulos-t">Artículos recientes</h2><p>Guías escritas por el equipo que maneja las campañas, las redes y el SEO de nuestros clientes.</p></div>
+  {%- assign all_categories = site.posts | map: "category" | compact | uniq -%}
+  <div class="blog-filters">
+    <button class="blog-filter-btn active" data-filter="all">Todos <span class="filter-count">{{ site.posts | size }}</span></button>
+    {% for cat in all_categories %}
+    <button class="blog-filter-btn" data-filter="{{ cat }}">
+      {% case cat %}
+        {% when 'estrategias-marketing' %}Estrategias de Marketing
+        {% when 'casos-estudio' %}Casos de Éxito
+        {% else %}{{ cat | replace: '-', ' ' | capitalize }}
+      {% endcase %}
+      <span class="filter-count">{{ site.posts | where: "category", cat | size }}</span>
+    </button>
+    {% endfor %}
   </div>
-</section>
 
-<!-- Filtros de categoría -->
-<section class="section blog-filter-section">
-  <div class="blog-filter-bar" role="group" aria-label="Filtrar artículos por categoría">
-    <button class="blog-filter-btn active" data-filter="all" aria-pressed="true">
-      Todos los artículos
-      <span class="filter-count">{{ site.posts | size }}</span>
-    </button>
-    <button class="blog-filter-btn" data-filter="estrategias-marketing" aria-pressed="false">
-      <span>📈</span> Estrategias
-      <span class="filter-count"
-        >{{ site.posts | where: "category", "estrategias-marketing" | size
-        }}</span
-      >
-    </button>
-    <button class="blog-filter-btn" data-filter="casos-estudio" aria-pressed="false">
-      <span>🎯</span> Casos de éxito
-      <span class="filter-count"
-        >{{ site.posts | where: "category", "casos-estudio" | size }}</span
-      >
-    </button>
-    <button class="blog-filter-btn" data-filter="herramientas-profesionales" aria-pressed="false">
-      <span>🔧</span> Herramientas
-      <span class="filter-count"
-        >{{ site.posts | where: "category", "herramientas-profesionales" | size
-        }}</span
-      >
-    </button>
-    <button class="blog-filter-btn" data-filter="optimizacion-resultados" aria-pressed="false">
-      <span>⚡</span> Optimización
-      <span class="filter-count"
-        >{{ site.posts | where: "category", "optimizacion-resultados" | size
-        }}</span
-      >
-    </button>
-  </div>
-</section>
-
-<!-- Grid de todos los posts -->
-<section class="wrapper">
-  <div class="blog-posts-grid" id="blogPostsGrid">
+  <!-- Grid de artículos -->
+  <div class="blog-posts-grid" id="blog-posts-grid">
     {% for post in site.posts %}
     <article class="blog-post-card" data-category="{{ post.category }}">
       {% if post.hero %}
       <div class="blog-card-image">
-        <a href="{{ post.url | relative_url }}">
+        <a href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">
+          {%- assign bh_440 = post.hero | replace: '.avif', '-440.avif' -%}
+          {%- assign bh_768 = post.hero | replace: '.avif', '-768.avif' -%}
+          {%- assign bh_f440 = site.static_files | where: "path", bh_440 | first -%}
+          {%- assign bh_f768 = site.static_files | where: "path", bh_768 | first -%}
           <img
-            src="{{ post.hero | relative_url }}"
-            alt="{{ post.alt | default: post.title }}" title="{{ post.alt | default: post.title }}"
+            src="{% if bh_f440 %}{{ bh_440 | relative_url }}{% else %}{{ post.hero | relative_url }}{% endif %}"
+            {% if bh_f440 and bh_f768 %}srcset="{{ bh_440 | relative_url }} 440w, {{ bh_768 | relative_url }} 768w"{% endif %}
+            sizes="(max-width: 767px) 100vw, 400px"
+            alt="{{ post.alt | default: post.title }}"
+            title="{{ post.alt | default: post.title }}"
             loading="lazy"
+            decoding="async"
             width="400"
             height="240"
           />
         </a>
-        <span class="blog-card-category"
-          >{{ post.category | replace: '-', ' ' | capitalize }}</span
-        >
+        <span class="blog-card-category">
+          {% case post.category %}
+            {% when 'estrategias-marketing' %}Estrategias de Marketing
+            {% when 'casos-estudio' %}Casos de Éxito
+            {% else %}{{ post.category | replace: '-', ' ' | capitalize }}
+          {% endcase %}
+        </span>
       </div>
       {% endif %}
       <div class="blog-card-body">
         <div class="blog-card-meta">
-          <time datetime="{{ post.date | date_to_xmlschema }}"
-            >{{ post.date | date: "%d %b %Y" }}</time
-          >
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d/%m/%Y" }}</time>
           <span>·</span>
-          <span
-            >{{ post.content | number_of_words | divided_by: 200 }} min
-            lectura</span
-          >
+          <span>{{ post.content | number_of_words | divided_by: 200 }} min lectura</span>
         </div>
-        <h2 class="blog-card-title">
+        <h3 class="blog-card-title">
           <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-        </h2>
+        </h3>
         <p class="blog-card-desc">{{ post.description | truncate: 130 }}</p>
         <div class="blog-card-footer">
           <img
             src="{{ '/img/sebastian-rincon-since.avif' | relative_url }}"
-            alt="Sebastián Rincón" title="Sebastián Rincón"
+            alt="Sebastián Rincón"
+            title="Sebastián Rincón"
             width="32"
             height="32"
             class="blog-card-avatar"
           />
           <span>{{ post.author | default: "Sebastián Rincón" }}</span>
-          <a href="{{ post.url | relative_url }}" class="blog-card-link"
-            >Leer artículo →</a
-          >
+          <a href="{{ post.url | relative_url }}" class="blog-card-link">Leer artículo →</a>
         </div>
       </div>
     </article>
     {% endfor %}
   </div>
 
-  <!-- Botón cargar más -->
-  <div class="blog-load-more-wrap">
-    <button id="btnCargarMas" class="btn btn-secondary blog-load-more-btn">
-      Cargar más artículos
-    </button>
-    <p id="blogNoMore" class="blog-no-more" hidden>
-      Has visto todos los artículos disponibles.
-    </p>
+  <div class="blog-load-more-wrap" id="blog-load-more-wrap">
+    <button id="btn-cargar-mas" class="boton boton--contorno" type="button">Cargar más artículos</button>
+  </div>
   </div>
 </section>
 
-<!-- CTA Final -->
-<section class="wrapper">
-  <div class="blog-newsletter-cta">
-    <div class="newsletter-content">
-      <h2>Implementa estas estrategias de marketing con Since</h2>
-      <p class="text_center">
-        No necesitas más contenido teórico. Necesitas a alguien que implemente
-        estas estrategias en tu empresa y genere resultados medibles.
-      </p>
-      <div class="cta-options">
-        <div class="cta-option">
-          <h3>Consultoría de marketing digital</h3>
-          <p>
-            Análisis personalizado de tu situación actual y plan de acción
-            específico
-          </p>
-          <a href="{{ '/contacto/' | relative_url }}" class="cta-btn primary"
-            >Solicitar consultoría</a
-          >
-        </div>
-        <div class="cta-option">
-          <h3>Ejecución completa de tu estrategia digital</h3>
-          <p>
-            Nosotros ejecutamos la estrategia mientras tú te enfocas en dirigir
-            tu empresa
-          </p>
-          <a href="{{ '/servicios/' | relative_url }}" class="cta-btn secondary"
-            >Ver servicios</a
-          >
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+{% include tema/cierre.html titulo="¿Prefieres que lo hagamos por ti?" texto="Leer ayuda, pero ejecutar es otra cosa. Cuéntanos qué vende tu empresa y te decimos por dónde empezar." boton="Escribir por WhatsApp" mensaje="Hola, quiero que Since me ayude a aplicar estas estrategias en mi empresa en Ecuador." ubicacion="cierre-blog" garantia="Tus cuentas quedan a tu nombre desde el primer día." sello=true %}
 
 <script>
-  (function () {
-    const INITIAL_VISIBLE = 9;
-    const LOAD_MORE_STEP = 6;
+(function () {
+  var POSTS_PER_PAGE = 7;
+  var currentFilter = 'all';
+  var visibleCount = 0;
+  var grid = document.getElementById('blog-posts-grid');
+  if (!grid) return;
+  var loadMoreWrap = document.getElementById('blog-load-more-wrap');
+  var btnCargarMas = document.getElementById('btn-cargar-mas');
+  var allCards = Array.from(grid.querySelectorAll('.blog-post-card'));
 
-    const grid = document.getElementById("blogPostsGrid");
-    const btnCargarMas = document.getElementById("btnCargarMas");
-    const noMoreMsg = document.getElementById("blogNoMore");
-    const filterBtns = document.querySelectorAll(".blog-filter-btn");
+  function getFiltered() {
+    if (currentFilter === 'all') return allCards;
+    return allCards.filter(function (c) { return c.getAttribute('data-category') === currentFilter; });
+  }
 
-    let allCards = Array.from(grid.querySelectorAll(".blog-post-card"));
-    let visibleCards = [];
-    let shownCount = 0;
-
-    function hideAll() {
-      allCards.forEach((c) => {
-        c.classList.remove("card-visible");
-      });
+  function render(reset) {
+    if (reset) {
+      allCards.forEach(function (c) { c.classList.remove('card-visible'); });
+      visibleCount = 0;
     }
+    var filtered = getFiltered();
+    var batch = filtered.slice(visibleCount, visibleCount + POSTS_PER_PAGE);
+    batch.forEach(function (c) { c.classList.add('card-visible'); });
+    visibleCount += batch.length;
+    loadMoreWrap.style.display = visibleCount >= filtered.length ? 'none' : '';
+  }
 
-    function showBatch(cards, from, count) {
-      const batch = cards.slice(from, from + count);
-      batch.forEach((c, i) => {
-        setTimeout(() => {
-          c.classList.add("card-visible");
-        }, i * 80);
-      });
-      return batch.length;
-    }
+  render(true);
 
-    function updateLoadMore() {
-      const remaining = visibleCards.length - shownCount;
-      if (remaining <= 0) {
-        btnCargarMas.style.display = "none";
-        noMoreMsg.hidden = false;
-      } else {
-        btnCargarMas.style.display = "";
-        noMoreMsg.hidden = true;
-        btnCargarMas.textContent = `Cargar más artículos (${remaining} restantes)`;
-      }
-    }
-
-    function applyFilter(category) {
-      hideAll();
-      visibleCards =
-        category === "all"
-          ? allCards
-          : allCards.filter((c) => c.dataset.category === category);
-      shownCount = 0;
-      shownCount += showBatch(visibleCards, 0, INITIAL_VISIBLE);
-      updateLoadMore();
-    }
-
-    filterBtns.forEach((btn) => {
-      btn.addEventListener("click", function () {
-        filterBtns.forEach((b) => {
-          b.classList.remove("active");
-          b.setAttribute("aria-pressed", "false");
-        });
-        this.classList.add("active");
-        this.setAttribute("aria-pressed", "true");
-        applyFilter(this.dataset.filter);
-      });
+  document.querySelectorAll('.blog-filter-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('.blog-filter-btn').forEach(function (b) { b.classList.remove('active'); });
+      this.classList.add('active');
+      currentFilter = this.getAttribute('data-filter');
+      render(true);
     });
+  });
 
-    btnCargarMas.addEventListener("click", function () {
-      const added = showBatch(visibleCards, shownCount, LOAD_MORE_STEP);
-      shownCount += added;
-      updateLoadMore();
-      if (visibleCards[shownCount - added]) {
-        visibleCards[shownCount - added].scrollIntoView({
-          behavior: "smooth",
-          block: "nearest",
-        });
-      }
-    });
-
-    if (document.readyState === "loading") {
-      document.addEventListener("DOMContentLoaded", () => applyFilter("all"));
-    } else {
-      applyFilter("all");
-    }
-  })();
+  btnCargarMas.addEventListener('click', function () { render(false); });
+})();
 </script>

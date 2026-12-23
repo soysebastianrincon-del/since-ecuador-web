@@ -17,7 +17,7 @@ wa_mensaje: "Hola, vengo del sitio de Since Ecuador y quiero cotizar marketing d
 # Fotos y cargos: los mismos del sitio de México (sitio publicado de Since); Since confirma el equipo.
 equipo:
   - { foto: /img/equipo-sebastian-rincon.avif, alt: "Sebastián Rincón, CEO de Since, agencia de marketing digital en Ecuador", title: "Sebastián Rincón, CEO de Since" }
-  - { foto: /img/equipo-maria-paula-torres.avif, alt: "María Paula Torres, directora creativa de la agencia de publicidad Since", title: "María Paula Torres, directora creativa" }
+  - { foto: /img/equipo-maria-paula-torres.avif, alt: "María Paula Torres, directora de cuentas de la agencia de publicidad Since", title: "María Paula Torres, directora de cuentas" }
   - { foto: /img/equipo-laura-torres.avif, alt: "Laura Torres, trafficker digital de Since, a cargo de las campañas de Google Ads y Meta Ads", title: "Laura Torres, trafficker digital" }
   - { foto: /img/equipo-dayana-moreno.avif, alt: "Dayana Moreno, social media manager de Since para empresas ecuatorianas", title: "Dayana Moreno, social media manager" }
 partners:
@@ -39,7 +39,7 @@ otros:
 cifras:
   - { valor: "+100", pieza: matriz, texto: "empresas atendidas por Since desde 2018." }
   - { valor: "8 años", pieza: anios, texto: "de trabajo en marketing digital y publicidad, desde 2018." }
-  - { valor: "4 oficios", pieza: equipo, texto: "en tu cuenta: social media, diseño, pauta y dirección de estrategia." }
+  - { valor: "+20", pieza: equipo, texto: "personas en un equipo integral: social media, diseño, pauta, SEO, web y dirección de estrategia." }
 pasos:
   - { titulo: "Nos escribes por WhatsApp", texto: "Nos cuentas qué vende tu empresa, en qué ciudad de Ecuador estás y cuánto quieres invertir. Hablas directo con un estratega, sin formularios." }
   - { titulo: "Revisamos tu caso", texto: "Miramos tus redes, tu página web y a tu competencia en Google, Meta y TikTok, y te proponemos un servicio con su precio en dólares." }
@@ -80,7 +80,22 @@ faq:
   - pregunta: "¿Cómo miden los resultados?"
     respuesta: "Con métricas de negocio: leads, ventas, costo por lead y ROAS, en un reporte mensual. Los likes y el alcance también se reportan, pero la meta son las ventas."
 ---
-{% include tema/portada.html h1="Agencia de marketing digital en Ecuador" h1_marca="que convierte estrategia en ventas" texto="¿Inviertes en redes, anuncios o página web y los clientes no escriben? Since es una agencia de marketing digital en Ecuador que une estrategia, redes sociales, Google Ads, SEO y diseño web en un solo equipo, con planes desde $220 al mes." boton="Cotizar por WhatsApp" mensaje=page.wa_mensaje ubicacion="hero-home" secundario="Ver servicios y precios" secundario_url="#servicios" secundario_ubicacion="hero-home-servicios" garantia="Las cuentas y los accesos quedan a tu nombre desde el primer día." frase_1="Las redes con un freelancer, los anuncios con otro y la web con una tercera agencia." frase_2="Con Since," frase_2_marca="un solo equipo lo mide todo en ventas." %}
+<section class="v2-hero" aria-labelledby="h1">
+  <div class="v2-hero__caja">
+    <h1 id="h1" class="v2-hero__largo">Agencia de marketing digital en Ecuador <span class="marca">que convierte estrategia en ventas</span></h1>
+    <p>¿Inviertes en redes, anuncios o página web y los clientes no escriben? Since une estrategia, redes sociales, Google Ads, SEO y diseño web con un equipo integral de más de 20 personas, con planes desde $220 + IVA al mes y un reporte mensual en ventas.</p>
+    <div class="cta">
+      {% include tema/boton-cta.html texto="Cotizar por WhatsApp" mensaje=page.wa_mensaje ubicacion="hero" %}
+      <a class="boton boton--contorno" href="#servicios" data-location="hero-home-servicios"><span>Ver servicios y precios</span></a>
+    </div>
+    <ul class="v2-hero__datos">
+      <li><b>★ 5,0</b> en Google</li>
+      <li>Más de 100 empresas desde 2018, sumando los tres países</li>
+      <li>Equipo en Ecuador, Colombia y México</li>
+    </ul>
+  </div>
+  <div class="ancho v2-banner"><img src="{{ '/img/ilustraciones/banner-portada.svg' | relative_url }}?v=2" width="1200" height="420" alt="Ejemplo de cómo trabaja Since: un anuncio con botón de mensaje, el embudo donde cada contacto se califica, se descarta o pasa a cotización y venta, el reporte del mes y la ficha de Google con 5 estrellas" fetchpriority="low"></div>
+</section>
 
 {% include tema/logos.html rotulo="Plataformas de publicidad digital y partners de Since" items=page.partners %}
 
@@ -115,9 +130,27 @@ faq:
   </div>
 </section>
 
-{% include tema/bento.html id="servicios" titulo="Servicios de marketing y publicidad digital en Ecuador, con su precio en dólares" intro="Un buen producto o servicio, un nicho claro y una estrategia medible: con esa fórmula trabaja cada servicio de Since, cada uno con su página, lo que incluye y su precio." items=page.servicios %}
+<section class="banda" id="servicios" aria-labelledby="servicios-t">
+  <div class="ancho pila">
+    <div class="cabeza aparece">
+      <h2 id="servicios-t">Servicios de marketing digital en Ecuador y su precio en dólares</h2>
+      <p>Seis servicios con un equipo integral de más de 20 personas. El presupuesto de pauta no está incluido: lo pagas directo a Meta, Google o LinkedIn con tu tarjeta.</p>
+    </div>
+    <ul class="v2-precios aparece">
+      <li class="v2-precio"><span class="v2-precio__n">01</span><h3><a href="{{ '/servicios/campanas-ads-y-embudos-de-venta/' | relative_url }}" title="Agencia de Google Ads y Meta Ads en Ecuador">Pauta digital</a></h3><p>Google Ads, Meta Ads y LinkedIn Ads armados como embudo: anuncio, página y WhatsApp, medidos en ventas.</p><p class="v2-precio__costo">Desde $220 + IVA al mes</p></li>
+      <li class="v2-precio"><span class="v2-precio__n">02</span><h3><a href="{{ '/servicios/administracion-redes-sociales/' | relative_url }}" title="Manejo de redes sociales en Ecuador">Redes sociales</a></h3><p>Instagram, Facebook, TikTok y LinkedIn con estrategia, diseños, textos y publicación. <strong class="v2-bonus">Incluye la gestión de tus campañas en Meta sin costo extra.</strong></p><p class="v2-precio__costo">Desde $400 + IVA al mes</p></li>
+      <li class="v2-precio"><span class="v2-precio__n">03</span><h3><a href="{{ '/servicios/posicionamiento-web-seo/' | relative_url }}" title="Agencia SEO en Ecuador">SEO</a></h3><p>Para aparecer en Google y en las respuestas de la IA cuando en Quito, Guayaquil o Cuenca buscan lo que vendes.</p><p class="v2-precio__costo">Desde $400 al mes</p></li>
+      <li class="v2-precio"><span class="v2-precio__n">04</span><h3><a href="{{ '/servicios/creacion-paginas-web/' | relative_url }}" title="Diseño de páginas web en Ecuador">Páginas web y Shopify</a></h3><p>Sitio corporativo, catálogo o <a href="{{ '/servicios/agencia-ecommerce-shopify/' | relative_url }}" title="Agencia de ecommerce y Shopify en Ecuador">tienda Shopify</a>, rápido en el celular y con WhatsApp a un toque.</p><p class="v2-precio__costo">Desde $900</p></li>
+      <li class="v2-precio"><span class="v2-precio__n">05</span><h3><a href="{{ '/servicios/branding/' | relative_url }}" title="Branding y manual de marca en Ecuador">Branding</a></h3><p>Logo, colores, tipografías y manual de marca para que tu empresa se vea igual en el local, en redes y en la web.</p><p class="v2-precio__costo">Desde $230, pago único</p></li>
+      <li class="v2-precio"><span class="v2-precio__n">06</span><h3><a href="{{ '/servicios/agente-ia-ventas/' | relative_url }}" title="Agente de IA para ventas por WhatsApp">Agente de IA</a></h3><p>Responde precios y horarios, filtra a quien quiere comprar y agenda citas por WhatsApp, también fuera de horario.</p><p class="v2-precio__costo">Se cotiza</p></li>
+    </ul>
+    <p class="nota aparece">¿Vendes a otras empresas? Mira el <a href="{{ '/servicios/marketing-b2b/' | relative_url }}" title="Marketing B2B en Ecuador">marketing B2B</a>. ¿Clínica o consultorio? Mira el <a href="{{ '/marketing-digital-clinicas-ecuador/' | relative_url }}" title="Marketing digital para clínicas en Ecuador">marketing para clínicas</a>.</p>
+  </div>
+</section>
 
-{% include tema/srv.html id="mas-servicios" titulo="Branding, marketing B2B y agentes de IA para empresas de Ecuador" intro="Tres servicios para cuando la marca, la venta a otras empresas o la atención por WhatsApp son el cuello de botella." items=page.otros %}
+{% include resenas-google.html %}
+
+{% include portafolio-webs.html id="trabajos" titulo="Trabajo real, no plantillas" intro="Algunas de las webs y tiendas que ha hecho el equipo de Since. Entra a verlas en vivo." limite=3 %}
 
 <section class="banda banda--plata" aria-labelledby="equipo-t">
   <div class="ancho cabeza cabeza--centro aparece">

@@ -26,3 +26,7 @@
   </style>
   <link rel="stylesheet" href="{{ '/css/styles-pages.css' | relative_url }}">
 {%- endif %}
+{%- comment -%} Rediseño (diseño 5): fuentes propias y la hoja del diseño, al final para ganarle al tema. {%- endcomment %}
+<link rel="preload" href="{{ '/fuentes/archivo.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ '/fuentes/manrope.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/css/v2.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">

@@ -1,0 +1,32 @@
+{%- comment -%} Branding real hecho por Since: manual de marca de Amara Nutrition (20 páginas) y logos de los clientes de branding (lista de Sebastián, 22-dic-2026). Imágenes en img/portafolio/marca-*.avif (Drive de Since, dic 2026). {%- endcomment -%}
+<section class="banda portafolio" id="marcas" aria-labelledby="marcas-t">
+  <div class="ancho pila">
+    <div class="cabeza">
+      <h2 id="marcas-t">Algunas de las marcas que hemos creado</h2>
+      <p>Así se ve un branding de Since por dentro: el manual completo que recibe el cliente, con logo, colores, tipografía y aplicaciones.</p>
+    </div>
+    <div class="marca-caso">
+      <div class="marca-caso__texto">
+        <h3>Amara Nutrition</h3>
+        <p>Centro de nutrición y salud metabólica en Bogotá. Diseñamos el símbolo, el logotipo y sus versiones, la paleta, la tipografía y un manual de identidad de 20 páginas con papelería, redes, señalética y uniformes.</p>
+      </div>
+      <ul class="marca-caso__paginas">
+        {%- assign mc_paginas = "portada:Portada del manual,logotipo:Logotipo principal,paleta:Paleta de color,tipografia:Tipografía,papeleria:Papelería,redes:Redes y canales digitales" | split: "," %}
+        {%- for mc in mc_paginas %}{% assign mc_p = mc | split: ":" %}
+        <li{% if forloop.first %} class="marca-caso__grande"{% endif %}><img src="{{ '/img/portafolio/marca-amara-' | append: mc_p[0] | append: '.avif' | relative_url }}" width="1100" height="777" alt="Manual de marca de Amara Nutrition hecho por Since: {{ mc_p[1] | downcase }}" loading="lazy" decoding="async"><span>{{ mc_p[1] }}</span></li>
+        {%- endfor %}
+      </ul>
+    </div>
+    <div class="marca-caso">
+      <div class="marca-caso__texto">
+        <h3>Otras marcas con identidad de Since</h3>
+        <p>Tiendas, clínicas, médicos y nuestra propia marca. Cada una con su logo, sus colores y su forma de comunicarse.</p>
+      </div>
+      <ul class="logos-marca">
+        {%- for lm in site.data.logos_branding %}
+        <li{% if lm.oscuro %} class="logos-marca--oscuro"{% endif %}><img src="{{ '/img/logos-branding/' | append: lm.archivo | append: '.avif' | relative_url }}" width="{{ lm.w }}" height="{{ lm.h }}" alt="Logo de {{ lm.nombre }}, branding hecho por Since" loading="lazy" decoding="async"><span>{{ lm.nombre }}</span></li>
+        {%- endfor %}
+      </ul>
+    </div>
+  </div>
+</section>

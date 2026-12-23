@@ -48,7 +48,7 @@ otros:
   - { titulo: Creación de páginas web, url: /servicios/creacion-paginas-web/, enlace: Ver el diseño de páginas web, texto: "La web donde vive el chat del agente, con cada servicio en su propia página." }
 ---
 
-{% include tema/hero.html h1="Agente de IA que vende por ti" h1_marca="las 24 horas en Ecuador" texto="Since diseña, entrena e implementa un agente de inteligencia artificial que contesta por WhatsApp, califica a cada prospecto y lo deja en tu CRM listo para cerrar, también a las 11 de la noche de un domingo. Go High Level viene incluido." boton="Quiero una demostración" mensaje=page.wa_mensaje ubicacion="hero" secundario="Ver cómo funciona" secundario_url="#proceso" secundario_ubicacion="hero-agente-ia-proceso" garantia="Demostración de 30 minutos con un negocio como el tuyo, sin compromiso" tel=page.tel %}
+{% include tema/hero.html h1="Agente de IA que vende por ti" h1_marca="las 24 horas en Ecuador" texto="Since diseña, entrena e implementa un agente de inteligencia artificial que contesta por WhatsApp, califica a cada prospecto y lo deja en tu CRM listo para cerrar, también a las 11 de la noche de un domingo. Go High Level viene incluido." boton="Quiero una demostración" mensaje=page.wa_mensaje ubicacion="hero" secundario="Ver cómo funciona" secundario_url="#proceso" secundario_ubicacion="hero-agente-ia-proceso" garantia="Demostración de 30 minutos con un negocio como el tuyo, sin compromiso" tel=page.tel pantalla="ia" %}
 
 <section class="banda" aria-labelledby="chatbot">
   <div class="ancho columnas">
@@ -148,6 +148,10 @@ otros:
     </div>
   </div>
 </section>
+
+{% include agente-demo.html %}
+
+{% include resenas-google.html servicio="ia" %}
 
 {% include tema/faq.html id="preguntas" titulo="Preguntas frecuentes sobre el agente de inteligencia artificial para ventas en Ecuador" %}
 

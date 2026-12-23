@@ -1,0 +1,47 @@
+{%- comment -%} Resultado real de pauta: mes malo vs mes bueno de un cliente (datos de su hoja de ventas, _data/resultado_pauta.yml). {%- endcomment -%}
+{%- assign rp = site.data.resultado_pauta -%}
+{%- assign rp_max = 0 -%}{%- for m in rp.meses -%}{%- if m.ventas > rp_max -%}{%- assign rp_max = m.ventas -%}{%- endif -%}{%- endfor -%}
+<section class="banda portafolio" id="resultados" aria-labelledby="resultados-t">
+  <div class="ancho pila">
+    <div class="cabeza">
+      <h2 id="resultados-t">Del peor mes al mejor mes del año</h2>
+      <p>Ventas reales de un cliente del sector ecommerce al que Since le maneja la pauta, tomadas de su propia hoja de ventas. En octubre vendió {{ rp.octubre }} y en noviembre {{ rp.noviembre }} {{ rp.nombre_moneda }}: un 126&nbsp;% más.</p>
+    </div>
+    <div class="resultado-grid">
+    <figure class="tablero">
+      <div class="tablero__barra"><b>{{ rp.cliente }}</b><span>{{ rp.giro }}</span><span>Ventas por mes · 2026 · {{ rp.moneda }}</span></div>
+      <div class="tablero__kpis">
+        <div class="tablero__kpi tablero__kpi--malo"><small>Octubre</small><b>{{ rp.octubre }}</b><span>Mes más bajo del año</span></div>
+        <div class="tablero__flecha" aria-hidden="true">→</div>
+        <div class="tablero__kpi tablero__kpi--bueno"><small>Noviembre</small><b>{{ rp.noviembre }}</b><span>+126&nbsp;% frente a octubre</span></div>
+      </div>
+      <ol class="tablero__grafica" aria-label="Ventas por mes de enero a noviembre de 2026">
+        {%- for m in rp.meses %}
+        {%- assign rp_alto = m.ventas | times: 100.0 | divided_by: rp_max | round: 1 %}
+        <li class="{% if m.marca %}tablero__mes--{{ m.marca }}{% endif %}"><span class="tablero__col" style="height: {{ rp_alto }}%"><em>{{ m.etiqueta }}</em></span><small>{{ m.mes }}</small></li>
+        {%- endfor %}
+      </ol>
+      <figcaption>Fuente: resumen mensual de la hoja de ventas del cliente. {{ rp.nota }}</figcaption>
+    </figure>
+    {%- if rp.captura %}
+    <figure class="excel">
+      <img src="{{ '/img/portafolio/excel-ventas-ecommerce.avif' | relative_url }}" width="620" height="732" alt="Captura real del resumen mensual de ventas 2026 en la hoja de cálculo del cliente, con noviembre resaltado" loading="lazy" decoding="async">
+      <figcaption>Captura real de su hoja de ventas. Ocultamos el nombre del cliente.</figcaption>
+    </figure>
+    {%- else %}
+    <figure class="excel hoja">
+      <table>
+        <thead><tr><th scope="col">Mes</th><th scope="col">Ventas ({{ rp.moneda }})</th></tr></thead>
+        <tbody>
+          {%- for m in rp.meses %}
+          <tr{% if m.marca == "bueno" %} class="hoja__alto"{% endif %}><td>{{ m.mes }}</td><td>{{ m.tabla }}</td></tr>
+          {%- endfor %}
+        </tbody>
+        <tfoot><tr><th scope="row">Total</th><td>{{ rp.total }}</td></tr></tfoot>
+      </table>
+      <figcaption>Resumen mensual de ventas 2026, tomado de la hoja de ventas del cliente y convertido a {{ rp.nombre_moneda }}. Ocultamos el nombre del cliente.</figcaption>
+    </figure>
+    {%- endif %}
+    </div>
+  </div>
+</section>

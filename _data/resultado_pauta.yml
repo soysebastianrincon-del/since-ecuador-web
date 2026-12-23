@@ -1,0 +1,22 @@
+# Generado por _herramientas/datos_pais.py (ec). Ventas 2026 de un cliente ecommerce (hoja «VENTAS 2026»), en USD.
+cliente: "Cliente del sector ecommerce"
+giro: "Tienda en línea de productos para el hogar"
+moneda: "USD"
+nombre_moneda: "dólares"
+captura: false
+meses:
+  - { mes: "Ene", ventas: 2558, etiqueta: "$2,6 mil", tabla: "$2.558" }
+  - { mes: "Feb", ventas: 2521, etiqueta: "$2,5 mil", tabla: "$2.521" }
+  - { mes: "Mar", ventas: 2999, etiqueta: "$3 mil", tabla: "$2.999" }
+  - { mes: "Abr", ventas: 2701, etiqueta: "$2,7 mil", tabla: "$2.701" }
+  - { mes: "May", ventas: 2789, etiqueta: "$2,8 mil", tabla: "$2.789" }
+  - { mes: "Jun", ventas: 3222, etiqueta: "$3,2 mil", tabla: "$3.222" }
+  - { mes: "Jul", ventas: 2900, etiqueta: "$2,9 mil", tabla: "$2.900" }
+  - { mes: "Ago", ventas: 2487, etiqueta: "$2,5 mil", tabla: "$2.487" }
+  - { mes: "Sep", ventas: 2266, etiqueta: "$2,3 mil", tabla: "$2.266" }
+  - { mes: "Oct", ventas: 1683, etiqueta: "$1,7 mil", tabla: "$1.683", marca: malo }
+  - { mes: "Nov", ventas: 3805, etiqueta: "$3,8 mil", tabla: "$3.805", marca: bueno }
+octubre: "$1.683"
+noviembre: "$3.805"
+total: "$29.930"
+nota: "Cifras convertidas de pesos colombianos a dólares, sin IVA desglosado."

@@ -1,0 +1,6 @@
+# Generado por _herramientas/datos_pais.py (ec).
+moneda: "USD"
+nombre_moneda: "dólares"
+nota_conversion: "Montos en dólares; los que estaban en pesos colombianos o mexicanos se convirtieron con la TRM del 18 de diciembre de 2026 (3.459,43 COP por dólar)."
+demo_ciudad: "en Quito"
+demo_pregunta: "¿Cuál le queda mejor?"

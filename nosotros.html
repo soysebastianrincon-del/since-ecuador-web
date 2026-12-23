@@ -13,15 +13,17 @@ last_modified_at: 2026-12-15
 lideres:
   - { nombre: Sebastián Rincón, cargo: CEO, foto: /img/equipo-sebastian-rincon.avif, alt: "Sebastián Rincón, CEO de Since, agencia de marketing digital con clientes en Ecuador", title: "Sebastián Rincón, CEO de Since" }
   - { nombre: Emilio Cruz, cargo: Cofundador y trafficker digital, foto: /img/emilio-cruz-trafficker.avif, alt: "Emilio Cruz, cofundador y trafficker digital de Since", title: "Emilio Cruz, cofundador y trafficker digital" }
-  - { nombre: María Paula Torres, cargo: Directora creativa, foto: /img/equipo-maria-paula-torres.avif, alt: "María Paula Torres, directora creativa de la agencia Since", title: "María Paula Torres, directora creativa" }
+  - { nombre: María Paula Torres, cargo: Directora de Cuentas, foto: /img/equipo-maria-paula-torres.avif, alt: "María Paula Torres, directora de cuentas de la agencia Since", title: "María Paula Torres, directora de cuentas" }
   - { nombre: Laura Torres, cargo: Trafficker digital, foto: /img/equipo-laura-torres.avif, alt: "Laura Torres, trafficker digital del equipo de Since Marketing", title: "Laura Torres, trafficker digital" }
 equipo:
   - { nombre: Sebastián Rincón, cargo: CEO, foto: /img/equipo-sebastian-rincon.avif, alt: "Sebastián Rincón, CEO del equipo de Since Marketing", title: "Sebastián Rincón, CEO" }
-  - { nombre: María Paula Torres, cargo: Directora creativa, foto: /img/equipo-maria-paula-torres.avif, alt: "María Paula Torres, directora creativa de Since", title: "María Paula Torres, directora creativa" }
+  - { nombre: María Paula Torres, cargo: Directora de Cuentas, foto: /img/equipo-maria-paula-torres.avif, alt: "María Paula Torres, directora de cuentas de Since", title: "María Paula Torres, directora de cuentas" }
   - { nombre: Laura Torres, cargo: Trafficker digital, foto: /img/equipo-laura-torres.avif, alt: "Laura Torres, trafficker digital de Since", title: "Laura Torres, trafficker digital" }
   - { nombre: Michelle Cosme, cargo: Social media manager, foto: /img/equipo-michelle-cosme.avif, alt: "Michelle Cosme, social media de Since Marketing", title: "Michelle Cosme, social media" }
   - { nombre: Dayana Moreno, cargo: Social media manager, foto: /img/equipo-dayana-moreno.avif, alt: "Dayana Moreno, social media de Since", title: "Dayana Moreno, social media" }
   - { nombre: Natalia Valbuena, cargo: Coordinadora administrativa y de operaciones, foto: /img/equipo-natalia-valbuena-2026.avif, alt: "Natalia Valbuena, coordinadora administrativa y de operaciones de Since", title: "Natalia Valbuena, coordinadora de operaciones" }
+  - { nombre: Alejandro García, cargo: Diseñador gráfico, foto: /img/equipo-alejandro-garcia.avif, alt: "Alejandro García, diseñador gráfico de Since", title: "Alejandro García, diseñador gráfico" }
+  - { nombre: María Camila Castaño, cargo: Diseñadora gráfica, foto: /img/equipo-maria-camila.avif, alt: "María Camila Castaño, diseñadora gráfica de Since", title: "María Camila Castaño, diseñadora gráfica" }
   - { nombre: Sergio Cruz, cargo: Trafficker digital, foto: /img/sergio-cruz-trafficker.avif, alt: "Sergio Cruz, trafficker de campañas de pauta digital en Since", title: "Sergio Cruz, trafficker" }
   - { nombre: Michael Tilaguy, cargo: Especialista en automatización e IA (Leadsy), foto: /img/michael-tilaguy-entrenador-ia.avif, alt: "Michael Tilaguy, especialista en automatización e inteligencia artificial de Since", title: "Michael Tilaguy, automatización e IA" }
   - { nombre: Katherine Guarín, cargo: Ejecutiva comercial, foto: /img/katerine-guarin-lider-comercial.avif, alt: "Katherine Guarín, ejecutiva comercial de Since Marketing", title: "Katherine Guarín, ejecutiva comercial" }
@@ -66,7 +68,10 @@ faq:
   - pregunta: "¿Since tiene clientes en Ecuador?"
     respuesta: 'Sí. Holographic, marca colombiana, entró al mercado ecuatoriano con Since y aceptó ser referencia. Su caso está en <a href="/casos-exito/" title="Casos de éxito de Since Marketing">casos de éxito</a>.'
 ---
-{% include tema/hero.html h1="Quiénes somos en Since Marketing," h1_marca="agencia con clientes en Ecuador" texto="Since Marketing es una agencia de marketing digital que lleva redes sociales, anuncios en Google y Meta, SEO, páginas web y branding desde 2018. Con las empresas de Ecuador trabaja en dólares y mide cada mes los resultados que se acuerdan en la propuesta." boton="Hablar con Since" mensaje="Hola, leí quiénes son en Since y quiero hablar de mi negocio en Ecuador." ubicacion="hero" secundario="Conocer al equipo" secundario_url="#equipo" secundario_ubicacion="hero-nosotros-equipo" garantia="Las cuentas y los accesos quedan a tu nombre desde el primer día." personas=page.lideres pie_foto="Dirección, SEO, diseño, pauta y redes de Since Marketing." %}
+{% include tema/hero.html h1="Quiénes somos en Since Marketing," h1_marca="agencia con clientes en Ecuador" texto="Since Marketing es una agencia de marketing digital que lleva redes sociales, anuncios en Google y Meta, SEO, páginas web y branding desde 2018. Con las empresas de Ecuador trabaja en dólares y mide cada mes los resultados que se acuerdan en la propuesta." boton="Hablar con Since" mensaje="Hola, leí quiénes son en Since y quiero hablar de mi negocio en Ecuador." ubicacion="hero" secundario="Conocer al equipo" secundario_url="#equipo" secundario_ubicacion="hero-nosotros-equipo" garantia="Las cuentas y los accesos quedan a tu nombre desde el primer día." %}
+
+{%- capture equipo_despues %}{% include tema/logos.html sin_banda=true rotulo="Plataformas y partners de Since" items=page.partners %}{% endcapture %}
+{% include tema/equipo.html id="equipo" titulo="Equipo de publicidad digital detrás de tus resultados" intro="Más de 20 personas, cada una en su oficio: estrategia, diseño, pauta, redes, web, inteligencia artificial y atención comercial." personas=page.equipo etiqueta="Equipo de Since Marketing" despues=equipo_despues %}
 
 <section class="banda" aria-labelledby="crece">
   <div class="ancho columnas">
@@ -84,8 +89,6 @@ faq:
 
 {% include tema/dif.html id="cifras" titulo="Since Marketing en cifras: desde 2018, más de 100 empresas y 3 países" items=page.cifras boton="Hablar con Since" mensaje="Hola, conocí a Since en su sitio de Ecuador y quiero cotizar un servicio." ubicacion="cifras-nosotros" garantia="Las cuentas y los accesos quedan a tu nombre desde el primer día." %}
 
-{%- capture equipo_despues %}{% include tema/logos.html sin_banda=true rotulo="Plataformas y partners de Since" items=page.partners %}{% endcapture %}
-{% include tema/equipo.html id="equipo" titulo="Equipo de publicidad digital detrás de tus resultados" intro="Dieciséis personas, cada una en su oficio: estrategia, diseño, pauta, redes, web, inteligencia artificial y atención comercial." personas=page.equipo etiqueta="Equipo de Since Marketing" despues=equipo_despues %}
 
 <section class="banda banda--plata" aria-labelledby="roles">
   <div class="ancho columnas">
