@@ -1,5 +1,5 @@
 {%- comment -%}
-  Medición propia de Sebastián (2026-12-18), aparte de GTM-KMQGBW4K (cuenta «seo» de Julián):
+  Medición propia de Sebastián (2026-12-18), (desde el 23-dic-2026 es la única medición; carga diferida con sinceDiferir de analitica-head.html):
   - GA4 G-8TCL7QK065: propiedad «Since Ecuador - agenciamarketingecuador.com» de la cuenta «Since» de Sebastián.
   - Pixel de Meta 1207841428249915: «Pixel Since Ecuador», portafolio SINCE Colombia.
   - Microsoft Clarity zv8smcm3mz: proyecto «Since Ecuador».
@@ -14,7 +14,7 @@
 {%- endcomment -%}
 {%- if jekyll.environment == "production" %}
 <script>
-(function () {
+sinceDiferir(function () {
   if (location.hostname.replace(/^www\./, '') !== 'agenciamarketingecuador.com') return;
   var GA4 = 'G-8TCL7QK065', PIXEL = '1207841428249915', CLARITY = 'zv8smcm3mz';
   var eleccion = '';
@@ -79,6 +79,6 @@
   };
   if (eleccion === 'full') cargarPixel();
   if (eleccion !== 'essential') cargarClarity();
-})();
+});
 </script>
 {%- endif %}

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "De qué depende el costo del manejo de redes sociales en Ecuador (2026)"
+title: "Costo del manejo de redes sociales en Ecuador (2026)"
 description: "Qué factores suben o bajan el costo del manejo de redes sociales en Ecuador: número de redes, frecuencia, pauta y tipo de proveedor. Aprende a comparar cotizaciones."
 h1: "Costo del manejo de redes sociales en Ecuador: qué lo sube, qué lo baja y cómo comparar cotizaciones"
 excerpt: "Antes de pedir cotizaciones, entiende qué factores determinan el costo de la gestión de redes sociales en Ecuador y cómo comparar propuestas con criterio."

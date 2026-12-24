@@ -1,4 +1,15 @@
 {%- comment -%} Consent Mode v2 y GTM de Ecuador, copiados de head.html (2026-12-14). Reemplaza al analitica-head.html del tema. {%- endcomment -%}
+    {%- comment -%} Medición diferida (23-dic-2026): Tag Manager, Analytics, Clarity y pixel cargan con la primera interacción (scroll, toque, tecla o mouse) o 3 s después de cargar la página, para que el celular no se trabe al abrir. El Consent Mode de abajo sigue corriendo de inmediato. {%- endcomment -%}
+    <script>
+      window.sinceDiferir = window.sinceDiferir || function (f) {
+        var hecho = false, ev = ['scroll', 'pointerdown', 'keydown', 'touchstart', 'mousemove'];
+        function ir() { if (hecho) return; hecho = true; ev.forEach(function (e) { removeEventListener(e, ir, { passive: true }); }); f(); }
+        ev.forEach(function (e) { addEventListener(e, ir, { passive: true }); });
+        function tiempo() { setTimeout(ir, 3000); }
+        if (document.readyState === 'complete') tiempo(); else addEventListener('load', tiempo);
+      };
+    </script>
+
     <!-- ① Consent Mode v2 — DEBE IR ANTES DEL SNIPPET GTM -->
     <!-- Estado inicial "denied" para quien no ha elegido. Si el visitante ya eligió
          en una visita anterior (localStorage cookie-consent = full | essential),
@@ -38,19 +49,6 @@
       });
     </script>
 
-    {%- comment -%}
-      GTM solo en producción y en el dominio real (tarjeta https://trello.com/c/LGyHiMC7, 2026-12-13).
-      `jekyll serve` no lo carga (el workflow usa JEKYLL_ENV=production); el host evita además que
-      un build de producción servido en local (127.0.0.1) o una vista previa mida.
-    {%- endcomment %}
-    {%- if jekyll.environment == "production" %}
-    <!-- ② Google Tag Manager — VA DESPUÉS DEL CONSENT DEFAULT -->
-    <script>if(location.hostname.replace(/^www\./,'')==='agenciamarketingecuador.com')(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-KMQGBW4K');</script>
-    <!-- End Google Tag Manager -->
-    {%- endif %}
+    {%- comment -%} 23-dic-2026: se quitó GTM-KMQGBW4K (cuenta «seo» de Julián); la medición es la de medicion-sebastian.html. {%- endcomment -%}
 
     {% include medicion-sebastian.html %}
