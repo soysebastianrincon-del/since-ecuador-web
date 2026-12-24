@@ -504,6 +504,7 @@ main > section:nth-of-type(even):not(.dif):not(.cie) .faq__item--plegable summar
 .menu__panel { position: absolute; top: 100%; left: 0; right: 0; max-height: calc(100vh - 110px); max-height: calc(100dvh - 110px); overflow-y: auto; overscroll-behavior: contain; background: #fff; border-top: 1px solid #e6e3dc; border-bottom: 3px solid #FFC302; box-shadow: 0 24px 40px -20px rgba(0, 0, 0, .6); }
 .menu__panel[hidden] { display: none; }
 .menu__panel ul { margin: 0; padding: 0 max(5vw, 16px); list-style: none; }
+.menu__panel li { margin: 0; padding: 0; }
 .menu__panel li + li { border-top: 1px solid #ece9e2; }
 .menu__panel a { display: flex; justify-content: space-between; min-height: 48px; font-size: 16px; font-weight: 600; color: #111 !important; white-space: normal; box-shadow: none !important; }
 .menu__panel a::after { content: "→" / ""; margin-left: 12px; color: #8A6A00; }
