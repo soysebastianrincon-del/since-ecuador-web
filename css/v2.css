@@ -512,3 +512,12 @@ main > section:nth-of-type(even):not(.dif):not(.cie) .faq__item--plegable summar
 .menu__panel li:last-child a { font-weight: 800; }
 /* Con la lista abierta, el aviso de cookies y el WhatsApp flotante no la tapan */
 body:has(.menu__panel:not([hidden])) :is(.cookie-banner, .whatsapp-floating-container, .whatsapp-tooltip, .scroll-to-top) { visibility: hidden; }
+
+/* ===== Blog: textos que quedaban negros sobre negro (24-dic-2026) =====
+   Solo color, y solo en los artículos y las categorías del blog. En las bandas claras var(--claro) ya es oscuro. */
+main:has(> :is(article.wrapper, .cat-encabezado, .bg-blog)) :is(.hero--pagina h1, .wrapper > .text_center > h2, .wrapper.text-center > h2, article.wrapper > footer .h4, .post_content h5, .post_content pre code),
+main > .cat-encabezado :is(h1, .cat-contador),
+main > .cat-cta :is(h2, h3) { color: var(--claro); }
+main > article.wrapper .btn-primary:not([data-whatsapp-link], [href*="wa.me"], [href*="/contacto"]) { color: var(--claro) !important; }
+main:has(> article.wrapper) .post-card .post-meta small { color: var(--texto-2); }
+main > .cat-cta .cta-btn.primary[href*="/contacto"] { color: var(--negro); }
