@@ -1,0 +1,4 @@
+{%- comment -%} Fecha corta en español: «6 ago 2026». Uso: {% raw %}{% include fecha.html f=post.date %}{% endraw %} {%- endcomment -%}
+{%- assign f_meses = 'ene,feb,mar,abr,may,jun,jul,ago,sep,oct,nov,dic' | split: ',' -%}
+{%- assign f_n = include.f | date: '%-m' | minus: 1 -%}
+{{- include.f | date: '%-d' }} {{ f_meses[f_n] }} {{ include.f | date: '%Y' -}}

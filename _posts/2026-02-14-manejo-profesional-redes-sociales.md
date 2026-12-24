@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Pagas $300 en redes sociales y no vendes nada: el problema"
-description: "Cómo elegir una agencia de manejo de redes sociales en Ecuador: qué exigir en el contrato, cómo distinguir una agencia estratégica del 'sobrinity manager' y por qué lo barato sale caro."
+description: "Cómo elegir una agencia de manejo de redes sociales en Ecuador: qué exigir en el contrato, qué distingue a una agencia estratégica y qué cuesta caro."
 h1: "Cómo elegir una agencia de manejo de redes sociales en Ecuador: qué exigir y qué evitar"
 excerpt: "No todas las agencias que administran tus redes te hacen crecer. La diferencia entre estrategia real y 'sobrinity manager' se nota en los resultados."
 category: estrategias-marketing

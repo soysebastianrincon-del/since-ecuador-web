@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Ventas por WhatsApp Business en Ecuador: estrategia B2B 2026"
-description: "El 90% de los mensajes de WhatsApp se leen en 15 minutos. El 20% de los emails, nunca. Aprende a convertir WhatsApp en tu principal canal de ventas B2B en Ecuador."
+description: "El 90% de los mensajes de WhatsApp se leen en 15 minutos. Aprende a convertir WhatsApp en tu principal canal de ventas B2B en Ecuador."
 h1: "Estrategia de ventas por WhatsApp Business B2B en Ecuador que cierra negocios"
 excerpt: "El 90% de los mensajes de WhatsApp se leen en menos de 15 minutos. El 90% de los correos de cotización no se leen nunca. Piénsalo."
 category: estrategias-marketing

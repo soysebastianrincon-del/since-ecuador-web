@@ -6,6 +6,20 @@
 {%- if page.hero and page.layout != "default" and (page.layout != "post" or page.hero_responsive) -%}
   {%- assign hero_meta_fallback = page.hero | replace: '.avif', '-1920.avif' -%}
 {%- endif -%}
+{%- comment -%}
+  Imagen para compartir (WhatsApp, Facebook, LinkedIn y X no muestran AVIF). Si la de la página es AVIF se usa su copia
+  JPG de 1200x630 en /img/og/ con el mismo nombre; si no hay copia, la imagen general del sitio. Página nueva con hero
+  AVIF: agregar su JPG a /img/og/ o declarar `jpg:` en el front matter.
+{%- endcomment -%}
+{%- capture og_img -%}{% if page.image %}{{ page.image }}{% elsif page.jpg %}{{ page.jpg }}{% elsif page.featured_image %}{{ page.featured_image }}{% else %}{{ hero_meta_fallback }}{% endif %}{%- endcapture -%}
+{%- assign og_img = og_img | strip -%}
+{%- if og_img contains '.avif' -%}
+  {%- assign og_base = og_img | split: '/' | last | replace: '.avif', '.jpg' -%}
+  {%- assign og_img = '/img/og/' | append: og_base -%}
+  {%- assign og_existe = site.static_files | where: 'path', og_img | first -%}
+  {%- unless og_existe -%}{%- assign og_img = '' -%}{%- endunless -%}
+{%- endif -%}
+{%- if og_img == '' -%}{%- assign og_img = '/img/og/marketing-digital-since.jpg' -%}{%- endif -%}
     {% if page.robots %}
     <meta name="robots" content="{{ page.robots }}" >
     {% elsif page.noindex %}
@@ -110,24 +124,26 @@
     <meta property="og:url" content="{{ page.url | replace:'index.html','' | absolute_url }}" >
     <meta property="og:site_name" content="{{ site.title }}" >
 
-    {% if page.image or page.hero or page.jpg or page.featured_image %}
+    {% if og_img != "" %}
     <meta
       property="og:image"
-      content="{{ site.url }}{% if page.image %}{{ page.image }}{% elsif page.jpg %}{{ page.jpg }}{% elsif page.featured_image %}{{ page.featured_image }}{% else %}{{ hero_meta_fallback }}{% endif %}"
+      content="{{ site.url }}{{ og_img }}"
     >
     <meta
       property="og:image:secure_url"
-      content="{{ site.url }}{% if page.image %}{{ page.image }}{% elsif page.jpg %}{{ page.jpg }}{% elsif page.featured_image %}{{ page.featured_image }}{% else %}{{ hero_meta_fallback }}{% endif %}"
+      content="{{ site.url }}{{ og_img }}"
     >
+    {% if og_img contains '/img/og/' %}
     <meta property="og:image:width" content="1200" >
     <meta property="og:image:height" content="630" >
+    {% endif %}
     <meta
       property="og:image:alt"
       content="{% if page.alt %}{{ page.alt }}{% elsif page.jpg %}{{ page.title }}{% elsif page.featured_image %}{{ page.title }}{% elsif page.hero %}{{ page.title }}{% else %}{{ site.title }}{% endif %}"
     >
     <meta
       property="og:image:type"
-      content="image/{% if page.image contains '.jpg' or page.jpg or page.featured_image contains '.jpg' %}jpeg{% elsif page.image contains '.png' or page.featured_image contains '.png' %}png{% else %}avif{% endif %}"
+      content="image/{% if og_img contains '.png' %}png{% elsif og_img contains '.webp' %}webp{% else %}jpeg{% endif %}"
     >
     {% endif %}
 
@@ -166,10 +182,10 @@
       content="{% if page.description %}{{ page.description | strip_html | strip_newlines }}{% elsif page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.description }}{% endif %}"
     >
 
-    {% if page.image or page.hero or page.jpg or page.featured_image %}
+    {% if og_img != "" %}
     <meta
       name="twitter:image"
-      content="{{ site.url }}{% if page.image %}{{ page.image }}{% elsif page.jpg %}{{ page.jpg }}{% elsif page.featured_image %}{{ page.featured_image }}{% else %}{{ hero_meta_fallback }}{% endif %}"
+      content="{{ site.url }}{{ og_img }}"
     >
     <meta
       name="twitter:image:alt"

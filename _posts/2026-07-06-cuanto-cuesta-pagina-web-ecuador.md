@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "¿Cuánto cuesta una página web en Ecuador? Precios reales 2026"
-description: "Precios reales de una página web en Ecuador 2026: desde $400 una landing hasta $8.000+ un e-commerce. Qué incluye cada rango y qué encarece (o abarata) el proyecto."
+description: "Precios reales de una página web en Ecuador 2026: desde $400 una landing hasta $8.000+ un e-commerce. Qué incluye cada rango y qué lo encarece."
 h1: "Cuánto cuesta una página web en Ecuador: precios por tipo de proyecto"
 excerpt: "Una landing puede costar $400 y un e-commerce $8.000. La diferencia no es el diseño: es lo que no se ve. Aquí están los precios reales por tipo de sitio."
 category: estrategias-marketing

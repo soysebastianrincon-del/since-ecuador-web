@@ -24,7 +24,7 @@
   {% include tema/hero-pagina.html h1=page.h1 despues=hp_despues foto=hp_foto %}
 {%- when "general" -%}
   {%- assign hero_alt = page.alt | default: page.h1 -%}
-  {%- capture hp_foto %}{% include hero-picture.html src=page.hero alt=hero_alt %}{% endcapture -%}
+  {%- if page.hero %}{% capture hp_foto %}{% include hero-picture.html src=page.hero alt=hero_alt %}{% endcapture %}{% else %}{% assign hp_foto = nil %}{% endif -%}
   {%- capture hp_despues %}<div class="cta">{% include button.html text="Hablar con un estratega" location="hero" %}</div>{% endcapture -%}
   {% include tema/hero-pagina.html h1=page.h1 texto=page.excerpt despues=hp_despues foto=hp_foto %}
 {%- else -%}

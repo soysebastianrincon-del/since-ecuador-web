@@ -110,7 +110,7 @@ layout: default
       <div class="blog-card-body">
         <div class="blog-card-meta">
           <time datetime="{{ post.date | date_to_xmlschema }}">
-            {{ post.date | date: "%d %b %Y" }}
+            {% include fecha.html f=post.date %}
           </time>
           <span>·</span>
           <span>{{ post.content | number_of_words | divided_by: 200 }} min lectura</span>

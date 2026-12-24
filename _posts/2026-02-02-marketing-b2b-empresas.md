@@ -2,7 +2,7 @@
 layout: post
 title: "Marketing B2B en Ecuador: por qué el 80% de tus campañas fallan (y cómo arreglarlo)"
 seo_title: "Marketing B2B en Ecuador: por qué fallan las campañas"
-description: "Venderle a empresas en Ecuador no es igual que vender zapatos. Descubre las estrategias de Marketing B2B que sí generan leads calificados en el mercado ecuatoriano."
+description: "Venderle a empresas en Ecuador no es igual que vender zapatos. Descubre las estrategias de marketing B2B que sí generan leads calificados."
 h1: "Marketing B2B en Ecuador que genera leads calificados (no solo likes)"
 excerpt: "Venderle a empresas ecuatorianas tiene reglas completamente distintas al B2C. El 80% lo descubre cuando ya quemó su presupuesto."
 category: estrategias-marketing

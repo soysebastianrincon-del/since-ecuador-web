@@ -42,14 +42,14 @@
         {% if hay768 and hay440 %}
         <img src="{{ v768 | relative_url }}" srcset="{{ v440 | relative_url }} 440w, {{ v768 | relative_url }} 768w" sizes="(max-width: 767px) 100vw, 400px" alt="{{ post.title }}" title="{{ post.title }}" width="768" height="432" loading="lazy" decoding="async">
         {% else %}
-        <img src="{{ post.hero | relative_url }}" alt="{{ post.title }}" title="{{ post.title }}" loading="lazy" decoding="async">
+        <img src="{{ post.hero | relative_url }}" alt="{{ post.title }}" title="{{ post.title }}" width="1920" height="1080" loading="lazy" decoding="async">
         {% endif %}
       </div>
       {% endif %}
       <div class="post-content">
         <div class="post-meta">
           <small>{{ post.category | replace: '-', ' ' | capitalize }}</small>
-          <small>{{ post.date | date: "%d %b %Y" }}</small>
+          <small>{% include fecha.html f=post.date %}</small>
         </div>
         <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
         <p>{{ post.description | default: post.excerpt | strip_html | truncate: 100 }}</p>

@@ -119,9 +119,9 @@ sitemap:
       {% if post.jpg %}
       <img src="{{ post.jpg | relative_url }}" alt="{{ post.title }}" title="{{ post.title }}" loading="lazy" width="300" height="200">
       {% endif %}
-      <h4><a href="{{ post.url | relative_url }}" title="{{ post.title }}">{{ post.title }}</a></h4>
+      <h3 class="h4"><a href="{{ post.url | relative_url }}" title="{{ post.title }}">{{ post.title }}</a></h3>
       <p>{{ post.description | default: post.excerpt | strip_html | truncate: 100 }}</p>
-      <small>{{ post.date | date: "%d %b %Y" }}</small>
+      <small>{% include fecha.html f=post.date %}</small>
     </div>
     {% endfor %}
   </div>

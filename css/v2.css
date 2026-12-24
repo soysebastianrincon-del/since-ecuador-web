@@ -347,7 +347,7 @@ main > section:nth-of-type(even):not(.dif):not(.cie) .faq__item--plegable summar
 .bandeja__cabeza { display: grid; grid-template-columns: 1fr auto; gap: 0 10px; margin: 0 -20px 6px; padding: 12px 20px; background: #1C1C20; }
 .bandeja__cabeza small { grid-column: 1; color: #8E8E98; } .bandeja__estado { grid-row: 1 / span 2; grid-column: 2; align-self: center; padding: 4px 10px; border-radius: 99px; background: rgba(37,211,102,.15); color: #25D366; font-size: 12px; font-weight: 700; }
 .msj { position: relative; max-width: 78%; padding: 8px 12px 18px; border-radius: 12px; line-height: 1.45; }
-.msj small { position: absolute; right: 10px; bottom: 4px; font-size: 10px; opacity: .6; }
+.msj small { position: absolute; right: 10px; bottom: 4px; font-size: 11px; opacity: .8; }
 .msj--cliente { align-self: flex-start; background: #202C33; border-top-left-radius: 2px; }
 .msj--agente { align-self: flex-end; background: #005C4B; border-top-right-radius: 2px; }
 .msj--voz { display: flex; gap: 8px; align-items: center; }
@@ -559,3 +559,19 @@ main > .wrapper > .resumen, main > .lw-section > p, main > .lw-section > ul > li
 .buscador-pagina .buscador-chips a, .buscador-pagina .buscador-pagina__sin-js { color: #F4F2EC; }
 .buscador-pagina :is(.buscador-enlaces, .buscador-pagina__sin-js) a { color: #FFC302; }
 .buscador-pagina :is(.buscador-resultados, .buscador-promo) a { color: #F4F2EC; }
+
+/* ===== Enlaces amarillos sobre fondo claro (24-dic-2026) =====
+   #FFC302 sobre blanco da 1,6:1. En las bandas claras los enlaces usan el dorado oscuro de la marca
+   (#7D6300: 5,8:1 sobre blanco, 5,2:1 sobre crema). En las bandas negras siguen amarillos. */
+main > section:nth-of-type(even):not(.dif):not(.cie) :is(p, li) > a:not([class*="btn"], [class*="boton"]),
+main > section:nth-of-type(even):not(.dif):not(.cie) a:is(.canal__dato, .service-link, .service-individual-link, .contact-link),
+.author-bio__header a > strong,
+main > article.wrapper ~ section a.service-link,
+main > article.wrapper a.service-link { color: #7D6300; }
+.logos-marca li.logos-marca--oscuro span { color: #BDBAB2; }
+
+/* ===== Páginas con secciones .wrapper (autor, 404, gracias, legales, generador): la banda clara llega de borde a borde =====
+   Antes era una caja con el texto y la foto pegados al filo. El color se extiende con la sombra; el contenido no se mueve. */
+main > section.wrapper:nth-of-type(even):not(.dif):not(.cie) { box-shadow: 0 0 0 100vmax #F4F2EC; clip-path: inset(0 -100vmax); }
+/* Enlaces dentro de un párrafo o una lista: del tamaño del texto (universal.css los ponía a 24 px) */
+main :is(p, li) > a:not([class]) { font-size: inherit; letter-spacing: inherit; }

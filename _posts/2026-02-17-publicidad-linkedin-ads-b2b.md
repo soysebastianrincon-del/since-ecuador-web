@@ -2,7 +2,7 @@
 layout: post
 title: "LinkedIn Ads en Ecuador: clics de gerentes a $2 USD mientras tu competencia gasta en Facebook"
 seo_title: "LinkedIn Ads B2B en Ecuador: clics de gerentes a $2 USD"
-description: "En Ecuador, un clic en LinkedIn de un Gerente de Compras cuesta $1.50–$3 USD. En USA cuesta $20. Esta ventana de oportunidad no durará. Te enseñamos cómo aprovecharla ahora."
+description: "En Ecuador, un clic en LinkedIn de un gerente de compras cuesta $1.50–$3 USD; en EE. UU. cuesta $20. Te enseñamos cómo aprovechar esa ventaja."
 h1: "LinkedIn Ads en Ecuador: la plataforma B2B más barata de Latinoamérica (por ahora)"
 excerpt: "Un clic de Gerente de Compras en LinkedIn Ecuador cuesta $1.50–$3 USD. En USA cuesta $20. Esta ventana no va a durar mucho más."
 category: estrategias-marketing

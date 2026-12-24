@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Cómo hacer un plan de marketing digital, con ejemplo"
-description: "Aprende a hacer un plan de marketing digital paso a paso: objetivos, público, canales, presupuesto y métricas. Una plantilla práctica pensada para empresas en Ecuador."
+description: "Aprende a hacer un plan de marketing digital paso a paso: objetivos, público, canales, presupuesto y métricas. Con plantilla para empresas en Ecuador."
 h1: "Cómo hacer un plan de marketing digital paso a paso"
 excerpt: "Un plan no es una lista de publicaciones: es la diferencia entre invertir con cabeza y quemar dinero. Estos son los 7 pasos para armar el tuyo, con ejemplo."
 category: estrategias-marketing

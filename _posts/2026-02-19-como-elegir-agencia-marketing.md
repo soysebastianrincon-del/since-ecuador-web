@@ -2,7 +2,7 @@
 layout: post
 title: "Cómo elegir agencia de marketing digital en Ecuador"
 seo_title: "Cómo elegir agencia de marketing digital en Ecuador"
-description: "Guía honesta para elegir agencia de marketing en Quito o Guayaquil. Las 3 mentiras más comunes, tipos de agencias y el checklist exacto para no tirar $1.500 en la agencia equivocada."
+description: "Guía honesta para elegir agencia de marketing en Quito o Guayaquil: las 3 mentiras más comunes, los tipos de agencia y el checklist para decidir."
 h1: "Cómo elegir una agencia de marketing digital en Ecuador sin que te estafen"
 excerpt: "Hay más de 200 'agencias' de marketing en Quito y Guayaquil. Menos de 20 entregan resultados reales. Aquí está el filtro."
 category: estrategias-marketing

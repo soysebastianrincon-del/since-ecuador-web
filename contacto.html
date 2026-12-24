@@ -53,7 +53,7 @@ faq:
       <div class="srv__item"><span class="srv__n">02</span><h3>Teléfono de contacto para dudas antes de la videollamada</h3><div class="srv__panel"><p>Si prefieres hablar, llama al {{ site.telefono_visible }} y aclara lo puntual antes de agendar la videollamada.</p>
         {%- capture enlace_texto %}<span>Iniciar llamada</span>{% endcapture %}
         {% include enlace-contacto.html tipo="tel" location="contacto-telefono" class="boton boton--contorno" texto=enlace_texto %}</div></div>
-      <div class="srv__item"><span class="srv__n">03</span><h3>Correo de Since para enviar briefs y documentos</h3><div class="srv__panel"><p>Para mandar una presentación de tu empresa, un brief o un archivo pesado, escribe a {% capture enlace_texto %}{{ site.email }}{% endcapture %}{% include enlace-contacto.html tipo="mailto" location="contacto-correo" texto=enlace_texto %}.</p></div></div>
+      <div class="srv__item"><span class="srv__n">03</span><h3>Correo de Since para enviar briefs y documentos</h3><div class="srv__panel"><p>Para mandar una presentación de tu empresa, un brief o un archivo pesado, escribe a {% capture enlace_texto %}{{ site.email | replace: '@', '@<wbr>' }}{% endcapture %}{% include enlace-contacto.html tipo="mailto" location="contacto-correo" texto=enlace_texto %}.</p></div></div>
     </div>
   </div>
 </section>

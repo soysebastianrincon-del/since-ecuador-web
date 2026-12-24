@@ -183,7 +183,9 @@ class WhatsAppModule {
       '.whatsapp-float, .whatsapp-floating, .floating-whatsapp, [class*="whatsapp"][class*="float"]',
     );
 
-    if (floatingButton) {
+    // En celular el globo tapaba textos y botones: allí queda solo el botón verde.
+    const esAngosta = window.matchMedia("(max-width: 900px)").matches;
+    if (floatingButton && !esAngosta) {
       this.createFloatingTooltip(floatingButton);
     }
   }
@@ -255,7 +257,7 @@ class WhatsAppModule {
    * corre, el boton queda visible como antes.
    */
   hideWhileHero() {
-    const hero = document.querySelector("header.hero, header.hero-services, section.hero, section.portada");
+    const hero = document.querySelector("header.hero, header.hero-services, section.hero, section.portada, .v2-hero");
     if (!hero || !("IntersectionObserver" in window)) return;
 
     const observer = new IntersectionObserver(([entry]) => {

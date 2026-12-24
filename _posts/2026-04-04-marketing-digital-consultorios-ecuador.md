@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Marketing digital para consultorios médicos en Ecuador"
-description: "Estrategia de marketing digital para el médico independiente en Ecuador que atiende sin equipo de clínica: SEO local, reputación y captación de pacientes con presupuesto ajustado."
+description: "Estrategia de marketing digital para el médico independiente en Ecuador: SEO local, reputación y captación de pacientes con presupuesto ajustado."
 h1: "Marketing digital para el consultorio médico independiente en Ecuador: cómo llenar la agenda con presupuesto ajustado"
 category: estrategias-marketing
 author: "Sebastián Rincón"
