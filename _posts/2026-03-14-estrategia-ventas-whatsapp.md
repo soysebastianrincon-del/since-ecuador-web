@@ -132,6 +132,7 @@ La diferencia entre WhatsApp usado como chat personal y WhatsApp usado como cana
 <div class="related-links">
   <h3>Más guías de ventas por WhatsApp:</h3>
   <ul>
+    <li><a href="/generador-link-whatsapp/">Generador gratis de enlaces de WhatsApp</a></li>
     <li><a href="/blog/como-vender-por-redes-sociales/">Tácticas de cierre en redes sociales</a></li>
     <li><a href="/blog/sistema-generacion-prospectos-empresas/">Generación de leads B2B</a></li>
   </ul>

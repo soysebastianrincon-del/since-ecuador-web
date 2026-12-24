@@ -81,6 +81,7 @@ Sí, es de las inversiones con retorno más rápido: evita perder mensajes fuera
 <div class="related-links">
   <h3>Más guías de automatización con IA:</h3>
   <ul>
+    <li><a href="/generador-link-whatsapp/">Generador gratis de enlaces de WhatsApp</a></li>
     <li><a href="/blog/inteligencia-artificial-marketing-digital-ecuador/">Inteligencia artificial en el marketing digital</a></li>
     <li><a href="/blog/estrategia-ventas-whatsapp/">Cómo vender por WhatsApp Business B2B en Ecuador</a></li>
     <li><a href="/blog/como-vender-por-redes-sociales/">Cómo vender por redes sociales en Ecuador</a></li>
