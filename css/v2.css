@@ -524,3 +524,38 @@ main > .cat-cta .cta-btn.primary[href*="/contacto"] { color: var(--negro); }
 /* Tarjeta negra de «Servicios relacionados»: está dentro de una banda clara, por eso lleva los colores fijos */
 main:has(> article.wrapper) .related-services .testimonio-card h3 { color: #F4F2EC; }
 main:has(> article.wrapper) .related-services .testimonio-card p { color: #BDBAB2; }
+
+/* ===== Páginas legales, de autor, gracias, 404 y Contacto: textos que no se leían sobre su fondo (24-dic-2026) =====
+   Solo color. var(--claro) y var(--texto-2) ya cambian solos en las bandas claras. */
+main > .hero--pagina h1,
+main > .wrapper.flow > :is(h2, h3),
+main > .wrapper.flow > table :is(th, td),
+main > .wrapper.text_center > :is(h1, h2),
+main .wrapper > .highlighted-title h2,
+main .contact_info a > span { color: var(--claro); }
+main > .wrapper > .three_columns > div > small { color: var(--texto-2); }
+main > .wrapper:is(.two_columns, .text_center) :is(.text-left, .flow, .highlighted-title) :is(p, li),
+main > .wrapper > .two_columns :is(.highlighted-title, .contact-info-card) p,
+main > .wrapper > .highlighted-title > p,
+main > .wrapper > .cat-vacio > p { color: var(--texto-2); }
+main > .wrapper :is(p, li) > strong { color: inherit; }
+/* Tarjeta siempre oscura */
+main > .highlight-card :is(h3, .stars),
+main > .highlight-card .btn-primary:not([data-whatsapp-link], [href*="wa.me"], [href*="/contacto"]),
+main > .highlight-card .btn-primary:not([data-whatsapp-link], [href*="wa.me"], [href*="/contacto"]) .text { color: #F4F2EC !important; }
+.equipo .persona > span,
+.tes:not(.tes--video) figcaption span { color: #BDBAB2; }
+.cas__cifras dd { color: var(--claro); }
+.pie__extra small { color: #BDBAB2; }
+
+/* ===== Solo Ecuador: tablas, buscador, barra de cierre y generador de link de WhatsApp (24-dic-2026) ===== */
+:is(.post_content, main > .wrapper.flow) table tr:nth-child(even) { background-color: rgba(244, 242, 236, .08); }
+.buscador, .buscador-pagina { --text-primary: #F4F2EC; --color-primary: #FFC302; }
+main > .buscador-pagina h1, .saltar { color: #F4F2EC; }
+main > .barra-bottom .barra-bottom__inner > p { color: #F4F2EC; }
+.lw-card, .lw-template { --text-primary: #F4F2EC; --color-primary: #FFC302; --text-black: #09090A; }
+.lw-card h2, .lw-template h3 { color: #F4F2EC; }
+main > .wrapper > .resumen, main > .lw-section > p, main > .lw-section > ul > li { color: var(--texto-2); }
+.buscador-pagina .buscador-chips a, .buscador-pagina .buscador-pagina__sin-js { color: #F4F2EC; }
+.buscador-pagina :is(.buscador-enlaces, .buscador-pagina__sin-js) a { color: #FFC302; }
+.buscador-pagina :is(.buscador-resultados, .buscador-promo) a { color: #F4F2EC; }
