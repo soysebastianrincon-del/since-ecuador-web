@@ -521,3 +521,6 @@ main > .cat-cta :is(h2, h3) { color: var(--claro); }
 main > article.wrapper .btn-primary:not([data-whatsapp-link], [href*="wa.me"], [href*="/contacto"]) { color: var(--claro) !important; }
 main:has(> article.wrapper) .post-card .post-meta small { color: var(--texto-2); }
 main > .cat-cta .cta-btn.primary[href*="/contacto"] { color: var(--negro); }
+/* Tarjeta negra de «Servicios relacionados»: está dentro de una banda clara, por eso lleva los colores fijos */
+main:has(> article.wrapper) .related-services .testimonio-card h3 { color: #F4F2EC; }
+main:has(> article.wrapper) .related-services .testimonio-card p { color: #BDBAB2; }
