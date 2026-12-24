@@ -487,3 +487,8 @@ main > section:nth-of-type(even):not(.dif):not(.cie) .faq__item--plegable summar
 
 /* Título de portada largo (Ecuador, Colombia): más contenido en el celular */
 .v2-hero h1.v2-hero__largo { font-size: clamp(30px, 1rem + 3vw, 64px); }
+
+/* Safari: sin animaciones ligadas al scroll (el script que las movía hacía fallar Safari en páginas largas, 23-dic-2026). El contenido queda en su estado final. */
+@supports (hanging-punctuation: first) and (animation-timeline: view()) {
+  *, *::before, *::after { animation-timeline: auto !important; animation-range: normal !important; }
+}
