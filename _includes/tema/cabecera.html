@@ -1,0 +1,68 @@
+{%- comment -%}
+  Barra fija en negro roto con el logo (SVG para fondo oscuro) y un solo CTA compacto. Debajo, el menú en blanco roto, siempre visible al bajar (desde v0.11.11; antes se ocultaba).
+  desplegable: true en un elemento con hijos lo abre al pasar el mouse en escritorio (desde v0.11.11); en el celular el enlace va al índice.
+  El menú sale de _data/menu.yml del sitio y el alt del logo de logo_alt en _config.yml.
+  Un elemento con hijos (lista {texto, url, title}) muestra aquí solo su enlace al índice de la sección; los hijos van en el pie.
+  Marca la sección con aria-current="true" cuando la página es uno de sus hijos o empieza por su prefijo (opcional).
+  menu-extra.html (vacío en el tema) añade un último elemento a la lista, como el botón del buscador.
+  Copia del sitio (24-dic-2026): añade el panel de servicios del celular; el resto es igual a la v0.11.11 del tema.
+{%- endcomment -%}
+<header class="cabecera" data-pagefind-ignore>
+  <div class="cabecera__barra">
+    <a class="cabecera__logo" href="{{ '/' | relative_url }}">
+      <img src="{{ '/assets/tema/marca/logo-since-oscuro.svg' | relative_url }}" width="108" height="34" alt="{{ site.logo_alt | default: 'Since Marketing' }}" fetchpriority="high">
+    </a>
+    {% include tema/boton-cta.html texto=site.cta_barra ubicacion="barra" mensaje=page.wa_mensaje clase="boton--chico" %}
+  </div>
+  <nav class="menu" aria-label="Principal">
+    <ul class="menu__lista">
+      {%- for item in site.data.menu %}
+      {%- assign mn_seccion = false -%}
+      {%- for h in item.hijos %}{% if h.url == page.url %}{% assign mn_seccion = true %}{% endif %}{% endfor -%}
+      {%- if item.prefijo and page.url contains item.prefijo %}{% assign mn_seccion = true %}{% endif %}
+      <li{% if item.desplegable and item.hijos %} class="menu__item--sub"{% endif %}><a href="{{ item.url | relative_url }}"{% if item.title %} title="{{ item.title }}"{% endif %}{% if page.url == item.url %} aria-current="page"{% elsif mn_seccion %} aria-current="true"{% endif %}>{{ item.texto }}</a>
+        {%- if item.desplegable and item.hijos %}
+        <ul class="menu__sub">
+          {%- for h in item.hijos %}
+          <li><a href="{{ h.url | relative_url }}"{% if h.title %} title="{{ h.title }}"{% endif %}{% if page.url == h.url %} aria-current="page"{% endif %}>{{ h.texto }}</a></li>
+          {%- endfor %}
+        </ul>
+        {%- endif %}</li>
+      {%- endfor %}
+      {%- include menu-extra.html %}
+    </ul>
+  </nav>
+  <script>
+  /* Celular y tableta: el primer toque en «Servicios» abre la lista de servicios en vez de cargar /servicios/. En escritorio sigue el desplegable con el mouse. */
+  (function () {
+    var enlace = document.querySelector('.menu__item--sub > a'), sub = enlace && enlace.parentNode.querySelector('.menu__sub');
+    if (!sub) return;
+    var menu = enlace.closest('.menu'), escritorio = window.matchMedia('(min-width: 900px) and (hover: hover)'), panel = null;
+    function armar() {
+      panel = document.createElement('div');
+      panel.className = 'menu__panel'; panel.id = 'menu-servicios'; panel.hidden = true;
+      var lista = document.createElement('ul');
+      lista.innerHTML = sub.innerHTML;
+      var todos = document.createElement('li'), a = document.createElement('a');
+      a.href = enlace.getAttribute('href'); a.textContent = 'Ver todos los servicios';
+      todos.appendChild(a); lista.appendChild(todos); panel.appendChild(lista); menu.appendChild(panel);
+    }
+    function abrir(si) { if (panel) panel.hidden = !si; if (!escritorio.matches) enlace.setAttribute('aria-expanded', si ? 'true' : 'false'); }
+    function modo() {
+      if (escritorio.matches) { abrir(false); ['role', 'aria-expanded', 'aria-controls'].forEach(function (n) { enlace.removeAttribute(n); }); return; }
+      if (!panel) armar();
+      enlace.setAttribute('role', 'button'); enlace.setAttribute('aria-controls', 'menu-servicios'); abrir(false);
+    }
+    enlace.addEventListener('click', function (e) {
+      if (escritorio.matches || e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault(); abrir(panel.hidden);
+    });
+    enlace.addEventListener('keydown', function (e) { if (e.key === ' ' && !escritorio.matches) { e.preventDefault(); abrir(panel.hidden); } });
+    document.addEventListener('click', function (e) { if (panel && !panel.hidden && !panel.contains(e.target) && !enlace.contains(e.target)) abrir(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && panel && !panel.hidden) { abrir(false); enlace.focus(); } });
+    window.addEventListener('pagehide', function () { abrir(false); });
+    escritorio.addEventListener('change', modo);
+    modo();
+  })();
+  </script>
+</header>

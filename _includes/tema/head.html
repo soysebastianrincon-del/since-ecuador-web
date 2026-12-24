@@ -1,0 +1,22 @@
+{%- comment -%}
+  Head del tema. Tres partes las pone el sitio, porque cada país tiene las suyas y al migrar no pueden cambiar:
+  seo.html (title, description, canonical, robots, OG), schema.html (JSON-LD) y analitica-head.html / analitica-body.html.
+  css: en el front matter carga hojas extra de assets/tema/: «css: portada» o una lista, «css: [portada, presencia]».
+  El tema trae una versión por defecto de cada una en _includes/; un archivo con el mismo nombre en el sitio la reemplaza.
+  head-extra.html (vacío en el tema) va después de tema.css: allí el sitio carga la capa compat y sus hojas propias.
+  Copia del sitio (24-dic-2026): sin la precarga de Roboto (43 KB), que el rediseño solo usa en las reseñas; allí se descarga sola.
+{%- endcomment -%}
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include seo.html %}
+  <meta name="theme-color" content="#14161A">
+  {%- assign tema_v = site.time | date: '%Y%m%d%H%M' %}
+  <link rel="stylesheet" href="{{ '/assets/tema/tema.css' | relative_url }}?v={{ tema_v }}">
+  {%- for hoja in page.css %}
+  <link rel="stylesheet" href="{{ '/assets/tema/' | append: hoja | append: '.css' | relative_url }}?v={{ tema_v }}">
+  {%- endfor %}
+  {%- include head-extra.html %}
+  {% include schema.html %}
+  {% include analitica-head.html %}
+</head>

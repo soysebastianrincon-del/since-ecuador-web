@@ -4,7 +4,8 @@
   El resto conserva su cuerpo de antes: capa compat del tema y el CSS viejo de Ecuador dentro de @layer compat.viejo.
 {%- endcomment -%}
 {%- if page.tema == "componentes" %}
-  <link rel="stylesheet" href="{{ '/css/styles-home.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/css/styles-home.css' | relative_url }}">
+
   {%- if page.url == '/recursos-gratuitos/' %}
   <style>{% include css/recursos-modal.css %}</style>
   {%- endif %}
@@ -27,6 +28,6 @@
   <link rel="stylesheet" href="{{ '/css/styles-pages.css' | relative_url }}">
 {%- endif %}
 {%- comment -%} Rediseño (diseño 5): fuentes propias y la hoja del diseño, al final para ganarle al tema. {%- endcomment %}
-<link rel="preload" href="{{ '/fuentes/archivo.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ '/fuentes/archivo-titulos.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{{ '/fuentes/manrope.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ '/css/v2.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">

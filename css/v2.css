@@ -2,7 +2,7 @@
    Va sin capa (@layer) para ganarle al tema since-tema: redefine sus colores y tipografías,
    así cada componente (hero, tarjetas, paquetes, FAQ, pie) cambia sin tocar su HTML. */
 
-@font-face { font-family: "Archivo"; src: url("/fuentes/archivo.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+@font-face { font-family: "Archivo"; src: url("/fuentes/archivo-titulos.woff2") format("woff2"); font-weight: 700 900; font-display: swap; }
 @font-face { font-family: "Manrope"; src: url("/fuentes/manrope.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
 
 :root {
@@ -492,3 +492,22 @@ main > section:nth-of-type(even):not(.dif):not(.cie) .faq__item--plegable summar
 @supports (hanging-punctuation: first) and (animation-timeline: view()) {
   *, *::before, *::after { animation-timeline: auto !important; animation-range: normal !important; }
 }
+
+/* ===== Menú del celular: «Servicios» abre la lista de servicios (24-dic-2026) =====
+   El panel lo arma el script de _includes/tema/cabecera.html con los mismos enlaces del submenú de escritorio.
+   Sin JS, «Servicios» sigue llevando a /servicios/. */
+@media not all and (min-width: 900px) and (hover: hover) {
+  .menu__item--sub > a::after { content: "▾" / ""; margin-left: 6px; font-size: 13px; transition: rotate .15s; }
+  .menu__item--sub > a[aria-expanded="true"]::after { rotate: 180deg; }
+  .menu__item--sub > a { touch-action: manipulation; }
+}
+.menu__panel { position: absolute; top: 100%; left: 0; right: 0; max-height: calc(100vh - 110px); max-height: calc(100dvh - 110px); overflow-y: auto; overscroll-behavior: contain; background: #fff; border-top: 1px solid #e6e3dc; border-bottom: 3px solid #FFC302; box-shadow: 0 24px 40px -20px rgba(0, 0, 0, .6); }
+.menu__panel[hidden] { display: none; }
+.menu__panel ul { margin: 0; padding: 0 max(5vw, 16px); list-style: none; }
+.menu__panel li + li { border-top: 1px solid #ece9e2; }
+.menu__panel a { display: flex; justify-content: space-between; min-height: 48px; font-size: 16px; font-weight: 600; color: #111 !important; white-space: normal; box-shadow: none !important; }
+.menu__panel a::after { content: "→" / ""; margin-left: 12px; color: #8A6A00; }
+.menu__panel a:active { background: #FFF3C4; }
+.menu__panel li:last-child a { font-weight: 800; }
+/* Con la lista abierta, el aviso de cookies y el WhatsApp flotante no la tapan */
+body:has(.menu__panel:not([hidden])) :is(.cookie-banner, .whatsapp-floating-container, .whatsapp-tooltip, .scroll-to-top) { visibility: hidden; }

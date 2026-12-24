@@ -3,7 +3,14 @@
     <script>
       window.sinceDiferir = window.sinceDiferir || function (f) {
         var hecho = false, ev = ['scroll', 'pointerdown', 'keydown', 'touchstart', 'mousemove'];
-        function ir() { if (hecho) return; hecho = true; ev.forEach(function (e) { removeEventListener(e, ir, { passive: true }); }); f(); }
+        function ir(e) {
+          if (hecho) return; hecho = true;
+          ev.forEach(function (n) { removeEventListener(n, ir, { passive: true }); });
+          /* Si lo que la disparó fue un toque, los archivos de medición esperan 1,5 s: antes bajaban justo cuando el visitante abría el menú o cambiaba de página. Un toque a WhatsApp no espera. */
+          var t = e && e.target && e.target.closest ? e.target.closest('a[href*="wa.me"]') : null;
+          window.sinceEspera = e && !t ? 1500 : 0;
+          f();
+        }
         ev.forEach(function (e) { addEventListener(e, ir, { passive: true }); });
         function tiempo() { setTimeout(ir, 3000); }
         if (document.readyState === 'complete') tiempo(); else addEventListener('load', tiempo);
