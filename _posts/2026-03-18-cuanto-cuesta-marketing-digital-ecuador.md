@@ -44,7 +44,7 @@ Since publica el precio de sus servicios principales en su página. Los valores 
 | Plan | Precio mensual | Alcance principal |
 |------|----------------|-------------------|
 | Urano | USD 400 + IVA | 12 creativos, 2 redes (Facebook e Instagram) y campañas sin límite en Meta |
-| Saturno | USD 550 + IVA | 25 creativos, 3 redes (Facebook, Instagram y TikTok), campañas sin límite en Meta y embudo de ventas básico |
+| Saturno | USD 550 + IVA | 25 creativos, 3 redes (Facebook, Instagram y TikTok), campañas ilimitadas en todos los canales de social media y embudo de ventas básico |
 | Júpiter | USD 975 + IVA | 35 creativos, 4 redes, campañas sin límite en Meta y Google Ads y embudo de ventas avanzado |
 
 Consulta las [inclusiones de cada plan de manejo de redes sociales]({{ '/servicios/administracion-redes-sociales/' | relative_url }}) y la [página de precios de redes sociales en Ecuador]({{ '/precios-redes-sociales-ecuador/' | relative_url }}) para comparar el servicio completo.

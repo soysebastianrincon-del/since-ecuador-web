@@ -491,6 +491,9 @@ main > section:nth-of-type(even):not(.dif):not(.cie) .faq__item--plegable summar
 /* Safari: sin animaciones ligadas al scroll (el script que las movía hacía fallar Safari en páginas largas, 23-dic-2026). El contenido queda en su estado final. */
 @supports (hanging-punctuation: first) and (animation-timeline: view()) {
   *, *::before, *::after { animation-timeline: auto !important; animation-range: normal !important; }
+  /* El celular de «escena» termina invisible en su estado final: aquí se ve la pantalla 1 y el script de la página enciende la del paso que se lee (26-dic-2026) */
+  .escena .escena__pantalla { animation: none !important; translate: none; opacity: 0; transition: opacity .3s; }
+  .escena:not([data-paso]) .escena__pantalla:nth-child(1), .escena[data-paso="1"] .escena__pantalla:nth-child(1), .escena[data-paso="2"] .escena__pantalla:nth-child(2), .escena[data-paso="3"] .escena__pantalla:nth-child(3), .escena[data-paso="4"] .escena__pantalla:nth-child(4) { opacity: 1; }
 }
 
 /* ===== Menú del celular: «Servicios» abre la lista de servicios (24-dic-2026) =====

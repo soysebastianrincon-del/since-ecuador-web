@@ -66,7 +66,7 @@ paquetes:
       - "25 creativos al mes: carruseles, historias o reels"
       - "Textos para cada publicación"
       - "3 redes: Facebook, Instagram y TikTok"
-      - "Campañas sin límite en Meta"
+      - "Campañas ilimitadas en todos los canales de social media"
       - "Embudo de ventas básico"
       - "Reunión semanal"
       - "Reporte mensual detallado"
@@ -137,6 +137,15 @@ faq:
 </section>
 
 {% include tema/escena.html id="entregables" clase="banda--plata" titulo="Gestión de redes sociales en Ecuador: estrategia, diseños y reporte" pasos=page.entregables %}
+{%- comment -%} Solo Safari: enciende en el celular la pantalla del paso que cruza el centro (estilos en css/v2.css). Chrome y Edge lo hacen con CSS. {%- endcomment -%}
+<script>
+(() => {
+  if (!CSS.supports('hanging-punctuation: first') || !matchMedia('(min-width: 900px)').matches) return;
+  const escena = document.querySelector('.escena'), pasos = [...escena.querySelectorAll('.escena__pasos .paso')];
+  const ver = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) escena.dataset.paso = pasos.indexOf(e.target) + 1; }), { rootMargin: '-50% 0px -50% 0px' });
+  pasos.forEach(p => ver.observe(p));
+})();
+</script>
 
 <section class="banda" aria-labelledby="incluye">
   <div class="ancho columnas">
@@ -168,7 +177,7 @@ faq:
         <thead><tr><th>Paquete</th><th>Redes</th><th>Creativos al mes</th><th>Campañas</th><th>Seguimiento</th><th>Precio al mes</th></tr></thead>
         <tbody>
           <tr><td data-l="Paquete"><span><b>Urano</b></span></td><td data-l="Redes">2</td><td data-l="Creativos al mes">12</td><td data-l="Campañas">Sin límite en Meta</td><td data-l="Seguimiento">Cada quince días</td><td data-l="Precio al mes"><span>$400 + IVA</span></td></tr>
-          <tr><td data-l="Paquete"><span><b>Saturno</b></span></td><td data-l="Redes">3</td><td data-l="Creativos al mes">25</td><td data-l="Campañas">Sin límite en Meta, embudo básico</td><td data-l="Seguimiento">Reunión semanal</td><td data-l="Precio al mes"><span>$550 + IVA</span></td></tr>
+          <tr><td data-l="Paquete"><span><b>Saturno</b></span></td><td data-l="Redes">3</td><td data-l="Creativos al mes">25</td><td data-l="Campañas">Ilimitadas en todos los canales de social media, embudo básico</td><td data-l="Seguimiento">Reunión semanal</td><td data-l="Precio al mes"><span>$550 + IVA</span></td></tr>
           <tr><td data-l="Paquete"><span><b>Júpiter</b></span></td><td data-l="Redes">4</td><td data-l="Creativos al mes">35</td><td data-l="Campañas">Sin límite en Meta y Google Ads, embudo avanzado</td><td data-l="Seguimiento">Asesoría semanal</td><td data-l="Precio al mes"><span>$975 + IVA</span></td></tr>
         </tbody>
       </table>
@@ -291,7 +300,7 @@ faq:
     {
       "@type": "Offer",
       "name": "Plan Saturno: manejo de redes sociales",
-      "description": "25 creativos al mes, textos para cada publicación, 3 redes (Facebook, Instagram y TikTok), campañas sin límite en Meta, embudo de ventas básico, reunión semanal y reporte mensual detallado. Más IVA.",
+      "description": "25 creativos al mes, textos para cada publicación, 3 redes (Facebook, Instagram y TikTok), campañas ilimitadas en todos los canales de social media, embudo de ventas básico, reunión semanal y reporte mensual detallado. Más IVA.",
       "price": "550",
       "priceCurrency": "USD",
       "availability": "https://schema.org/InStock"
