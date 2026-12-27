@@ -581,3 +581,6 @@ main :is(p, li) > a:not([class]) { font-size: inherit; letter-spacing: inherit; 
 
 /* Nada se sale por la derecha (una página tenía 3 px de desplazamiento lateral en computador) */
 main { overflow-x: clip; }
+
+/* Barras del reporte en el celular de la escena: salían negras sobre negro (26-dic-2026) */
+.escena .barra i { background: #8F8C84; }
