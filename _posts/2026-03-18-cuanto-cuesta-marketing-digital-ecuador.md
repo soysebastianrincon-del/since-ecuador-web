@@ -1,13 +1,13 @@
 ---
 layout: post
-title: "Precios de marketing digital en Ecuador 2026 por servicio"
+title: "Cuánto cuesta el marketing digital en Ecuador: precios 2026"
 description: "¿Cuánto cobra una agencia de marketing digital en Ecuador? Tarifas de Since por servicio, rangos del mercado y pauta aparte. Actualizado diciembre 2026."
 h1: "Cuánto cuesta el marketing digital en Ecuador en 2026: precios por servicio"
 excerpt: "La pregunta que nadie responde directamente. Aquí están las tarifas de Since servicio por servicio y lo que publican otras agencias de Ecuador, con fuente."
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-03-18 09:00:00 -0500
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-26
 hero: /img/estrategias-marketing-digital-since.avif
 jpg: /img/agencia-marketing-digital-guayaquil-ecuador.jpg
 alt: "Precios de marketing digital en Ecuador 2026"
@@ -29,7 +29,7 @@ faq:
 css: [portada, secciones]
 ---
 
-Since cobra desde $400/mes + IVA por manejo de redes sociales, $220/mes + IVA por gestión de Google Ads y Meta Ads y el SEO se cotiza según el alcance, sin la pauta; otras agencias de Ecuador publican desde $200/mes en redes y desde $129/mes en Google Ads.
+En Ecuador, el manejo de redes sociales cuesta entre **$200 y $790 al mes** y la gestión de Google Ads entre **$129 y $890 al mes**, sin la pauta, según los precios que publican las agencias (consultados el 3 de diciembre de 2026). En Since, las redes parten de **$400/mes + IVA** y la gestión de Ads de **$220/mes + IVA**.
 
 La respuesta más habitual del mercado ecuatoriano a la pregunta del precio es: "depende de muchos factores, te mandamos una propuesta". Aquí están las tarifas de Since servicio por servicio y, donde otras agencias de Ecuador publican sus precios, los rangos del mercado con su fuente.
 
@@ -60,6 +60,8 @@ Consulta las [inclusiones de cada plan de manejo de redes sociales]({{ '/servici
 | Branding (Brandbook Basic) | USD 230 | Pago por proyecto |
 
 El detalle de cada servicio está en [campañas de Google Ads y Meta Ads]({{ '/servicios/campanas-ads-y-embudos-de-venta/' | relative_url }}), [posicionamiento SEO]({{ '/servicios/posicionamiento-web-seo/' | relative_url }}), [creación de páginas web]({{ '/servicios/creacion-paginas-web/' | relative_url }}) y [branding]({{ '/servicios/branding/' | relative_url }}).
+
+{% include cta-precio.html titulo="¿Cuánto costaría en tu caso?" texto="Dinos qué vendes y en qué ciudad, y te decimos qué plan te sirve y cuánto cuesta." wa_text="Hola, leí los precios de marketing digital en Ecuador y quiero saber cuánto costaría para mi empresa." url="/precios-redes-sociales-ecuador/" enlace="Ver planes de redes sociales" %}
 
 **En este artículo**
 

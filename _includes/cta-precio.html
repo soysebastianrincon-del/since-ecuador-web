@@ -1,0 +1,6 @@
+{%- comment -%} Bloque para cotizar dentro de los artículos de precios. Parámetros: titulo, texto, wa_text, url, enlace. {%- endcomment -%}
+<div class="cta-precio" data-pagefind-ignore>
+<p class="cta-precio__titulo">{{ include.titulo }}</p>
+<p>{{ include.texto }}</p>
+<p class="cta-precio__botones">{% include button.html text="Cotizar por WhatsApp" wa_text=include.wa_text location="articulo-precios" icon="whatsapp" title="Cotizar por WhatsApp con Since" %}{% if include.url %} <a class="cta-precio__enlace" href="{{ include.url | relative_url }}">{{ include.enlace }}</a>{% endif %}</p>
+</div>

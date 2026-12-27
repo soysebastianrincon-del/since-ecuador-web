@@ -50,6 +50,8 @@ Si estás evaluando contratar posicionamiento web, esta es la cuenta real.
 
 Si alguien te ofrece SEO por $80/mes, no estás comprando posicionamiento. Estás comprando una checklist genérica ejecutada a medias.
 
+{% include cta-precio.html titulo="Cotiza el SEO de tu sitio" texto="Envíanos la dirección de tu web y lo que vendes, y te decimos qué alcance tiene sentido." wa_text="Hola, leí cuánto cuesta el SEO en Ecuador y quiero cotizar el de mi web." url="/servicios/posicionamiento-web-seo/" enlace="Ver el servicio de SEO" %}
+
 ## Qué incluye un plan de posicionamiento SEO serio
 
 Un buen servicio de SEO en Ecuador no empieza escribiendo artículos. Empieza encontrando el problema que impide que Google confíe en tu sitio.

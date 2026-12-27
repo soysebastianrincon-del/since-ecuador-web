@@ -49,6 +49,8 @@ Dos propuestas que dicen "manejo de redes sociales" pueden diferir en el doble d
 
 Si lo que buscas es ver cuánto cuesta cada plan, está en nuestra página de <a href="{{ '/precios-redes-sociales-ecuador/' | relative_url }}">precios de manejo de redes sociales en Ecuador</a>. Aquí te explicamos por qué los valores cambian de una propuesta a otra.
 
+{% include cta-precio.html titulo="¿Qué plan te sirve?" texto="Dinos qué vendes y qué redes usas hoy, y te decimos qué plan conviene." wa_text="Hola, leí el costo del manejo de redes en Ecuador y quiero cotizar para mi empresa." url="/precios-redes-sociales-ecuador/" enlace="Comparar planes y precios" %}
+
 ## Qué exigir por escrito en una cotización de redes sociales
 
 {% include tema/grupo.html tipo="redes" %}

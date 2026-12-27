@@ -46,6 +46,8 @@ La tabla orienta, pero el número final depende de una variable que casi nadie c
 
 Antes de firmar, pide tres datos por escrito: el plazo de entrega, a nombre de quién quedan el dominio, el hosting y los accesos, y cuánto pagas desde el segundo año. En Since, la web corporativa se paga en un pago único, es tuya y no paga hosting. Si lo que necesitas es vender en línea, mira cómo trabaja nuestra [agencia de ecommerce con tiendas Shopify](/servicios/agencia-ecommerce-shopify/).
 
+{% include cta-precio.html titulo="¿Qué web necesitas?" texto="Cuéntanos qué vendes y si quieres cobrar en línea, y te enviamos una propuesta por escrito." wa_text="Hola, leí los precios de páginas web en Ecuador y quiero cotizar la mía." url="/servicios/creacion-paginas-web/" enlace="Ver opciones de páginas web" %}
+
 ## Precio de una página web: por qué dos webs "iguales" cuestan el triple
 
 Cuando una persona cotiza $300 por un sitio y otra $1.500, no están vendiendo lo mismo. La diferencia está en cosas que el cliente no ve hasta que duelen:

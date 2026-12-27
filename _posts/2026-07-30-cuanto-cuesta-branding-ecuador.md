@@ -51,6 +51,8 @@ El branding no es solo un logo bonito. Es el sistema visual y verbal que hace qu
 
 En Since ofrecemos estos tres niveles de <a href="{{ '/servicios/branding/' | relative_url }}">branding y brandbook profesional</a> diseñados para distintas etapas de crecimiento empresarial.
 
+{% include cta-precio.html titulo="Cotiza tu marca" texto="Dinos si ya tienes logo o empiezas de cero, y te decimos qué paquete te sirve." wa_text="Hola, leí los precios de branding en Ecuador y quiero cotizar mi marca." url="/servicios/branding/" enlace="Ver paquetes de branding" %}
+
 ## ¿Qué incluye un proyecto de branding completo?
 
 Un branding serio va más allá del logo. Incluye: investigación de marca (qué representa tu empresa y a quién le habla), diseño del logotipo y sus variaciones, paleta de colores con justificación estratégica, tipografía primaria y secundaria, y aplicaciones prácticas (tarjetas, redes sociales, papelería, señalética según el paquete).
