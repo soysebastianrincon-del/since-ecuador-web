@@ -593,3 +593,13 @@ main { overflow-x: clip; }
 .cta-precio .cta-precio__botones { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 16px; }
 .cta-precio a.cta-precio__enlace { color: #FFC302; text-decoration: underline; text-underline-offset: 3px; }
 .cta-precio a.btn { margin: 0 !important; animation: none !important; transform: none; white-space: nowrap; }
+
+/* Botones quietos: la animación de flotar los dejaba torcidos y corridos (26-dic-2026) */
+.btn { animation: none !important; }
+
+/* Tablas de los artículos en computador: columnas de verdad (la tercera se partía hacia abajo, 26-dic-2026) */
+@media (min-width: 700px) {
+  .post_content .flow table { display: table; width: 100%; border-collapse: collapse; }
+  .post_content .flow table tr { display: table-row; }
+  .post_content .flow table :is(th, td) { display: table-cell; width: auto; padding: 14px 12px; text-align: left; vertical-align: top; }
+}
