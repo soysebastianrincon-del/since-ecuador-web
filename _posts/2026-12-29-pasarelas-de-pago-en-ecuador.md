@@ -22,8 +22,6 @@ related_services:
   - campanas-ads-y-embudos-de-venta
 related_categories:
   - estrategias-marketing
-faq_visible: true
-faq_titulo: "Preguntas frecuentes sobre pasarelas de pago en Ecuador"
 faq:
   - pregunta: "¿Qué pasarela de pago cobra menos en Ecuador?"
     respuesta: "No se puede saber solo con lo publicado. PayPhone muestra su tarifa, 5% más IVA por cobro y sin mensualidad. Datafast y Kushki la definen con cada comercio, así que pide la cotización con tu volumen de ventas y tu ticket promedio."
@@ -117,3 +115,25 @@ El texto completo está en la [resolución JPRFM-2026-048-T](https://www.bce.fin
 5. **Deja un segundo método activo.** Transferencia o contra entrega salvan la venta cuando la tarjeta falla.
 
 Si todavía estás definiendo el presupuesto de la tienda, revisa [cuánto cuesta una página web en Ecuador]({{ '/blog/cuanto-cuesta-pagina-web-ecuador/' | relative_url }} "Cuánto cuesta una página web en Ecuador"). Y si vendes por chat, en la guía de [estrategia de ventas por WhatsApp]({{ '/blog/estrategia-ventas-whatsapp/' | relative_url }} "Estrategia de ventas por WhatsApp") está cómo cerrar sin perder pedidos.
+
+## Preguntas frecuentes sobre pasarelas de pago en Ecuador
+
+**¿Qué pasarela de pago cobra menos en Ecuador?**
+
+No se puede saber solo con lo publicado. PayPhone muestra su tarifa, 5% más IVA por cobro y sin mensualidad. Datafast y Kushki la definen con cada comercio, así que pide la cotización con tu volumen de ventas y tu ticket promedio.
+
+**¿Shopify Payments funciona en Ecuador?**
+
+No, a diciembre de 2026 Ecuador no está en su lista de países. Se vende con una pasarela externa o con métodos manuales, como transferencia y pago contra entrega.
+
+**¿Puedo cobrar más si el cliente paga con tarjeta?**
+
+No. La regulación de noviembre de 2026 pide mantener con tarjeta el mismo precio que al contado, y eso incluye las promociones y los descuentos.
+
+**¿Qué necesito para contratar una pasarela?**
+
+Datafast pide RUC o RISE con actividad comercial al día, cédula del dueño o representante legal y una cuenta bancaria activa. Las demás suelen pedir documentos parecidos.
+
+**¿Shopify emite facturas electrónicas del SRI?**
+
+No por sí solo. Necesitas un sistema de facturación electrónica que se conecte con la tienda o registrar cada venta en el que ya usas.
